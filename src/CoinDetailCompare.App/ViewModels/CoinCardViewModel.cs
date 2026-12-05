@@ -514,6 +514,25 @@ public class CoinCardViewModel : ObservableObject
     /// <summary>Card header line: "Карточка монеты №{id}".</summary>
     public string Header => string.Format(_loc.T("card.title"), CoinId);
 
+    /// <summary>Memory discipline: drop every decoded layer image and the
+    /// cached diff bytes when the card window closes, so the card's memory
+    /// (4 full-size images + the diff PNG) is released immediately instead
+    /// of waiting for GC. In-flight background tasks may still finish
+    /// harmlessly afterwards; they no longer pin the images.</summary>
+    public void ReleaseImages()
+    {
+        BaseImage = null;
+        HeatmapImage = null;
+        DiffImage = null;
+        EtalonPhotoImage = null;
+        _diffGray = null;
+        // Clear the selection/preview state without the side effects of the
+        // property setters (ClearPreview would re-run compare/anomaly).
+        _selectedSimilar = null;
+        _previewEtalonId = null;
+        OnPropertyChanged(nameof(CanPickEtalon));
+    }
+
     /// <summary>Load the coin from the DB and run the comparison layers.</summary>
     public async Task InitAsync()
     {

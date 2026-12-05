@@ -49,7 +49,7 @@ public class BackendClient
     /// rotation-aligned and warped back to the raw crop frame.</summary>
     public async Task<byte[]?> DiffImageAsync(int coinId, int etalonId, string side)
     {
-        var resp = await _http.GetAsync(
+        using var resp = await _http.GetAsync(
             $"/compare/image?coin_id={coinId}&etalon_coin_id={etalonId}&side={side}");
         return resp.IsSuccessStatusCode ? await resp.Content.ReadAsByteArrayAsync() : null;
     }
@@ -72,7 +72,7 @@ public class BackendClient
     {
         try
         {
-            var resp = await _http.DeleteAsync($"/coins/{coinId}");
+            using var resp = await _http.DeleteAsync($"/coins/{coinId}");
             return resp.IsSuccessStatusCode;
         }
         catch (System.Net.Http.HttpRequestException)
@@ -86,7 +86,7 @@ public class BackendClient
 
     private static async Task<T?> ContinueAsync<T>(Task<HttpResponseMessage> task)
     {
-        var resp = await task;
+        using var resp = await task; // dispose the response (and its buffers) promptly
         if (!resp.IsSuccessStatusCode)
             return default;
         return await resp.Content.ReadFromJsonAsync<T>(Opts);

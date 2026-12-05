@@ -1,16 +1,17 @@
 """FastAPI application: local HTTP API for the C# desktop app."""
 from __future__ import annotations
 
-import gc
+import json
+import queue
+import subprocess
 import threading
 import time
 from pathlib import Path
 
 import numpy as np
-from fastapi import FastAPI, HTTPException, Request, Response
+from fastapi import FastAPI, HTTPException, Response
 
 from . import __version__
-from .anomaly import AnomalyDetector
 from .config import Config
 from .contracts import (
     AnomalyRequest,
@@ -33,115 +34,214 @@ from .contracts import (
     VectorRegenRequest,
     VectorRegenResponse,
 )
-from .embed import get_embedder
 from .numista import NumistaClient, parse_manual_numista_link
 from .preprocess import preprocess
 from .search import SearchEngine
 from .storage import Storage
 
-# --- singletons (built once at import; lazy heavy deps inside) ---
+# --- singletons (built once at import; heavy deps load lazily) ---
 CONFIG = Config.load()
 STORAGE = Storage(CONFIG)
-EMBEDDER = get_embedder(CONFIG)
 SEARCH = SearchEngine(CONFIG, STORAGE)
-ANOMALY = AnomalyDetector(CONFIG, STORAGE, EMBEDDER)
 NUMISTA = NumistaClient(CONFIG)
 
-
-def _cuda_ok() -> bool:
-    try:
-        import torch
-        return torch.cuda.is_available()
-    except Exception:
-        return False
-
-
-# Serializes ALL GPU work (model moves + forward passes) so two concurrent
-# requests can never move the shared model between CPU and CUDA while the
-# other is mid-inference (device-mismatch 400s, NaN embeddings -> SVD
-# failures downstream). Single-user app: the cost of serialization is
-# negligible compared to the inference itself.
+# Serializes endpoint-level work (FAISS reads/writes + DB + worker calls) so
+# two concurrent requests can never interleave index mutations. Single-user
+# app: the cost of serialization is negligible compared to the inference.
 _GPU_LOCK = threading.Lock()
 
+# GPU idle policy: the worker process stays warm for _GPU_IDLE_SECONDS after
+# the last GPU request (back-to-back requests skip the model reload), then it
+# EXITS and the OS reclaims 100% of its RAM and VRAM -- the CUDA context
+# (~0.3-0.5 GB) and the ~5 GB CPU-side model load included, neither of which
+# torch can give back in-process. This process therefore never imports torch
+# at all: an idle backend holds a few hundred MB and zero VRAM.
+_GPU_IDLE_SECONDS = 60.0
 
-def _move_models(device: str) -> None:
-    """Move every torch model (embedder, anomaly detector) to `device`."""
-    import torch
+# A worker request must answer well within the C# client's 300 s HTTP
+# timeout; 280 s leaves headroom for the response to travel back.
+_WORKER_TIMEOUT = 280.0
 
-    dev = torch.device(device)
-    model = getattr(EMBEDDER, "model", None)
-    if model is not None and hasattr(model, "set_device"):
+
+class _WorkerGone(RuntimeError):
+    """The GPU worker could not serve a request (crash / idle-exit race /
+    timeout / broken pipe), even after the automatic respawn+retry."""
+
+
+class _WorkerClient:
+    """Owns the short-lived GPU worker process (coinbackend.gpuworker).
+
+    JSON line protocol over stdio: one request {"id", "action", "payload"}
+    per line in, one response {"id", "result"|"error"} per line out. The
+    worker exits by itself 60 s after its last request; a request that hits
+    a dying worker (EOF / timeout) is retried once on a fresh worker --
+    embed/anomaly are pure computations, so a retry is always safe.
+    """
+
+    def __init__(self) -> None:
+        self._lock = threading.Lock()
+        self._proc: subprocess.Popen | None = None
+        self._lines: queue.Queue = queue.Queue()
+        self._dead = threading.Event()
+        self._next_id = 0
+        self.last_request = 0.0  # time.monotonic() of the last worker request
+
+    # -- process management --
+    def _ensure(self) -> None:
+        if self._proc is not None and self._proc.poll() is None:
+            return
+        self._start()
+
+    def _start(self) -> None:
+        import sys
+
+        root = Path(__file__).resolve().parents[1]  # .../CoinDetailCompare.Backend
+        self._proc = subprocess.Popen(
+            [sys.executable, "-m", "coinbackend.gpuworker"],
+            stdin=subprocess.PIPE,
+            stdout=subprocess.PIPE,
+            stderr=None,  # worker diagnostics land on the backend console
+            cwd=str(root),
+            text=True,
+            encoding="utf-8",
+        )
+        # Per-generation queue + dead flag: a lingering reader thread of a
+        # killed worker can then never pollute the new generation's stream.
+        lines: queue.Queue = queue.Queue()
+        dead = threading.Event()
+        self._lines = lines
+        self._dead = dead
+        threading.Thread(target=self._read_loop, args=(lines, dead, self._proc), daemon=True).start()
+
+    def _read_loop(self, lines: queue.Queue, dead: threading.Event, proc) -> None:
         try:
-            model.set_device(dev)
+            for line in proc.stdout:
+                lines.put(line)
         except Exception:
             pass
-    backend = getattr(ANOMALY, "_backend", None)
-    if backend:
-        name, det = backend
-        if name == "anomalydino":
+        finally:
+            dead.set()
+            lines.put(None)  # wake any waiter
+
+    def _kill(self) -> None:
+        proc, self._proc = self._proc, None
+        if proc is not None and proc.poll() is None:
             try:
-                det.to(dev)
+                proc.kill()
             except Exception:
                 pass
 
+    def shutdown(self) -> None:
+        with self._lock:
+            self._kill()
 
-def _ensure_gpu() -> None:
-    """Load the models onto the GPU before a GPU request (no-op w/o CUDA)."""
-    if CONFIG.device == "gpu" and _cuda_ok():
+    def proc_alive(self) -> bool:
+        with self._lock:
+            return self._proc is not None and self._proc.poll() is None
+
+    def pid(self) -> int | None:
+        with self._lock:
+            p = self._proc
+            return p.pid if (p is not None and p.poll() is None) else None
+
+    # -- request/response --
+    def request(self, action: str, payload: dict, timeout: float = _WORKER_TIMEOUT):
+        """Send one request; returns (ok, data).
+
+        ok=True  -> data is the handler's result dict.
+        ok=False -> data is the worker's error string (handler-level failure).
+        Raises _WorkerGone when the worker could not serve the request at
+        all, after one automatic respawn+retry.
+        """
+        with self._lock:
+            last: Exception | None = None
+            for _attempt in (1, 2):
+                try:
+                    return self._attempt(action, payload, timeout)
+                except _WorkerGone as exc:
+                    last = exc
+                    self._kill()  # respawn a fresh worker for the retry
+            raise _WorkerGone(f"gpu worker unavailable: {last}") from last
+
+    def _attempt(self, action: str, payload: dict, timeout: float):
+        self._ensure()
+        if action != "stats":
+            # Diagnostics must not look like GPU activity: /debug/vram polls
+            # stats, and recording those would reset the idle-age report.
+            self.last_request = time.monotonic()
+        self._next_id += 1
+        rid = self._next_id
         try:
-            _move_models("cuda")
-        except Exception:
-            pass
+            self._proc.stdin.write(
+                json.dumps({"id": rid, "action": action, "payload": payload}) + "\n"
+            )
+            self._proc.stdin.flush()
+        except (OSError, ValueError) as exc:
+            raise _WorkerGone(f"worker pipe broken: {exc}") from exc
+        deadline = time.monotonic() + timeout
+        while True:
+            remaining = deadline - time.monotonic()
+            if remaining <= 0:
+                raise _WorkerGone(f"worker timed out after {timeout:.0f}s ({action})")
+            try:
+                line = self._lines.get(timeout=min(remaining, 0.5))
+            except queue.Empty:
+                if self._dead.is_set():
+                    raise _WorkerGone(f"worker died during {action}")
+                continue
+            if line is None:
+                raise _WorkerGone(f"worker exited during {action}")
+            try:
+                msg = json.loads(line)
+            except (json.JSONDecodeError, TypeError):
+                continue  # stray non-JSON line: ignore, keep waiting
+            if msg.get("id") != rid:
+                continue  # stale line from a previous worker generation
+            if "error" in msg:
+                return False, msg["error"]
+            return True, msg.get("result") or {}
 
 
-def _release_gpu() -> None:
-    """Fully empty the GPU after a request.
+WORKER = _WorkerClient()
 
-    Models are parked on the CPU and the torch caching-allocator pool is
-    handed back to the OS, so the backend leaves *no* VRAM behind between
-    tasks (single-user app). GPU requests re-arm the models via _ensure_gpu;
-    the per-request device transfer over PCIe is far cheaper than holding a
-    couple of GB of VRAM all the time."""
-    if not _cuda_ok():
-        return
-    try:
-        import torch
-        _move_models("cpu")
-        gc.collect()
-        torch.cuda.empty_cache()
-    except Exception:
-        pass  # never break a response because of housekeeping
+
+def _gpu_embed(path: str) -> np.ndarray:
+    """Embed one image file through the GPU worker.
+
+    Also reconciles the FAISS index dim with the model's real dim: the
+    indexes were sized from the config default, so when the probed dim
+    differs they are rebuilt from the .npy vectors on disk (vectors of the
+    old dim are skipped and can be re-embedded via /vector/regenerate).
+    """
+    ok, data = WORKER.request("embed_image", {"path": str(path)})
+    if not ok:
+        raise HTTPException(status_code=502, detail=f"gpu worker: {data}")
+    vec = np.asarray(data.get("vector") or [], dtype="float32")
+    dim = int(data.get("dim") or vec.shape[0])
+    if dim and dim != SEARCH.obverse.dim:
+        CONFIG.embedding_dim = dim
+        SEARCH.rebuild_from_disk()
+    return vec
 
 
 def create_app() -> FastAPI:
     app = FastAPI(title="CoinDetailCompare Backend", version=__version__)
 
-    @app.middleware("http")
-    async def _free_gpu_after_request(request: Request, call_next):
-        response = await call_next(request)
-        # Safety net: nothing may be left on the GPU between requests.
-        # Non-blocking so plain requests (e.g. /health polling) never wait
-        # behind a GPU operation; GPU endpoints already release inside their
-        # own locked section.
-        if _cuda_ok() and _GPU_LOCK.acquire(blocking=False):
-            try:
-                _release_gpu()
-            finally:
-                _GPU_LOCK.release()
-        return response
-
     @app.get("/health")
     def health():
-        # Report the device the models run on when doing work (CUDA is
-        # re-armed per request; between requests everything lives on the CPU).
-        device = "cuda" if (CONFIG.device == "gpu" and _cuda_ok()) else "cpu"
+        # This process never imports torch: the reported device is the
+        # configured intent. The GPU worker verifies CUDA per request and
+        # falls back to CPU when the GPU is unavailable, so the answer is
+        # always serviceable. /health must stay cheap (polled every 3 s):
+        # it never spawns the worker.
+        device = "cuda" if CONFIG.device == "gpu" else "cpu"
         return {
             "status": "ok",
             "version": __version__,
             "device": device,
             "model": CONFIG.model,
-            "embedding_dim": EMBEDDER.dim,
-            "embedder": type(EMBEDDER).__name__,
+            "embedding_dim": CONFIG.embedding_dim,
+            "embedder": f"{CONFIG.model} (gpu-worker)",
             "coimg_dir": str(CONFIG.coimg_dir),
         }
 
@@ -173,7 +273,6 @@ def create_app() -> FastAPI:
     @app.post("/search", response_model=SearchResponse)
     def search_endpoint(req: SearchRequest):
         with _GPU_LOCK:
-            _ensure_gpu()
             try:
                 topk = req.topk or CONFIG.topk
                 ob_path = req.obverse_path or (req.crop_path if req.side == "obverse" else None)
@@ -181,8 +280,8 @@ def create_app() -> FastAPI:
 
                 if ob_path and rev_path:
                     # Both sides available -> check both permutations (A-A+R-R vs A-R+R-A).
-                    ov_vec = EMBEDDER.embed_image(_read_bgr(ob_path))
-                    rv_vec = EMBEDDER.embed_image(_read_bgr(rev_path))
+                    ov_vec = _gpu_embed(ob_path)
+                    rv_vec = _gpu_embed(rev_path)
                     both = SEARCH.search_both_sides(ov_vec, rv_vec, topk)
                     candidates = [_enrich(c) for c in both]
                     query_side = "both"
@@ -192,7 +291,7 @@ def create_app() -> FastAPI:
                         sides["reverse"] = Side(coin_id=candidates[0]["coin_id"], pct=candidates[0]["reverse_pct"])
                 else:
                     # Single side only -> rank that side.
-                    vec = EMBEDDER.embed_image(_read_bgr(req.crop_path))
+                    vec = _gpu_embed(req.crop_path)
                     ranked = SEARCH.search_side(req.side, vec, topk)
                     candidates = [_candidate_from_db(cid, s, req.side) for cid, s in ranked]
                     query_side = req.side
@@ -203,34 +302,37 @@ def create_app() -> FastAPI:
                     )
 
                 return SearchResponse(query_side=query_side, candidates=candidates, sides=sides)
+            except HTTPException:
+                raise
             except Exception as exc:
                 raise HTTPException(status_code=400, detail=str(exc))
-            finally:
-                _release_gpu()
 
     @app.get("/debug/vram")
     def debug_vram():
-        """What the process actually holds on the GPU right now."""
-        try:
-            import torch
-            out = {"cuda_available": torch.cuda.is_available()}
-            if torch.cuda.is_available():
-                out["allocated_mb"] = round(torch.cuda.memory_allocated() / 1e6, 1)
-                out["reserved_mb"] = round(torch.cuda.memory_reserved() / 1e6, 1)
-                stats = torch.cuda.memory_stats()
-                out["active_bytes_all"] = stats.get("active_bytes.all")
-                out["segment_pool_all"] = stats.get("segment_pool.all")
-                model = getattr(EMBEDDER, "model", None)
-                out["embedder_device"] = str(model.device) if model is not None else "n/a"
-                backend = getattr(ANOMALY, "_backend", None)
-                if backend:
-                    name, det = backend
-                    out["anomaly_backend"] = name
-                    if name == "anomalydino":
-                        dev = next(det.parameters()).device
-                        out["anomaly_detector_device"] = str(dev)
-        except Exception as exc:
-            out["error"] = str(exc)
+        """GPU state of the worker process (this process holds no torch at
+        all). Reported only when the worker is alive -- /debug/vram never
+        spawns it, so polling this endpoint cannot wake the GPU."""
+        out = {
+            "worker_alive": WORKER.proc_alive(),
+            "worker_pid": WORKER.pid(),
+            "gpu_idle_seconds": _GPU_IDLE_SECONDS,
+            "seconds_since_last_gpu_use": (
+                round(time.monotonic() - WORKER.last_request, 1)
+                if WORKER.last_request
+                else None
+            ),
+        }
+        if out["worker_alive"]:
+            try:
+                ok, data = WORKER.request("stats", {}, timeout=10.0)
+                if ok:
+                    out.update(data)
+                else:
+                    out["worker_error"] = data
+            except _WorkerGone as exc:
+                out["worker_error"] = str(exc)
+        else:
+            out["note"] = "worker not running: RAM+VRAM fully released to the OS"
         return out
 
     @app.get("/references")
@@ -242,7 +344,6 @@ def create_app() -> FastAPI:
     def embed_endpoint(req: EmbedRequest):
         """Embed one or both crops and persist {id}_{side}.png + .npy + index entry."""
         with _GPU_LOCK:
-            _ensure_gpu()
             try:
                 import shutil
 
@@ -251,8 +352,8 @@ def create_app() -> FastAPI:
                     src = req.obverse_path if side == "obverse" else req.reverse_path
                     if not src:
                         continue
-                    img = _read_bgr(src)
-                    vec = EMBEDDER.embed_image(img)
+                    img = _read_bgr(src)  # the stored photo is re-encoded from it
+                    vec = _gpu_embed(src)
                     photo = STORAGE.photo_path(req.coin_id, side)
                     shutil.copyfile(src, photo)
                     _write_bgr(photo, img)  # re-encode consistent (BGR, no EXIF)
@@ -269,40 +370,27 @@ def create_app() -> FastAPI:
                     )
                 SEARCH.persist()
                 return EmbedResponse(ok=True, coin_id=req.coin_id, sides=sides)
+            except HTTPException as exc:
+                return EmbedResponse(ok=False, coin_id=req.coin_id, error=str(exc.detail))
             except Exception as exc:
                 return EmbedResponse(ok=False, coin_id=req.coin_id, error=str(exc))
-            finally:
-                _release_gpu()
 
     @app.post("/anomaly", response_model=AnomalyResponse)
     def anomaly_endpoint(req: AnomalyRequest):
-        # Locked even for CPU requests: the shared model must not be moved
-        # under a request that expects it on the CPU.
+        # Locked even for CPU requests: the shared worker must not run two
+        # detections that move the same model between devices at once.
         with _GPU_LOCK:
-            if (req.device or "").lower() != "cpu":
-                _ensure_gpu()
             try:
-                result = ANOMALY.detect(
-                    crop_path=req.crop_path,
-                    side=req.side,
-                    reference_ids=req.reference_ids,
-                    heatmap_size=req.heatmap_size,
-                    threshold=req.threshold,
-                    coin_id=req.coin_id,
-                    device=req.device,
-                    patch_grid=req.patch_grid,
-                )
-                return AnomalyResponse(**result)
-            except NotImplementedError as exc:
+                ok, data = WORKER.request("anomaly", req.model_dump())
+                if not ok:
+                    return AnomalyResponse(
+                        is_anomaly=False, score=0.0, heatmap_size=req.heatmap_size, error=data
+                    )
+                return AnomalyResponse(**data)
+            except _WorkerGone as exc:
                 return AnomalyResponse(
                     is_anomaly=False, score=0.0, heatmap_size=req.heatmap_size, error=str(exc)
                 )
-            except Exception as exc:
-                return AnomalyResponse(
-                    is_anomaly=False, score=0.0, heatmap_size=req.heatmap_size, error=str(exc)
-                )
-            finally:
-                _release_gpu()
 
     @app.post("/compare", response_model=CompareResponse)
     def compare_endpoint(req: CompareRequest):
@@ -310,7 +398,6 @@ def create_app() -> FastAPI:
         from .diffmap import aligned_pair, back_to_query, diff_image, project_2d
 
         with _GPU_LOCK:
-            _ensure_gpu()
             try:
                 query = _read_bgr(req.crop_path)
                 etalon_path = STORAGE.photo_path(req.etalon_coin_id, req.side)
@@ -335,7 +422,7 @@ def create_app() -> FastAPI:
                 points: list[VectorPoint] = []
                 try:
                     ids = list(dict.fromkeys([req.etalon_coin_id, *req.candidate_ids]))
-                    vectors: list[np.ndarray] = [EMBEDDER.embed_image(query)]
+                    vectors: list[np.ndarray] = [_gpu_embed(req.crop_path)]
                     labels: list[str] = ["query"]
                     is_query: list[bool] = [True]
                     for cid in ids:
@@ -343,7 +430,7 @@ def create_app() -> FastAPI:
                         vec = (
                             np.load(str(vpath))
                             if vpath.exists()
-                            else EMBEDDER.embed_image(_read_bgr(str(STORAGE.photo_path(cid, req.side))))
+                            else _gpu_embed(str(STORAGE.photo_path(cid, req.side)))
                         )
                         vectors.append(vec)
                         labels.append(f"#{cid}")
@@ -366,8 +453,6 @@ def create_app() -> FastAPI:
                 )
             except Exception as exc:
                 return CompareResponse(ok=False, mean_diff=0.0, error=str(exc))
-            finally:
-                _release_gpu()
 
     @app.post("/index/rebuild")
     def rebuild_index():
@@ -380,7 +465,6 @@ def create_app() -> FastAPI:
         from .diffmap import project_2d
 
         with _GPU_LOCK:
-            _ensure_gpu()
             try:
                 vectors = [_load_vector(req.coin_id, req.side)]
                 labels = [f"#{req.coin_id}"]
@@ -401,10 +485,10 @@ def create_app() -> FastAPI:
                     VectorPoint(x=round(px, 4), y=round(py, 4), label=lab, is_query=q)
                     for (px, py), lab, q in zip(pts, labels, is_query)
                 ])
+            except HTTPException as exc:
+                return VectorProjectResponse(ok=False, error=str(exc.detail))
             except Exception as exc:
                 return VectorProjectResponse(ok=False, error=str(exc))
-            finally:
-                _release_gpu()
 
     @app.delete("/coins/{coin_id}")
     def delete_coin_endpoint(coin_id: int):
@@ -463,7 +547,6 @@ def create_app() -> FastAPI:
         refresh the FAISS entry (an etalon has no heatmap to rebuild, but it
         always has a vector)."""
         with _GPU_LOCK:
-            _ensure_gpu()
             try:
                 sides = [req.side] if req.side else ("obverse", "reverse")
                 done: list[str] = []
@@ -472,8 +555,7 @@ def create_app() -> FastAPI:
                     photo = STORAGE.photo_path(req.coin_id, side)
                     if not photo.exists():
                         continue
-                    img = _read_bgr(str(photo))
-                    vec = EMBEDDER.embed_image(img)
+                    vec = _gpu_embed(str(photo))
                     vpath = STORAGE.vector_path(req.coin_id, side)
                     np.save(str(vpath), vec.astype("float32"))
                     SEARCH.add_vector(req.coin_id, side, vec)
@@ -483,8 +565,10 @@ def create_app() -> FastAPI:
                 if not done:
                     return VectorRegenResponse(ok=False, coin_id=req.coin_id, error="no stored photos")
                 return VectorRegenResponse(ok=True, coin_id=req.coin_id, sides=done, dim=dim)
-            finally:
-                _release_gpu()
+            except HTTPException as exc:
+                return VectorRegenResponse(ok=False, coin_id=req.coin_id, error=str(exc.detail))
+            except Exception as exc:
+                return VectorRegenResponse(ok=False, coin_id=req.coin_id, error=str(exc))
 
     @app.post("/numista/search", response_model=NumistaSearchResponse)
     def numista_search_endpoint(req: NumistaSearchRequest):
@@ -502,6 +586,13 @@ def create_app() -> FastAPI:
             return parse_manual_numista_link(link)
         except ValueError as exc:
             raise HTTPException(status_code=400, detail=str(exc))
+
+    @app.on_event("shutdown")
+    def _shutdown_worker() -> None:
+        """Kill the GPU worker on backend exit. It would idle-exit within 60 s
+        on its own (and also on stdin EOF when this process dies), but a clean
+        shutdown should not leave VRAM parked for no reason."""
+        WORKER.shutdown()
 
     return app
 
@@ -554,7 +645,7 @@ def _load_vector(coin_id: int, side: str) -> "np.ndarray":
     vpath = STORAGE.vector_path(coin_id, side)
     if vpath.exists():
         return np.load(str(vpath))
-    return EMBEDDER.embed_image(_read_bgr(str(STORAGE.photo_path(coin_id, side))))
+    return _gpu_embed(str(STORAGE.photo_path(coin_id, side)))
 
 
 def _read_bgr(path: str):

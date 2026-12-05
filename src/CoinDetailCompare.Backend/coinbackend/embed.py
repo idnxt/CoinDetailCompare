@@ -1,7 +1,9 @@
 """DINOv3 embedding.
 
 Production: DINOv3 ViT-H+/16 (GPU, CUDA 13.3+) with fallback to ViT-L/16 &
-below on CPU. Loading order:
+below on CPU. Weights load on the CPU at startup and move to the GPU only
+while a GPU request is in flight (see app._ensure_gpu / idle watchdog), so
+an idle backend holds zero VRAM. Loading order:
   1. local weights (config vision.weights_dir) if present,
   2. torch.hub (facebookresearch/dinov3, then DINOv2 as a last resort),
   3. Hugging Face transformers (ViT family).
@@ -193,10 +195,17 @@ def _load_dinov3(cfg: Config):
     """Load DINOv3 (or fallback) weights. Returns _DinoModel or None.
 
     Order: local file -> torch.hub candidates -> Hugging Face candidates.
+
+    Weights ALWAYS load onto the CPU: the GPU is touched only by an actual
+    GPU request (app._ensure_gpu moves the models per request). Loading
+    straight to CUDA here would initialise the context (~0.3-0.5 GB) and
+    park the model (~1.2 GB) in VRAM from the moment the backend starts --
+    long before any GPU work -- and the idle-release watchdog only arms
+    after a GPU request, so an idle backend would hold it forever.
     """
     import torch  # type: ignore
 
-    device = _device(cfg)
+    device = torch.device("cpu")
     input_size = int(getattr(cfg, "embed_input_size", 224))
     key = cfg.model if cfg.model in _HUB_NAMES else "vit-l-16"
 

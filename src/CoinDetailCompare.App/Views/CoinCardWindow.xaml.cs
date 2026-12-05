@@ -24,6 +24,9 @@ public partial class CoinCardWindow : Window
         DataContext = _vm;
         Title = string.Format(loc.T("card.title"), coinId);
         UpdateSwatch(DiffColorBtn, _vm.DiffColor);
+        // Memory discipline: release the decoded layer images as soon as the
+        // card is dismissed instead of keeping them alive until GC.
+        Closed += (_, _) => _vm.ReleaseImages();
     }
 
     // ---- color picker (swatch button above the layer label) ----

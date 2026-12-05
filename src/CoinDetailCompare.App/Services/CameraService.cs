@@ -1,4 +1,5 @@
 using System.IO;
+using System.Windows;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using OpenCvSharp;
@@ -24,6 +25,14 @@ public class OpenCvCameraDevice : ICameraDevice
     private readonly int _deviceIndex;
     private VideoCapture? _capture;
 
+    // Reused frame buffers: a 1080p BGRA frame is ~8 MB, and allocating one
+    // per preview tick (~25 fps) would push ~200 MB/s into the LOH (gen2
+    // collections). All consumers run on the UI thread (DispatcherTimer
+    // pump + synchronous shoot), so an in-place update into a single
+    // WriteableBitmap is safe and needs no Freeze.
+    private WriteableBitmap? _frameBmp;
+    private byte[]? _frameBuf;
+
     public string? Description { get; private set; }
     public bool IsOpen { get; private set; }
 
@@ -37,12 +46,13 @@ public class OpenCvCameraDevice : ICameraDevice
     /// </summary>
     public static int DetectFirstCamera(int maxIndex = 4)
     {
+        using var probe = new Mat(); // one Mat for all probes instead of one per index
         for (int i = 0; i < maxIndex; i++)
         {
             using var cap = new VideoCapture(i);
             if (cap.IsOpened())
             {
-                if (cap.Read(new Mat()))
+                if (cap.Read(probe) && !probe.Empty())
                     return i;
             }
         }
@@ -85,9 +95,9 @@ public class OpenCvCameraDevice : ICameraDevice
 
         try
         {
-            // Direct pixel hand-off (temporary replacement for the PNG
-            // round-trip, which throttled the ~25 fps preview): BGR -> BGRA
-            // copy straight into a frozen BitmapSource, no encode/decode.
+            // Direct pixel hand-off (no PNG round-trip, which throttled the
+            // ~25 fps preview): BGR -> BGRA into the reusable buffer, then
+            // one WritePixels into the reusable WriteableBitmap.
             int w = mat.Cols, h = mat.Rows;
             using var bgra = new Mat();
             var t = mat.Type();
@@ -99,16 +109,19 @@ public class OpenCvCameraDevice : ICameraDevice
                 throw new InvalidOperationException($"Unexpected mat type: {t}");
 
             int stride = bgra.Cols * 4;
-            var pixels = new byte[stride * h];
-            System.Runtime.InteropServices.Marshal.Copy(bgra.Data, pixels, 0, pixels.Length);
-            var direct = BitmapSource.Create(w, h, 96, 96, PixelFormats.Bgra32, null, pixels, stride);
-            direct.Freeze(); // safe across threads
-            frame = direct;
+            if (_frameBuf is null || _frameBuf.Length != stride * h)
+                _frameBuf = new byte[stride * h];
+            System.Runtime.InteropServices.Marshal.Copy(bgra.Data, _frameBuf, 0, _frameBuf.Length);
+            if (_frameBmp is null || _frameBmp.PixelWidth != w || _frameBmp.PixelHeight != h)
+                _frameBmp = new WriteableBitmap(w, h, 96, 96, PixelFormats.Bgra32, null);
+            _frameBmp.WritePixels(new Int32Rect(0, 0, w, h), _frameBuf, stride, 0);
+            frame = _frameBmp;
             return true;
         }
         catch
         {
-            // Fallback: PNG bytes -> BitmapImage (always works).
+            // Fallback: PNG bytes -> BitmapImage (always works). Allocates a
+            // fresh frozen image; only taken when the direct path fails.
             Cv2.ImEncode(".png", mat, out var buf);
             var bmp = new BitmapImage();
             bmp.BeginInit();
@@ -126,6 +139,10 @@ public class OpenCvCameraDevice : ICameraDevice
         _capture?.Dispose();
         _capture = null;
         IsOpen = false;
+        // Drop the reused frame buffers so the preview memory is released
+        // with the device, not kept alive until GC.
+        _frameBmp = null;
+        _frameBuf = null;
     }
 
     public void Dispose() => Close();

@@ -373,7 +373,14 @@ public class MainViewModel : ObservableObject
         {
             Owner = System.Windows.Application.Current?.MainWindow
         };
-        win.Closed += (_, _) => _captureWindow = null;
+        // Memory/resource discipline: the camera is only used by the capture
+        // window, so close the device when it closes instead of keeping the
+        // video capture (and its driver buffers) open for the whole session.
+        win.Closed += (_, _) =>
+        {
+            _captureWindow = null;
+            _camera.Close();
+        };
         _captureWindow = win;
         win.Show();
     }
