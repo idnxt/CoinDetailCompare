@@ -133,6 +133,29 @@ public class Strings : INotifyPropertyChanged
     public string TypeNumistaUrl => this["type.numista_url"];
     public string TypeLoadType => this["type.load_type"];
     public string TypeSaveType => this["type.save_type"];
+    public string TypeOpenReference => this["type.open_reference"];
+
+    // reference (справочник монет)
+    public string ReferenceTitle => this["reference.title"];
+    public string ReferenceIssuer => this["reference.issuer"];
+    public string ReferenceGroup => this["reference.group"];
+    public string ReferenceGroupAll => this["reference.group_all"];
+    public string ReferenceGroupCirculating => this["reference.group_circulating"];
+    public string ReferenceGroupCommemorative => this["reference.group_commemorative"];
+    public string ReferenceSearch => this["reference.search"];
+    public string ReferenceYearHint => this["reference.year_hint"];
+    public string ReferenceCount => this["reference.count"];
+    public string ReferenceBind => this["reference.bind"];
+    public string ReferenceClose => this["reference.close"];
+    public string ReferenceNoCoin => this["reference.no_coin"];
+    public string ReferenceBound => this["reference.bound"];
+    public string ReferenceYears => this["reference.years"];
+    public string ReferenceMints => this["reference.mints"];
+    public string ReferenceMetal => this["reference.metal"];
+    public string ReferenceCatalogNumbers => this["reference.catalog_numbers"];
+    public string ReferenceNotes => this["reference.notes"];
+    public string ReferenceSelectEntry => this["reference.select_entry"];
+    public string ReferenceNoFiles => this["reference.no_files"];
 
     // anomaly
     public string AnomalyCheck => this["anomaly.check"];
@@ -177,6 +200,7 @@ public class Strings : INotifyPropertyChanged
     public string CardCompareDone => this["card.compare_done"];
     public string CardSave => this["card.save"];
     public string CardAnnotations => this["card.annotations"];
+    public string CardProcess => this["card.process"];
     public string CardRunCompare => this["card.run_compare"];
     public string CardRegenVector => this["card.regenerate_vector"];
     public string CardVectorRecreated => this["card.vector_recreated"];

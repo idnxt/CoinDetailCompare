@@ -105,7 +105,8 @@
     "orientation": "Orientation",
     "numista_url": "Numista (URL)",
     "load_type": "Load type",
-    "save_type": "Save type"
+    "save_type": "Save type",
+    "open_reference": "Coin reference…"
   },
   "anomaly": {
     "check": "Check anomalies",
@@ -156,6 +157,7 @@
     "compare_done": "Mean diff {0:F2}, rotation {1:F1}°",
     "save": "Save",
     "annotations": "Annotations",
+    "process": "Process",
     "run_compare": "Compare with etalon",
     "regenerate_vector": "Regenerate vector",
     "vector_recreated": "Vector recreated (dim {0})",
@@ -206,5 +208,27 @@
     "key_taken": "This key is already assigned to another action",
     "key_reserved": "This key is reserved (Esc, Tab, modifiers)",
     "saved": "Hotkeys saved"
+  },
+  "reference": {
+    "title": "Coin reference",
+    "issuer": "Country / issuer",
+    "group": "Group",
+    "group_all": "All",
+    "group_circulating": "Regular issues",
+    "group_commemorative": "Commemorative",
+    "search": "Search",
+    "year_hint": "Coin year: {0}",
+    "count": "Entries: {0}",
+    "bind": "Bind to coin",
+    "close": "Close",
+    "no_coin": "Select a coin in the catalog first",
+    "bound": "Bound type: {0}",
+    "years": "Years",
+    "mints": "Mints",
+    "metal": "Metal",
+    "catalog_numbers": "Catalog numbers",
+    "notes": "Notes",
+    "select_entry": "Select an entry in the list",
+    "no_files": "No reference files found (Resources/references folder)"
   }
 }

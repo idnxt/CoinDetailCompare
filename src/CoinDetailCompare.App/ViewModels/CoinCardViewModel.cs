@@ -475,6 +475,7 @@ public class CoinCardViewModel : ObservableObject
         _annotationToolName = _loc.T("annotation.tool_line");
 
         SwapSideCommand = new RelayCommand(SwapSide);
+        RunProcessCommand = new RelayCommand(async () => await RunProcessAsync());
         RunAnomalyCommand = new RelayCommand(async () => await RunAnomalyAsync());
         RunCompareCommand = new RelayCommand(async () => await RunCompareAsync());
         RegenerateVectorCommand = new RelayCommand(async () => await RegenerateVectorAsync());
@@ -497,6 +498,7 @@ public class CoinCardViewModel : ObservableObject
     }
 
     public RelayCommand SwapSideCommand { get; }
+    public RelayCommand RunProcessCommand { get; }
     public RelayCommand RunAnomalyCommand { get; }
     public RelayCommand RunCompareCommand { get; }
     public RelayCommand RegenerateVectorCommand { get; }
@@ -533,7 +535,8 @@ public class CoinCardViewModel : ObservableObject
         OnPropertyChanged(nameof(CanPickEtalon));
     }
 
-    /// <summary>Load the coin from the DB and run the comparison layers.</summary>
+    /// <summary>Load the coin from the DB and show the saved layer images.
+    /// No backend processing is started here — «Обработать» does that.</summary>
     public async Task InitAsync()
     {
         var c = _db.GetCoin(CoinId);
@@ -563,19 +566,28 @@ public class CoinCardViewModel : ObservableObject
         RefreshImages();
 
         // The diff layer shows where this coin differs from the etalon
-        // (when an etalon is set).
+        // (when an etalon is set). The heavy processing (compare + anomaly
+        // detector) is NOT started automatically anymore: the user presses
+        // the «Обработать» button (RunProcessCommand) instead.
         _ = LoadDiffImageAsync();
-        if (!IsBase)
-            _ = RunCompareAsync();
+    }
+
+    /// <summary>Manual «Обработать»: run the compare and the anomaly
+    /// detector on the active side (the pair that used to start
+    /// automatically when the card was opened). The anomaly stage still
+    /// requires a CUDA backend, like before.</summary>
+    private async Task RunProcessAsync()
+    {
+        await RunCompareAsync();
         try
         {
             var h = await _backend.HealthAsync();
-            if (h is { device: "cuda" } && !IsBase)
-                _ = RunAnomalyAsync();
+            if (h is { device: "cuda" })
+                await RunAnomalyAsync();
         }
         catch
         {
-            // backend offline: layers stay as the saved files on disk
+            // backend offline: compare's status line already reported it
         }
     }
 

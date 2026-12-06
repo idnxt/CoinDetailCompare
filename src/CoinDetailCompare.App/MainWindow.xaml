@@ -440,6 +440,8 @@
                             <Button Grid.Column="1" Style="{StaticResource Btn}" Content="{Binding TypeSaveType, Source={StaticResource Strings}}"
                                     Command="{Binding SaveTypeCommand}" />
                         </Grid>
+                        <Button Style="{StaticResource Btn}" Content="{Binding TypeOpenReference, Source={StaticResource Strings}}"
+                                Command="{Binding OpenReferenceCommand}" Margin="0,6,0,0" />
                     </StackPanel>
                 </ScrollViewer>
             </Border>

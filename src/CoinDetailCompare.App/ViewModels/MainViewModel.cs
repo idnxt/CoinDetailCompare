@@ -120,6 +120,7 @@ public class MainViewModel : ObservableObject
 
         OpenCameraCommand = new RelayCommand(OpenCamera);
         OpenSettingsCommand = new RelayCommand(OpenSettings);
+        OpenReferenceCommand = new RelayCommand(OpenReference);
         SaveAttributesCommand = new RelayCommand(async () => await SaveAttributesAsync());
         LoadTypeCommand = new RelayCommand(async () => await LoadTypeAsync());
         SaveTypeCommand = new RelayCommand(async () => await SaveTypeAsync());
@@ -333,6 +334,7 @@ public class MainViewModel : ObservableObject
     public RelayCommand LoadReverseFileCommand { get; }
     public RelayCommand OpenCameraCommand { get; }
     public RelayCommand OpenSettingsCommand { get; }
+    public RelayCommand OpenReferenceCommand { get; }
     public RelayCommand SaveAttributesCommand { get; }
     public RelayCommand LoadTypeCommand { get; }
     public RelayCommand SaveTypeCommand { get; }
@@ -405,6 +407,61 @@ public class MainViewModel : ObservableObject
         win.Closed += (_, _) => _settingsWindow = null;
         _settingsWindow = win;
         win.Show();
+    }
+
+    // ==================== reference catalog (справочник монет) ====================
+    // Файлы справочников: поставляемые Resources/references + пользовательская
+    // папка references рядом с exe (новая страна = новый файл, без пересборки).
+    private ReferenceCatalogService? _refCatalog;
+
+    private ReferenceCatalogService RefCatalog => _refCatalog ??= new ReferenceCatalogService(
+        Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Resources", "references"),
+        Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "references"));
+
+    private void OpenReference()
+    {
+        var current = _currentCoinId is int cid ? _db.GetCoin(cid) : null;
+        var win = new ReferenceWindow(RefCatalog, _strings, _language == "en",
+            _currentCoinId is int, current?.MintYear)
+        {
+            Owner = System.Windows.Application.Current?.MainWindow
+        };
+        if (win.ShowDialog() == true && win.SelectedEntry is ReferenceEntry entry)
+            BindReference(entry);
+    }
+
+    /// <summary>Привязка записи справочника к текущей монете: создаётся
+    /// карточка типа (coin_type) и проставляется type_id у монеты.</summary>
+    private void BindReference(ReferenceEntry e)
+    {
+        if (_currentCoinId is not int cid)
+        {
+            Status = T("reference.no_coin");
+            return;
+        }
+        var en = _language == "en";
+        var groupLabel = e.Group == ReferenceEntry.GroupCommemorative
+            ? (en ? "Commemorative" : "Памятная")
+            : (en ? "Regular issues" : "Регулярный чекан");
+        var name = string.IsNullOrWhiteSpace(e.Nominal) ? e.Series
+            : string.IsNullOrWhiteSpace(e.Series) ? e.Nominal
+            : $"{e.Nominal} — {e.Series}";
+        var t = new CoinType
+        {
+            Name = name,
+            Issuer = e.Country?.DisplayName(en),
+            Years = e.Years,
+            Composition = e.Metal,
+            Type = groupLabel,
+            NumistaUrl = string.IsNullOrWhiteSpace(e.NumistaUrl) ? null : e.NumistaUrl,
+        };
+        var id = _db.SaveCoinType(t);
+        var c = _db.GetCoin(cid) ?? new Coin { Id = cid };
+        c.TypeId = id;
+        _db.SaveCoin(c);
+        TypeEditor.LoadFrom(t);
+        TypeEditor.Id = id;
+        Status = string.Format(T("reference.bound"), name);
     }
 
     // ---- capture hotkeys (configured in the settings window) ----

@@ -94,6 +94,17 @@ internal static class Program
         var settingsWin = new CoinDetailCompare.App.SettingsWindow(settings, strings);
         Console.WriteLine("SettingsWindow OK");
 
+        // Reference catalog window: loads the bundled country reference files
+        // and constructs with a fake coin year/mint hint.
+        var refCatalog = new ReferenceCatalogService(
+            Path.Combine(baseDir, "Resources", "references"),
+            Path.Combine(baseDir, "references"));
+        _ = new CoinDetailCompare.App.ReferenceWindow(
+            refCatalog, strings, false, true, "1985");
+        Console.WriteLine($"ReferenceWindow OK countries={refCatalog.Countries.Count} " +
+            $"entries={refCatalog.Countries.Sum(c => c.Entries.Count)} errors={refCatalog.LoadErrors.Count}");
+        foreach (var err in refCatalog.LoadErrors) Console.WriteLine("ref load error: " + err);
+
         var main = new MainWindow { DataContext = vm };
         app.MainWindow = main; // App.xaml StartupUri equivalent; without it the first
         // constructed window (the unshown CaptureWindow) becomes MainWindow
@@ -101,20 +112,22 @@ internal static class Program
         var mvm = vm; // the card's VM shadows `vm` later in the test
 
         var coinCard = new CoinDetailCompare.App.Views.CoinCardWindow(4, settings, backend, db, loc);
+        coinCard.Closed += (_, _) => Console.WriteLine("CARD CLOSED at:\n" + Environment.StackTrace);
         Console.WriteLine("CoinCardWindow OK");
 
-        // The VM kicks off fire-and-forget async work from its constructor:
-        // let the real dispatcher pump it, then shut down.
+        // The VM kicks off a short fire-and-forget InitAsync (DB read +
+        // layer images + diff fetch) from its constructor: pump the real
+        // dispatcher briefly, then run the suite. No heavy processing runs
+        // on card open anymore (manual «Обработать»), so a short wait is enough.
         var timer = new System.Windows.Threading.DispatcherTimer
         {
-            Interval = TimeSpan.FromSeconds(15)
+            Interval = TimeSpan.FromMilliseconds(500)
         };
         timer.Tick += async (s, e) =>
         {
-            // The handler is async: while it awaits, a later 15 s tick would
-            // start the whole suite in parallel (and later collide with
-            // app.Shutdown() on a window Show). Stop the timer up front so the
-            // suite runs exactly once.
+            // The handler is async: a later tick could start the whole suite
+            // in parallel (and later collide with app.Shutdown() on a window
+            // Show). Stop the timer up front so the suite runs exactly once.
             timer.Stop();
             Console.WriteLine("Card settled.");
             try
@@ -137,7 +150,7 @@ internal static class Program
                     var frame = new System.Windows.Threading.DispatcherFrame();
                     var p = new System.Windows.Threading.DispatcherTimer
                     {
-                        Interval = TimeSpan.FromMilliseconds(150)
+                        Interval = TimeSpan.FromMilliseconds(50)
                     };
                     p.Tick += (_, _) => { p.Stop(); frame.Continue = false; };
                     p.Start();
@@ -203,10 +216,11 @@ internal static class Program
                     m.Invoke(main, new object[] { main, args });
                 }
                 // EditCoinFromTree opens the card with ShowDialog (modal); a timer
-                // closes it so the headless test can continue
+                // closes it so the headless test can continue (short interval:
+                // the dialog should not sit open between ticks)
                 var closer = new System.Windows.Threading.DispatcherTimer
                 {
-                    Interval = TimeSpan.FromSeconds(5)
+                    Interval = TimeSpan.FromMilliseconds(250)
                 };
                 closer.Tick += (s, e) =>
                 {
@@ -391,13 +405,22 @@ internal static class Program
                 vm.NudgeEtalonPhoto(-1, +1);
                 coinCard.UpdateLayout();
                 Console.WriteLine($"after keyboard: vm=({vm.EtalonPhotoOffsetX}, {vm.EtalonPhotoOffsetY}) expect=({kx - 1}, {ky + 1}) ok={(vm.EtalonPhotoOffsetX == kx - 1 && vm.EtalonPhotoOffsetY == ky + 1)}");
+                // manual processing: opening the card no longer auto-runs
+                // compare/anomaly — the «Обработать» command does it on demand
+                Console.WriteLine("step: manual process (RunProcessCommand)");
+                vm.RunProcessCommand.Execute(null);
+                WaitIdle();
+                // base coin (no etalon): compare/anomaly are no-ops by design —
+                // this step proves the «Обработать» wiring, the pipeline itself
+                // is exercised by the pick step below (ApplyEtalon re-runs both)
+                Console.WriteLine($"processed: base={vm.IsBase} status={vm.Status} anomaly={vm.AnomalyStatus} diff={(vm.DiffImage != null)}");
                 Console.WriteLine("step: find similar + preview + pick etalon");
                 void WaitIdle()
                 {
                     var frame = new System.Windows.Threading.DispatcherFrame();
                     var waitT = new System.Windows.Threading.DispatcherTimer
                     {
-                        Interval = TimeSpan.FromMilliseconds(200)
+                        Interval = TimeSpan.FromMilliseconds(50)
                     };
                     waitT.Tick += (s, e) => { if (!vm.IsBusy) { waitT.Stop(); frame.Continue = false; } };
                     waitT.Start();
@@ -409,17 +432,18 @@ internal static class Program
                     var sw = System.Diagnostics.Stopwatch.StartNew();
                     var waitT = new System.Windows.Threading.DispatcherTimer
                     {
-                        Interval = TimeSpan.FromMilliseconds(200)
+                        Interval = TimeSpan.FromMilliseconds(50)
                     };
                     waitT.Tick += (s, e) =>
                     {
-                        if ((vm.DiffImage != null) == expect || sw.Elapsed > TimeSpan.FromSeconds(60))
+                        if ((vm.DiffImage != null) == expect || sw.Elapsed > TimeSpan.FromSeconds(30))
                         { waitT.Stop(); frame.Continue = false; }
                     };
                     waitT.Start();
                     System.Windows.Threading.Dispatcher.PushFrame(frame);
                 }
                 int origEtalon = vm.EtalonId ?? -1;
+                int? origSaved = vm.EtalonId; // for diagnostics: null = base coin
                 // pick now also copies the etalon's fields into the duplicate,
                 // so snapshot the coin and restore it verbatim afterwards
                 var snapshot = db.GetCoin(vm.CoinId);
@@ -430,10 +454,10 @@ internal static class Program
                     var frame = new System.Windows.Threading.DispatcherFrame();
                     var sw = System.Diagnostics.Stopwatch.StartNew();
                     var waitT = new System.Windows.Threading.DispatcherTimer
-                    { Interval = TimeSpan.FromMilliseconds(200) };
+                    { Interval = TimeSpan.FromMilliseconds(50) };
                     waitT.Tick += (s, e) =>
                     {
-                        if (vm.SimilarCandidates.Count > 0 || sw.Elapsed > TimeSpan.FromSeconds(60)) { waitT.Stop(); frame.Continue = false; }
+                        if (vm.SimilarCandidates.Count > 0 || sw.Elapsed > TimeSpan.FromSeconds(30)) { waitT.Stop(); frame.Continue = false; }
                     };
                     waitT.Start();
                     System.Windows.Threading.Dispatcher.PushFrame(frame);
@@ -447,60 +471,68 @@ internal static class Program
                 {
                     foreach (var cand in vm.SimilarCandidates) Console.WriteLine("  cand: " + cand);
                     var orig = vm.SimilarCandidates.FirstOrDefault(x => x.CoinId == origEtalon);
+                    // selecting a candidate previews it in the etalon layers; the DB must not change
+                    vm.SelectedSimilar = vm.SimilarCandidates[0];
+                    WaitIdle();
+                    WaitDiff(true);
+                    Console.WriteLine($"preview: db={vm.EtalonId} (orig {origEtalon}) previewId={vm.PreviewEtalonId} photo={(vm.EtalonPhotoImage != null)} diff={(vm.DiffImage != null)} status={vm.Status}");
+                    // cancel the preview -> back to the saved etalon, DB untouched
+                    vm.ResetEtalonCommand.Execute(null);
+                    WaitIdle();
+                    WaitDiff(origEtalon > 0);
+                    Console.WriteLine($"reset preview: db={vm.EtalonId} previewId={vm.PreviewEtalonId} ok={(vm.EtalonId == origSaved && vm.PreviewEtalonId is null)} status={vm.Status}");
+                    // commit the picked candidate as the etalon
+                    vm.SelectedSimilar = vm.SimilarCandidates[0];
+                    WaitIdle();
+                    vm.PickEtalonCommand.Execute(null);
+                    WaitIdle();
+                    WaitDiff(true);
+                    Console.WriteLine($"picked: etalon={vm.EtalonId} (expected {vm.SimilarCandidates[0].CoinId}) previewId={vm.PreviewEtalonId} status={vm.Status}");
+                    // picking must mark the coin as a duplicate and copy the
+                    // etalon's non-individual fields (type, year, mint, price)
+                    var pickedCoin = db.GetCoin(vm.SimilarCandidates[0].CoinId);
+                    var dupCoin = db.GetCoin(vm.CoinId);
+                    bool fieldsOk = pickedCoin is not null &&
+                        dupCoin is not null &&
+                        dupCoin.SourceKind == CoinDetailCompare.App.Models.SourceKind.Duplicate &&
+                        dupCoin.TypeId == pickedCoin.TypeId &&
+                        dupCoin.MintYear == pickedCoin.MintYear &&
+                        dupCoin.Mint == pickedCoin.Mint &&
+                        dupCoin.Price == pickedCoin.Price;
+                    bool individualKept = dupCoin is not null && snapshot is not null &&
+                        dupCoin.AlbumName == snapshot.AlbumName &&
+                        dupCoin.PageNo == snapshot.PageNo &&
+                        dupCoin.OrderNo == snapshot.OrderNo &&
+                        dupCoin.Quality == snapshot.Quality &&
+                        dupCoin.IsAnomaly == snapshot.IsAnomaly;
+                    Console.WriteLine($"picked fields: isDup(vm)={vm.IsDuplicate} kind={dupCoin?.SourceKind} fieldsOk={fieldsOk} individualKept={individualKept}");
+                    // restore the original etalon state: re-pick the original
+                    // etalon when it was in the list, otherwise clear the
+                    // etalon (base coin); then the coin verbatim, so the
+                    // catalog data is untouched
                     if (orig is not null)
                     {
-                        // selecting a candidate previews it in the etalon layers; the DB must not change
-                        vm.SelectedSimilar = vm.SimilarCandidates[0];
-                        WaitIdle();
-                        WaitDiff(true);
-                        Console.WriteLine($"preview: db={vm.EtalonId} (orig {origEtalon}) previewId={vm.PreviewEtalonId} photo={(vm.EtalonPhotoImage != null)} diff={(vm.DiffImage != null)} status={vm.Status}");
-                        // cancel the preview -> back to the saved etalon, DB untouched
-                        vm.ResetEtalonCommand.Execute(null);
-                        WaitIdle();
-                        WaitDiff(origEtalon > 0);
-                        Console.WriteLine($"reset preview: db={vm.EtalonId} previewId={vm.PreviewEtalonId} ok={(vm.EtalonId == origEtalon && vm.PreviewEtalonId is null)} status={vm.Status}");
-                        // commit the picked candidate as the etalon
-                        vm.SelectedSimilar = vm.SimilarCandidates[0];
-                        WaitIdle();
-                        vm.PickEtalonCommand.Execute(null);
-                        WaitIdle();
-                        WaitDiff(true);
-                        Console.WriteLine($"picked: etalon={vm.EtalonId} (expected {vm.SimilarCandidates[0].CoinId}) previewId={vm.PreviewEtalonId} status={vm.Status}");
-                        // picking must mark the coin as a duplicate and copy the
-                        // etalon's non-individual fields (type, year, mint, price)
-                        var pickedCoin = db.GetCoin(vm.SimilarCandidates[0].CoinId);
-                        var dupCoin = db.GetCoin(vm.CoinId);
-                        bool fieldsOk = pickedCoin is not null &&
-                            dupCoin is not null &&
-                            dupCoin.SourceKind == CoinDetailCompare.App.Models.SourceKind.Duplicate &&
-                            dupCoin.TypeId == pickedCoin.TypeId &&
-                            dupCoin.MintYear == pickedCoin.MintYear &&
-                            dupCoin.Mint == pickedCoin.Mint &&
-                            dupCoin.Price == pickedCoin.Price;
-                        bool individualKept = dupCoin is not null && snapshot is not null &&
-                            dupCoin.AlbumName == snapshot.AlbumName &&
-                            dupCoin.PageNo == snapshot.PageNo &&
-                            dupCoin.OrderNo == snapshot.OrderNo &&
-                            dupCoin.Quality == snapshot.Quality &&
-                            dupCoin.IsAnomaly == snapshot.IsAnomaly;
-                        Console.WriteLine($"picked fields: isDup(vm)={vm.IsDuplicate} kind={dupCoin?.SourceKind} fieldsOk={fieldsOk} individualKept={individualKept}");
-                        // restore the original etalon, then the coin verbatim,
-                        // so the catalog data is untouched
                         vm.SelectedSimilar = orig;
                         WaitIdle();
                         vm.PickEtalonCommand.Execute(null);
                         WaitIdle();
-                        WaitDiff(origEtalon > 0);
-                        Console.WriteLine($"restored: etalon={vm.EtalonId} (orig {origEtalon}) ok={vm.EtalonId == origEtalon}");
-                        db.SaveCoin(snapshot);
                     }
                     else
                     {
-                        Console.WriteLine($"orig etalon {origEtalon} not in candidate list - pick test skipped");
+                        vm.ResetEtalonCommand.Execute(null);
+                        WaitIdle();
                     }
+                    WaitDiff(origEtalon > 0);
+                    Console.WriteLine($"restored: etalon={vm.EtalonId} (orig {origEtalon}) ok={vm.EtalonId == origSaved}");
+                    db.SaveCoin(snapshot);
+                }
+                else
+                {
+                    Console.WriteLine("no similar candidates - pick test skipped");
                 }
                 // Ensure the card's hwnd exists before setting it as owner
                 // (Window.Owner throws if the owner window has no hwnd yet).
+                Console.WriteLine($"pre-EnsureHandle: IsVisible={coinCard.IsVisible}");
                 new System.Windows.Interop.WindowInteropHelper(coinCard).EnsureHandle();
                 Console.WriteLine("step: create picker");
                 var picker = new CoinDetailCompare.App.Views.ColorPickerWindow(
@@ -508,7 +540,7 @@ internal static class Program
                 Console.WriteLine("step: show dialog");
                 var t2 = new System.Windows.Threading.DispatcherTimer
                 {
-                    Interval = TimeSpan.FromSeconds(1)
+                    Interval = TimeSpan.FromMilliseconds(100)
                 };
                 t2.Tick += (s2, e2) =>
                 {
@@ -530,9 +562,8 @@ internal static class Program
                 Console.WriteLine("Picker result=" + result + " color=" + picker.PickedColor);
             }
             catch (System.Exception ex) { Console.WriteLine("SMOKE-FAIL: " + ex); Environment.Exit(3); }
-            // The timer fires every 15 s and the scenario takes longer than that:
-            // stop it so the suite runs exactly once (a re-run would collide
-            // with app.Shutdown() and fail on main.Show()).
+            // Stop the pump timer so the suite runs exactly once (a re-run
+            // would collide with app.Shutdown() on a window Show).
             timer.Stop();
             app.Shutdown();
         };

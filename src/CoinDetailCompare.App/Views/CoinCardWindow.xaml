@@ -168,6 +168,10 @@
 
                 <TextBlock Text="{Binding AnomalyStatus}" Margin="0,8,0,0" TextWrapping="Wrap" />
                 <Button Style="{StaticResource Btn}" Margin="0,8,0,0"
+                        Content="{Binding CardProcess, Source={StaticResource Strings}}"
+                        Command="{Binding RunProcessCommand}"
+                        IsEnabled="{Binding IsBusy, Converter={StaticResource InverseBool}}" />
+                <Button Style="{StaticResource Btn}"
                         Content="{Binding AnomalyCheck, Source={StaticResource Strings}}"
                         Command="{Binding RunAnomalyCommand}"
                         IsEnabled="{Binding Blocked, Converter={StaticResource InverseBool}}" />
