@@ -22,13 +22,11 @@
     "reverse": "Reverse",
     "camera_offline": "Camera not connected",
     "window_title": "Coin capture",
-    "shoot_obverse_key": "Shoot obverse (1)",
-    "shoot_reverse_key": "Shoot reverse (2)",
     "close": "Close",
-    "next": "Next coin (~)",
+    "next_coin": "Next coin",
     "expand": "Expand",
     "collapse": "Restore",
-    "hotkeys_hint": "1 — obverse, 2 — reverse, ~ — save and next, Esc — close"
+    "hotkeys_hint": "{0} — obverse, {1} — reverse, {2} — save and next, Esc — close"
   },
   "compare": {
     "section": "Comparison",
@@ -198,5 +196,15 @@
     "ready": "GPU ready, device: {0}",
     "restart_failed": "Backend did not come back after restart",
     "failed": "Setup failed"
+  },
+  "settings": {
+    "title": "Settings",
+    "hotkeys_title": "Hotkeys (capture window)",
+    "hotkeys_hint": "Click a key button, then press the new key. Esc — cancel.",
+    "press_key": "Press a key…",
+    "reset": "Defaults",
+    "key_taken": "This key is already assigned to another action",
+    "key_reserved": "This key is reserved (Esc, Tab, modifiers)",
+    "saved": "Hotkeys saved"
   }
 }

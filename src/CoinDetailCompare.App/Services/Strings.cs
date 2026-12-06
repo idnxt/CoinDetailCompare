@@ -49,13 +49,11 @@ public class Strings : INotifyPropertyChanged
     public string CaptureReverse => this["capture.reverse"];
     public string CaptureCameraOffline => this["capture.camera_offline"];
     public string CaptureWindowTitle => this["capture.window_title"];
-    public string CaptureShootObverseKey => this["capture.shoot_obverse_key"];
-    public string CaptureShootReverseKey => this["capture.shoot_reverse_key"];
     public string CaptureClose => this["capture.close"];
-    public string CaptureNext => this["capture.next"];
     public string CaptureExpand => this["capture.expand"];
     public string CaptureCollapse => this["capture.collapse"];
     public string CaptureHotkeysHint => this["capture.hotkeys_hint"];
+    public string CaptureNextCoin => this["capture.next_coin"];
 
     // compare
     public string CompareSection => this["compare.section"];
@@ -216,4 +214,14 @@ public class Strings : INotifyPropertyChanged
     public string GpuReady => this["gpu.ready"];
     public string GpuRestartFailed => this["gpu.restart_failed"];
     public string GpuFailed => this["gpu.failed"];
+
+    // settings
+    public string SettingsTitle => this["settings.title"];
+    public string SettingsHotkeysTitle => this["settings.hotkeys_title"];
+    public string SettingsHotkeysHint => this["settings.hotkeys_hint"];
+    public string SettingsPressKey => this["settings.press_key"];
+    public string SettingsReset => this["settings.reset"];
+    public string SettingsKeyTaken => this["settings.key_taken"];
+    public string SettingsKeyReserved => this["settings.key_reserved"];
+    public string SettingsSaved => this["settings.saved"];
 }

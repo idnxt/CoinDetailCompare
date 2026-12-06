@@ -21,6 +21,10 @@
                              Margin="0,0,6,0" />
                     <TextBlock Text="{Binding BackendStateText}" Foreground="#FFF0F0F0"
                                VerticalAlignment="Center" Margin="0,0,10,0" />
+                    <Button Content="⚙"
+                            Command="{Binding OpenSettingsCommand}"
+                            ToolTip="{Binding SettingsTitle, Source={StaticResource Strings}}"
+                            Margin="0,0,10,0" />
                     <Button Content="GPU"
                             Command="{Binding SetupGpuCommand}"
                             ToolTip="{Binding GpuSetupTitle, Source={StaticResource Strings}}"

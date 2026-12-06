@@ -13,7 +13,8 @@
             <DockPanel>
                 <Button DockPanel.Dock="Right" x:Name="ExpandButton" Click="OnToggleMaximize"
                         Padding="14,4" FontSize="13" />
-                <TextBlock DockPanel.Dock="Right" VerticalAlignment="Center" Margin="0,0,14,0"
+                <TextBlock DockPanel.Dock="Right" x:Name="HotkeysHint"
+                           VerticalAlignment="Center" Margin="0,0,14,0"
                            Foreground="#FFB0B0B0"
                            Text="{Binding CaptureHotkeysHint, Source={StaticResource Strings}}" />
                 <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
@@ -65,8 +66,8 @@
         <!-- ===== Right (7:9): previews on top, buttons on the bottom ===== -->
         <Grid Grid.Column="1">
             <Grid.RowDefinitions>
-                <RowDefinition Height="5*" />
-                <RowDefinition Height="4*" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
             </Grid.RowDefinitions>
 
             <!-- Two preview panes: obverse / reverse -->
@@ -95,28 +96,23 @@
                 </Border>
             </Grid>
 
-            <!-- Four buttons: shoot obverse (1), shoot reverse (2),
-                 save + next coin (~), close (Esc) -->
-            <Grid Grid.Row="1">
-                <Grid.ColumnDefinitions>
-                    <ColumnDefinition Width="*" />
-                    <ColumnDefinition Width="*" />
-                    <ColumnDefinition Width="*" />
-                    <ColumnDefinition Width="*" />
-                </Grid.ColumnDefinitions>
-
-                <Button Grid.Column="0" Click="OnShootObverse"
-                        Content="{Binding CaptureShootObverseKey, Source={StaticResource Strings}}"
-                        FontSize="15" Padding="6,10" Margin="0,0,4,0" />
-                <Button Grid.Column="1" Click="OnShootReverse"
-                        Content="{Binding CaptureShootReverseKey, Source={StaticResource Strings}}"
-                        FontSize="15" Padding="6,10" Margin="4,0,4,0" />
-                <Button Grid.Column="2" Click="OnSaveNext"
-                        Content="{Binding CaptureNext, Source={StaticResource Strings}}"
-                        FontSize="15" Padding="6,10" Margin="4,0,4,0" />
-                <Button Grid.Column="3" Click="OnClose"
-                        Content="{Binding CaptureClose, Source={StaticResource Strings}}"
-                        FontSize="15" Padding="6,10" Margin="4,0,0,0" />
+            <!-- Action buttons: auto-sized so the text always fits, centred
+                 in a compact bottom band (they used to stretch over the
+                 whole cell). Labels are built in code-behind so they show
+                 the hotkeys configured in the settings window. -->
+            <Grid Grid.Row="1" Margin="0,10,0,0">
+                <StackPanel Orientation="Horizontal"
+                            HorizontalAlignment="Center" VerticalAlignment="Center">
+                    <Button x:Name="BtnShootObverse" Click="OnShootObverse"
+                            FontSize="13" Padding="12,6" Margin="0,0,8,0" />
+                    <Button x:Name="BtnShootReverse" Click="OnShootReverse"
+                            FontSize="13" Padding="12,6" Margin="0,0,8,0" />
+                    <Button x:Name="BtnSaveNext" Click="OnSaveNext"
+                            FontSize="13" Padding="12,6" Margin="0,0,8,0" />
+                    <Button x:Name="BtnClose" Click="OnClose"
+                            Content="{Binding CaptureClose, Source={StaticResource Strings}}"
+                            FontSize="13" Padding="12,6" />
+                </StackPanel>
             </Grid>
         </Grid>
         </Grid>

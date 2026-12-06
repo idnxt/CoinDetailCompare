@@ -119,6 +119,7 @@ public class MainViewModel : ObservableObject
         LoadReverseFileCommand = new RelayCommand(LoadReverseFile);
 
         OpenCameraCommand = new RelayCommand(OpenCamera);
+        OpenSettingsCommand = new RelayCommand(OpenSettings);
         SaveAttributesCommand = new RelayCommand(async () => await SaveAttributesAsync());
         LoadTypeCommand = new RelayCommand(async () => await LoadTypeAsync());
         SaveTypeCommand = new RelayCommand(async () => await SaveTypeAsync());
@@ -331,6 +332,7 @@ public class MainViewModel : ObservableObject
     public RelayCommand LoadObverseFileCommand { get; }
     public RelayCommand LoadReverseFileCommand { get; }
     public RelayCommand OpenCameraCommand { get; }
+    public RelayCommand OpenSettingsCommand { get; }
     public RelayCommand SaveAttributesCommand { get; }
     public RelayCommand LoadTypeCommand { get; }
     public RelayCommand SaveTypeCommand { get; }
@@ -384,6 +386,37 @@ public class MainViewModel : ObservableObject
         _captureWindow = win;
         win.Show();
     }
+
+    // ==================== settings ====================
+    private SettingsWindow? _settingsWindow;
+
+    private void OpenSettings()
+    {
+        // Bring the settings window forward if it is already open.
+        if (_settingsWindow is { IsLoaded: true })
+        {
+            _settingsWindow.Activate();
+            return;
+        }
+        var win = new SettingsWindow(_settings, _strings)
+        {
+            Owner = System.Windows.Application.Current?.MainWindow
+        };
+        win.Closed += (_, _) => _settingsWindow = null;
+        _settingsWindow = win;
+        win.Show();
+    }
+
+    // ---- capture hotkeys (configured in the settings window) ----
+    // Parsed fresh on every read so a change in the settings dialog takes
+    // effect immediately (the capture window re-reads on activation).
+    // Invalid stored values fall back to the defaults.
+    public System.Windows.Input.Key HotkeyObverse
+        => HotkeyFormat.ParseOr(_settings.Hotkeys.Obverse, HotkeyFormat.DefaultObverse);
+    public System.Windows.Input.Key HotkeyReverse
+        => HotkeyFormat.ParseOr(_settings.Hotkeys.Reverse, HotkeyFormat.DefaultReverse);
+    public System.Windows.Input.Key HotkeyNext
+        => HotkeyFormat.ParseOr(_settings.Hotkeys.Next, HotkeyFormat.DefaultNext);
 
     // ==================== single-shot capture ====================
     private async Task ShootAsync(CoinSide side)

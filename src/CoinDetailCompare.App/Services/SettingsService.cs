@@ -17,6 +17,15 @@ public class CardLayerSettings
     public double Opacity { get; set; } = 50;
 }
 
+/// <summary>Capture-window hotkeys, stored as WPF Key names (e.g. "D1").
+/// Configured from the settings window (status bar gear button).</summary>
+public class CaptureHotkeys
+{
+    public string Obverse { get; set; } = HotkeyFormat.DefaultObverse.ToString();
+    public string Reverse { get; set; } = HotkeyFormat.DefaultReverse.ToString();
+    public string Next { get; set; } = HotkeyFormat.DefaultNext.ToString();
+}
+
 /// <summary>Application settings (appsettings.json).</summary>
 public class AppSettings
 {
@@ -40,6 +49,9 @@ public class AppSettings
 
     public string UiLanguage { get; set; } = "ru";
     public List<string> EnabledLanguages { get; set; } = new() { "ru", "en" };
+
+    // Capture-window hotkeys (settings window; persisted on change).
+    public CaptureHotkeys Hotkeys { get; set; } = new();
 
     // Card layers: applied to every opened card, persisted on change.
     public CardLayerSettings LayerDiff { get; set; } = new();
