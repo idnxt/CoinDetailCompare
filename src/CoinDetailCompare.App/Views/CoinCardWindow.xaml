@@ -217,7 +217,16 @@
                     <CheckBox Content="{Binding KindAnomaly, Source={StaticResource Strings}}"
                               IsChecked="{Binding IsAnomaly}" Margin="0,0,0,0" />
 
-                    <TextBlock Text="{Binding TypeName, Source={StaticResource Strings}}" Margin="0,6,0,2" />
+                    <DockPanel LastChildFill="False" Margin="0,6,0,2">
+                        <TextBlock DockPanel.Dock="Left"
+                                   Text="{Binding TypeName, Source={StaticResource Strings}}" />
+                        <Button DockPanel.Dock="Right" x:Name="FromReferenceButton"
+                                Style="{StaticResource Btn}" Padding="10,1" Margin="8,0,0,0"
+                                FontSize="11"
+                                Content="{Binding CardFromReference, Source={StaticResource Strings}}"
+                                Command="{Binding PickFromReferenceCommand}"
+                                IsEnabled="{Binding IsBusy, Converter={StaticResource InverseBool}}" />
+                    </DockPanel>
                     <TextBox Text="{Binding Name, UpdateSourceTrigger=PropertyChanged}" />
 
                     <Grid Margin="0,6,0,0">

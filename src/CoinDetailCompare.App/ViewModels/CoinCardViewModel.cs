@@ -487,6 +487,7 @@ public class CoinCardViewModel : ObservableObject
             EtalonPhotoOffsetY = 0;
         });
         SaveCommand = new RelayCommand(Save);
+        PickFromReferenceCommand = new RelayCommand(PickFromReference);
         UndoAnnotationCommand = new RelayCommand(UndoAnnotation);
         ClearAnnotationsCommand = new RelayCommand(ClearAnnotations);
         SaveAnnotationsCommand = new RelayCommand(SaveAnnotations);
@@ -504,6 +505,7 @@ public class CoinCardViewModel : ObservableObject
     public RelayCommand RegenerateVectorCommand { get; }
     public RelayCommand ResetEtalonPhotoCommand { get; }
     public RelayCommand SaveCommand { get; }
+    public RelayCommand PickFromReferenceCommand { get; }
     public RelayCommand UndoAnnotationCommand { get; }
     public RelayCommand ClearAnnotationsCommand { get; }
     public RelayCommand SaveAnnotationsCommand { get; }
@@ -795,6 +797,45 @@ public class CoinCardViewModel : ObservableObject
             }
             _db.SaveCoin(c);
             Status = T("status.saved");
+        }
+        catch (System.Exception ex)
+        {
+            Status = $"{T("status.error")}: {ex.Message}";
+        }
+    }
+
+    // ---- привязка к справочнику монет (кнопка «Из справочника…») ----
+
+    private ReferenceCatalogService? _refCatalog;
+
+    /// <summary>Те же папки справочников, что и в главном окне: поставляемые
+    /// Resources/references + пользовательская references рядом с exe.</summary>
+    private ReferenceCatalogService RefCatalog => _refCatalog ??= new ReferenceCatalogService(
+        Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Resources", "references"),
+        Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "references"));
+
+    /// <summary>«Из справочника…»: выбор страны, монеты, года и монетного
+    /// двора из справочников; выбранные значения подставляются в поля
+    /// наименования, года и двора карточки (сохраняются кнопкой «Сохранить»).
+    /// Для эталона значения выбираются здесь; дубликаты получают их из
+    /// эталона автоматически (CopyFromEtalon при установке эталона).</summary>
+    private void PickFromReference()
+    {
+        try
+        {
+            var win = new ReferenceWindow(RefCatalog, new Strings(_loc),
+                _loc.CurrentLanguage == "en", true, MintYear,
+                pickMode: true, hintMint: Mint)
+            {
+                Owner = Application.Current?.MainWindow
+            };
+            if (win.ShowDialog() != true || win.SelectedEntry is not ReferenceEntry e) return;
+            Name = string.IsNullOrWhiteSpace(e.Nominal) ? e.Series
+                : string.IsNullOrWhiteSpace(e.Series) ? e.Nominal
+                : $"{e.Nominal} — {e.Series}";
+            if (!string.IsNullOrWhiteSpace(win.SelectedYear)) MintYear = win.SelectedYear!;
+            if (!string.IsNullOrWhiteSpace(win.SelectedMint)) Mint = win.SelectedMint!;
+            Status = string.Format(T("card.ref_picked"), Name);
         }
         catch (System.Exception ex)
         {

@@ -144,6 +144,9 @@ public class Strings : INotifyPropertyChanged
     public string ReferenceGroupCommemorative => this["reference.group_commemorative"];
     public string ReferenceSearch => this["reference.search"];
     public string ReferenceYearHint => this["reference.year_hint"];
+    public string ReferencePick => this["reference.pick"];
+    public string ReferenceYear => this["reference.year"];
+    public string ReferenceMint => this["reference.mint"];
     public string ReferenceCount => this["reference.count"];
     public string ReferenceBind => this["reference.bind"];
     public string ReferenceClose => this["reference.close"];
@@ -199,6 +202,8 @@ public class Strings : INotifyPropertyChanged
     public string CardNoEtalon => this["card.no_etalon"];
     public string CardCompareDone => this["card.compare_done"];
     public string CardSave => this["card.save"];
+    public string CardFromReference => this["card.from_reference"];
+    public string CardRefPicked => this["card.ref_picked"];
     public string CardAnnotations => this["card.annotations"];
     public string CardProcess => this["card.process"];
     public string CardRunCompare => this["card.run_compare"];

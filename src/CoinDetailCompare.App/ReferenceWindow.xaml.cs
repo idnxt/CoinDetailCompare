@@ -1,3 +1,4 @@
+using System.Text.RegularExpressions;
 using System.Windows;
 using System.Windows.Controls;
 using CoinDetailCompare.App.Models;
@@ -9,27 +10,41 @@ namespace CoinDetailCompare.App;
 /// Справочник монет: выбор страны, поиск по записям (номинал/серия/годы),
 /// привязка выбранной записи к текущей монете (создаёт карточку типа).
 /// Данные берутся из ReferenceCatalogService (файлы Resources/references).
+/// В режиме выбора из карточки монеты (pickMode) дополнительно выбираются
+/// год и монетный двор записи (SelectedYear / SelectedMint).
 /// </summary>
 public partial class ReferenceWindow : Window
 {
     /// <summary>Запись, которую пользователь выбрал привязать (после DialogResult=true).</summary>
     public ReferenceEntry? SelectedEntry { get; private set; }
 
+    /// <summary>Год, выбранный в режиме выбора из карточки (null если не выбран).</summary>
+    public string? SelectedYear { get; private set; }
+
+    /// <summary>Монетный двор, выбранный в режиме выбора из карточки
+    /// (null если не выбран).</summary>
+    public string? SelectedMint { get; private set; }
+
     private readonly ReferenceCatalogService _catalog;
     private readonly Strings _strings;
     private readonly bool _en;
     private readonly bool _hasCoin;
+    private readonly bool _pickMode;
     private readonly string? _hintYear;
+    private readonly string? _hintMint;
     private readonly List<RefItem> _allItems = new();
 
     public ReferenceWindow(ReferenceCatalogService catalog, Strings strings,
-        bool english, bool hasCoin, string? hintYear)
+        bool english, bool hasCoin, string? hintYear,
+        bool pickMode = false, string? hintMint = null)
     {
         _catalog = catalog;
         _strings = strings;
         _en = english;
         _hasCoin = hasCoin;
         _hintYear = hintYear;
+        _pickMode = pickMode;
+        _hintMint = hintMint;
         InitializeComponent();
 
         Title = _strings["reference.title"];
@@ -38,6 +53,14 @@ public partial class ReferenceWindow : Window
         LblSearch.Text = _strings["reference.search"] + ":";
         if (!string.IsNullOrWhiteSpace(hintYear))
             YearHint.Text = string.Format(_strings["reference.year_hint"], hintYear);
+
+        if (_pickMode)
+        {
+            PickPanel.Visibility = Visibility.Visible;
+            LblPickYear.Text = _strings["reference.year"] + ":";
+            LblPickMint.Text = _strings["reference.mint"] + ":";
+            BindButton.Content = _strings["reference.pick"];
+        }
 
         // Group filter: all / circulating / commemorative.
         GroupCombo.Items.Add(new ComboBoxItem { Content = _strings["reference.group_all"], Tag = (string?)null });
@@ -138,13 +161,70 @@ public partial class ReferenceWindow : Window
         if (EntryList.SelectedItem is RefItem item)
         {
             ShowDetails(item);
+            if (_pickMode) FillPickCombos(item.Entry);
             BindButton.IsEnabled = _hasCoin;
         }
         else
         {
             ShowEmptyDetails();
+            if (_pickMode) ClearPickCombos();
             BindButton.IsEnabled = _hasCoin && EntryList.SelectedItem is not null;
         }
+    }
+
+    // ==================== pick mode: year + mint ====================
+
+    /// <summary>Наполняет списки года и монетного двора выбранной записью:
+    /// годы раскрываются из интервалов («1957—1991» → 1957, 1958, …),
+    /// предварительно выбирается год/двор текущей монеты, если он есть
+    /// в списке записи.</summary>
+    private void FillPickCombos(ReferenceEntry entry)
+    {
+        var years = ExpandYears(entry.Years);
+        YearCombo.Items.Clear();
+        foreach (var y in years) YearCombo.Items.Add(y.ToString());
+        YearCombo.Text = _hintYear is { } hy && years.Contains(int.TryParse(hy.Trim(), out var hyv) ? hyv : -1)
+            ? hy.Trim()
+            : years.Count > 0 ? years[0].ToString() : "";
+
+        MintCombo.Items.Clear();
+        foreach (var m in entry.Mints) MintCombo.Items.Add(m);
+        MintCombo.Text = !string.IsNullOrWhiteSpace(_hintMint) && entry.Mints.Contains(_hintMint.Trim())
+            ? _hintMint.Trim()
+            : entry.Mints.Count > 0 ? entry.Mints[0] : "";
+    }
+
+    private void ClearPickCombos()
+    {
+        YearCombo.Items.Clear();
+        YearCombo.Text = "";
+        MintCombo.Items.Clear();
+        MintCombo.Text = "";
+    }
+
+    /// <summary>Раскрывает строку годов записи в конкретные годы: интервалы
+    /// вида «1957—1991» (в т.ч. несколько через «;» / «,») и одиночные годы.
+    /// Дубликаты отбрасываются, порядок — по возрастанию.</summary>
+    internal static List<int> ExpandYears(string years)
+    {
+        var result = new SortedSet<int>();
+        if (string.IsNullOrWhiteSpace(years)) return result.ToList();
+        // интервалы: 1957—1991 (тире любые)
+        foreach (Match m in Regex.Matches(years, @"(\d{4})\s*[-–—]\s*(\d{4})"))
+        {
+            int from = int.Parse(m.Groups[1].Value), to = int.Parse(m.Groups[2].Value);
+            if (to < from) (from, to) = (to, from);
+            for (int y = from; y <= to && y - from <= 500; y++) result.Add(y);
+        }
+        // одиночные годы, не входящие в интервалы
+        foreach (Match m in Regex.Matches(years, @"\d{4}"))
+        {
+            if (!Regex.Matches(years, @"(\d{4})\s*[-–—]\s*(\d{4})")
+                    .Any(r => int.Parse(r.Groups[1].Value) <= int.Parse(m.Value)
+                           && int.Parse(m.Value) <= int.Parse(r.Groups[2].Value)))
+                result.Add(int.Parse(m.Value));
+        }
+        return result.ToList();
     }
 
     // ==================== details pane ====================
@@ -206,6 +286,11 @@ public partial class ReferenceWindow : Window
     {
         if (!_hasCoin || EntryList.SelectedItem is not RefItem item) return;
         SelectedEntry = item.Entry;
+        if (_pickMode)
+        {
+            SelectedYear = string.IsNullOrWhiteSpace(YearCombo.Text) ? null : YearCombo.Text.Trim();
+            SelectedMint = string.IsNullOrWhiteSpace(MintCombo.Text) ? null : MintCombo.Text.Trim();
+        }
         DialogResult = true;
     }
 

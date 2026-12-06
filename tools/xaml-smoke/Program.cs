@@ -26,6 +26,17 @@ internal static class Program
         };
 
         var baseDir = @"E:\CoinDetailCompare\src\CoinDetailCompare.App\bin\Release\net8.0-windows\win-x64";
+        // The card VM loads the reference guides from its own AppDomain
+        // base directory; mirror the bundled files there so the pick-mode
+        // («Из справочника…») test below finds them.
+        var refSrcDir = Path.Combine(baseDir, "Resources", "references");
+        var refDstDir = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Resources", "references");
+        if (Directory.Exists(refSrcDir))
+        {
+            Directory.CreateDirectory(refDstDir);
+            foreach (var f in Directory.GetFiles(refSrcDir, "*.json"))
+                File.Copy(f, Path.Combine(refDstDir, Path.GetFileName(f)), true);
+        }
         var settings = new SettingsService(baseDir).Current;
         var backend = new BackendClient(settings.BackendBaseUrl);
         var db = new DbService(settings.DbPath, settings.SchemaPath);
@@ -101,6 +112,9 @@ internal static class Program
             Path.Combine(baseDir, "references"));
         _ = new CoinDetailCompare.App.ReferenceWindow(
             refCatalog, strings, false, true, "1985");
+        // pick mode (card binding): the year/mint row must construct too
+        _ = new CoinDetailCompare.App.ReferenceWindow(
+            refCatalog, strings, false, true, "1985", pickMode: true, hintMint: "ММД");
         Console.WriteLine($"ReferenceWindow OK countries={refCatalog.Countries.Count} " +
             $"entries={refCatalog.Countries.Sum(c => c.Entries.Count)} errors={refCatalog.LoadErrors.Count}");
         foreach (var err in refCatalog.LoadErrors) Console.WriteLine("ref load error: " + err);
@@ -534,6 +548,73 @@ internal static class Program
                 // (Window.Owner throws if the owner window has no hwnd yet).
                 Console.WriteLine($"pre-EnsureHandle: IsVisible={coinCard.IsVisible}");
                 new System.Windows.Interop.WindowInteropHelper(coinCard).EnsureHandle();
+                // Card reference binding: «Из справочника…» opens ReferenceWindow
+                // in pick mode (страна -> монета -> год -> монетный двор); the
+                // picked values must land in the card's Name/MintYear/Mint.
+                Console.WriteLine("step: card reference pick");
+                var fromRefBtn = coinCard.FindName("FromReferenceButton") as System.Windows.Controls.Button;
+                Check(fromRefBtn is not null, "card has the «Из справочника…» button");
+                Check(fromRefBtn!.Command == vm.PickFromReferenceCommand,
+                    "button is wired to PickFromReferenceCommand");
+                string refExpectName = "", refExpectYear = "", refExpectMint = "";
+                var refTimer = new System.Windows.Threading.DispatcherTimer
+                {
+                    Interval = TimeSpan.FromMilliseconds(100)
+                };
+                int refTicks = 0;
+                refTimer.Tick += (s2, e2) =>
+                {
+                    try
+                    {
+                        var refWin = Application.Current.Windows
+                            .OfType<CoinDetailCompare.App.ReferenceWindow>()
+                            .FirstOrDefault(w => w.IsVisible);
+                        if (refWin is null)
+                        {
+                            // safety: the dialog never appeared — close nothing,
+                            // but give up after 5 s so the run cannot hang
+                            if (++refTicks > 50) { refTimer.Stop(); }
+                            return;
+                        }
+                        refTimer.Stop();
+                        var search = (System.Windows.Controls.TextBox)refWin.FindName("SearchBox");
+                        var list = (System.Windows.Controls.ListBox)refWin.FindName("EntryList");
+                        var yearCombo = (System.Windows.Controls.ComboBox)refWin.FindName("YearCombo");
+                        var mintCombo = (System.Windows.Controls.ComboBox)refWin.FindName("MintCombo");
+                        var bind = (System.Windows.Controls.Button)refWin.FindName("BindButton");
+                        // filter to entries with mints (ММД — russian reference);
+                        // ApplyFilter auto-selects the first match, which fills
+                        // the year/mint combos of pick mode
+                        search.Text = "ММД";
+                        if (list.SelectedItem is null)
+                        {
+                            search.Text = ""; // nothing matched: take the first entry
+                            list.SelectedIndex = 0;
+                        }
+                        Check(list.SelectedItem is not null, "reference pick: an entry is selected");
+                        refExpectName = (string?)list.SelectedItem.GetType().GetProperty("Title")
+                            ?.GetValue(list.SelectedItem) ?? "";
+                        refExpectYear = yearCombo.Text;
+                        refExpectMint = mintCombo.Text;
+                        Console.WriteLine($"ref pick entry: name='{refExpectName}' year='{refExpectYear}' " +
+                            $"mint='{refExpectMint}' yearItems={yearCombo.Items.Count} mintItems={mintCombo.Items.Count}");
+                        bind.RaiseEvent(new System.Windows.RoutedEventArgs(
+                            System.Windows.Controls.Primitives.ButtonBase.ClickEvent, bind));
+                    }
+                    catch (System.Exception ex) { Console.WriteLine("REFPICK ERROR: " + ex); }
+                };
+                refTimer.Start();
+                vm.PickFromReferenceCommand.Execute(null); // blocks on ShowDialog until the timer clicks
+                refTimer.Stop();
+                Console.WriteLine($"ref pick result: name='{vm.Name}' year='{vm.MintYear}' mint='{vm.Mint}' status={vm.Status}");
+                Check(vm.Name == refExpectName && refExpectName.Length > 0,
+                    "picked reference entry filled the card's Name");
+                Check(string.IsNullOrWhiteSpace(refExpectYear) || vm.MintYear == refExpectYear,
+                    "picked year filled the card's MintYear");
+                Check(string.IsNullOrWhiteSpace(refExpectMint) || vm.Mint == refExpectMint,
+                    "picked mint filled the card's Mint");
+                Check(vm.Status.StartsWith("Из справочника"),
+                    "card status reports the reference pick");
                 Console.WriteLine("step: create picker");
                 var picker = new CoinDetailCompare.App.Views.ColorPickerWindow(
                     System.Windows.Media.Color.FromRgb(0x00, 0xE5, 0xFF)) { Owner = coinCard };

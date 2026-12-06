@@ -422,7 +422,7 @@ public class MainViewModel : ObservableObject
     {
         var current = _currentCoinId is int cid ? _db.GetCoin(cid) : null;
         var win = new ReferenceWindow(RefCatalog, _strings, _language == "en",
-            _currentCoinId is int, current?.MintYear)
+            _currentCoinId is int, current?.MintYear, hintMint: current?.Mint)
         {
             Owner = System.Windows.Application.Current?.MainWindow
         };
