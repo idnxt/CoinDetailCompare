@@ -55,6 +55,18 @@ public partial class CaptureWindow : Window
         UpdateHotkeyLabels();
     }
 
+    /// <summary>Keeps the obverse/reverse preview cards SQUARE (the coin is
+    /// round): side = min(half the row width, row height), centred in the
+    /// row. Without this the cards stretched into tall rectangles whenever
+    /// the column had spare height.</summary>
+    private void OnPreviewGridSizeChanged(object sender, SizeChangedEventArgs e)
+    {
+        double side = Math.Min(e.NewSize.Width / 2 - 6, e.NewSize.Height);
+        if (side < 0) side = 0;
+        ObsCard.Width = ObsCard.Height = side;
+        RevCard.Width = RevCard.Height = side;
+    }
+
     /// <summary>Button labels and the header hint show the hotkeys actually
     /// configured (settings window), not hard-coded ones.</summary>
     private void UpdateHotkeyLabels()

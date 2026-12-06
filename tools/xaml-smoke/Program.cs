@@ -11,7 +11,7 @@ using CoinDetailCompare.App.ViewModels;
 internal static class Program
 {
     [System.STAThread]
-    public static int Main()
+    public static int Main(string[] args)
     {
         var app = new Application();
         app.DispatcherUnhandledException += (_, e) =>
@@ -63,6 +63,36 @@ internal static class Program
 
         var capture = new CaptureWindow(vm);
         Console.WriteLine("CaptureWindow OK: " + capture.Width + "x" + capture.Height);
+
+        // Optional visual check: --shot-capture shows the capture window for
+        // a few frames and saves a PNG of its rendered layout to %TEMP%.
+        if (args.Contains("--shot-capture"))
+        {
+            capture.Show();
+            var shotFrame = new System.Windows.Threading.DispatcherFrame();
+            var shotPump = new System.Windows.Threading.DispatcherTimer
+            { Interval = TimeSpan.FromMilliseconds(60) };
+            var shotTicks = 0;
+            shotPump.Tick += (_, _) =>
+            {
+                if (++shotTicks >= 8) { shotPump.Stop(); shotFrame.Continue = false; }
+            };
+            shotPump.Start();
+            System.Windows.Threading.Dispatcher.PushFrame(shotFrame);
+            var rtb = new System.Windows.Media.Imaging.RenderTargetBitmap(
+                (int)capture.ActualWidth, (int)capture.ActualHeight,
+                96, 96, System.Windows.Media.PixelFormats.Pbgra32);
+            rtb.Render(capture);
+            var shotEnc = new System.Windows.Media.Imaging.PngBitmapEncoder();
+            shotEnc.Frames.Add(System.Windows.Media.Imaging.BitmapFrame.Create(rtb));
+            var shotPath = Path.Combine(Path.GetTempPath(), "capture_shot.png");
+            using (var shotFs = File.Create(shotPath)) shotEnc.Save(shotFs);
+            Console.WriteLine("shot: " + shotPath);
+            capture.Close();
+        }
+
+        var settingsWin = new CoinDetailCompare.App.SettingsWindow(settings, strings);
+        Console.WriteLine("SettingsWindow OK");
 
         var main = new MainWindow { DataContext = vm };
         app.MainWindow = main; // App.xaml StartupUri equivalent; without it the first

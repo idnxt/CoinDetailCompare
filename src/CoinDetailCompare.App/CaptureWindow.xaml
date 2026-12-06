@@ -63,21 +63,25 @@
             </Viewbox>
         </Grid>
 
-        <!-- ===== Right (7:9): previews on top, buttons on the bottom ===== -->
+        <!-- ===== Right (7:9): square previews on top, compact 2x2 buttons below ===== -->
         <Grid Grid.Column="1">
             <Grid.RowDefinitions>
                 <RowDefinition Height="*" />
                 <RowDefinition Height="Auto" />
             </Grid.RowDefinitions>
 
-            <!-- Two preview panes: obverse / reverse -->
-            <Grid Grid.Row="0">
+            <!-- Two preview panes: obverse / reverse. The coin is round, so
+                 the panes are kept SQUARE (code-behind sizes them to the
+                 smaller of half the row width / row height) instead of
+                 stretching into tall rectangles. -->
+            <Grid Grid.Row="0" x:Name="PreviewGrid" SizeChanged="OnPreviewGridSizeChanged">
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="*" />
                     <ColumnDefinition Width="*" />
                 </Grid.ColumnDefinitions>
 
-                <Border Grid.Column="0" Style="{StaticResource Card}" Margin="0,0,4,0">
+                <Border x:Name="ObsCard" Grid.Column="0" Style="{StaticResource Card}"
+                        HorizontalAlignment="Center" VerticalAlignment="Center">
                     <DockPanel>
                         <TextBlock DockPanel.Dock="Top"
                                    Text="{Binding CaptureObverse, Source={StaticResource Strings}}"
@@ -86,7 +90,8 @@
                     </DockPanel>
                 </Border>
 
-                <Border Grid.Column="1" Style="{StaticResource Card}" Margin="4,0,0,0">
+                <Border x:Name="RevCard" Grid.Column="1" Style="{StaticResource Card}"
+                        HorizontalAlignment="Center" VerticalAlignment="Center">
                     <DockPanel>
                         <TextBlock DockPanel.Dock="Top"
                                    Text="{Binding CaptureReverse, Source={StaticResource Strings}}"
@@ -96,23 +101,30 @@
                 </Border>
             </Grid>
 
-            <!-- Action buttons: auto-sized so the text always fits, centred
-                 in a compact bottom band (they used to stretch over the
-                 whole cell). Labels are built in code-behind so they show
-                 the hotkeys configured in the settings window. -->
+            <!-- Action buttons: compact 2x2 grid — each cell is half of the
+                 right column, so the label (action + configured hotkey)
+                 always fits; a single row of four was wider than the column
+                 and got clipped. Labels are built in code-behind so they
+                 show the hotkeys configured in the settings window. -->
             <Grid Grid.Row="1" Margin="0,10,0,0">
-                <StackPanel Orientation="Horizontal"
-                            HorizontalAlignment="Center" VerticalAlignment="Center">
-                    <Button x:Name="BtnShootObverse" Click="OnShootObverse"
-                            FontSize="13" Padding="12,6" Margin="0,0,8,0" />
-                    <Button x:Name="BtnShootReverse" Click="OnShootReverse"
-                            FontSize="13" Padding="12,6" Margin="0,0,8,0" />
-                    <Button x:Name="BtnSaveNext" Click="OnSaveNext"
-                            FontSize="13" Padding="12,6" Margin="0,0,8,0" />
-                    <Button x:Name="BtnClose" Click="OnClose"
-                            Content="{Binding CaptureClose, Source={StaticResource Strings}}"
-                            FontSize="13" Padding="12,6" />
-                </StackPanel>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+                <Button x:Name="BtnShootObverse" Grid.Row="0" Grid.Column="0"
+                        Click="OnShootObverse" FontSize="13" Padding="8,5" Margin="0,0,4,4" />
+                <Button x:Name="BtnShootReverse" Grid.Row="0" Grid.Column="1"
+                        Click="OnShootReverse" FontSize="13" Padding="8,5" Margin="4,0,0,4" />
+                <Button x:Name="BtnSaveNext" Grid.Row="1" Grid.Column="0"
+                        Click="OnSaveNext" FontSize="13" Padding="8,5" Margin="0,4,4,0" />
+                <Button x:Name="BtnClose" Grid.Row="1" Grid.Column="1"
+                        Click="OnClose"
+                        Content="{Binding CaptureClose, Source={StaticResource Strings}}"
+                        FontSize="13" Padding="8,5" Margin="4,4,0,0" />
             </Grid>
         </Grid>
         </Grid>
