@@ -89,5 +89,5 @@
 
 ---
 
-**Current HEAD:** fe8b3ed (round 4: Canada catalog)  
+**Current HEAD:** 1870571 (round 5: Commons obverse/reverse image links)  
 **Backend status:** running (health OK: cuda, vit-h-plus-16)  
