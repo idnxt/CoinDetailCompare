@@ -207,23 +207,41 @@ def extract_usa():
         }
         circulating.append(entry)
 
-    # Памятные: base_commemorative_us.db (7 программ, 1999-2016)
-    comm_rows = db_rows("base_commemorative_us.db",
-                        "SELECT series, title, year, value, unit, material, mint, mintage FROM coins")
+    # Памятные: std_comm_ememorative_us.db (7 программ, 1999-2016; реальное имя двора,
+    # знак двора P/D и тиражи для 252 из 268 строк — строго лучше base_commemorative_us).
+    comm_rows = db_rows("std_comm_ememorative_us.db",
+                        "SELECT series, subjectshort, year, value, unit, material, mint, mintmark, mintage FROM coins")
     cgroups = defaultdict(list)
     for r in comm_rows:
-        cgroups[(r["series"], clean_text(r["title"]))].append(r)
+        subj = clean_text(r["subjectshort"]) or clean_text(r["title"])
+        cgroups[(r["series"], subj)].append(r)
+
+    # имя двора + знак -> единая форма «Филадельфия (P)» / «Денвер (D)»
+    MINT_NAME_RU = {"Philadelphia": "Филадельфия", "Denver": "Денвер",
+                    "San Francisco": "Сан-Франциско", "West Point": "Вест-Пойнт"}
+
+    def us_mint_label(mint, mark):
+        mint = (mint or "").strip()
+        mark = (mark or "").strip()
+        name = MINT_NAME_RU.get(mint, mint)
+        return f"{name} ({mark})" if mark else name
 
     commemorative = []
-    for (series, title), rs in sorted(cgroups.items(), key=lambda kv: min(x["year"] for x in kv[1])):
+    for (series, subj), rs in sorted(cgroups.items(), key=lambda kv: min(x["year"] for x in kv[1])):
         years = years_of(rs)
         metals = sorted({metal_usa(r["material"]) for r in rs if r["material"]})
-        mints = sorted({MINT_RU_USA.get((r["mint"] or "").strip(), (r["mint"] or "").strip())
+        mints = sorted({us_mint_label(r["mint"], r["mintmark"])
                         for r in rs if r["mint"] and r["mint"].strip()})
-        mintage = next((r["mintage"] for r in rs if r["mintage"]), None)
-        notes = "Данные OpenNumismat base_commemorative_us.db."
-        if mintage:
-            notes += f" Тираж {int(mintage):,}".replace(",", " ") + " шт."
+        mig = [to_int_mintage(r["mintage"]) for r in rs]
+        mig = [m for m in mig if m]
+        notes_parts = []
+        if mig:
+            lo, hi = min(mig), max(mig)
+            if lo == hi:
+                notes_parts.append(f"Тираж {lo:,}".replace(",", " ") + " шт.")
+            else:
+                notes_parts.append(f"Тиражи {lo:,}—{hi:,}".replace(",", " ") + " шт.")
+        notes_parts.append("Данные OpenNumismat std_comm_ememorative_us.db.")
         # серия из названия программы
         program_ru = {
             "50 State Quarters": "Программа «50 штатов» (State Quarters)",
@@ -236,19 +254,19 @@ def extract_usa():
         }.get(series, series or "")
         commemorative.append({
             "nominal": nominal_ru(rs[0]["value"], rs[0]["unit"]),
-            "series": f"{program_ru}: {title}",
+            "series": f"{program_ru}: {subj}",
             "years": years,
             "mints": mints,
             "metal": "; ".join(m for m in metals if m),
             "catalog_numbers": "",
-            "notes": notes,
+            "notes": "; ".join(notes_parts),
         })
 
     ref = {
         "issuer": "usa",
         "issuer_ru": "США",
         "issuer_en": "United States",
-        "sources": ["OpenNumismat us_coins.db", "OpenNumismat base_commemorative_us.db"],
+        "sources": ["OpenNumismat us_coins.db", "OpenNumismat std_comm_ememorative_us.db"],
         "catalog_number_structure": "",
         "circulating": circulating,
         "commemorative": commemorative,

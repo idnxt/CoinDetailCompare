@@ -4,7 +4,7 @@
  "issuer_en": "United States",
  "sources": [
   "OpenNumismat us_coins.db",
-  "OpenNumismat base_commemorative_us.db"
+  "OpenNumismat std_comm_ememorative_us.db"
  ],
  "catalog_number_structure": "",
  "circulating": [
@@ -1592,1478 +1592,1588 @@
  "commemorative": [
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 1999 Delaware State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Delaware",
    "years": "1999",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 774 824 000 шт."
+   "notes": "Тиражи 373 400 000—401 424 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 1999 Pennsylvania State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Pennsylvania",
    "years": "1999",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 707 332 000 шт."
+   "notes": "Тиражи 349 000 000—358 332 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 1999 New Jersey State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): New Jersey",
    "years": "1999",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 662 228 000 шт."
+   "notes": "Тиражи 299 028 000—363 200 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 1999 Georgia State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Georgia",
    "years": "1999",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 939 932 000 шт."
+   "notes": "Тиражи 451 188 000—488 744 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 1999 Connecticut State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Connecticut",
    "years": "1999",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 1 346 624 000 шт."
+   "notes": "Тиражи 657 880 000—688 744 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2000 Massachusetts State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Massachusetts",
    "years": "2000",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 1 163 784 000 шт."
+   "notes": "Тиражи 535 184 000—628 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2000 Maryland State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Maryland",
    "years": "2000",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 1 234 732 000 шт."
+   "notes": "Тиражи 556 532 000—678 200 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2000 South Carolina State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): South Carolina",
    "years": "2000",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 1 308 784 000 шт."
+   "notes": "Тиражи 373 400 000—401 424 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2000 New Hampshire State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): New Hampshire",
    "years": "2000",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 1 169 016 000 шт."
+   "notes": "Тиражи 495 976 000—673 040 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2000 Virginia State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Virginia",
    "years": "2000",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 1 594 616 000 шт."
+   "notes": "Тиражи 651 616 000—943 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2001 New York State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): New York",
    "years": "2001",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 1 275 040 000 шт."
+   "notes": "Тиражи 616 640 000—655 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2001 North Carolina State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): North Carolina",
    "years": "2001",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 1 055 476 000 шт."
+   "notes": "Тиражи 427 876 000—627 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2001 Rhode Island State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Rhode Island",
    "years": "2001",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 870 100 000 шт."
+   "notes": "Тиражи 423 000 000—447 100 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2001 Vermont State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Vermont",
    "years": "2001",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 882 804 000 шт."
+   "notes": "Тиражи 423 400 000—459 404 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2001 Kentucky State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Kentucky",
    "years": "2001",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 723 564 000 шт."
+   "notes": "Тиражи 370 564 000—723 564 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2002 Tennessee State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Tennessee",
    "years": "2002",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 648 068 000 шт."
+   "notes": "Тиражи 286 468 000—361 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2002 Ohio State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Ohio",
    "years": "2002",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 632 032 000 шт."
+   "notes": "Тиражи 217 200 000—414 832 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2002 Louisiana State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Louisiana",
    "years": "2002",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 764 204 000 шт."
+   "notes": "Тиражи 362 000 000—402 204 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2002 Indiana State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Indiana",
    "years": "2002",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 689 800 000 шт."
+   "notes": "Тиражи 326 600 000—327 200 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2002 Mississippi State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Mississippi",
    "years": "2002",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 579 600 000 шт."
+   "notes": "Тиражи 289 600 000—290 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2003 Illinois State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Illinois",
    "years": "2003",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 463 200 000 шт."
+   "notes": "Тиражи 225 800 000—237 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2003 Alabama State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Alabama",
    "years": "2003",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 457 400 000 шт."
+   "notes": "Тиражи 225 000 000—232 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2003 Maine State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Maine",
    "years": "2003",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 448 800 000 шт."
+   "notes": "Тиражи 217 400 000—231 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2003 Missouri State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Missouri",
    "years": "2003",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 453 200 000 шт."
+   "notes": "Тиражи 225 000 000—228 200 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2003 Arkansas State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Arkansas",
    "years": "2003",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 457 800 000 шт."
+   "notes": "Тиражи 228 000 000—229 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "5 центов",
-   "series": "Западный путь (Western Journey): 2004 Peace Medal Nikel",
+   "series": "Западный путь (Western Journey): Keelboat",
    "years": "2004",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "военный никель (56% медь, 35% никель, 9% марганец)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 733 440 000 шт."
+   "notes": "Тиражи 344 880 000—366 720 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "5 центов",
-   "series": "Западный путь (Western Journey): 2004 Keelboat Nikel",
+   "series": "Западный путь (Western Journey): Peace Medal",
    "years": "2004",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "военный никель (56% медь, 35% никель, 9% марганец)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 711 600 000 шт."
+   "notes": "Тиражи 361 440 000—372 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2004 Michigan State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Michigan",
    "years": "2004",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 459 600 000 шт."
+   "notes": "Тиражи 225 800 000—233 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2004 Florida State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Florida",
    "years": "2004",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 481 800 000 шт."
+   "notes": "Тиражи 240 200 000—241 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2004 Texas State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Texas",
    "years": "2004",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 541 800 000 шт."
+   "notes": "Тиражи 263 000 000—278 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2004 Iowa State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Iowa",
    "years": "2004",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 465 200 000 шт."
+   "notes": "Тиражи 213 800 000—251 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2004 Wisconsin State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Wisconsin",
    "years": "2004",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 453 200 000 шт."
+   "notes": "Тиражи 226 400 000—226 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "5 центов",
-   "series": "Западный путь (Western Journey): 2005 Ocean in View Nikel",
+   "series": "Западный путь (Western Journey): American Bison",
    "years": "2005",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "военный никель (56% медь, 35% никель, 9% марганец)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 805 200 000 шт."
+   "notes": "Тиражи 448 320 000—487 680 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "5 центов",
-   "series": "Западный путь (Western Journey): 2005 American Bison Nikel",
+   "series": "Западный путь (Western Journey): Ocean in View",
    "years": "2005",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "военный никель (56% медь, 35% никель, 9% марганец)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 936 000 000 шт."
+   "notes": "Тиражи 394 080 000—411 120 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2005 California State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): California",
    "years": "2005",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 520 400 000 шт."
+   "notes": "Тиражи 257 200 000—263 200 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2005 Minnesota State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Minnesota",
    "years": "2005",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 488 000 000 шт."
+   "notes": "Тиражи 239 600 000—248 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2005 Oregon State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Oregon",
    "years": "2005",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 720 200 000 шт."
+   "notes": "Тиражи 316 200 000—404 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2005 Kansas State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Kansas",
    "years": "2005",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 563 400 000 шт."
+   "notes": "Тиражи 263 400 000—300 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2005 West Virginia State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): West Virginia",
    "years": "2005",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 721 600 000 шт."
+   "notes": "Тиражи 356 200 000—365 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2006 Nevada State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Nevada",
    "years": "2006",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 589 800 000 шт."
+   "notes": "Тиражи 277 000 000—312 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2006 Nebraska State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Nebraska",
    "years": "2006",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 591 000 000 шт."
+   "notes": "Тиражи 276 400 000—318 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2006 Colorado State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Colorado",
    "years": "2006",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 569 000 000 шт."
+   "notes": "Тиражи 274 800 000—294 200 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2006 North Dakota State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): North Dakota",
    "years": "2006",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 664 800 000 шт."
+   "notes": "Тиражи 305 800 000—359 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2006 South Dakota State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): South Dakota",
    "years": "2006",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 510 800 000 шт."
+   "notes": "Тиражи 245 000 000—265 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2007 Montana State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Montana",
    "years": "2007",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 513 240 000 шт."
+   "notes": "Тиражи 257 000 000—265 240 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2007 George Washington Dollar",
+   "series": "Программа «Президенты $1»: George Washington",
    "years": "2007",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 340 360 000 шт."
+   "notes": "Тиражи 163 680 000—176 680 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2007 Washington State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Washington",
    "years": "2007",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 545 200 000 шт."
+   "notes": "Тиражи 265 200 000—280 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2007 John Adams Dollar",
+   "series": "Программа «Президенты $1»: John Adams",
    "years": "2007",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 224 560 000 шт."
+   "notes": "Тиражи 112 140 000—112 420 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2007 Idaho State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Idaho",
    "years": "2007",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 581 400 000 шт."
+   "notes": "Тиражи 286 800 000—294 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2007 Thomas Jefferson Dollar",
+   "series": "Программа «Президенты $1»: Thomas Jefferson",
    "years": "2007",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 203 610 000 шт."
+   "notes": "Тиражи 100 800 000—102 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2007 Wyoming State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Wyoming",
    "years": "2007",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 564 400 000 шт."
+   "notes": "Тиражи 243 600 000—320 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2007 Utah State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Utah",
    "years": "2007",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 508 200 000 шт."
+   "notes": "Тиражи 253 200 000—255 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2007 James Madison Dollar",
+   "series": "Программа «Президенты $1»: James Madison",
    "years": "2007",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 172 340 000 шт."
+   "notes": "Тиражи 84 560 000—87 780 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2008 Oklahoma State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Oklahoma",
    "years": "2008",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 416 600 000 шт."
+   "notes": "Тиражи 194 600 000—222 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2008 James Monroe Dollar",
+   "series": "Программа «Президенты $1»: James Monroe",
    "years": "2008",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 124 490 000 шт."
+   "notes": "Тиражи 60 230 000—64 260 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2008 New Mexico State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): New Mexico",
    "years": "2008",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 488 600 000 шт."
+   "notes": "Тиражи 244 200 000—244 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2008 John Quincy Adams Dollar",
+   "series": "Программа «Президенты $1»: John Quincy Adams",
    "years": "2008",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 115 260 000 шт."
+   "notes": "Тиражи 57 540 000—57 720 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2008 Arizona State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Arizona",
    "years": "2008",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 509 600 000 шт."
+   "notes": "Тиражи 244 600 000—265 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2008 Andrew Jackson Dollar",
+   "series": "Программа «Президенты $1»: Andrew Jackson",
    "years": "2008",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 122 250 000 шт."
+   "notes": "Тиражи 61 070 000—61 180 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2008 Alaska State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Alaska",
    "years": "2008",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 505 800 000 шт."
+   "notes": "Тиражи 251 800 000—254 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «50 штатов» (State Quarters): 2008 Hawaii State Quarter",
+   "series": "Программа «50 штатов» (State Quarters): Hawaii",
    "years": "2008",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 517 600 000 шт."
+   "notes": "Тиражи 254 000 000—263 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2008 Martin Van Buren Dollar",
+   "series": "Программа «Президенты $1»: Martin Van Buren",
    "years": "2008",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 102 480 000 шт."
-  },
-  {
-   "nominal": "1 доллар",
-   "series": "Доллар «Нации индейцев»: 2009 Spread of Three Sisters Dollar",
-   "years": "2009",
-   "mints": [
-    "United States Mint"
-   ],
-   "metal": "медь с латунным покрытием (манганиновая бронза)",
-   "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 71 260 000 шт."
+   "notes": "Тиражи 50 960 000—51 520 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 цент",
-   "series": "200 лет со дня рождения Линкольна: 2009 Birth and Early Childhood Penny",
+   "series": "200 лет со дня рождения Линкольна: Birth and Early Childhood in Kentucky",
    "years": "2009",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "латунь, плакированная медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 634 800 000 шт."
+   "notes": "Тиражи 284 400 000—350 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 цент",
-   "series": "200 лет со дня рождения Линкольна: 2009 Formative Years Penny",
+   "series": "200 лет со дня рождения Линкольна: Formative Years in Indiana",
    "years": "2009",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "латунь, плакированная медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 738 600 000 шт."
+   "notes": "Тиражи 363 600 000—375 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 цент",
-   "series": "200 лет со дня рождения Линкольна: 2009 Professional Life Penny",
+   "series": "200 лет со дня рождения Линкольна: Presidency in DC",
    "years": "2009",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "латунь, плакированная медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 652 000 000 шт."
+   "notes": "Тиражи 129 600 000—198 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 цент",
-   "series": "200 лет со дня рождения Линкольна: 2009 Presidency Penny",
+   "series": "200 лет со дня рождения Линкольна: Professional Life in Illinois",
    "years": "2009",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "латунь, плакированная медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 327 600 000 шт."
+   "notes": "Тиражи 316 000 000—336 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
-   "nominal": "25 центов",
-   "series": "Колумбия и территории США: 2009 District of Columbia Quarter",
+   "nominal": "1 доллар",
+   "series": "Доллар «Нации индейцев»: Spread of Three Sisters",
    "years": "2009",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
-   "metal": "мельхиор",
+   "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 172 400 000 шт."
+   "notes": "Тиражи 33 880 000—37 380 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
-   "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2009 William Henry Harrison Dollar",
+   "nominal": "25 центов",
+   "series": "Колумбия и территории США: District of Columbia",
    "years": "2009",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
-   "metal": "медь с латунным покрытием (манганиновая бронза)",
+   "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 98 420 000 шт."
+   "notes": "Тиражи 83 600 000—88 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
-   "nominal": "25 центов",
-   "series": "Колумбия и территории США: 2009 Puerto Rico Quarter",
+   "nominal": "1 доллар",
+   "series": "Программа «Президенты $1»: William Henry Harrison",
    "years": "2009",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
-   "metal": "мельхиор",
+   "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 139 200 000 шт."
+   "notes": "Тиражи 43 260 000—55 160 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
-   "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2009 John Tyler Dollar",
+   "nominal": "25 центов",
+   "series": "Колумбия и территории США: Puerto Rico",
    "years": "2009",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
-   "metal": "медь с латунным покрытием (манганиновая бронза)",
+   "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 87 080 000 шт."
+   "notes": "Тиражи 53 000 000—86 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
-   "nominal": "25 центов",
-   "series": "Колумбия и территории США: 2009 Guam Quarter",
+   "nominal": "1 доллар",
+   "series": "Программа «Президенты $1»: John Tyler",
    "years": "2009",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
-   "metal": "мельхиор",
+   "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 87 600 000 шт."
+   "notes": "Тираж 43 540 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Колумбия и территории США: 2009 American Samoa Quarter",
+   "series": "Колумбия и территории США: Guam",
    "years": "2009",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 82 200 000 шт."
+   "notes": "Тиражи 42 600 000—45 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
-   "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2009 James K. Polk Dollar",
+   "nominal": "25 центов",
+   "series": "Колумбия и территории США: American Samoa",
    "years": "2009",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
-   "metal": "медь с латунным покрытием (манганиновая бронза)",
+   "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 88 340 000 шт."
+   "notes": "Тиражи 39 600 000—42 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
-   "nominal": "25 центов",
-   "series": "Колумбия и территории США: 2009 US Virgin Islands Quarter",
+   "nominal": "1 доллар",
+   "series": "Программа «Президенты $1»: James K. Polk",
    "years": "2009",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
-   "metal": "мельхиор",
+   "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 82 000 000 шт."
+   "notes": "Тиражи 41 720 000—46 620 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
-   "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2009 Zachary Taylor Dollar",
+   "nominal": "25 центов",
+   "series": "Колумбия и территории США: U.S. Virgin Islands",
    "years": "2009",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
-   "metal": "медь с латунным покрытием (манганиновая бронза)",
+   "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 78 260 000 шт."
+   "notes": "Тираж 41 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
-   "nominal": "25 центов",
-   "series": "Колумбия и территории США: 2009 Northern Mariana Islands Quarter",
+   "nominal": "1 доллар",
+   "series": "Программа «Президенты $1»: Zachary Taylor",
    "years": "2009",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
+   ],
+   "metal": "медь с латунным покрытием (манганиновая бронза)",
+   "catalog_numbers": "",
+   "notes": "Тиражи 36 680 000—41 580 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+  },
+  {
+   "nominal": "25 центов",
+   "series": "Колумбия и территории США: Northern Mariana Islands",
+   "years": "2009",
+   "mints": [
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 72 800 000 шт."
+   "notes": "Тиражи 35 200 000—37 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Доллар «Нации индейцев»: 2010 The Great Tree of Peace Dollar",
+   "series": "Доллар «Нации индейцев»: The Great Tree of Peace",
    "years": "2010",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 80 780 000 шт."
+   "notes": "Тиражи 32 060 000—48 720 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2010 Millard Fillmore Dollar",
+   "series": "Программа «Президенты $1»: Millard Fillmore",
    "years": "2010",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 74 480 000 шт."
+   "notes": "Тиражи 36 960 000—37 520 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2010 Hot Springs National Park Quarter",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Hot Springs National Park",
    "years": "2010",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 69 600 000 шт."
+   "notes": "Тиражи 34 000 000—35 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2010 Franklin Pierce Dollar",
+   "series": "Программа «Президенты $1»: Franklin Pierce",
    "years": "2010",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 76 580 000 шт."
+   "notes": "Тиражи 38 220 000—38 360 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2010 Yellowstone National Park Quarter",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Yellowstone National Park",
    "years": "2010",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 68 400 000 шт."
+   "notes": "Тиражи 33 600 000—34 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2010 Yosemite National Park Quarter",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Yosemite National Park",
    "years": "2010",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 70 000 000 шт."
+   "notes": "Тиражи 34 800 000—35 200 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2010 James Buchanan Dollar",
+   "series": "Программа «Президенты $1»: James Buchanan",
    "years": "2010",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 73 360 000 шт."
+   "notes": "Тиражи 36 540 000—36 820 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2010 Grand Canyon National Park Quarter",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Grand Canyon National Park",
    "years": "2010",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 70 200 000 шт."
+   "notes": "Тиражи 34 800 000—35 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2010 Mount Hood National Forest Quarter",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Mount Hood National Forest",
    "years": "2010",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 68 800 000 шт."
+   "notes": "Тираж 34 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2010 Abraham Lincoln Dollar",
-   "years": "2010",
+   "series": "Программа «Президенты $1»: Abraham Lincoln",
+   "years": "2010—2011",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 97 020 000 шт."
+   "notes": "Тиражи 35 560 000—49 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Доллар «Нации индейцев»: 2011 Diplomacy - Treaties with Tribal Nations Dollar",
+   "series": "Доллар «Нации индейцев»: Diplomacy - Treaties with Tribal Nations",
    "years": "2011",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 77 560 000 шт."
+   "notes": "Тиражи 29 400 000—48 160 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2011 Gettysburg National Military Park Quarter",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Gettysburg National Military Park",
    "years": "2011",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 61 200 000 шт."
+   "notes": "Тиражи 30 400 000—30 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
-   "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2011 Andrew Johnson Dollar",
+   "nominal": "25 центов",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Glacier National Park",
    "years": "2011",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
-   "metal": "медь с латунным покрытием (манганиновая бронза)",
+   "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 72 660 000 шт."
+   "notes": "Тиражи 30 400 000—31 200 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
-   "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2011 Glacier National Park Quarter",
+   "nominal": "1 доллар",
+   "series": "Программа «Президенты $1»: Ulysses S. Grant",
    "years": "2011",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
-   "metal": "мельхиор",
+   "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 61 600 000 шт."
+   "notes": "Тиражи 37 940 000—38 080 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
-   "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2011 Ulysses S. Grant Dollar",
+   "nominal": "25 центов",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Olympic National Park",
    "years": "2011",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
-   "metal": "медь с латунным покрытием (манганиновая бронза)",
+   "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 76 020 000 шт."
+   "notes": "Тиражи 30 400 000—30 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
-   "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2011 Olympic National Park Quarter",
+   "nominal": "1 доллар",
+   "series": "Программа «Президенты $1»: Rutherford B. Hayes",
    "years": "2011",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
-   "metal": "мельхиор",
+   "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 61 000 000 шт."
+   "notes": "Тиражи 36 820 000—37 660 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
-   "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2011 Rutherford B. Hayes Dollar",
+   "nominal": "25 центов",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Vicksburg National Military Park",
    "years": "2011",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
-   "metal": "медь с латунным покрытием (манганиновая бронза)",
+   "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 74 480 000 шт."
+   "notes": "Тиражи 30 800 000—33 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2011 Vicksburg National Military Park Quarter",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Chickasaw National Recreation Area",
    "years": "2011",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 64 200 000 шт."
-  },
-  {
-   "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2011 Chickasaw National Recreation Area Quarter",
-   "years": "2011",
-   "mints": [
-    "United States Mint"
-   ],
-   "metal": "мельхиор",
-   "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 143 200 000 шт."
+   "notes": "Тиражи 69 400 000—73 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2011 James A. Garfield Dollar",
-   "years": "2011",
+   "series": "Программа «Президенты $1»: James A. Garfield",
+   "years": "2011—2012",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 74 200 000 шт."
+   "notes": "Тиражи 6 020 000—37 100 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Доллар «Нации индейцев»: 2012 Trade Routes in the 17th Century Dollar",
+   "series": "Доллар «Нации индейцев»: Trade Routes in the 17th Century",
    "years": "2012",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 5 880 000 шт."
+   "notes": "Тиражи 2 800 000—3 080 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2012 El Yunque National Forest Quarter",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): El Yunque National Forest",
    "years": "2012",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 50 800 000 шт."
+   "notes": "Тиражи 25 000 000—25 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
-   "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2012 Chester A. Arthur Dollar",
+   "nominal": "25 центов",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Chaco Culture National Historical Park",
    "years": "2012",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
-   "metal": "медь с латунным покрытием (манганиновая бронза)",
+   "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 8 820 000 шт."
+   "notes": "Тираж 22 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
-   "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2012 Chaco Culture National Historical Park Quarter",
+   "nominal": "1 доллар",
+   "series": "Программа «Президенты $1»: Grover Cleveland (first term)",
    "years": "2012",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
-   "metal": "мельхиор",
+   "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 44 000 000 шт."
+   "notes": "Тиражи 2 660 000—5 460 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
-   "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2012 Grover Cleveland (first term) Dollar",
+   "nominal": "25 центов",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Acadia National Park",
    "years": "2012",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
-   "metal": "медь с латунным покрытием (манганиновая бронза)",
+   "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 8 120 000 шт."
+   "notes": "Тиражи 21 606 000—24 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
-   "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2012 Acadia National Park Quarter",
+   "nominal": "1 доллар",
+   "series": "Программа «Президенты $1»: Benjamin Harrison",
    "years": "2012",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
-   "metal": "мельхиор",
+   "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 46 406 000 шт."
+   "notes": "Тиражи 4 200 000—5 682 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
-   "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2012 Benjamin Harrison Dollar",
+   "nominal": "25 центов",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Hawaii Volcanoes National Park",
    "years": "2012",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
-   "metal": "медь с латунным покрытием (манганиновая бронза)",
+   "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 9 882 000 шт."
+   "notes": "Тиражи 46 200 000—78 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2012 Hawaii Volcanoes National Park Quarter",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Denali National Park",
    "years": "2012",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 124 800 000 шт."
+   "notes": "Тиражи 135 400 000—166 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
-   "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2012 Denali National Park Quarter",
+   "nominal": "1 доллар",
+   "series": "Программа «Президенты $1»: Grover Cleveland (second term)",
    "years": "2012",
    "mints": [
-    "United States Mint"
-   ],
-   "metal": "мельхиор",
-   "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 302 000 000 шт."
-  },
-  {
-   "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2012 Grover Cleveland (second term) Dollar",
-   "years": "2012",
-   "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 13 942 000 шт."
+   "notes": "Тиражи 3 220 000—10 722 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2013 William McKinley Dollar",
+   "series": "Доллар «Нации индейцев»: The Delaware Treaty (1778)",
    "years": "2013",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 8 125 100 шт."
+   "notes": "Тираж 1 820 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2013 Theodore Roosevelt Dollar",
+   "series": "Программа «Президенты $1»: Theodore Roosevelt",
    "years": "2013",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 9 230 700 шт."
+   "notes": "Тиражи 3 920 000—5 310 700 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2013 William Howard Taft Dollar",
+   "series": "Программа «Президенты $1»: William Howard Taft",
    "years": "2013",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 8 120 000 шт."
+   "notes": "Тиражи 3 360 000—4 760 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2013 Woodrow Wilson Dollar",
+   "series": "Программа «Президенты $1»: William McKinley",
    "years": "2013",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 7 980 000 шт."
+   "notes": "Тиражи 3 365 100—4 760 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Доллар «Нации индейцев»: 2013 The Delaware Treaty (1778) Dollar",
+   "series": "Программа «Президенты $1»: Woodrow Wilson",
    "years": "2013",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 3 640 000 шт."
+   "notes": "Тиражи 3 360 000—4 620 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2013 White Mountain National Forest Quarter",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): White Mountain National Forest",
    "years": "2013",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 176 400 000 шт."
+   "notes": "Тиражи 68 800 000—107 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2013 Perry's Victory and International Peace Memorial Quarter",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Perry's Victory and International Peace Memorial",
    "years": "2013",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 239 400 000 шт."
+   "notes": "Тиражи 107 800 000—131 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2013 Great Basin National Park Quarter",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Great Basin National Park",
    "years": "2013",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 263 800 000 шт."
+   "notes": "Тиражи 122 400 000—141 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2013 Fort McHenry National Monument and History Shrine Quarter",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Fort McHenry National Monument and History Shrine",
    "years": "2013",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 271 400 000 шт."
+   "notes": "Тиражи 120 000 000—151 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2013 Mount Rushmore National Memorial Quarter",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Mount Rushmore National Memorial",
    "years": "2013",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 504 200 000 шт."
-  },
-  {
-   "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2014 Great Smoky Mountains National Park Quarter",
-   "years": "2014",
-   "mints": [
-    "United States Mint"
-   ],
-   "metal": "мельхиор",
-   "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 172 600 000 шт."
-  },
-  {
-   "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2014 Shenandoah National Park Quarter",
-   "years": "2014",
-   "mints": [
-    "United States Mint"
-   ],
-   "metal": "мельхиор",
-   "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 310 600 000 шт."
-  },
-  {
-   "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2014 Arches National Park Quarter",
-   "years": "2014",
-   "mints": [
-    "United States Mint"
-   ],
-   "metal": "мельхиор",
-   "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 465 600 000 шт."
-  },
-  {
-   "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2014 Great Sand Dunes National Park Quarter",
-   "years": "2014",
-   "mints": [
-    "United States Mint"
-   ],
-   "metal": "мельхиор",
-   "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 331 400 000 шт."
-  },
-  {
-   "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2014 Everglades National Park Quarter",
-   "years": "2014",
-   "mints": [
-    "United States Mint"
-   ],
-   "metal": "мельхиор",
-   "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db."
+   "notes": "Тиражи 231 800 000—272 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Доллар «Нации индейцев»: 2014 Native Hospitality Ensured the Success of the Lewis and Clark Expedition Dollar",
+   "series": "Программа «Президенты $1»: Warren G. Harding",
    "years": "2014",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 8 680 000 шт."
+   "notes": "Тираж 9 940 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2014 Warren G. Harding Dollar",
+   "series": "Программа «Президенты $1»: Calvin Coolidge",
    "years": "2014",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 9 940 000 шт."
+   "notes": "Тираж 8 260 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2014 Calvin Coolidge Dollar",
+   "series": "Программа «Президенты $1»: Herbert Hoover",
    "years": "2014",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 8 260 000 шт."
+   "notes": "Тираж 8 260 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2014 Herbert Hoover Dollar",
+   "series": "Программа «Президенты $1»: Franklin D. Roosevelt",
    "years": "2014",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 8 260 000 шт."
+   "notes": "Тираж 8 680 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Программа «Президенты $1»: 2014 Franklin D. Roosevelt Dollar",
+   "series": "Доллар «Нации индейцев»: Native Hospitality Ensured the Success of the Lewis and Clark Expedition",
    "years": "2014",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db. Тираж 8 680 000 шт."
+   "notes": "Тиражи 3 080 000—5 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2015 Homestead National Monument of America Quarter",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Great Smoky Mountains National Park",
+   "years": "2014",
+   "mints": [
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
+   ],
+   "metal": "мельхиор",
+   "catalog_numbers": "",
+   "notes": "Тиражи 73 200 000—99 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+  },
+  {
+   "nominal": "25 центов",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Shenandoah National Park",
+   "years": "2014",
+   "mints": [
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
+   ],
+   "metal": "мельхиор",
+   "catalog_numbers": "",
+   "notes": "Тиражи 112 800 000—197 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+  },
+  {
+   "nominal": "25 центов",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Arches National Park",
+   "years": "2014",
+   "mints": [
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
+   ],
+   "metal": "мельхиор",
+   "catalog_numbers": "",
+   "notes": "Тиражи 214 200 000—251 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+  },
+  {
+   "nominal": "25 центов",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Great Sand Dunes National Park",
+   "years": "2014",
+   "mints": [
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
+   ],
+   "metal": "мельхиор",
+   "catalog_numbers": "",
+   "notes": "Тиражи 159 600 000—171 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+  },
+  {
+   "nominal": "25 центов",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Everglades National Park",
+   "years": "2014",
+   "mints": [
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
+   ],
+   "metal": "мельхиор",
+   "catalog_numbers": "",
+   "notes": "Данные OpenNumismat std_comm_ememorative_us.db."
+  },
+  {
+   "nominal": "1 доллар",
+   "series": "Доллар «Нации индейцев»: Mohawk high iron workers, builders of New York City and other skylines (from 1886)",
    "years": "2015",
    "mints": [
-    "United States Mint"
-   ],
-   "metal": "мельхиор",
-   "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db."
-  },
-  {
-   "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2015 Kisatchie National Forest Quarter",
-   "years": "2015",
-   "mints": [
-    "United States Mint"
-   ],
-   "metal": "мельхиор",
-   "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db."
-  },
-  {
-   "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2015 Blue Ridge Parkway Quarter",
-   "years": "2015",
-   "mints": [
-    "United States Mint"
-   ],
-   "metal": "мельхиор",
-   "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db."
-  },
-  {
-   "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2015 Bombay Hook National Wildlife Refuge Quarter",
-   "years": "2015",
-   "mints": [
-    "United States Mint"
-   ],
-   "metal": "мельхиор",
-   "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db."
-  },
-  {
-   "nominal": "25 центов",
-   "series": "Программа «Америка прекрасна» (America the Beautiful): 2015 Saratoga National Historical Park Quarter",
-   "years": "2015",
-   "mints": [
-    "United States Mint"
-   ],
-   "metal": "мельхиор",
-   "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db."
-  },
-  {
-   "nominal": "1 доллар",
-   "series": "Доллар «Нации индейцев»: 2015 Mohawk high iron workers, builders of New York City and other skylines (from 1886) Dollar",
-   "years": "2015",
-   "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db."
+   "notes": "Данные OpenNumismat std_comm_ememorative_us.db."
+  },
+  {
+   "nominal": "25 центов",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Homestead National Monument of America",
+   "years": "2015",
+   "mints": [
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
+   ],
+   "metal": "мельхиор",
+   "catalog_numbers": "",
+   "notes": "Данные OpenNumismat std_comm_ememorative_us.db."
+  },
+  {
+   "nominal": "25 центов",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Kisatchie National Forest",
+   "years": "2015",
+   "mints": [
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
+   ],
+   "metal": "мельхиор",
+   "catalog_numbers": "",
+   "notes": "Данные OpenNumismat std_comm_ememorative_us.db."
+  },
+  {
+   "nominal": "25 центов",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Blue Ridge Parkway",
+   "years": "2015",
+   "mints": [
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
+   ],
+   "metal": "мельхиор",
+   "catalog_numbers": "",
+   "notes": "Данные OpenNumismat std_comm_ememorative_us.db."
+  },
+  {
+   "nominal": "25 центов",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Bombay Hook National Wildlife Refuge",
+   "years": "2015",
+   "mints": [
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
+   ],
+   "metal": "мельхиор",
+   "catalog_numbers": "",
+   "notes": "Данные OpenNumismat std_comm_ememorative_us.db."
+  },
+  {
+   "nominal": "25 центов",
+   "series": "Программа «Америка прекрасна» (America the Beautiful): Saratoga National Historical Park",
+   "years": "2015",
+   "mints": [
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
+   ],
+   "metal": "мельхиор",
+   "catalog_numbers": "",
+   "notes": "Данные OpenNumismat std_comm_ememorative_us.db."
   },
   {
    "nominal": "1 доллар",
-   "series": "Доллар «Нации индейцев»: 2016 Code Talkers from both World War I and World War II (1917-1945) Dollar",
+   "series": "Доллар «Нации индейцев»: Code Talkers from both World War I and World War II (1917-1945)",
    "years": "2016",
    "mints": [
-    "United States Mint"
+    "Denver Mint (D)",
+    "Philadelphia Mint (P)"
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat base_commemorative_us.db."
+   "notes": "Данные OpenNumismat std_comm_ememorative_us.db."
   }
  ],
- "unstructured_notes": "Извлечено из каталогов OpenNumismat: 123 оборотных серий и 134 памятных программ. Дворы: P — Филадельфия, D — Денвер, S — Сан-Франциско, W — Вест-Пойнт, CC — Карсон-Сити, O — Новый Орлеан."
+ "unstructured_notes": "Извлечено из каталогов OpenNumismat: 123 оборотных серий и 132 памятных программ. Дворы: P — Филадельфия, D — Денвер, S — Сан-Франциско, W — Вест-Пойнт, CC — Карсон-Сити, O — Новый Орлеан."
 }

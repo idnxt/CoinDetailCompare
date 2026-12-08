@@ -9,7 +9,7 @@
 
 | File | circulating | commemorative | Source additions |
 |---|---|---|---|
-| usa.json | 123 | 134 | us_coins.db + base_commemorative_us.db (nominals, mints, metals, mintage) |
+| usa.json | 123 | 132 | us_coins.db + std_comm_ememorative_us.db (real mint names P/D, mintage 252/268 rows) |
 | russia.json | 14 | 715 | russia_commemorative.db merged in; `russia_commemorative.json` deleted |
 | ukraine.json | 4 | 801 | Ukraine_2022.db + Ukraine.db (КМ.x.y); `ukraine_commemorative.json` deleted |
 | sssr.json | 40 | 137 | std_comm_ememorative_su.db (+61 catalog entries over wiki) |
@@ -17,7 +17,13 @@
 | poland.json | 16 | 0 | polish_coins.db (previous round, committed) |
 | 24 eurozone files | 8 each | enriched | base_regular_eu.db metals; std_comm_ememorative_eu.db: 137 wiki entries enriched (mintage/metal/mints), 256 new 2 EUR subjects added |
 
-**Totals:** 30 countries, 2770 entries. Smoke: `ReferenceWindow OK countries=30 entries=2770 errors=0`.
+**Totals:** 30 countries, 2768 entries. Smoke: `ReferenceWindow OK countries=30 entries=2768 errors=0`.
+
+### ✅ Round 3: new catalog std_comm_ememorative_us.db (web-search result)
+- Downloaded from OpenNumismat GitHub releases (`std-commemorative-us_2014-11-10`, 80.8 MB).
+- Strictly better than base_commemorative_us.db for US commemoratives: real mint names (Denver/Philadelphia Mint), mintmarks P/D, mintage filled for 252/268 rows (base had 126/134), subjectshort gives clean per-subject grouping.
+- USA commemorative rebuilt from it: 134 → 132 entries (subject-based grouping), mints consolidated to «Филадельфия (P)»/«Денвер (D)», mintage ranges in notes («Тиражи 373 400 000—401 424 000 шт.»).
+- std_regular_eu.db also downloaded and probed: no years/mintage/catalog numbers (only physical params) — not used, no value-add.
 
 ### ✅ Data-quality fixes applied this round
 - **Merge semantics**: same-issuer files REPLACE each other in `ReferenceCatalogService` (line 31) → commemorative DBs merged into country files, source files deleted.
@@ -37,7 +43,7 @@
 - **Croatia**: no metal data (absent from all EU DBs); commemorative=0.
 - **Poland metals** untranslated Polish ("Brąz (CuSn)") — cleanup candidate.
 - Wiki-only non-euro articles not yet processed: Israel, Hungary ×2, Greece pre-euro, Ireland pre-euro, Spain 1868–2001, Bulgaria lev (wiki), UK pound.
-- **Next task (user request)**: web-search for additional text-only coin catalogs to load data from.
+- Web-search for text-only catalogs done: Numista API is paid (€100/mo); numismatics.org (OCS/SITNAM) is ancient coins only; OpenNumismat GitHub releases remain the best open source — remaining unexploited: Euro.coint.1999.-.2014.db (190 MB), full_commemorative_ru.db variants.
 
 ## Technical Notes
 - Reference JSON schema per `ReferenceCatalogService.Parse`: top-level `issuer`, `issuer_ru`, `issuer_en`, `sources[]`, `catalog_number_structure`, `unstructured_notes`, `circulating[]`, `commemorative[]`; entry keys `nominal`, `series`, `years`, `mints[]`, `metal`, `catalog_numbers`, `notes`, `numista_url`.
