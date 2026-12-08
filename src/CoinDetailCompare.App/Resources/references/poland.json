@@ -1,0 +1,180 @@
+{
+ "issuer": "poland",
+ "issuer_ru": "Польша",
+ "issuer_en": "Poland",
+ "sources": [
+  "OpenNumismat polish_coins.db"
+ ],
+ "catalog_number_structure": "",
+ "circulating": [
+  {
+   "nominal": "1 Grosz",
+   "years": "1930, 1933, 1949",
+   "mints": [
+    "Budapeszt; Warszawa",
+    "Warszawa - Mennica Państwowa"
+   ],
+   "metal": "Brąz (CuSn)",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "1 Złoty",
+   "years": "1929, 1969, 1977—1978, 1982—1983, 1985—1990",
+   "mints": [
+    "Warszawa - Mennica Państwowa"
+   ],
+   "metal": "Nikiel (Ni)",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "10 Grosz",
+   "years": "1949, 1977—1979, 1981",
+   "mints": [
+    "Warszawa - Mennica Państwowa",
+    "Kremnica (Czechosłowacja)"
+   ],
+   "metal": "Miedzionikiel (CuNi)",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "10 Złoty",
+   "years": "1959, 1964—1965, 1970—1971, 1975—1977, 1985, 1988, 1990",
+   "mints": [
+    "Warszawa - Mennica Państwowa"
+   ],
+   "metal": "Miedzionikiel (CuNi)",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "100 Złoty",
+   "years": "1988, 1990",
+   "mints": [
+    "Warszawa - Mennica Państwowa"
+   ],
+   "metal": "Miedzionikiel (CuNi)",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "10000 Złoty",
+   "years": "1990",
+   "mints": [
+    "Warszawa - Mennica Państwowa"
+   ],
+   "metal": "Miedzionikiel (CuNi)",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "2 Grosz",
+   "years": "1923",
+   "mints": [
+    "Warszawa - Mennica Państwowa"
+   ],
+   "metal": "Mosiądz (CuZn)",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "2 Złoty",
+   "years": "1958, 1960, 1974, 1979—1981, 1985, 1989—1990, 2004, 2006—2009, 2012",
+   "mints": [
+    "Warszawa - Mennica Państwowa"
+   ],
+   "metal": "Aluminium (Al)",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "20 Grosz",
+   "years": "1923, 1949, 1968, 1973, 1975, 1979, 1981, 1985",
+   "mints": [
+    "Hauptmünzamt (WiedeD - Austria), s'Rijks Munt (Utrecht - Holandia) i firma Hugueinin Frs. (Le Locle - Szwajcaria)",
+    "Warszawa - Mennica Państwowa"
+   ],
+   "metal": "Nikiel (Ni)",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "20 Złoty",
+   "years": "1973—1976, 1978, 1980, 1984, 1986, 1988—1990",
+   "mints": [
+    "Warszawa - Mennica Państwowa",
+    "Kremnica (Czechosłowacja)"
+   ],
+   "metal": "Miedzionikiel (CuNi)",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "200 Złoty",
+   "years": "1974",
+   "mints": [
+    "Warszawa - Mennica Państwowa"
+   ],
+   "metal": "Srebro (Ag.625)",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "5 Grosz",
+   "years": "1949, 1962—1963, 1968, 1970",
+   "mints": [
+    "Warszawa - Mennica Państwowa",
+    "Kremnica (Czechosłowacja)"
+   ],
+   "metal": "Aluminium (Al)",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "5 Złoty",
+   "years": "1959, 1974, 1984, 1986—1990",
+   "mints": [
+    "Warszawa - Mennica Państwowa"
+   ],
+   "metal": "Aluminium (Al)",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "50 Grosz",
+   "years": "1923, 1949, 1970, 1973, 1978, 1984, 1986",
+   "mints": [
+    "Hauptmünzamt (WiedeD - Austria), s'Rijks Munt (Utrecht - Holandia) i firma Hugueinin Frs. (Le Locle - Szwajcaria)",
+    "Warszawa - Mennica Państwowa",
+    "Kremnica (Czechosłowacja)"
+   ],
+   "metal": "Nikiel (Ni)",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "50 Złoty",
+   "years": "1979, 1981, 1983, 1990",
+   "mints": [
+    "Warszawa - Mennica Państwowa"
+   ],
+   "metal": "Miedzionikiel (CuNi)",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "500 Złoty",
+   "years": "1989",
+   "mints": [
+    "Warszawa - Mennica Państwowa"
+   ],
+   "metal": "Miedzionikiel (CuNi)",
+   "catalog_numbers": "",
+   "notes": ""
+  }
+ ],
+ "commemorative": [],
+ "unstructured_notes": "Extracted from OpenNumismat Polish catalog (100 coins)."
+}
