@@ -47,6 +47,10 @@ public class ReferenceEntry
     public string CatalogNumbers { get; set; } = "";
     public string Notes { get; set; } = "";
     public string NumistaUrl { get; set; } = "";
+    /// <summary>Ссылка на изображение аверса (Wikimedia Commons), если есть.</summary>
+    public string ObverseUrl { get; set; } = "";
+    /// <summary>Ссылка на изображение реверса (Wikimedia Commons), если есть.</summary>
+    public string ReverseUrl { get; set; } = "";
     public CountryReference? Country { get; set; }
 
     /// <summary>

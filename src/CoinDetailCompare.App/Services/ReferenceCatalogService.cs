@@ -86,6 +86,8 @@ public class ReferenceCatalogService
                         CatalogNumbers = Str(el, "catalog_numbers"),
                         Notes = Str(el, "notes"),
                         NumistaUrl = Str(el, "numista_url"),
+                        ObverseUrl = Str(el, "obverse_url"),
+                        ReverseUrl = Str(el, "reverse_url"),
                         Country = country,
                     };
                     country.Entries.Add(entry);

@@ -16,7 +16,9 @@
    "mints": [],
    "metal": "сталь с гальваническим покрытием",
    "catalog_numbers": "",
-   "notes": "Оборотные монеты образца 2018 года. Аверс: герб Украины, номинал, декоративный орнамент; гурт рубчатый."
+   "notes": "Оборотные монеты образца 2018 года. Аверс: герб Украины, номинал, декоративный орнамент; гурт рубчатый.",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_hryvnia_coin_of_Ukraine%2C_2018_%28averse%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_hryvnia_coin_of_Ukraine%2C_2018_%28reverse%29.jpg"
   },
   {
    "nominal": "2 гривны",
@@ -25,7 +27,9 @@
    "mints": [],
    "metal": "",
    "catalog_numbers": "",
-   "notes": "Оборотные монеты образца 2018 года. Реверс: Ярослав Мудрый."
+   "notes": "Оборотные монеты образца 2018 года. Реверс: Ярослав Мудрый.",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/2_hryvnia_coin_of_Ukraine%2C_2018_%28averse%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/2_hryvnia_coin_of_Ukraine%2C_2018_%28reverse%29.jpg"
   },
   {
    "nominal": "5 гривен",
@@ -34,7 +38,9 @@
    "mints": [],
    "metal": "цинковый сплав с гальваническим покрытием",
    "catalog_numbers": "",
-   "notes": "Оборотные монеты образца 2018 года. Реверс: Богдан Хмельницкий; гурт рубчатый с гладкими областями."
+   "notes": "Оборотные монеты образца 2018 года. Реверс: Богдан Хмельницкий; гурт рубчатый с гладкими областями.",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_hryvnia_coin_of_Ukraine%2C_2018_%28averse%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_hryvnia_coin_of_Ukraine%2C_2018_%28reverse%29.jpg"
   },
   {
    "nominal": "10 гривен",

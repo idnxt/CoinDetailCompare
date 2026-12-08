@@ -1,9 +1,31 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-08  
-**Round:** Canada catalog added + web-search for more text-only sources (round 4)
+**Round:** Wikimedia Commons obverse/reverse image links + RU circulating roots (round 5)
 
 ## Completed This Round
+
+### ✅ Round 5: obverse/reverse image links from Wikimedia Commons (`tools/refcrawl/commons_images.py`)
+- **C# plumbing**: `ReferenceEntry.ObverseUrl`/`ReverseUrl` parsed from `obverse_url`/`reverse_url` keys in reference JSONs (single parse path in `ReferenceCatalogService`). Display functionality NOT implemented yet — links are stored only, per task requirement.
+- **Matcher design** (group-aware, strict gating):
+  - Circulating entries crawl only circulation categories; commemoratives skipped unless series name present in filename.
+  - Strict year gating: a file attaches ONLY if its year is within the entry's declared year set — no fallback to undated/wrong-year files.
+  - Dedup via `used` set — RU duplicate nominals (1/5/10 рубль: 1992 historical + 1997+ modern) stay separated correctly.
+  - Side detection from explicit filename markers only (аверс/обверс/avers/obverse/front vs реверс/reverse/rev/back/tails); files with BOTH markers ("Obv and Rev" combined images) rejected.
+  - Commemorative filter: marker words + `RR\d{4}` catalog-number prefix guard (RR-files have no marker words).
+  - Non-coin filter: monument/replica/giant-toonie/scale-model names rejected (Canada $2 "Giant Toonie" monument was leaking in).
+  - `File:`/`Category:` prefix stripped before marker matching (was breaking RR-guard and side detection).
+  - Denomination from category titles, fallback to filename for RU by-side cats (`1 Russian Ruble Obverse 2016.png`).
+  - `"hryvni"` plural added to UNIT_KEYS (UA category-based detection); `years_set` cap raised 80→200 (Canada ranges up to ~130 years).
+- **Roots**: UA `Category:Circulation coins of Ukraine`; Canada `Category:Coins of Canada by denomination`; RU — modern Federation cats only (`Coins of the Russian Federation, 1992-1993` / `, 1997` + Obverses/Reverses of coins of the RF), avoiding imperial by-year cats and RR commemoratives.
+- **Results** (all URLs verified via API imageinfo): UA 3 entries (1/2/5 гривны, averse/reverse pairs 2018); Canada 6 entries (½ цент skipped — no files; 2 доллара now correctly empty after monument filter); RU 6 entries (5/10 копеек, 1/2/5/10 рублей). 10 гривен UA skipped — entry years are 2020-only, no 2020 file with side markers exists.
+- **Tests**: `selftest_matchers.py` → 50 offline checks all pass (`selftest_matchers.txt`). Cache `_commons_cache.json` reusable across runs (gitignored).
+
+### ✅ Workflow verified (round 5)
+- Release build clean: solution + xaml-smoke, 0 errors.
+- xaml-smoke vs live backend: `ReferenceWindow OK countries=31 entries=2876 errors=0`; end-of-run card-closing crash pre-existing, exit 0.
+
+## Completed This Round (round 4)
 
 ### ✅ Merged and enriched reference JSONs (`tools/refcrawl/extract_round2.py`)
 
@@ -67,5 +89,5 @@
 
 ---
 
-**Current HEAD:** c1d8c83 (round 4: Canada catalog)  
+**Current HEAD:** fe8b3ed (round 4: Canada catalog)  
 **Backend status:** running (health OK: cuda, vit-h-plus-16)  

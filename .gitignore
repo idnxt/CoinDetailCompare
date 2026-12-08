@@ -49,5 +49,7 @@ tools/rotation-diag/
 
 # ---- OpenNumismat catalogs (large local source DBs) + crawl artifacts ----
 tools/opennumismat_catalogs/
-tools/refcrawl/*.txt
-tools/refcrawl/wiki/
+# tools/refcrawl: only durable tools are committed; debug/probe scripts and crawl artifacts stay local
+tools/refcrawl/*
+!tools/refcrawl/commons_images.py
+!tools/refcrawl/selftest_matchers.py

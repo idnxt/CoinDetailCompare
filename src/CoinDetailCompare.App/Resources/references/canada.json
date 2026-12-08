@@ -13,7 +13,8 @@
    "mints": [],
    "metal": "медь, никель",
    "catalog_numbers": "",
-   "notes": "Тиражи 40 000—1 209 468 500 шт."
+   "notes": "Тиражи 40 000—1 209 468 500 шт.",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Canada_1_cent_obverse_%285646190014%29.jpg"
   },
   {
    "nominal": "5 центов",
@@ -21,7 +22,9 @@
    "mints": [],
    "metal": "латунь, никель, серебро, сталь",
    "catalog_numbers": "",
-   "notes": "Тиражи 100—353 590 000 шт."
+   "notes": "Тиражи 100—353 590 000 шт.",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Canada_-_Pi%C3%A8ce_de_5_cents_1986_-_Avers.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Canada_-_Pi%C3%A8ce_de_5_cents_1986_-_Revers.jpg"
   },
   {
    "nominal": "10 центов",
@@ -29,7 +32,9 @@
    "mints": [],
    "metal": "никель, серебро, сталь",
    "catalog_numbers": "",
-   "notes": "Тиражи 409—467 495 000 шт."
+   "notes": "Тиражи 409—467 495 000 шт.",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Canadian_dime_1974_obverse.png",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Canadian_dime_1974_reverse.png"
   },
   {
    "nominal": "20 центов",
@@ -53,7 +58,8 @@
    "mints": [],
    "metal": "никель, серебро, сталь",
    "catalog_numbers": "",
-   "notes": "Тиражи 100—286 322 000 шт."
+   "notes": "Тиражи 100—286 322 000 шт.",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/ELIZABETH_25_cents_CANADA_2015_%28back%29_Coin_by_Trisorn_Triboon.jpg"
   },
   {
    "nominal": "50 центов",
@@ -61,7 +67,9 @@
    "mints": [],
    "metal": "никель, серебро",
    "catalog_numbers": "",
-   "notes": "Тиражи 12 000—14 440 000 шт."
+   "notes": "Тиражи 12 000—14 440 000 шт.",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1871_Canadian_50_cents_obverse.png",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1871_Canadian_50_cents_reverse.png"
   },
   {
    "nominal": "1 доллар",
@@ -69,7 +77,8 @@
    "mints": [],
    "metal": "никель, серебро, сталь",
    "catalog_numbers": "",
-   "notes": "Тиражи 18 780—205 405 000 шт."
+   "notes": "Тиражи 18 780—205 405 000 шт.",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rewers_Kanadyjskiej_monety_1_dolarowej_z_1964-_Reverse_of_1_Canadian_Dollar_from_1964.jpg"
   },
   {
    "nominal": "2 доллара",
