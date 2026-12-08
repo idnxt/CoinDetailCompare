@@ -1,7 +1,7 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-08  
-**Round:** Enrichment of reference catalogs from OpenNumismat DBs (round 2)
+**Round:** Canada catalog added + web-search for more text-only sources (round 4)
 
 ## Completed This Round
 
@@ -17,7 +17,22 @@
 | poland.json | 16 | 0 | polish_coins.db (previous round, committed) |
 | 24 eurozone files | 8 each | enriched | base_regular_eu.db metals; std_comm_ememorative_eu.db: 137 wiki entries enriched (mintage/metal/mints), 256 new 2 EUR subjects added |
 
-**Totals:** 30 countries, 2768 entries. Smoke: `ReferenceWindow OK countries=30 entries=2768 errors=0`.
+**Totals:** 31 countries, 2876 entries. Smoke: `ReferenceWindow OK countries=31 entries=2876 errors=0`.
+
+### ✅ Round 4: Canada catalog added (`tools/refcrawl/extract_canada.py`)
+- New source found via web-search: **Royal Canadian Mint open dataset** (github.com/Robby955/canadian-coin-database, `coins.json`, 5791 entries, 1858–2026; JSON+CSV, text-only).
+- Downloaded to `tools/opennumismat_catalogs/canadian_coins.json` (3.3 MB).
+- New file `canada.json`: circulating=9 (grouped by denomination, 1858–2026), commemorative=99 (thematic series like Maple Leaf Forever / Lunar Year Series / Silver Maple Leaf grouped by series; set-type & null-series rows grouped by denomination).
+- Nominals localized with Russian declension («1 доллар», «2 доллара», «25 долларов», «½ цента», «1 соверен»); metals translated (copper→медь, nickel→никель, platinum→платина, palladium→палладий).
+- Mintage ranges in notes («Тиражи 10—388 888 шт.»). Dataset has no mints/catalog numbers → left empty.
+- Fixed a latent bug: trailing-zero strip collapsed `$100`/`$50`/`$20` into `$1`/`$5`/`$2`; now distinct (commemorative 89→99).
+- Skipped unrecognized denominations (rand/roubles — dataset errors), noted in `unstructured_notes`.
+
+### ✅ Round 4: web-search for more text-only catalogs (results)
+- **euro-coins** (github.com/mateuszsikora/euro-coins): structured TS catalog of all 24 eurozone countries incl. Croatia — but it is an ECB **image-URL index only** (year+denomination), no metal/mintage/catalog data → no value-add over existing wiki+DB enrichment.
+- **Coin-Catalog/content** (github.com/Coin-Catalog): US penny/nickel markdown entries + images only, tiny scope → skipped (US already covered by us_coins.db).
+- Numista API: paid (€100/mo) — still blocked. numismatics.org (OCS/SITNAM): ancient coins only — low priority.
+- OpenNumismat GitHub releases remain the best open text source; unexploited leftovers: `Euro.coint.1999.-.2014.db` (probed — circulating-only, no mintage/catalog numbers, wiki years already richer), full_commemorative_ru.db variants (redundant).
 
 ### ✅ Round 3: new catalog std_comm_ememorative_us.db (web-search result)
 - Downloaded from OpenNumismat GitHub releases (`std-commemorative-us_2014-11-10`, 80.8 MB).
@@ -40,10 +55,10 @@
 - xaml-smoke against live backend: errors=0; end-of-run card-closing crash is pre-existing/unrelated.
 
 ## Known gaps / next candidates
-- **Croatia**: no metal data (absent from all EU DBs); commemorative=0.
+- **Croatia**: no metal data (absent from all EU DBs); commemorative=0. euro-coins repo confirms 2023/2024/2025 commemorative years but gives only image URLs — subject names would need ECB page scraping.
 - **Poland metals** untranslated Polish ("Brąz (CuSn)") — cleanup candidate.
 - Wiki-only non-euro articles not yet processed: Israel, Hungary ×2, Greece pre-euro, Ireland pre-euro, Spain 1868–2001, Bulgaria lev (wiki), UK pound.
-- Web-search for text-only catalogs done: Numista API is paid (€100/mo); numismatics.org (OCS/SITNAM) is ancient coins only; OpenNumismat GitHub releases remain the best open source — remaining unexploited: Euro.coint.1999.-.2014.db (190 MB), full_commemorative_ru.db variants.
+- Text-only catalog search (round 4): see «Round 4» section above — Canada added; euro-coins/Coin-Catalog are image indexes without tabular data; Numista API paid; numismatics.org ancient-only. OpenNumismat leftovers exhausted or redundant.
 
 ## Technical Notes
 - Reference JSON schema per `ReferenceCatalogService.Parse`: top-level `issuer`, `issuer_ru`, `issuer_en`, `sources[]`, `catalog_number_structure`, `unstructured_notes`, `circulating[]`, `commemorative[]`; entry keys `nominal`, `series`, `years`, `mints[]`, `metal`, `catalog_numbers`, `notes`, `numista_url`.
