@@ -3,7 +3,9 @@
  "issuer_ru": "Сан-Марино",
  "issuer_en": "San Marino",
  "sources": [
-  "https://ru.wikipedia.org/wiki/Монеты_евро_Сан-Марино"
+  "https://ru.wikipedia.org/wiki/Монеты_евро_Сан-Марино",
+  "OpenNumismat base_regular_eu.db",
+  "OpenNumismat std_comm_ememorative_eu.db"
  ],
  "catalog_number_structure": "",
  "circulating": [
@@ -11,7 +13,7 @@
    "nominal": "€0,01",
    "years": "2002—2019",
    "mints": [],
-   "metal": "",
+   "metal": "сталь, плакированная медью",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -19,7 +21,7 @@
    "nominal": "€0,02",
    "years": "2002—2019",
    "mints": [],
-   "metal": "",
+   "metal": "сталь, плакированная медью",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -27,7 +29,7 @@
    "nominal": "€0,05",
    "years": "2002—2019",
    "mints": [],
-   "metal": "",
+   "metal": "сталь, плакированная медью",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -35,7 +37,7 @@
    "nominal": "€0,10",
    "years": "2002—2019",
    "mints": [],
-   "metal": "",
+   "metal": "скандинавское золото (медный сплав)",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -43,7 +45,7 @@
    "nominal": "€0,20",
    "years": "2002—2019",
    "mints": [],
-   "metal": "",
+   "metal": "скандинавское золото (медный сплав)",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -51,7 +53,7 @@
    "nominal": "€0,50",
    "years": "2002—2019",
    "mints": [],
-   "metal": "",
+   "metal": "скандинавское золото (медный сплав)",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -59,7 +61,7 @@
    "nominal": "€1,00",
    "years": "2002—2019",
    "mints": [],
-   "metal": "",
+   "metal": "биметалл: внешнее кольцо — никелевая латунь, внутренний диск — трёхслойный",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -67,7 +69,7 @@
    "nominal": "€2,00",
    "years": "2002—2019",
    "mints": [],
-   "metal": "",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
    "catalog_numbers": "",
    "notes": ""
   }
@@ -77,81 +79,111 @@
    "nominal": "",
    "series": "Бартоломео Боргези",
    "years": "2004",
-   "mints": [],
+   "mints": [
+    "Rome"
+   ],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 110 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
    "series": "Галилео Галилей",
    "years": "2005",
-   "mints": [],
+   "mints": [
+    "Rome"
+   ],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 130 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
    "series": "500 лет со дня смерти Христофора Колумба",
    "years": "2006",
-   "mints": [],
+   "mints": [
+    "Rome"
+   ],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 120 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
    "series": "200 лет со дня рождения Джузеппе Гарибальди",
    "years": "2007",
-   "mints": [],
+   "mints": [
+    "Rome"
+   ],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 130 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
    "series": "Европейский день языков",
    "years": "2008",
-   "mints": [],
+   "mints": [
+    "Rome"
+   ],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 130 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
    "series": "Европейский год творчества и инноваций",
    "years": "2009",
-   "mints": [],
+   "mints": [
+    "Rome"
+   ],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 130 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
    "series": "500 лет со дня смерти Сандро Боттичелли",
    "years": "2010",
-   "mints": [],
+   "mints": [
+    "Rome"
+   ],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 130 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
    "series": "500 лет со дня рождения Джорджо Вазари",
    "years": "2011",
-   "mints": [],
+   "mints": [
+    "Rome"
+   ],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 130 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
    "series": "10 лет наличному обращению евро",
    "years": "2012",
-   "mints": [],
+   "mints": [
+    "Rome"
+   ],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 125 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
    "series": "500 лет со дня смерти художника Пинтуриккьо",
    "years": "2013",
-   "mints": [],
+   "mints": [
+    "Rome"
+   ],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 115 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
@@ -200,6 +232,160 @@
    "mints": [],
    "catalog_numbers": "",
    "notes": ""
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "250th anniversary of the death of Giambattista Tiepolo",
+   "years": "2020",
+   "mints": [
+    "Rome"
+   ],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 54 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "25th anniversary of the German reunification",
+   "years": "2015",
+   "mints": [
+    "Rome"
+   ],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 100 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "400th anniversary of the death of William Shakespeare",
+   "years": "2016",
+   "mints": [
+    "Rome"
+   ],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 80 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "420th anniversary of the birth of Gian Lorenzo Bernini",
+   "years": "2018",
+   "mints": [
+    "Rome"
+   ],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 60 500 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "500th anniversary of the Detah of Donato Bramante",
+   "years": "2014",
+   "mints": [
+    "Rome"
+   ],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 125 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "500th anniversary of the birth of Tintoretto",
+   "years": "2018",
+   "mints": [
+    "Rome"
+   ],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 60 500 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "500th anniversary of the death of Leonardo da Vinci",
+   "years": "2019",
+   "mints": [
+    "Rome"
+   ],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 54 150 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "500th anniversary of the death of Raphael",
+   "years": "2020",
+   "mints": [
+    "Rome"
+   ],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 54 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "550th anniversary of the death of Donatello",
+   "years": "2016",
+   "mints": [
+    "Rome"
+   ],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 85 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "550th anniversary of the death of Filippo Lippi",
+   "years": "2019",
+   "mints": [
+    "Rome"
+   ],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 54 150 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "750th anniversary of the birth of Dante Alighieri",
+   "years": "2015",
+   "mints": [
+    "Rome"
+   ],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 100 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "750th anniversary of the birth of Giotto",
+   "years": "2017",
+   "mints": [
+    "Rome"
+   ],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 70 500 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "90th anniversary the death of Giacomo Puccini",
+   "years": "2014",
+   "mints": [
+    "Rome"
+   ],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 125 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "International Year of Sustainable Tourism for Development",
+   "years": "2017",
+   "mints": [
+    "Rome"
+   ],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 70 500 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
   }
  ],
  "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Сан-Марино»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."

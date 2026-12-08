@@ -3,7 +3,9 @@
  "issuer_ru": "Португалия",
  "issuer_en": "Portugal",
  "sources": [
-  "https://ru.wikipedia.org/wiki/Монеты_евро_Португалии"
+  "https://ru.wikipedia.org/wiki/Монеты_евро_Португалии",
+  "OpenNumismat base_regular_eu.db",
+  "OpenNumismat std_comm_ememorative_eu.db"
  ],
  "catalog_number_structure": "",
  "circulating": [
@@ -11,7 +13,7 @@
    "nominal": "€0,01",
    "years": "2002—2018",
    "mints": [],
-   "metal": "",
+   "metal": "сталь, плакированная медью",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -19,7 +21,7 @@
    "nominal": "€0,02",
    "years": "2002—2018",
    "mints": [],
-   "metal": "",
+   "metal": "сталь, плакированная медью",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -27,7 +29,7 @@
    "nominal": "€0,05",
    "years": "2002—2018",
    "mints": [],
-   "metal": "",
+   "metal": "сталь, плакированная медью",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -35,7 +37,7 @@
    "nominal": "€0,10",
    "years": "2002—2018",
    "mints": [],
-   "metal": "",
+   "metal": "скандинавское золото (медный сплав)",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -43,7 +45,7 @@
    "nominal": "€0,20",
    "years": "2002—2018",
    "mints": [],
-   "metal": "",
+   "metal": "скандинавское золото (медный сплав)",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -51,7 +53,7 @@
    "nominal": "€0,50",
    "years": "2002—2018",
    "mints": [],
-   "metal": "",
+   "metal": "скандинавское золото (медный сплав)",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -59,7 +61,7 @@
    "nominal": "€1,00",
    "years": "2002—2018",
    "mints": [],
-   "metal": "",
+   "metal": "биметалл: внешнее кольцо — никелевая латунь, внутренний диск — трёхслойный",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -67,7 +69,7 @@
    "nominal": "€2,00",
    "years": "2002—2018",
    "mints": [],
-   "metal": "",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
    "catalog_numbers": "",
    "notes": ""
   }
@@ -95,7 +97,8 @@
    "years": "2008",
    "mints": [],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 1 000 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
@@ -119,7 +122,8 @@
    "years": "2010",
    "mints": [],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 1 000 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
@@ -127,7 +131,8 @@
    "years": "2011",
    "mints": [],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 500 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
@@ -151,7 +156,206 @@
    "years": "2013",
    "mints": [],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 500 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "150 Years of Public Security",
+   "years": "2017",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 500 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "150 years of the birth of writer Raul Brandão",
+   "years": "2017",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 480 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "150th Anniversary of the Portuguese Red Cross",
+   "years": "2015",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 500 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "250 years of the Ajuda Botanical Garden",
+   "years": "2018",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 430 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "250 years of the Official Printing Works",
+   "years": "2018",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 430 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "2nd Lusophone Games",
+   "years": "2009",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 1 250 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "30th anniversary of the EU flag",
+   "years": "2015",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 505 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "40th anniversary of the Carnation Revolution",
+   "years": "2014",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 500 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "50 years of the first bridge uniting the two riverbanks of the Tejo River",
+   "years": "2016",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 500 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "500 years of the first circumnavigation organised and led by the Portuguese explorer and navigator Fernão De Magalhães",
+   "years": "2019",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 500 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "500 years of the first contacts with Timor, nowadays an independent Portuguese speaking country",
+   "years": "2015",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 500 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "50th anniversary of signing of the Treaty of Rome",
+   "years": "2007",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 1 500 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "600 years of the discovery of the Madeira Archipelago, by the Portuguese navigators Bartolomeu Perestrelo and Tristão Vaz",
+   "years": "2019",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 500 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "730th anniversary of the University of Coimbra",
+   "years": "2020",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 350 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "75th anniversary of the United Nations",
+   "years": "2020",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 500 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "European Capital of Culture 2012, the city of Guimarães in the North of Portugal",
+   "years": "2012",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 520 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "International Year of Family Farming",
+   "years": "2014",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 500 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Portugal’s participation in the 2020 Tokyo Olympics",
+   "years": "2021",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 500 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Portuguese Presidency of the Council of the European Union",
+   "years": "2007, 2021",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 500 000—1 250 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Portuguese team participating in the Rio 2016 Olympic Games",
+   "years": "2016",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 630 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Ten years of economic and monetary union (EMU) and the birth of the euro",
+   "years": "2009",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 1 250 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Ten years of the Euro",
+   "years": "2012",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 520 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
   }
  ],
  "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Португалии»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."

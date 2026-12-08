@@ -3,7 +3,9 @@
  "issuer_ru": "Латвия",
  "issuer_en": "Latvia",
  "sources": [
-  "https://ru.wikipedia.org/wiki/Монеты_евро_Латвии"
+  "https://ru.wikipedia.org/wiki/Монеты_евро_Латвии",
+  "OpenNumismat base_regular_eu.db",
+  "OpenNumismat std_comm_ememorative_eu.db"
  ],
  "catalog_number_structure": "",
  "circulating": [
@@ -11,7 +13,7 @@
    "nominal": "€0,01",
    "years": "2014—2016, 2018",
    "mints": [],
-   "metal": "",
+   "metal": "сталь, плакированная медью",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -19,7 +21,7 @@
    "nominal": "€0,02",
    "years": "2014—2016, 2018",
    "mints": [],
-   "metal": "",
+   "metal": "сталь, плакированная медью",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -27,7 +29,7 @@
    "nominal": "€0,05",
    "years": "2014—2016, 2018",
    "mints": [],
-   "metal": "",
+   "metal": "сталь, плакированная медью",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -35,7 +37,7 @@
    "nominal": "€0,10",
    "years": "2014—2016",
    "mints": [],
-   "metal": "",
+   "metal": "скандинавское золото (медный сплав)",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -43,7 +45,7 @@
    "nominal": "€0,20",
    "years": "2014—2016, 2018",
    "mints": [],
-   "metal": "",
+   "metal": "скандинавское золото (медный сплав)",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -51,7 +53,7 @@
    "nominal": "€0,50",
    "years": "2014—2016",
    "mints": [],
-   "metal": "",
+   "metal": "скандинавское золото (медный сплав)",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -59,7 +61,7 @@
    "nominal": "€1,00",
    "years": "2014—2016",
    "mints": [],
-   "metal": "",
+   "metal": "биметалл: внешнее кольцо — никелевая латунь, внутренний диск — трёхслойный",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -67,11 +69,129 @@
    "nominal": "€2,00",
    "years": "2014—2016",
    "mints": [],
-   "metal": "",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
    "catalog_numbers": "",
    "notes": ""
   }
  ],
- "commemorative": [],
+ "commemorative": [
+  {
+   "nominal": "2 EUR",
+   "series": "100th Anniversary of the Baltic States",
+   "years": "2018",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 512 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "100th anniversary of Latvia’s international recognition de iure",
+   "years": "2021",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 412 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "30th anniversary of the EU flag",
+   "years": "2015",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 1 010 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Endangered nature – the Black Stork",
+   "years": "2015",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 1 020 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Kurzeme",
+   "years": "2017",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 507 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Latgale",
+   "years": "2017",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 507 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Latgalian ceramics",
+   "years": "2020",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 412 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Latvian Presidency of the Council of the European Union",
+   "years": "2015",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 2 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Latvian agricultural industry",
+   "years": "2016",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 1 015 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Riga, European Capital of Culture",
+   "years": "2014",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 1 005 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "The rising sun",
+   "years": "2019",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 307 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Vidzeme",
+   "years": "2016",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 1 010 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Zemgale",
+   "years": "2018",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 507 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  }
+ ],
  "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Латвии»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."
 }

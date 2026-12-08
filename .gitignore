@@ -46,3 +46,8 @@ obj/
 *.apikey
 numista_apikey.txt
 tools/rotation-diag/
+
+# ---- OpenNumismat catalogs (large local source DBs) + crawl artifacts ----
+tools/opennumismat_catalogs/
+tools/refcrawl/*.txt
+tools/refcrawl/wiki/

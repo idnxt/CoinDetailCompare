@@ -3,7 +3,9 @@
  "issuer_ru": "Мальта",
  "issuer_en": "Malta",
  "sources": [
-  "https://ru.wikipedia.org/wiki/Монеты_евро_Мальты"
+  "https://ru.wikipedia.org/wiki/Монеты_евро_Мальты",
+  "OpenNumismat base_regular_eu.db",
+  "OpenNumismat std_comm_ememorative_eu.db"
  ],
  "catalog_number_structure": "",
  "circulating": [
@@ -11,7 +13,7 @@
    "nominal": "€0,01",
    "years": "2008, 2011—2017",
    "mints": [],
-   "metal": "",
+   "metal": "сталь, плакированная медью",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -19,7 +21,7 @@
    "nominal": "€0,02",
    "years": "2008, 2011—2017",
    "mints": [],
-   "metal": "",
+   "metal": "сталь, плакированная медью",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -27,7 +29,7 @@
    "nominal": "€0,05",
    "years": "2008, 2011—2017",
    "mints": [],
-   "metal": "",
+   "metal": "сталь, плакированная медью",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -35,7 +37,7 @@
    "nominal": "€0,10",
    "years": "2008, 2011—2017",
    "mints": [],
-   "metal": "",
+   "metal": "скандинавское золото (медный сплав)",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -43,7 +45,7 @@
    "nominal": "€0,20",
    "years": "2008, 2011—2017",
    "mints": [],
-   "metal": "",
+   "metal": "скандинавское золото (медный сплав)",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -51,7 +53,7 @@
    "nominal": "€0,50",
    "years": "2008, 2011—2017",
    "mints": [],
-   "metal": "",
+   "metal": "скандинавское золото (медный сплав)",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -59,7 +61,7 @@
    "nominal": "€1,00",
    "years": "2008, 2011—2017",
    "mints": [],
-   "metal": "",
+   "metal": "биметалл: внешнее кольцо — никелевая латунь, внутренний диск — трёхслойный",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -67,7 +69,7 @@
    "nominal": "€2,00",
    "years": "2008, 2010—2017",
    "mints": [],
-   "metal": "",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
    "catalog_numbers": "",
    "notes": ""
   }
@@ -79,7 +81,170 @@
    "years": "2013",
    "mints": [],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 500 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "200th anniversary of Malta Police Force",
+   "years": "2014",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 300 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "30th anniversary of the EU flag",
+   "years": "2015",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 300 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Children’s games",
+   "years": "2020",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 220 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Constitutional history. First elected representatives of 1849",
+   "years": "2011",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 430 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Cultural Heritage",
+   "years": "2018",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 320 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "First flight from Malta",
+   "years": "2015",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 325 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Independence - 1964",
+   "years": "2014",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 400 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Majority Representation - 1887",
+   "years": "2012",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 400 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Maltese prehistoric temples of Hagar Qim",
+   "years": "2017",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 380 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Nature and Environment",
+   "years": "2019",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 320 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Pre-historic temples of Skorba",
+   "years": "2020",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 170 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Pre-historic temples of Ta’ Haġrat",
+   "years": "2019",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 320 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Proclamation of the Republic of Malta in 1974",
+   "years": "2015",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 400 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Solidarity and peace",
+   "years": "2017",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 380 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Temples of Mnajdra",
+   "years": "2018",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 320 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Ten years of economic and monetary union (EMU) and the birth of the euro",
+   "years": "2009",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 700 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Ten years of the Euro",
+   "years": "2012",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 700 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Ġgantija Temples",
+   "years": "2016",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 380 000—410 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
   }
  ],
  "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Мальты»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."

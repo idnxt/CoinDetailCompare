@@ -3,7 +3,9 @@
  "issuer_ru": "Словения",
  "issuer_en": "Slovenia",
  "sources": [
-  "https://ru.wikipedia.org/wiki/Монеты_евро_Словении"
+  "https://ru.wikipedia.org/wiki/Монеты_евро_Словении",
+  "OpenNumismat base_regular_eu.db",
+  "OpenNumismat std_comm_ememorative_eu.db"
  ],
  "catalog_number_structure": "",
  "circulating": [
@@ -11,7 +13,7 @@
    "nominal": "€0,01",
    "years": "2007—2018",
    "mints": [],
-   "metal": "",
+   "metal": "сталь, плакированная медью",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -19,7 +21,7 @@
    "nominal": "€0,02",
    "years": "2007—2018",
    "mints": [],
-   "metal": "",
+   "metal": "сталь, плакированная медью",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -27,7 +29,7 @@
    "nominal": "€0,05",
    "years": "2007—2018",
    "mints": [],
-   "metal": "",
+   "metal": "сталь, плакированная медью",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -35,7 +37,7 @@
    "nominal": "€0,10",
    "years": "2007—2018",
    "mints": [],
-   "metal": "",
+   "metal": "скандинавское золото (медный сплав)",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -43,7 +45,7 @@
    "nominal": "€0,20",
    "years": "2007—2018",
    "mints": [],
-   "metal": "",
+   "metal": "скандинавское золото (медный сплав)",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -51,7 +53,7 @@
    "nominal": "€0,50",
    "years": "2007—2018",
    "mints": [],
-   "metal": "",
+   "metal": "скандинавское золото (медный сплав)",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -59,7 +61,7 @@
    "nominal": "€1,00",
    "years": "2007—2018",
    "mints": [],
-   "metal": "",
+   "metal": "биметалл: внешнее кольцо — никелевая латунь, внутренний диск — трёхслойный",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -67,7 +69,7 @@
    "nominal": "€2,00",
    "years": "2007—2018",
    "mints": [],
-   "metal": "",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
    "catalog_numbers": "",
    "notes": ""
   }
@@ -79,7 +81,8 @@
    "years": "2007",
    "mints": [],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 399 010 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
@@ -87,7 +90,8 @@
    "years": "2008",
    "mints": [],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 1 000 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
@@ -95,7 +99,8 @@
    "years": "2009",
    "mints": [],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 1 000 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
@@ -103,7 +108,8 @@
    "years": "2010",
    "mints": [],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 910 010 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
@@ -111,7 +117,8 @@
    "years": "2011",
    "mints": [],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 971 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
@@ -119,7 +126,8 @@
    "years": "2012",
    "mints": [],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 1 000 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
@@ -127,7 +135,8 @@
    "years": "2013",
    "mints": [],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 1 000 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
@@ -135,7 +144,8 @@
    "years": "2014",
    "mints": [],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 1 000 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
@@ -159,7 +169,8 @@
    "years": "2016",
    "mints": [],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 1 000 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
@@ -167,7 +178,8 @@
    "years": "2017",
    "mints": [],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 1 000 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
@@ -175,7 +187,8 @@
    "years": "2018",
    "mints": [],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 1 000 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
@@ -183,7 +196,8 @@
    "years": "2019",
    "mints": [],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 1 000 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
@@ -191,7 +205,8 @@
    "years": "2020",
    "mints": [],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 1 000 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
@@ -216,6 +231,24 @@
    "mints": [],
    "catalog_numbers": "",
    "notes": ""
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "2000th anniversary of the Founding of Emona",
+   "years": "2015",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 1 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "30th anniversary of the EU flag",
+   "years": "2015",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 1 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
   }
  ],
  "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Словении»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."

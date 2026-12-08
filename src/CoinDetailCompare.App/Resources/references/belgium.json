@@ -3,71 +3,89 @@
  "issuer_ru": "Бельгия",
  "issuer_en": "Belgium",
  "sources": [
-  "https://ru.wikipedia.org/wiki/Монеты_евро_Бельгии"
+  "https://ru.wikipedia.org/wiki/Монеты_евро_Бельгии",
+  "OpenNumismat base_regular_eu.db",
+  "OpenNumismat std_comm_ememorative_eu.db"
  ],
  "catalog_number_structure": "",
  "circulating": [
   {
    "nominal": "€0,01",
    "years": "1999—2017",
-   "mints": [],
-   "metal": "",
+   "mints": [
+    "Королевский монетный двор Бельгии"
+   ],
+   "metal": "сталь, плакированная медью",
    "catalog_numbers": "",
    "notes": ""
   },
   {
    "nominal": "€0,02",
    "years": "1999—2017",
-   "mints": [],
-   "metal": "",
+   "mints": [
+    "Королевский монетный двор Бельгии"
+   ],
+   "metal": "сталь, плакированная медью",
    "catalog_numbers": "",
    "notes": ""
   },
   {
    "nominal": "€0,05",
    "years": "1999—2017",
-   "mints": [],
-   "metal": "",
+   "mints": [
+    "Королевский монетный двор Бельгии"
+   ],
+   "metal": "сталь, плакированная медью",
    "catalog_numbers": "",
    "notes": ""
   },
   {
    "nominal": "€0,10",
    "years": "1999—2017",
-   "mints": [],
-   "metal": "",
+   "mints": [
+    "Королевский монетный двор Бельгии"
+   ],
+   "metal": "скандинавское золото (медный сплав)",
    "catalog_numbers": "",
    "notes": ""
   },
   {
    "nominal": "€0,20",
    "years": "1999—2017",
-   "mints": [],
-   "metal": "",
+   "mints": [
+    "Королевский монетный двор Бельгии"
+   ],
+   "metal": "скандинавское золото (медный сплав)",
    "catalog_numbers": "",
    "notes": ""
   },
   {
    "nominal": "€0,50",
    "years": "1999—2017",
-   "mints": [],
-   "metal": "",
+   "mints": [
+    "Королевский монетный двор Бельгии"
+   ],
+   "metal": "скандинавское золото (медный сплав)",
    "catalog_numbers": "",
    "notes": ""
   },
   {
    "nominal": "€1,00",
    "years": "1999—2017",
-   "mints": [],
-   "metal": "",
+   "mints": [
+    "Королевский монетный двор Бельгии"
+   ],
+   "metal": "биметалл: внешнее кольцо — никелевая латунь, внутренний диск — трёхслойный",
    "catalog_numbers": "",
    "notes": ""
   },
   {
    "nominal": "€2,00",
    "years": "1999—2017",
-   "mints": [],
-   "metal": "",
+   "mints": [
+    "Королевский монетный двор Бельгии"
+   ],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
    "catalog_numbers": "",
    "notes": ""
   }
@@ -79,7 +97,8 @@
    "years": "2005",
    "mints": [],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 6 000 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
@@ -87,7 +106,8 @@
    "years": "2006",
    "mints": [],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 5 000 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
@@ -95,7 +115,8 @@
    "years": "2007",
    "mints": [],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 5 000 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
@@ -103,7 +124,8 @@
    "years": "2008",
    "mints": [],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 5 000 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
@@ -127,7 +149,8 @@
    "years": "2010",
    "mints": [],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 5 000 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
@@ -135,7 +158,8 @@
    "years": "2011",
    "mints": [],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 5 000 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
@@ -159,7 +183,8 @@
    "years": "2013",
    "mints": [],
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "Тираж 2 000 000 шт.",
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
   },
   {
    "nominal": "",
@@ -288,6 +313,186 @@
    "mints": [],
    "catalog_numbers": "",
    "notes": ""
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "100 Years of Economic Union Belgium-Luxembourg (BLEU)",
+   "years": "2021",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 155 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "100th anniversary of the outbreak of first World War",
+   "years": "2014",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 1 738 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "150th anniversary of Belgian Red Cross",
+   "years": "2014",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 287 500 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "200th anniversary of Louis Braille's birth",
+   "years": "2009",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 5 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "200th anniversary of the Ghent University",
+   "years": "2017",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 200 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "200th anniversary of the University of Liège",
+   "years": "2017",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 200 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "25th anniversary of the European Monetary Institute (EMI)",
+   "years": "2019",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 155 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "30th anniversary of the EU flag",
+   "years": "2015",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 400 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "450th anniversary of the death of Pieter Bruegel the Elder",
+   "years": "2019",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 155 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "500 Years of Carolus V",
+   "years": "2021",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 155 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "50th anniversary of May 1968 events in Belgium",
+   "years": "2018",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 260 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "50th anniversary of the ESRO 2B satellite",
+   "years": "2018",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 260 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "75th anniversary of Queen Elisabeth Competition",
+   "years": "2012",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 5 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "European Year for Development",
+   "years": "2015",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 235 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "International Missing Children’s Day",
+   "years": "2016",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 1 020 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "International Year of Plant Health 2020 (IYPH 2020)",
+   "years": "2020",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 755 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Jan van Eyck",
+   "years": "2020",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 155 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Olympic Games",
+   "years": "2016",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 375 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Ten years of economic and monetary union (EMU) and the birth of the euro",
+   "years": "2009",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 5 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+  },
+  {
+   "nominal": "2 EUR",
+   "series": "Ten years of the Euro",
+   "years": "2012",
+   "mints": [],
+   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+   "catalog_numbers": "",
+   "notes": "Тираж 5 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
   }
  ],
  "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Бельгии»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."

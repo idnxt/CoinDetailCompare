@@ -1,69 +1,50 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-08  
-**Round:** Reference JSON generation from ru.wikipedia crawl  
+**Round:** Enrichment of reference catalogs from OpenNumismat DBs (round 2)
 
 ## Completed This Round
 
-### ✅ Eurozone Countries (24 files) - DONE
-Generated reference JSONs for all eurozone countries using generic handler in `build_refs.py`:
-- Austria, Andorra, Belgium, Vatican, Germany, Greece, Ireland, Spain, Italy, Cyprus
-- Latvia, Lithuania, Luxembourg, Malta, Monaco, Netherlands, Portugal  
-- San Marino, Slovakia, Slovenia, Finland, France, Croatia, Estonia
+### ✅ Merged and enriched reference JSONs (`tools/refcrawl/extract_round2.py`)
 
-**Output:** `src\CoinDetailCompare.App\Resources\references\*.json` (24 files)
+| File | circulating | commemorative | Source additions |
+|---|---|---|---|
+| usa.json | 123 | 134 | us_coins.db + base_commemorative_us.db (nominals, mints, metals, mintage) |
+| russia.json | 14 | 715 | russia_commemorative.db merged in; `russia_commemorative.json` deleted |
+| ukraine.json | 4 | 801 | Ukraine_2022.db + Ukraine.db (КМ.x.y); `ukraine_commemorative.json` deleted |
+| sssr.json | 40 | 137 | std_comm_ememorative_su.db (+61 catalog entries over wiki) |
+| bulgaria.json | 14 | 0 | NEW file from bulgaria_coins.db (lev/stotinki 1881–1943, KNB) |
+| poland.json | 16 | 0 | polish_coins.db (previous round, committed) |
+| 24 eurozone files | 8 each | enriched | base_regular_eu.db metals; std_comm_ememorative_eu.db: 137 wiki entries enriched (mintage/metal/mints), 256 new 2 EUR subjects added |
 
-Each file contains:
-- **circulating[]**: 8 denominations per country with years of minting
-- **commemorative[]**: Series/theme data extracted from gallery tables and headers
-- **Germany special case**: Mint letters (A/D/F/G/J) correctly mapped to cities via continuation row logic
+**Totals:** 30 countries, 2770 entries. Smoke: `ReferenceWindow OK countries=30 entries=2770 errors=0`.
 
-### ✅ Parser Infrastructure - FIXED
-- `wikitable.py`: Fixed cell splitting bug (literal separator vs regex alternation)
-- `build_refs.py`: Complete eurozone handler with:
-  - Mintage table parsing («Тираж» tables)
-  - Year compression into ranges ("2002—2017")
-  - German mint letter extraction from multi-row-per-year format
-  - Commemorative coin extraction (gallery headers + table rows)
+### ✅ Data-quality fixes applied this round
+- **Merge semantics**: same-issuer files REPLACE each other in `ReferenceCatalogService` (line 31) → commemorative DBs merged into country files, source files deleted.
+- **Russian declension** of nominals (`nominal_ru`): "5 центов", "10 рублей", "2 гривны", "5 левов", "10 стотинок" — was "5 цент", "10 рубль".
+- **US commemorative nominals** filled from DB value/unit (25 центов / 1 доллар / 5 центов / 1 цент).
+- **Ukrainian execution suffixes** translated: (м)→мельхиор, (н)→нейзильбер, (c)→серебро, (з)→золото, (бн)/(зс)→биметаллы; packaging tails («у ролику 40 монет», «27 банкнот») stripped.
+- **Eurozone cent→euro matching** fixed for metal fill (value=1 unit='Cent' → €0,01).
+- **Belgium mints** translated in place ("Royal Mint of Belgium" → Королевский монетный двор Бельгии).
+- **SSSR rebuild is deterministic**: DB entries rebuilt each run (stale partial-run rows replaced), wiki entries preserved.
+- Mintage text: single value when min==max ("Тираж 2 500 000 шт.").
 
-## Remaining Work
+### ✅ Workflow verified
+- Release build clean (SDK at `C:\Users\admin\dotnet`, SDK 8.0.421 — NOT on PATH; use full path).
+- xaml-smoke against live backend: errors=0; end-of-run card-closing crash is pre-existing/unrelated.
 
-### ⏳ Non-Euro Articles (12 countries) - NOT STARTED
-These require individual handling due to varied/unusual structures:
-
-1. **Монеты Израиля** (Israel) — Complex multi-era tables with embedded templates
-2. **Монеты США** (USA) — Extremely unusual label/value row format per coin type  
-3. **Монеты Украины** (Ukraine) — Prose bullets for old coins, misaligned 2018 table
-4. **Монеты Венгрии** + **Монеты венгерского форинта** (Hungary ×2 articles)
-5. **Греческие монеты** (Greece pre-euro) — Only 1KB, minimal data
-6. **Монеты Ирландии** (Ireland pre-euro) — Clean tables but decimal system transition
-7. **Монеты Испании 1868—2001 годов** (Spain pre-euro) — Large article, clean tables with continuation rows
-8. **Монеты Польской Народной Республики** + **Польские монеты 1990—1994 годов** (Poland ×2)
-9. **Монеты болгарского лева** (Bulgaria) — 9 tables, era-based structure
-10. **Монеты фунта стерлингов** (UK pound) — Small article (5KB)
-
-### Strategy for Remaining Countries
-Based on inspection:
-- **Clean table structures**: Spain, Bulgaria, Poland PRL → Can build handlers similar to eurozone
-- **Prose/messy data**: Ukraine old coins, USA labels → Manual transcription needed
-- **Small/minimal data**: Greece (1KB), UK pound (5KB) → May not warrant full extraction
-
-## Next Steps
-
-1. **Build Release** and verify current 24 eurozone files parse correctly via `ReferenceCatalogService`
-2. **Restart backend** (`env\venv\Scripts\python.exe run.py`) and check `/health`
-3. **Run xaml-smoke test** against live backend with new reference files
-4. **Commit + push** current progress (eurozone complete)
-5. **Decide priority** for remaining 12 countries based on user needs/value
+## Known gaps / next candidates
+- **Croatia**: no metal data (absent from all EU DBs); commemorative=0.
+- **Poland metals** untranslated Polish ("Brąz (CuSn)") — cleanup candidate.
+- Wiki-only non-euro articles not yet processed: Israel, Hungary ×2, Greece pre-euro, Ireland pre-euro, Spain 1868–2001, Bulgaria lev (wiki), UK pound.
+- **Next task (user request)**: web-search for additional text-only coin catalogs to load data from.
 
 ## Technical Notes
-
-- All reference JSONs follow schema confirmed from `russia.json` and `ReferenceCatalogService.Parse`
-- Top-level keys: `issuer`, `issuer_ru`, `issuer_en`, `sources[]`, `catalog_number_structure`, `unstructured_notes`, `circulating[]`, `commemorative[]`
-- Entry keys: `nominal`, `series`, `years` (string or array), `mints[]`, `metal`, `catalog_numbers`, `notes`, `numista_url`
-- Runtime scan picks up user-droppable files in `references\` next to exe
+- Reference JSON schema per `ReferenceCatalogService.Parse`: top-level `issuer`, `issuer_ru`, `issuer_en`, `sources[]`, `catalog_number_structure`, `unstructured_notes`, `circulating[]`, `commemorative[]`; entry keys `nominal`, `series`, `years`, `mints[]`, `metal`, `catalog_numbers`, `notes`, `numista_url`.
+- Runtime scan picks up user-droppable files in `references\` next to exe.
+- Extraction scripts live in `tools/refcrawl/`; DBs in `tools/opennumismat_catalogs/`.
 
 ---
 
-**Current HEAD:** Commit pending (eurozone round complete)  
-**Backend status:** Not running (needs restart before smoke test)  
+**Current HEAD:** pending commit (round 2 enrichment)  
+**Backend status:** running (health OK: cuda, vit-h-plus-16)  
