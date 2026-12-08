@@ -1,0 +1,77 @@
+{
+ "issuer": "estonia",
+ "issuer_ru": "Эстония",
+ "issuer_en": "Estonia",
+ "sources": [
+  "https://ru.wikipedia.org/wiki/Монеты_евро_Эстонии"
+ ],
+ "catalog_number_structure": "",
+ "circulating": [
+  {
+   "nominal": "€0,01",
+   "years": "2011—2012, 2015—2017",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,02",
+   "years": "2011—2012, 2015—2017",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,05",
+   "years": "2011, 2016—2017",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,10",
+   "years": "2011, 2016",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,20",
+   "years": "2011, 2016—2017",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,50",
+   "years": "2011, 2016",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€1,00",
+   "years": "2011, 2016",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€2,00",
+   "years": "2011, 2016",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  }
+ ],
+ "commemorative": [],
+ "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Эстонии»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."
+}

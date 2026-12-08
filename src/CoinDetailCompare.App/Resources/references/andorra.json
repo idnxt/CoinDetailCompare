@@ -1,0 +1,190 @@
+{
+ "issuer": "andorra",
+ "issuer_ru": "Андорра",
+ "issuer_en": "Andorra",
+ "sources": [
+  "https://ru.wikipedia.org/wiki/Монеты_евро_Андорры"
+ ],
+ "catalog_number_structure": "",
+ "circulating": [
+  {
+   "nominal": "€0,01",
+   "years": "2014—2024",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,02",
+   "years": "2014—2024",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,05",
+   "years": "2014—2024",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,10",
+   "years": "2014—2024",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,20",
+   "years": "2014—2024",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,50",
+   "years": "2014—2024",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€1,00",
+   "years": "2014—2024",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€2,00",
+   "years": "2014—2024",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  }
+ ],
+ "commemorative": [
+  {
+   "nominal": "",
+   "series": "20 лет в составе Совета Европы",
+   "years": "2014",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "30-летие принятия возраста совершеннолетия в 18 лет",
+   "years": "2015",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "25-летие подписания таможенного соглашения с ЕС",
+   "years": "2015",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "25-летие радио и телевещания в Андорре",
+   "years": "2016",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "150-летие политической реформы 1866 года",
+   "years": "2016",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "100-летие принятия национального гимна Андорры",
+   "years": "2017",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Андорра — страна в Пиренеях",
+   "years": "2017",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "25-летие принятия конституции Андорры",
+   "years": "2018",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": ":",
+   "years": "2019",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": ":",
+   "years": "2020",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": ":",
+   "years": "2021",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": ":",
+   "years": "2022",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": ":",
+   "years": "2023",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": ":",
+   "years": "2024",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  }
+ ],
+ "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Андорры»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."
+}

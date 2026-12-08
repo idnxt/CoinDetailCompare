@@ -1,0 +1,278 @@
+{
+ "issuer": "greece",
+ "issuer_ru": "Греция",
+ "issuer_en": "Greece",
+ "sources": [
+  "https://ru.wikipedia.org/wiki/Монеты_евро_Греции"
+ ],
+ "catalog_number_structure": "",
+ "circulating": [
+  {
+   "nominal": "€0,01",
+   "years": "2002—2016",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,02",
+   "years": "2002—2016",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,05",
+   "years": "2002—2016",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,10",
+   "years": "2002—2016",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,20",
+   "years": "2002—2016",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,50",
+   "years": "2002—2016",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€1,00",
+   "years": "2002—2016",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€2,00",
+   "years": "2002—2016",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  }
+ ],
+ "commemorative": [
+  {
+   "nominal": "",
+   "series": "Летние Олимпийские игры 2004 в Афинах",
+   "years": "2004",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Монета серии «50-летие подписания Римского договора»",
+   "years": "2007",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Монета серии «10 лет Экономическому и валютному союзу»",
+   "years": "2009",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "2500 лет Марафонской битве",
+   "years": "2010",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Всемирные Специальные Олимпийские игры",
+   "years": "2011",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Монета серии «10 лет наличному обращению евро»",
+   "years": "2012",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "2400 лет с основания Платоновской Академии",
+   "years": "2013",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "100-летие воссоединения Крита с Грецией",
+   "years": "2013",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "400-летняя годовщина со дня смерти Эль Греко",
+   "years": "2014",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "150 лет союзу Ионических островов и Греции",
+   "years": "2014",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "75 лет со дня смерти Спиридона Луиса",
+   "years": "2015",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "серия «30 лет флагу Европы»",
+   "years": "2015",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "120 лет со дня рождения Димитриса Митропулоса",
+   "years": "2016",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "150-летие холокоста монастыря Аркади",
+   "years": "2016",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "60 лет со дня смерти Никоса Казандзакиса",
+   "years": "2017",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Филиппы",
+   "years": "2017",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "75 лет со дня смерти Костиса Паламаса",
+   "years": "2018",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "70 лет с момента присоединения архипелага Додеканес к Греции",
+   "years": "2018",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "100 лет со дня рождения Манолиса Андроникоса",
+   "years": "2019",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "150 лет со дня смерти Андреаса Калваса",
+   "years": "2019",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "2500 лет битве при Фермопилах 480 года до н. э.",
+   "years": "2020",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "100-летие присоединения Западной Фракии к Греции",
+   "years": "2020",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "200 лет Греческой революции",
+   "years": "2021",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "200-летие первой греческой Конституции",
+   "years": "2022",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "35-летие европейской программе Erasmus",
+   "years": "2022",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  }
+ ],
+ "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Греции»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."
+}

@@ -1,0 +1,286 @@
+{
+ "issuer": "finland",
+ "issuer_ru": "Финляндия",
+ "issuer_en": "Finland",
+ "sources": [
+  "https://ru.wikipedia.org/wiki/Монеты_евро_Финляндии"
+ ],
+ "catalog_number_structure": "",
+ "circulating": [
+  {
+   "nominal": "€0,01",
+   "years": "1999—2023",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,02",
+   "years": "1999—2023",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,05",
+   "years": "1999—2023",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,10",
+   "years": "1999—2023",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,20",
+   "years": "1999—2023",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,50",
+   "years": "1999—2023",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€1,00",
+   "years": "1999—2023",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€2,00",
+   "years": "1999—2023",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  }
+ ],
+ "commemorative": [
+  {
+   "nominal": "",
+   "series": "Расширение Евросоюза",
+   "years": "2004",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "60 лет образования ООН, 50 лет членства Финляндии в ООН",
+   "years": "2005",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "100 лет введения в Финляндии полноценного избирательного права",
+   "years": "2006",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Монета серии «Римский договор»",
+   "years": "2007",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "90 лет независимости Финляндии",
+   "years": "2007",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "60 лет Всемирной декларации о правах человека",
+   "years": "2008",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "200 лет автономии Финляндии",
+   "years": "2009",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Монета серии «10 лет введения евро»",
+   "years": "2009",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "150 лет финской валюте",
+   "years": "2010",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "200 лет Банку Финляндии",
+   "years": "2011",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Монета серии «10 лет наличному обращению евро»",
+   "years": "2012",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "150 лет со дня рождения художницы Хелены Шерфбек",
+   "years": "2012",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "150 лет сейму 1863 года",
+   "years": "2013",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "125 лет со дня рождения Ф. Э. Силланпяя",
+   "years": "2013",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "100 Лет со дня рождения Туве Янссон",
+   "years": "2014",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "100 лет со дня рождения Илмари Тапиоваара",
+   "years": "2014",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "150 лет со дня рождения Яна Сибелиуса",
+   "years": "2015",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "150 лет со дня рождения Аксели Галлен-Каллела",
+   "years": "2015",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Монета серии «30 лет флагу Европы»",
+   "years": "2015",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "90 лет со дня смерти писателя Эйно Лейно",
+   "years": "2016",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "100 лет со дня рождения философа Георга Хенрика фон Вригта",
+   "years": "2016",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "100-летие независимости Финляндии",
+   "years": "2017",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Природа Финляндии",
+   "years": "2017",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Финские пейзажи: Коли",
+   "years": "2018",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Культура финской сауны",
+   "years": "2018",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "100 лет Конституции Финляндии 1919 года",
+   "years": "2019",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  }
+ ],
+ "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Финляндии»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."
+}

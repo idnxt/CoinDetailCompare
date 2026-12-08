@@ -1,0 +1,222 @@
+{
+ "issuer": "slovenia",
+ "issuer_ru": "Словения",
+ "issuer_en": "Slovenia",
+ "sources": [
+  "https://ru.wikipedia.org/wiki/Монеты_евро_Словении"
+ ],
+ "catalog_number_structure": "",
+ "circulating": [
+  {
+   "nominal": "€0,01",
+   "years": "2007—2018",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,02",
+   "years": "2007—2018",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,05",
+   "years": "2007—2018",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,10",
+   "years": "2007—2018",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,20",
+   "years": "2007—2018",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,50",
+   "years": "2007—2018",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€1,00",
+   "years": "2007—2018",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€2,00",
+   "years": "2007—2018",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  }
+ ],
+ "commemorative": [
+  {
+   "nominal": "",
+   "series": "Монета серии «Римский договор»",
+   "years": "2007",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "500 лет со дня рождения Приможа Трубара",
+   "years": "2008",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Монета серии «10 лет Экономическому и валютному союзу»",
+   "years": "2009",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "200 лет Ботаническому саду Любляны",
+   "years": "2010",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "100 лет со дня рождения Франца Розмана",
+   "years": "2011",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Монета серии «10 лет наличному обращению евро»",
+   "years": "2012",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "800 лет со дня открытия пещеры Постойнска-Яма",
+   "years": "2013",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "600 лет со дня коронации Барбары Цилли",
+   "years": "2014",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Эмона - Любляна",
+   "years": "2015",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "30 лет флагу Европы",
+   "years": "2015",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "25 лет независимости Словении",
+   "years": "2016",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "10-летие обращения евро в Словении",
+   "years": "2017",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Всемирный день пчёл",
+   "years": "2018",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "100 лет Люблянскому университету",
+   "years": "2019",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "500 лет со дня рождения Адам Бохорич",
+   "years": "2020",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "200 лет со дня основания Провинциального музея Крайны",
+   "years": "2021",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "150-летие со дня рождения Йоже Плечника",
+   "years": "2022",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "35-летие европейской программе Erasmus",
+   "years": "2022",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  }
+ ],
+ "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Словении»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."
+}

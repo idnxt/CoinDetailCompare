@@ -1,0 +1,150 @@
+{
+ "issuer": "france",
+ "issuer_ru": "Франция",
+ "issuer_en": "France",
+ "sources": [
+  "https://ru.wikipedia.org/wiki/Монеты_евро_Франции"
+ ],
+ "catalog_number_structure": "",
+ "circulating": [
+  {
+   "nominal": "€0,01",
+   "years": "1999—2016",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,02",
+   "years": "1999—2016",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,05",
+   "years": "1999—2016",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,10",
+   "years": "1999—2016",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,20",
+   "years": "1999—2016",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,50",
+   "years": "1999—2016",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€1,00",
+   "years": "1999—2016",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€2,00",
+   "years": "1999—2016",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  }
+ ],
+ "commemorative": [
+  {
+   "nominal": "",
+   "series": "Монета серии «Римский договор»",
+   "years": "2007",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Председательство Франции в ЕС",
+   "years": "2008",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Монета серии «10 лет Экономическому и валютному союзу»",
+   "years": "2009",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "70 лет воззванию Шарля де Голля «Ко всем французам»",
+   "years": "2010",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "30 лет Дню музыки во Франции",
+   "years": "2011",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "100 лет со дня рождения аббата Пьера",
+   "years": "2012",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Монета серии «10 лет наличному обращению евро»",
+   "years": "2012",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Монета серии «50 лет Франко-германскому союзу»",
+   "years": "2013",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "150 лет со дня рождения Пьера де Кубертена",
+   "years": "2013",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  }
+ ],
+ "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Франции»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."
+}

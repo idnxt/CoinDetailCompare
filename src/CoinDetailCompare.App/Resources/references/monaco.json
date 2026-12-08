@@ -1,0 +1,166 @@
+{
+ "issuer": "monaco",
+ "issuer_ru": "Монако",
+ "issuer_en": "Monaco",
+ "sources": [
+  "https://ru.wikipedia.org/wiki/Монеты_евро_Монако"
+ ],
+ "catalog_number_structure": "",
+ "circulating": [
+  {
+   "nominal": "€0,01",
+   "years": "2001—2002, 2004—2006, 2009, 2011, 2013—2014, 2017",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,02",
+   "years": "2001—2002, 2004—2006, 2009, 2011, 2013—2014, 2017",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,05",
+   "years": "2001—2002, 2004—2006, 2009, 2011, 2013—2014, 2017",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,10",
+   "years": "2001—2004, 2006, 2009, 2011, 2013—2014, 2017",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,20",
+   "years": "2001—2004, 2006, 2009, 2011, 2013—2014, 2017",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,50",
+   "years": "2001—2004, 2006, 2009, 2011, 2013—2014, 2017",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€1,00",
+   "years": "2001—2004, 2006—2007, 2009, 2011, 2013—2014, 2016—2018",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€2,00",
+   "years": "2001—2004, 2006, 2009—2018",
+   "mints": [],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  }
+ ],
+ "commemorative": [
+  {
+   "nominal": "",
+   "series": "25 лет со дня смерти Грейс Келли",
+   "years": "2007",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Свадьба Князя Монако Альбера II и Шарлин Уиттсток",
+   "years": "2011",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "500 лет признания независимости Монако",
+   "years": "2012",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "20 лет со дня вступления Монако в ООН",
+   "years": "2013",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "800 лет первому замку в Монако",
+   "years": "2015",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "150-летие основания Монте-Карло",
+   "years": "2016",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "200-летие княжеским карабинерам Монако",
+   "years": "2017",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "250 лет со дня рождения Франсуа Жозефа Бозио",
+   "years": "2018",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "200-летие вступления на престол князя Оноре V",
+   "years": "2019",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "300 лет со дня рождения Оноре III",
+   "years": "2020",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "10 лет со дня свадьбы князя Монако Альбера II и княгини Монако Шарлен",
+   "years": "2021",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  }
+ ],
+ "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Монако»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."
+}

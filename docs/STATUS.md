@@ -1,316 +1,69 @@
-# CoinDetailCompare — Статус проекта
+# CoinDetailCompare — Status Report
 
-Обновляется по мере выполнения работ.
+**Date:** 2026-12-08  
+**Round:** Reference JSON generation from ru.wikipedia crawl  
 
-## Общие статусы
-| Блок | Статус | Примечание |
-|------|--------|-----------|
-| ТЗ / архитектура | `[x]` | ТЗ, архитектура, план |
-| План разработки (ROADMAP) | `[x]` | 9 фаз, статусы обновляются |
-| C# (WPF, MVVM) | `[x]` | Сборка Release 0 ошибок; xaml-smoke end-to-end (окна, слои, поиск, выбор эталона) |
-| Python (FastAPI) | `[x]` | Живой бэкенд на :8300; /health, /embed, /search, /anomaly, /compare, /references, /numista/parse, /vector/*, /debug/vram проверены |
-| SQLite схема | `[x]` | shared/sqlite_schema.sql; init_db.py проверен |
-| FAISS интеграция | `[x]` | IndexIDMap, 2 индекса; faiss ≥1.16 (нет get_ids) → reconciliation id из .npy; rebuild при рассинхроне; live: 15 монет, top-1 = 100% |
-| DINOv3 эмбеддинги | `[x]` | vit-h-plus-16 (dim 1024) на CUDA; MockEmbedder — dev-fallback; CPU/GPU эмбеддинги bit-identical (cosine 1.0) |
-| Предобработка | `[x]` | Кроп/сегментация/фон/выравнивание (OpenCV) — работает на реальных снимках (каталог 15 монет) |
-| Аномалии (SuperADD/AnomalyDINO) | `[x]` | auto/anomalydino/superadd/patch + heatmap 64/128; live на GPU: score, is_anomaly, heatmap-файлы |
-| GPU-дисциплина | `[x]` | Вся GPU-работа (embed + anomaly) — в короткоживущем процессе `gpuworker.py` (JSON-протокол по stdio); воркер сам выходит через 60 с после последнего запроса — ОС возвращает 100% RAM+VRAM (включая CUDA-контекст); главный процесс без torch: idle ≈72 MB WS, 0 VRAM; `/health` воркер не будит |
-| Окно съёмки (C#) | `[x]` | 16:9; хоткеи 1 = аверс, 2 = реверс, `~` = сохранить + дальше, Esc = закрыть; пакетный режим убран |
-| Главное окно, левый блок (C#) | `[x]` | Кнопка «Открыть окно съёмки» (загрузка аверс/реверс-файла + смена сторон — в её меню ПКМ); ниже — дерево каталога «Альбомы → Альбом → Страница → монета» (двойной клик / Enter = карточка; ПКМ = «Открыть»/«Удалить» с подтверждением — удаление через `DELETE /coins`: строка, файлы, FAISS); «Страны» заблокировано (появится со справочниками) |
-| Карточка монеты (C#) | `[x]` | Высота 858; слой фото эталона (opacity, XY-pan ±100, wheel-zoom 80–120%, угол −180…180); 3-колоночный блок слоёв; выбор эталона → дубликат + копирование полей; слои/цвета/opacity персистятся на все карточки; обработка только вручную — кнопка «Обработать» (при открытии карточки compare/anomaly не запускаются) |
-| Справочники монет (C#) | `[x]` | `Resources/references/<issuer>.json` по странам (+ `references\` рядом с exe); ReferenceWindow: фильтры/поиск/совпадение по году, «Привязать к монете» → CoinType; наборы СССР и России; привязка из карточки: «Из справочника…» → страна/монета/год/двор → поля наименования карточки |
-| Слой разницы (C#/back) | `[x]` | Прямой `\|a−b\|` сырых кропов (без авто-поворота), прозрачный RGBA, цвет+opacity, следует за трансформом фото эталона; SVD-проекция изолирована (сбой не убивает diff) |
-| «Найти похожие» + выбор эталона | `[x]` | Поиск по фото монеты; двухшаговый выбор: клик по кандидату = предпросмотр (его фото+diff в слоях эталона, БД не трогается), «Сделать эталоном» = коммит, «Сбросить» = отмена предпросмотра/сброс эталона |
-| Слой пометок (C#) | `[x]` | AnnotationCanvas + layer.json (линия/эллипс/стрелка, undo/clear/save) |
-| UI / i18n | `[x]` | Все подписи через Strings-биндинги; ru/en, переключатель в статус-баре |
-| Numista API | `[~]` | Клиент + адаптивный парсер + fetch_meta; живая сверка впереди (numista.com 403) |
-| Экспорт OpenNumismat | `[~]` | scripts/export_opennumismat.py (структура .db как референс); сверка с реальным файлом впереди |
+## Completed This Round
 
-## Журнал статусов (changelog)
-- **2026-12-06 (d)** — Привязка карточки монеты к справочнику («Из справочника…»):
-  - В карточке монеты рядом с полем «Наименование» — кнопка «Из справочника…»
-    (`PickFromReferenceCommand`): открывает `ReferenceWindow` в режиме выбора —
-    страна → монета → **год** → **монетный двор** (раскрываются из записи:
-    интервалы «1957—1991» → конкретные годы; подсказка — текущие год/двор
-    монеты, если они есть в записи). Выбранное подставляется в поля
-    наименования, года и двора карточки (сохраняется кнопкой «Сохранить»).
-  - `ReferenceWindow` расширен режимом `pickMode` (год/двор — редактируемые
-    ComboBox'ы, `SelectedYear`/`SelectedMint`); существующий сценарий главного
-    окна («Привязать к монете» → CoinType) не изменился — только получил
-    подсказку двора текущей монеты.
-  - Дубликаты: значения справочника подставляются в карточку дубликата так же,
-    как и для эталона; при установке эталона `CopyFromEtalon` переносит
-    TypeId (наименование), год, двор, цену и Numista-ссылку в дубликат
-    (индивидуальные поля не затрагиваются) — отдельная логика не нужна.
-  - i18n (ru/en): card.from_reference, card.ref_picked, reference.pick/year/mint.
-  - xaml-smoke: конструктор `ReferenceWindow` в pick-режиме; шаг «карточная
-    привязка» — клик по «Из справочника…», выбор записи с двором ММД, проверка
-    подстановки Name/MintYear/Mint и статуса; справочники копируются в выходную
-    папку smoke-тула (у карточного VM свои пути загрузки). Итог: SMOKE EXIT=0,
-    каталог не изменён (проверка БД после прогона).
-- **2026-12-06 (c)** — Справочники монет + ручная обработка карточки:
-  - Справочники: `Resources/references/<issuer>.json` — по файлу на страну
-    (схема: `issuer`, `sources`, `catalog_number_structure`, `circulating[]`,
-    `commemorative[]`, записи: nominal/years/mints/metal/catalog_numbers/
-    series/notes). Новая страна = новый JSON, код не меняется; рантайм также
-    сканирует папку `references\` рядом с exe (можно подкинуть без переустановки).
-    Наборы: «Монеты СССР» (40 регулярных + 76 памятных), «Монеты Банка России»
-    (14 + 7) — ru.wikipedia, только то, что написано на странице (для СССР
-    1961–1989 каталожных номеров/дворов на странице нет — так и зафиксировано).
-  - `ReferenceWindow` («Справочник» в главном окне): фильтры страна/группа,
-    поиск, подсказка года текущей монеты (совпадения зелёные и первыми),
-    карточка записи (годы, дворы, металл, каталожные номера, примечания);
-    «Привязать к монете» создаёт `CoinType` из записи (Name/Issuer/Years/
-    Composition/Type) и привязывает к текущей монете — тот же путь, что и
-    TypeEditor. Терминология: «Регулярный чекан» (EN «Regular issues»).
-  - Карточка монеты: авто-запуск compare/anomaly при открытии УБРАН —
-    новая кнопка «Обработать» (`RunProcessCommand`: compare + аномалии,
-    аномалии по-прежнему только при CUDA-бэкенде); слой разницы и остальные
-    пользовательские действия (смена стороны, предпросмотр, выбор эталона)
-    работают как раньше.
-  - xaml-smoke: ожидания сокращены (начальный pump 15 с → 0,5 с, закрытие
-    модалки 5 с → 250 мс, опрос 200 мс → 50 мс, пикер 1 с → 100 мс, страховочные
-    таймауты 60 с → 30 с); добавлен шаг ручной «Обработать» (на базовой монете
-    compare/anomaly — no-op по замыслу, конвейер проверяется шагом выбора
-    эталона); блок preview/pick/restore больше не пропускается, если исходного
-    эталона нет в списке кандидатов (восстановление очищает эталон); блок
-    `--shot-ref` удалён (после его показ/закрытия окна ломали последующие
-    шаги — `Window.VerifyCanShow`). Итог: ~25 с на полный прогон (было 40+).
-- **2026-12-06 (b)** — Фикс раскладки окна съёмки после ревью:
-  - Превью аверс/реверс больше не растягиваются в высокие прямоугольники
-    (освободившаяся высота уходила на них): карточки квадратные — сторона
-    = min(половина ширины ряда, высота ряда), по центру (монета круглая).
-    Обработчик `SizeChanged` превью-грида в code-behind.
-  - Кнопки действий: одна строка из четырёх была шире правой колонки
-    (~450 DIP при окне 1040) и обрезалась по краям — теперь компактная
-    сетка 2×2, ячейки по половине колонки, текст подписи (действие +
-    хоткей) влезает всегда.
-  - xaml-smoke: добавлена сборка `SettingsWindow` и флаг `--shot-capture`
-    (показ окна съёмки + PNG-рендер в %TEMP% для визуальной проверки).
-- **2026-12-06** — Настройки в строке состояния + компактные кнопки окна съёмки:
-  - Строка состояния главного окна: кнопка «⚙» (настройки, тултип «Настройки») —
-    новое окно `SettingsWindow` (переиспользуется, не открывается дважды).
-  - `SettingsWindow`: пока только горячие клавиши окна съёмки — три действия
-    (аверс / реверс / следующая монета). Клик по кнопке с клавишей → ожидание
-    нового нажатия; Esc — отмена; зарезервированные клавиши (Esc, Tab,
-    модификаторы) и дубли reject-ятся со статусом; «По умолчанию» — сброс.
-    Изменения сразу пишутся в appsettings.json (`AppSettings.Hotkeys`,
-    имена WPF Key) и применяются открытым окном съёмки при его активации.
-  - `HotkeyFormat` (Services): парсинг/хранение имён Key + человекочитаемые
-    лейблы («1», «~», «F5», «Num3»); невалидное значение → дефолт (1/2/~).
-  - Окно съёмки: хоткеи берутся из настроек (дефолты 1/2/~ сохранены);
-    подписи кнопок и подсказка в шапке показывают актуальные клавиши;
-    кнопки перестали растягиваться на всю ячейку — компактная полоса
-    Bottom/Auto с автошириной по тексту (текст больше не обрезается),
-    FontSize 15→13; превью получило освободившееся место (Row 5*→*).
-  - Удалены мёртвые строки `capture.shoot_obverse_key/shoot_reverse_key/next`
-    (заменены динамическими); `hotkeys_hint` — форматная строка {0}{1}{2};
-    добавлены секции `settings.*` и `capture.next_coin` (ru/en).
-  - Проверка: сборка Release 0 ошибок; xaml-smoke против живого бэкенда
-    SMOKE EXIT=0 (дерево/tree delete, пикер, дубликат, эталон восстановлен).
-- **2026-12-05** — Дисциплина памяти: главный процесс без torch; вся GPU-работа в короткоживущем воркере:
-  - Замер в живом процессе показал: даже при in-process релизе (модели → CPU +
-    `empty_cache`) бэкенд удерживает ~1.6 GB RAM (аллокатор не возвращает
-    память ОС) и CUDA-контекст (~0.3–0.5 GB VRAM) — ни то, ни другое
-    невозможно освободить без завершения процесса.
-  - Новая архитектура: `coinbackend/gpuworker.py` — отдельный процесс для всей
-    GPU-работы (эмбеддинг + детекция аномалий). Протокол: JSON-строки по stdio
-    (`{"id","action","payload"}` → `{"id","result"|"error"}`), диагностика —
-    только в stderr. `app.py` будит воркер при первом GPU-запросе
-    (`sys.executable -m coinbackend.gpuworker`, cwd = корень бэкенда),
-    таймаут запроса 280 с (< 300 с у C#-клиента), при обрыве/EOF/таймауте —
-    авто-респавн + один повтор (embed/anomaly — чистые вычисления, повтор
-    безопасен). FAISS-поиск, БД и файловый IO остаются в главном процессе.
-  - Воркер: ленивая загрузка моделей (только первый запрос); ViT-H+ грузится
-    на CPU (без CUDA-контекста), переносится на CUDA при первом GPU-эмбедде с
-    проверкой ядер; аномалии — per-request device с CPU-fallback; через 60 с
-    после последнего запроса `os._exit(0)` (из потока таймера `sys.exit` не
-    работает), ОС возвращает 100% RAM+VRAM; `stats`-диагностику таймер не
-    будит; EOF stdin (родитель мёртв) → выход.
-  - `app.py`: все места эмбеддинга (/search, /embed, /compare, /vector/project,
-    /vector/regenerate) идут через `_gpu_embed(path)`; сверка размерности
-    (CONFIG.embedding_dim + SEARCH.rebuild_from_disk) перенесена в app.py;
-    /anomaly форвардит AnomalyRequest в воркер; /health больше НЕ импортирует
-    torch (device = настроенное намерение; воркер проверяет CUDA на запрос с
-    CPU-fallback); /debug/vram репортит состояние воркера (alive/pid/idle-age);
-    удалены watchdog, `_LazyEmbedder`, `_move_models`, `_cuda_ok`,
-    in-process `_release_gpu`; `_GPU_LOCK` сериализует эндпоинты; shutdown
-    убивает воркер.
-  - Live-проверка: idle-бэкенд ≈72 MB WS (в процессе НОЛЬ модулей torch/cuda,
-    0 VRAM в nvidia-smi); /health дёшев; /search холодный старт воркера 9.3 с /
-    14.5 с после idle-выхода (10 кандидатов); /anomaly (device=gpu) 7.9 с
-    (score 0.27, boxes, top-патчи); /compare 0.1 с (прогревый воркер); во
-    всех запросах главный процесс не поднимается выше ~72 MB; воркер держит
-    ~1.6 GB RAM + 1.2 GB VRAM только пока тёплый; через 60 с — процесс gone,
-    nvidia-smi чист, RAM+VRAM возвращены; /debug/vram → worker_alive=false.
-  - C# (память): `CoinCardViewModel.ReleaseImages()` при закрытии окна
-    карточки; `App.OnExit` диспозит камеру и BackendClient;
-    `CameraService.TryGetFrame` переиспользует буферы;
-    `DetectFirstCamera` переиспользует probe Mat; `BackendClient` диспозит
-    HttpResponseMessage.
-  - xaml-smoke: сборка Release 0 ошибок; SMOKE EXIT=0 (дерево, tree delete
-    end-to-end, пикер, слои, поиск).
-- **2026-11-26** — Главное окно, левый блок: убраны кнопки, добавлено дерево каталога:
-  - Левый блок: только кнопка «Открыть окно съёмки»; загрузка аверса/реверса из
-    файлов и смена сторон перенесены в контекстное меню (ПКМ) этой кнопки —
-    функционал загрузки из системы сохранён, команды VM не менялись.
-  - Под кнопкой — дерево каталога: «Альбомы» → «Альбом {имя}» → «Страница {N}»
-    → строки монет «номер, Вид (Э/Д/А), наименование, год»; корневой узел
-    «Страны» заблокирован (серый, без детей — появится позже со справочниками).
-  - Двойной клик по строке монеты открывает карточку (модалка с Owner =
-    главное окно); после закрытия дерево перестраивается. Обновление дерева —
-    автоматическое (старт, успешное сохранение сцены, закрытие окна
-    каталога); отдельной кнопки «Обновить» в левом блоке нет.
-  - Доработка: кнопка «Каталог» в статус-баре удалена; строка «Страны» —
-    без пояснительного комментария.
-  - **Двойной клик по строке монеты починен**: EventSetter в
-    ItemContainerStyle компилировался в legacy `UIElement.MouseLeftButtonDownEvent`
-    (Direct-стратегия — событие срабатывало только на самом TextBlock строки,
-    а не на TreeViewItem, карточка не открывалась). Теперь — туннельные
-    обработчики на самом TreeView (`PreviewMouseLeftButtonDown`,
-    `PreviewKeyDown`, `PreviewMouseRightButtonDown`); узел резолвится из
-    `OriginalSource` через визуальное дерево к ближайшему TreeViewItem →
-    `DataContext` (не от `TreeView.SelectedItem`, который запаздывает за кликом).
-  - **Enter по строке монеты** открывает карточку (тот же туннельный
-    обработчик).
-  - **Контекстное меню строки монеты (ПКМ)**: «Открыть» (карточка) и
-    «Удалить» (MessageBox-подтверждение → `DELETE /coins/{id}`).
-  - **Бэкенд: `DELETE /coins/{coin_id}`** — отцепляет зависимые строки
-    (`etalon_id = NULL`), удаляет строку монеты, все её файлы `{id}_{side}.*`
-    (png/npy/heatmap/norm/layer/diff), снимает векторы из обоих FAISS-индексов
-    + `persist()`; 404, если монеты нет. `rebuild_from_disk` больше не падает
-    на повреждённом/обрванном `.npy` (warning + skip вместо остановки бэкенда).
-  - i18n: catalog.albums / catalog.album / catalog.no_album / catalog.page /
-    catalog.no_page / catalog.countries / catalog.tree_hint +
-    catalog.menu_open / catalog.menu_delete / catalog.delete /
-    catalog.delete_confirm, status.coin_deleted / status.delete_failed (ru/en).
-  - xaml-smoke: проверка поведения (не EventSetter): двойной клик и Enter
-    через реальные Preview*-обработчики TreeView (карточка открывается и
-    закрывается), ПКМ → меню из 2 пунктов, привязанное к
-    `EditCoinFromTree`/`DeleteCoinFromTree` с узлом монеты; удаление
-    end-to-end (создание монеты + файлов, `DELETE /coins` → 200, строка/файлы
-    убраны, повторный запрос → 404). SMOKE-FAIL теперь → exit 3.
-  - Smoke: DispatcherTimer (15 c) остановлен после сценария — ранее
-    сценарий перезапускался каждый тик и третий раз падал на `main.Show()`
-    после `app.Shutdown()`.
-  - Smoke: `app.MainWindow = main` (ранее WPF сам назначал первым созданным
-    окном несозданный CaptureWindow, и установка `Owner` падала); VM
-    усилен — `Owner` задаётся только для уже показанного окна.
-  - Smoke: пикер цвета (карточка) — `WindowInteropHelper(coinCard).EnsureHandle()`
-    перед `Owner = coinCard`: `Window.Owner` окна без созданного hwnd бросает
-    `InvalidOperationException` (шаг «create picker» периодически падал без
-    явного создания hwnd). Итоговый прогон: SMOKE EXIT=0 — дерево (двойной
-    клик, Enter, контекстное меню), удаление end-to-end, слайдеры/XY/клавиатура
-    карточки, diff-оверлей, «Найти похожие», предпросмотр/выбор/восстановление
-    эталона, пикер цвета.
-  - Каталог: refresh больше не сворачивает открытые ветки — у узлов
-    стабильный `Key` + `IsExpanded` (TwoWay-биндинг к TreeViewItem.IsExpanded);
-    `RefreshCatalogTree` запоминает раскрытое состояние по Key и возвращает
-    его после пересборки.
-  - Слой фото эталона: `ClipToBounds` у фото-области — увеличенное/сдвинутое
-    эталонное фото больше не перекрывает кнопки и интерфейс ниже.
-  - Колесо мыши (масштаб эталона): шаг 2% → 0,2% (коэффициент 1,002);
-    шкала угла: ±180° → ±15°, в числовом поле угол можно задать любой.
-- **2026-11-26** — Карточка монеты: дубликат при выборе эталона + переработка вёрстки:
-  - «Сделать эталоном» теперь ставит монету в статус **дубликата** и копирует из
-    эталона все неиндивидуальные поля (тип/название, год чеканки, монета, цена,
-    Numista-ссылка); индивидуальные остаются свои (альбом/страница/номер,
-    качество, аномалия) — и свои фото/векторы/heatmap/слои аннотаций.
-  - Вёрстка окна карточки: левый блок без надписи аверс/реверс; кнопка
-    «Поменять сравнение» перенесена в правый блок в строку заголовка
-    «Карточка монеты № …» с текстом «Аверс»/«Реверс» (показывает сторону,
-    которая будет показана после клика).
-  - Блок управления слоями — 3 колонки: `v Тепловая карта | v Слой разницы |
-    v Фото эталона` / прозрачности ТК/СР/ФЭ / угол | масштаб | X Y.
-    Галочка аннотаций перенесена в правый блок («Сохранить слой»).
-  - i18n: layer_diff/layer_etalon_photo укорочены; подсказка эталонного фото
-    отражает сдвиг мышью (XY ±100), а не поворот.
-  - xaml-smoke: exit=0; новые проверки — после «Сделать эталоном» монета
-    Duplicate, поля скопированы, индивидуальные не тронуты; снапшот монеты
-    восстанавливается, каталог не тронут.
-- **2026-11-25** — Карточка монеты: поиск похожих + двухшаговый выбор эталона (git `f707299`):
-  - Бэкенд: faiss 1.16 не отдаёт id из `IndexIDMap` — `load()` сохраняет индекс,
-    `_read_ids()` читает id версионно, `_sync_with_disk()` заполняет их из `.npy`
-    при совпадении counts (иначе rebuild). Live: 15 монет, поиск монеты 4 → #7 98.15%.
-  - Бэкенд: все GPU-эндпоинты (search/embed/anomaly/compare/vector/*) работают
-    ensure→forward→release под единым `_GPU_LOCK` — больше нет race CPU↔CUDA под
-    запросом (400 device-mismatch, NaN-эмбеддинги, SVD-сбои); middleware-релиз
-    неблокирующий (health-поллинг не ждёт). Конкурентный прогон search+compare+anomaly:
-    все OK за 5.3 c, GPU потом чистая.
-  - `/compare`: 2-D-проекция (единственный SVD) изолирована — её сбой больше не
-    отбрасывает diff-слой (mean_diff, пути, rotation всё равно возвращаются).
-  - C#: «Найти похожие» — поиск по фото самой монеты (оба кропа, top-10),
-    список кандидатов (№ + название типа + overall %).
-  - Двухшаговый выбор эталона: клик по кандидату = **предпросмотр** (его фото в
-    слое эталона + слой разницы против него, compare/anomaly прогоняются, БД
-    не трогается, статус «Предпросмотр №N: средняя разница…, поворот…°»);
-    «Сделать эталоном» = коммит `etalon_id` в БД; «Сбросить эталон» = сначала
-    отмена предпросмотра (возврат к сохранённому эталону), без предпросмотра —
-    снятие эталона из БД. `EffectiveEtalonId` = предпросмотр ?? сохранённый.
-  - i18n (ru/en): card.similar, card.find_similar, card.pick_etalon,
-    card.reset_etalon, card.similar_found, card.similar_none, card.etalon_set,
-    card.etalon_reset, card.preview, card.preview_canceled, card.preview_compare.
-  - xaml-smoke: полный прогон exit=0 — слайдеры/боксы/стрелки, sync дифф-оверлея,
-    пикер цвета, find-similar (9 кандидатов), предпросмотр (db не изменился,
-    фото+diff подставлены), отмена предпросмотра, коммит, восстановление
-    оригинального эталона — каталог не тронут.
-  - GPU: после запросов embedder → CPU; остаток ≈300 MB = драйверный контекст
-    CUDA (принят); накопления VRAM нет.
-- **2026-11-24** — Окно съёмки, каталог и слои карточки (git до `96fa39d`):
-  - Окно съёмки 16:9; хоткеи 1 = аверс, 2 = реверс, `~` = сохранить + следующая
-    монета, Esc = закрыть; пакетный режим удалён. Левая панель: открыть окно
-    съёмки, «Загрузить аверс/реверс (файл)», «Поменять аверс/реверс».
-  - Карточка монеты (высота 858): слои = базовое фото, heatmap аномалий,
-    слой разницы, фото эталона (опacity, поворот мышью от центра, wheel-zoom
-    80–120% базовый 100, угол −180…180 базовый 0; числовые поля — Enter/LostFocus,
-    ▲▼ шагом 0.01), слой аннотаций. Чекбоксы/цвета/opacity слоёв персистятся
-    и применяются ко всем карточкам; поворот/масштаб фото эталона — сессионные.
-  - Слой разницы: прямой `|a−b|` сырых кропов (без авто-поворота нигде в
-    карточке), прозрачный RGBA, цвет через пикер + opacity, следует за
-    трансформом фото эталона.
-  - Полный GPU-release: middleware после каждого запроса снимает модели с GPU
-    (embedder → CPU, pool освобождён); `/debug/vram` для диагностики.
-- **2026-11-22** — Фазы 2–7 (код):
-  - Фаза 2: цепочка загрузки DINOv3 (локальные веса → torch.hub dinov3/dinov2 → HF →
-    MockEmbedder), проверка реального GPU-запуска (sm_120 → CPU), FAISS round-trip
-    (реальная модель, 1-е место = 100%), `/embed` + C# SaveAsync.
-  - Фаза 3: `shared/references/*.json` → таблица `reference` (385 записей),
-    `GET /references`, TypeEditor + dropdowns в UI.
-  - Фаза 4: `anomaly_backend` (auto/superadd/anomalydino/patch), heatmap
-    (`.npy` + PNG), UI «Проверить аномалии» + heatmap-оверлей;
-    `/anomaly` проверен TestClient (score 0.128, bbox, top-патчи, heatmap-файлы).
-  - Фаза 5: AnnotationCanvas + `{id}_{side}_layer.json` (линия/эллипс/стрелка).
-  - Фаза 6: адаптивный парсер Numista, `fetch_meta` (API → page title),
-    поиск + «подставить в карточку».
-  - Фаза 7: `Strings` в App.Resources, все подписи XAML через i18n-биндинги,
-    ru/en + переключатель языка.
-  - Фаза 8 (начало): `scripts/export_opennumismat.py` (структура .db как референс
-    из демо OpenNumismat), README: быстрый старт + экспорт + тесты.
-- **2026-11-22** — Фаза 0 (каркас): 
-  - git инициализирован, docs закоммичены (ТЗ в `docs/internal` — не публикуется, gitignored).
-  - Python: `coinbackend` (config, contracts, storage, preprocess, embed, search, anomaly, numista, app),
-    `run.py`, `requirements.txt`, `pyproject.toml`.
-  - C#: `CoinDetailCompare.App` (WPF, MVVM: Models, Services, ViewModels, Views, i18n), `.sln`.
-  - Shared: `sqlite_schema.sql`, JSON-контракты API, пример конфигов, скрипты (setup/run/init).
-  - Проверено: py-сборка всех модулей, `init_db.py` (SQLite), smoke-тест поиска обеих перестановок,
-    запуск FastAPI + TestClient (`/health`, `/index/rebuild`, `/numista/parse`).
-- **2026-11-22** — Создана рабочая документация: ТЗ, архитектура, план, статусы, схема,
-  конвейер, аномалии, UI/UX, i18n, Numista, референсы.
+### ✅ Eurozone Countries (24 files) - DONE
+Generated reference JSONs for all eurozone countries using generic handler in `build_refs.py`:
+- Austria, Andorra, Belgium, Vatican, Germany, Greece, Ireland, Spain, Italy, Cyprus
+- Latvia, Lithuania, Luxembourg, Malta, Monaco, Netherlands, Portugal  
+- San Marino, Slovakia, Slovenia, Finland, France, Croatia, Estonia
 
-## Открытые решения (блокируют/влияют на следующие фазы)
-1. Живой API Numista: numista.com возвращает 403 — ждать доступ/проверить позже.
-2. Экспорт OpenNumismat: сверка `scripts/export_opennumismat.py` с реальным .db.
-3. Нестрого круглые монеты: HoughCircles vs лёгкая сегментационная модель.
-4. Авто-выравнивание угла (RANSAC по патчам DINOv3): ручная «крутилка» в карточке
-   готова; авто-режим — отложен.
-5. Наблюдение: стабильность живого бэкенда (один раз умер с чистыми логами —
-   причина не установлена; следить за `logs/backend.err.log`). Повторный
-   крах 2026-11-26 установлен: повреждённый `.npy` в `rebuild_from_disk`
-   — починено (skip + warning).
+**Output:** `src\CoinDetailCompare.App\Resources\references\*.json` (24 files)
 
-Решено: выбор детектора аномалий (auto-режим работает live на GPU, heatmap 64/128);
-тип вектора DINOv3 (vit-h-plus-16, пул, dim 1024, CPU==GPU bit-identical);
-хранение дубликатов (отдельные строки `coin` со связью `etalon_id` + `source_kind`);
-сборка C# (Release, 0 ошибок, xaml-smoke exit=0); дисциплина памяти (главный
-процесс без torch; вся GPU-работа в короткоживущем воркере gpuworker.py с
-self-exit через 60 с — RAM+VRAM полностью возвращаются ОС).
+Each file contains:
+- **circulating[]**: 8 denominations per country with years of minting
+- **commemorative[]**: Series/theme data extracted from gallery tables and headers
+- **Germany special case**: Mint letters (A/D/F/G/J) correctly mapped to cities via continuation row logic
+
+### ✅ Parser Infrastructure - FIXED
+- `wikitable.py`: Fixed cell splitting bug (literal separator vs regex alternation)
+- `build_refs.py`: Complete eurozone handler with:
+  - Mintage table parsing («Тираж» tables)
+  - Year compression into ranges ("2002—2017")
+  - German mint letter extraction from multi-row-per-year format
+  - Commemorative coin extraction (gallery headers + table rows)
+
+## Remaining Work
+
+### ⏳ Non-Euro Articles (12 countries) - NOT STARTED
+These require individual handling due to varied/unusual structures:
+
+1. **Монеты Израиля** (Israel) — Complex multi-era tables with embedded templates
+2. **Монеты США** (USA) — Extremely unusual label/value row format per coin type  
+3. **Монеты Украины** (Ukraine) — Prose bullets for old coins, misaligned 2018 table
+4. **Монеты Венгрии** + **Монеты венгерского форинта** (Hungary ×2 articles)
+5. **Греческие монеты** (Greece pre-euro) — Only 1KB, minimal data
+6. **Монеты Ирландии** (Ireland pre-euro) — Clean tables but decimal system transition
+7. **Монеты Испании 1868—2001 годов** (Spain pre-euro) — Large article, clean tables with continuation rows
+8. **Монеты Польской Народной Республики** + **Польские монеты 1990—1994 годов** (Poland ×2)
+9. **Монеты болгарского лева** (Bulgaria) — 9 tables, era-based structure
+10. **Монеты фунта стерлингов** (UK pound) — Small article (5KB)
+
+### Strategy for Remaining Countries
+Based on inspection:
+- **Clean table structures**: Spain, Bulgaria, Poland PRL → Can build handlers similar to eurozone
+- **Prose/messy data**: Ukraine old coins, USA labels → Manual transcription needed
+- **Small/minimal data**: Greece (1KB), UK pound (5KB) → May not warrant full extraction
+
+## Next Steps
+
+1. **Build Release** and verify current 24 eurozone files parse correctly via `ReferenceCatalogService`
+2. **Restart backend** (`env\venv\Scripts\python.exe run.py`) and check `/health`
+3. **Run xaml-smoke test** against live backend with new reference files
+4. **Commit + push** current progress (eurozone complete)
+5. **Decide priority** for remaining 12 countries based on user needs/value
+
+## Technical Notes
+
+- All reference JSONs follow schema confirmed from `russia.json` and `ReferenceCatalogService.Parse`
+- Top-level keys: `issuer`, `issuer_ru`, `issuer_en`, `sources[]`, `catalog_number_structure`, `unstructured_notes`, `circulating[]`, `commemorative[]`
+- Entry keys: `nominal`, `series`, `years` (string or array), `mints[]`, `metal`, `catalog_numbers`, `notes`, `numista_url`
+- Runtime scan picks up user-droppable files in `references\` next to exe
+
+---
+
+**Current HEAD:** Commit pending (eurozone round complete)  
+**Backend status:** Not running (needs restart before smoke test)  

@@ -1,0 +1,374 @@
+{
+ "issuer": "germany",
+ "issuer_ru": "Германия",
+ "issuer_en": "Germany",
+ "sources": [
+  "https://ru.wikipedia.org/wiki/Монеты_евро_Германии"
+ ],
+ "catalog_number_structure": "",
+ "circulating": [
+  {
+   "nominal": "€0,01",
+   "years": "2002—2017",
+   "mints": [
+    "A — Берлин",
+    "D — Мюнхен",
+    "F — Штутгарт",
+    "G — Карлсруэ",
+    "J — Гамбург"
+   ],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,02",
+   "years": "2002—2017",
+   "mints": [
+    "A — Берлин",
+    "D — Мюнхен",
+    "F — Штутгарт",
+    "G — Карлсруэ",
+    "J — Гамбург"
+   ],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,05",
+   "years": "2002—2017",
+   "mints": [
+    "A — Берлин",
+    "D — Мюнхен",
+    "F — Штутгарт",
+    "G — Карлсруэ",
+    "J — Гамбург"
+   ],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,10",
+   "years": "2002—2017",
+   "mints": [
+    "A — Берлин",
+    "D — Мюнхен",
+    "F — Штутгарт",
+    "G — Карлсруэ",
+    "J — Гамбург"
+   ],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,20",
+   "years": "2002—2017",
+   "mints": [
+    "A — Берлин",
+    "D — Мюнхен",
+    "F — Штутгарт",
+    "G — Карлсруэ",
+    "J — Гамбург"
+   ],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€0,50",
+   "years": "2002—2017",
+   "mints": [
+    "A — Берлин",
+    "D — Мюнхен",
+    "F — Штутгарт",
+    "G — Карлсруэ",
+    "J — Гамбург"
+   ],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€1,00",
+   "years": "2002—2017",
+   "mints": [
+    "A — Берлин",
+    "D — Мюнхен",
+    "F — Штутгарт",
+    "G — Карлсруэ",
+    "J — Гамбург"
+   ],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "€2,00",
+   "years": "2002—2006, 2008, 2010—2011, 2014, 2016—2017",
+   "mints": [
+    "A — Берлин",
+    "D — Мюнхен",
+    "F — Штутгарт",
+    "G — Карлсруэ",
+    "J — Гамбург"
+   ],
+   "metal": "",
+   "catalog_numbers": "",
+   "notes": ""
+  }
+ ],
+ "commemorative": [
+  {
+   "nominal": "",
+   "series": "Шлезвиг-Гольштейн",
+   "years": "2006",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Мекленбург — Передняя Померания",
+   "years": "2007",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Гамбург",
+   "years": "2008",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Саар",
+   "years": "2009",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Бремен",
+   "years": "2010",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Северный Рейн-Вестфалия",
+   "years": "2011",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Бавария",
+   "years": "2012",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Баден-Вюртемберг",
+   "years": "2013",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Нижняя Саксония",
+   "years": "2014",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Гессен",
+   "years": "2015",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Саксония",
+   "years": "2016",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Рейнланд-Пфальц",
+   "years": "2017",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Берлин",
+   "years": "2018",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Бранденбург",
+   "years": "2020",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Саксония-Анхальт",
+   "years": "2021",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Тюрингия",
+   "years": "2022",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "«50-летие подписания Римского договора»",
+   "years": "2007",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "«10 лет Экономическому и валютному союзу»",
+   "years": "2009",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "«10 лет наличному обращению евро»",
+   "years": "2012",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "«50 лет франко-германскому договору о дружбе и сотрудничестве»",
+   "years": "2013",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "«25-летие объединения Германии»",
+   "years": "2015",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "«30 лет флагу Европейского союза»",
+   "years": "2015",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "«100 лет со дня рождения Гельмута Шмидта»",
+   "years": "2018",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "70 лет со дня учреждения Федерального Совета",
+   "years": "2019",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "30 лет со дня падения Берлинской стены",
+   "years": "2019",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "50-летие «коленопреклонения в Варшаве»",
+   "years": "2020",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "35-лет европейской программе «Эразмус»",
+   "years": "2022",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "1275 лет со дня рождения Карла Великого",
+   "years": "2023",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "175-летие Конституции Паульскирхе",
+   "years": "2024",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "35-летие немецкого единства",
+   "years": "2025",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "150-летие со дня рождения Конрада Аденауэра",
+   "years": "2026",
+   "mints": [],
+   "catalog_numbers": "",
+   "notes": ""
+  }
+ ],
+ "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Германии»: таблица тиражей (годы чеканки по номиналам) и буква обозначения монетного двора. Металлы в статье не указаны."
+}
