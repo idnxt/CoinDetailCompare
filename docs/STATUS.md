@@ -67,5 +67,5 @@
 
 ---
 
-**Current HEAD:** pending commit (round 2 enrichment)  
+**Current HEAD:** c1d8c83 (round 4: Canada catalog)  
 **Backend status:** running (health OK: cuda, vit-h-plus-16)  
