@@ -1,0 +1,178 @@
+{
+  "issuer": "central_african_states",
+  "issuer_ru": "Центральноафриканские государства",
+  "issuer_en": "Central African States",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, стр. 348–349"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "1 франк",
+      "nominal_en": "1 franc",
+      "years": "2003",
+      "mints": [],
+      "metal": "алюминий",
+      "metal_en": "Aluminum",
+      "catalog_numbers": "KM# 8",
+      "notes": ""
+    },
+    {
+      "nominal": "1 франк",
+      "nominal_en": "1 franc",
+      "years": "2006",
+      "mints": [],
+      "metal": "нержавеющая сталь",
+      "metal_en": "Stainless Steel",
+      "catalog_numbers": "KM# 16",
+      "notes": ""
+    },
+    {
+      "nominal": "2 франка",
+      "nominal_en": "2 francs",
+      "years": "2006",
+      "mints": [],
+      "metal": "нержавеющая сталь",
+      "metal_en": "Stainless Steel",
+      "catalog_numbers": "KM# 17",
+      "notes": ""
+    },
+    {
+      "nominal": "5 франков",
+      "nominal_en": "5 francs",
+      "years": "2003",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 7",
+      "notes": ""
+    },
+    {
+      "nominal": "5 франков",
+      "nominal_en": "5 francs",
+      "years": "2006",
+      "mints": [],
+      "metal": "латунь",
+      "metal_en": "Brass",
+      "catalog_numbers": "KM# 18",
+      "notes": ""
+    },
+    {
+      "nominal": "10 франков",
+      "nominal_en": "10 francs",
+      "years": "2003",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 9",
+      "notes": ""
+    },
+    {
+      "nominal": "10 франков",
+      "nominal_en": "10 francs",
+      "years": "2006",
+      "mints": [],
+      "metal": "латунь",
+      "metal_en": "Brass",
+      "catalog_numbers": "KM# 19",
+      "notes": ""
+    },
+    {
+      "nominal": "25 франков",
+      "nominal_en": "25 francs",
+      "years": "2003",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 10",
+      "notes": ""
+    },
+    {
+      "nominal": "25 франков",
+      "nominal_en": "25 francs",
+      "years": "2006",
+      "mints": [],
+      "metal": "латунь",
+      "metal_en": "Brass",
+      "catalog_numbers": "KM# 20",
+      "notes": ""
+    },
+    {
+      "nominal": "50 франков",
+      "nominal_en": "50 francs",
+      "years": "2003",
+      "mints": [],
+      "metal": "никель",
+      "metal_en": "Nickel",
+      "catalog_numbers": "KM# 11",
+      "notes": ""
+    },
+    {
+      "nominal": "50 франков",
+      "nominal_en": "50 francs",
+      "years": "2006",
+      "mints": [],
+      "metal": "нержавеющая сталь",
+      "metal_en": "Stainless Steel",
+      "catalog_numbers": "KM# 21",
+      "notes": ""
+    },
+    {
+      "nominal": "100 франков",
+      "nominal_en": "100 francs",
+      "years": "2003",
+      "mints": [],
+      "metal": "никель",
+      "metal_en": "Nickel",
+      "catalog_numbers": "KM# 13",
+      "notes": ""
+    },
+    {
+      "nominal": "100 франков",
+      "nominal_en": "100 francs",
+      "years": "2006",
+      "mints": [],
+      "metal": "биметалл: нержавеющая сталь в центре, латунь в кольце",
+      "metal_en": "Bi-Metallic Stainless Steel center in Brass ring",
+      "catalog_numbers": "KM# 15",
+      "notes": ""
+    },
+    {
+      "nominal": "500 франков",
+      "nominal_en": "500 francs",
+      "years": "2006",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 22",
+      "notes": ""
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "series": "FIFA World Cup, England, 2004",
+      "series_en": "FIFA World Cup, England, 2004",
+      "years": "2004",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.900 Silver",
+      "catalog_numbers": "KM# 23",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "series": "Francs in Euro era",
+      "series_en": "Francs in Euro era",
+      "years": "2002",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.900 Silver",
+      "catalog_numbers": "KM# 24",
+      "notes": ""
+    }
+  ],
+  "unstructured_notes": "Секция каталога SCOWC «Central African States» — монетарный союз (общая чеканка государств-участников Banque des États de l'Afrique Centrale: Камерун, Центрально-Африканская Республика, Чад, Конго, Габон, Экваториальная Гвинея), а не одна страна. Номиналы без суффикса CFA — verbatim SCOWC (в отличие от секции Central African Republic «FRANCS CFA»)."
+}

@@ -1,8 +1,57 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** CENTRAL AFRICAN REPUBLIC из SCOWC text-layer, p349 → **14582/15268 (95%)**, 95 стран, integrity 0 (round 69 — последняя закоммиченная; новый файл, +8 записей)
-**Статус сессии:** Round 69 завершён (**CENTRAL AFRICAN REPUBLIC**, новый файл). central_african_republic.json НЕ существовал (проверено git ls-files/Test-Path) → чистый build без merge (урок r61). **8 записей** (circ=0, comm=8): KM#14–21, FRANCS CFA, годы 2013–2015. Секция = pdf p349 (печатная 348): START = CAR-интро «The Central African Republic, a landlocked country…»; END = Central African States-интро «The Central African States, a monetary union comprised…» — секция CAR МАЛЕНЬКАЯ (только 8 памятных монет), затем идёт отдельная секция монетарного союза «Central African States» (L48083–48213, standard coinage KM#7–24). Классификация r47: circ=0 (Silver Plated Copper ×6 WWF + 0.925 Silver ×2 Wildlife/Butterflies — все precious/Subject). Номиналы: «N FRANCS CFA» → ru «N франков CFA» / en «N francs CFA» (латиница CFA — конвенция chad/gabon 22× доминирует над КФА 12×; SCOWC verbatim). Mojibake фикс: KM#15 Subject «ButterÀ ies» → «Butterflies of the World» (\u00c0\s*→'fl'). Ложный header «CHAD 349» (L48134) — за границей END, отсекается. Покрытие: 14574/15260 (95%) → **14582/15268 (95%), 95 стран**. Следующий кандидат: CENTRAL AFRICAN STATES (L48083–48213, секция монетарного союза) — проверить существование central_african_states.json (урок r61).
+**Round:** CENTRAL AFRICAN STATES из SCOWC text-layer, p349–350 → **14598/15284 (95%)**, 96 стран, integrity 0 (round 70 — последняя закоммиченная; новый файл, +16 записей)
+**Статус сессии:** Round 70 завершён (**CENTRAL AFRICAN STATES**, новый файл). central_african_states.json НЕ существовал (проверено git ls-files/Test-Path) → чистый build без merge (урок r61). **16 записей** (circ=14, comm=2): KM#7–24, FRANCS (без суффикса CFA — verbatim SCOWC), годы 2002–2006. Секция = pdf p349–350 (печатная 348–349): START = CAS-интро «The Central African States, a monetary union comprised…»; END = Chad-интро «The Republic of Chad, a landlocked country…». ВАЖНО: это секция МОНЕТАРНОГО СОЮЗА (общая чеканка BEAC: Камерун/CAR/Чад/Конго/Габон/Экваториальная Гвинея), НЕ одна страна — пояснение в unstructured_notes. Классификация r47: circ=14 (base-metal w/o Subject, включая Bi-Metallic KM#15 «нержавеющая сталь в центре, латунь в кольце»); comm=2 (KM#23/24 0.900 Silver + Subject FIFA World Cup/Francs in Euro era). Ложный header «CHAD 349» (L48134) ВНУТРИ секции — отфильтрован NOISE_RE (паттерн r67). Номиналы: bare FRANC → явная «1 франк»/«1 franc»; ru_plural. Покрытие: 14582/15268 (95%) → **14598/15284 (95%), 96 стран**. Следующий кандидат: CHAD (L48214+) — chad.json СУЩЕСТВУЕТ → планировать MERGE (урок r61).
+
+## Completed This Round (round 70)
+
+### ✅ Round 70: CENTRAL AFRICAN STATES из SCOWC 2001-Date (text-layer, НЕ OCR) → **14598/15284 (95%)**, 96 стран, integrity 0 — новый файл, 16 записей (14 оборотных + 2 памятных)
+
+**Выбор кандидата:** CENTRAL AFRICAN STATES (pdf p349–350, печатная 348–349) — следующая секция каталога после Central African Republic.
+
+**⚠️ Ключевая особенность раунда — секция МОНЕТАРНОГО СОЮЗА:** «Central African States» — НЕ одна страна, а общая чеканка государств-участников Banque des États de l'Afrique Centrale (Камерун, Центрально-Африканская Республика, Чад, Конго, Габон, Экваториальная Гвинея). Создан отдельный файл central_african_states.json с пояснением в unstructured_notes (прецедент использования unstructured_notes: 35 файлов).
+
+**Урок r61 применён:** central_african_states.json проверен через `git ls-files`/Test-Path до билда — файл НЕ существует → чистый new-file build (merge не нужен).
+**Урок r64 применён:** STRICT_RE = `^[ \t]*KM#` (MULTILINE) — mid-line фантомы отсекаются.
+
+**Границы:**
+- **START** = CAS-интро «The Central African States, a monetary union comprised of Equatorial Guinea…» (L48083) + MONETARY UNION/STANDARD COINAGE.
+- **END** = Chad-интро «The Republic of Chad, a landlocked country of central Africa…» (L48214).
+- **Ложный header «CHAD 349»** (L48134) — ВНУТРИ секции, над CAS-монетами KM#18–24 после PAGE 350 маркера; тот же паттерн что «CAPE VERDE 345» в r67. Отфильтрован NOISE_RE (CHAD-заголовки обеих ориентаций). Контент под ним — CAS standard coinage (гигантский эланд, легенды BANQUE DES ETATS DE L'AFRIQUE CENTRALE), НЕ Chad.
+- Итог: **16 чанков** (KM#7–24), годы 2002–2006, dropped=0.
+
+**Классификация (правило r47):**
+- **circ=14**: KM#8/16 (Aluminum/Stainless Steel, bare FRANC), KM#7/9/10 (Aluminum-Bronze), KM#18/19/20 (Brass), KM#11/13 (Nickel), KM#17/21 (Stainless Steel), KM#15 (Bi-Metallic Stainless Steel center in Brass ring — base-metal, без Subject → circ по механическому правилу), KM#22 (Copper-Nickel).
+- **comm=2**: KM#23 1000 FRANCS 0.900 Silver «FIFA World Cup, England, 2004» (2004) + KM#24 1000 FRANCS 0.900 Silver «Francs in Euro era» (2002).
+
+**Ключевые решения раунда:**
+1. **Номиналы БЕЗ суффикса CFA** — SCOWC CAS-секция пишет bare «FRANC»/«FRANCS» (verbatim), в отличие от CAR-секции «FRANCS CFA». ru: bare FRANC → явная «1 франк» (конвенция r66); ru_plural: 2 франка, 5/10/25/50/100/500/1000 франков. en: «1 franc», «N francs».
+2. **KM#15 Bi-Metallic** — tm-regex + ring-re-bind: «Bi-Metallic Stainless Steel center in Brass ring» → ru «биметалл: нержавеющая сталь в центре, латунь в кольце». Base-metal (не precious) без Subject → circ.
+3. **KM#11 Note-поле** («Starting in 1996 an extra À ora item…») — mojibake в Note, не извлекается; metal «Nickel» извлечён корректно (mm-regex левое совпадение).
+4. **KM#24 Obv. Legend/Rev. Legend** («BANQUE DES ETATS…», «CAMEROUN.CENTRAFRIQUE…») — в Legend-полях, не извлекаются; Subject «Francs in Euro era» чист.
+
+**Manual validation:** probe (_r70_probe_cas.py): полный дамп всех 16 чанков сверен с raw-текстом (L48083–48213, включая разрыв на PAGE 350). EMPTY metal=0, NO years=0. U+00C0/U+00BF leaks=0. bad-empty=0. БЕЗ Rev-enrichment (r41).
+
+**`central_african_states.json`** (16 записей: **14 оборотных + 2 памятных**). Тиражи не хранятся → notes=''; mints=[]. unstructured_notes — пояснение о монетарном союзе.
+
+**Валидация (`_r70_build_cas.py`):** chunks=16; refs=16 unique; dropped=0 (assert); circ=14/comm=2 (MATCH с probe); rule-check разделён (comm/circ); leaks=0; bad-empty=0; JSON re-parse OK.
+
+**Покрытие:** 14582/15268 (95%, 95 стран) → **+16 записей = 14598/15284 (95%), 96 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only, const). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=96 entries=15284 errors=0` (en-поля: nominal=14912, series=8240, metal=14058), exit=0. Дельты согласованы: +16 entries/nominal_en/metal_en, **+2 series_en** (= KM#23/24 с Subject), +1 страна. Файл скопирован в bin-копии справочников (по 96 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **14598/15284 = 95%**, integrity issues: 0 (все JSON парсятся; numista отсутствует). central_african_states 16/16 = 100% (не в списке gap-стран).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **CHAD (L48214+)**: следующий кандидат. chad.json СУЩЕСТВУЕТ → планировать MERGE (урок r61): сохранить existing + добавить fresh SCOWC-записи без коллизий. Chad-секция начинается с KM#30/20/21 (Silver 500/1000 FRANCS) — проверить пересечение ref-номенклатуры с existing chad.json.
+- **«экудо» vs «эскудо»** (r67): выбрано «экудо». При появлении внешнего неверифицированного источника — пересмотреть (не Numista).
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / USA 12 circulating / Germany 15 / Poland 10 («ZàOTY» mojibake) gaps — document-only.
+
 
 ## Completed This Round (round 69)
 
