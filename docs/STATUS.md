@@ -1,7 +1,43 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** 1 новая страна из SCOWC text-layer (cookislands 940) → **7224/7910 (91%)**, 46 стран, integrity 0 (round 19)
+**Round:** 1 новая страна из SCOWC text-layer (fiji 449) → **7673/8359 (91%)**, 47 стран, integrity 0 (round 20)
+
+## Completed This Round (round 20)
+
+### ✅ Round 20: 1 новая страна из SCOWC 2001-Date (text-layer, НЕ OCR) → **7673/8359 (91%)**, 47 стран, integrity 0
+
+**Источник:** локальный текстовый дамп `scowc_2001_p.txt` (Standard Catalog of World Coins 2001-Date, 13th ed., Krause, 2019 — встроенный текстовый слой PDF, НЕ ocrpdf; по директиве пользователя OCR-данные не используются). **FIJI** выбрана как чистейший decimal-кандидат среди крупнейших несобранных секций (`_probe_r20_s1.py`: reconnoiter ISLE OF MAN 741 / GIBRALTAR 727 / FIJI 474 / KOREA-NORTH 1055). ISLE OF MAN/GIBRALTAR доминируются CROWN + дробными кронами (1/5, 1/25 CROWN) — GB-билдер их не покрывает = сложнее; KOREA-NORTH won/chon + политические темы = выше риск (отложен); **FIJI десятичные доллары/центы → проверенный decimal-билдер Cook Islands (r19)**. Границы уточнены header-зондом (`_probe_r20_s7.py`): FALKLAND ISLANDS → стр. 503, **FIJI → стр. 504–525** (печатные 503–524, заголовки «FIJI 503»…«524 FIJI»), FINLAND → стр. 526+. Все 22 страниц 504–525 — чистый FIJI.
+
+**Контаминация и фильтры:** p504 начало — возможный bleed FALKLAND (CROWN) + не-десятичные токены (CROWN ×5, PACIFIC SOVEREIGN, PENNI'A); все отсекаются decimal-фильтром `^([\d/\.\-]+\s+)?(CENT|CENTS|DOLLAR|DOLLARS)\b`. Итог: **450 KM#-чанков** после decimal+year-фильтра (denom census: 10 DOLLARS ×207, DOLLAR ×137, 2 DOLLARS ×36, 5/50 DOLLARS, центы).
+
+**`fiji.json`** (449: **8 оборотных** + 441 памятных), секция SCOWC FIJI (стр. 503–524):
+- Оборотные (8, ручная сверка `_probe_r20_s2.py`): KM#49a (1 цент, Copper Plated Zinc, 2001—2005, тиражи **5,88/8,03/8,84/9,72 млн** = точно оборотные), KM#50a (2 цента, CP Zinc, 2001—2005, 2,8–7,8 млн), KM#119 (5 центов, Nickel Plated Steel, 2009—2010), KM#121 (20 центов, NPS, 2009—2010), KM#333 (10 центов, NPS, 2012—2013), KM#334 (20 центов, NPS, 2012—2013), KM#335 (50 центов, NPS, 2012—2013), KM#336 (1 доллар, Brass Plated Steel, 2012—2013). **Ключевой фикс:** `BASE_METALS` Initially не содержал `zinc` → KM#49a/50a (миллионные тиражи) ошибочно классифицированы как памятные; добавление `zinc` в BASE_METALS исправило. Правило: десятичный номинал + base metal + без Subject/Series + мультигодные даты (≥2 лет).
+- Памятные (441): доминирует серия мелких 11-мм золотых «мировых достопримечательностей» $10 (KM#298–305, 383–392, 426–440: Matterhorn, Bay of Halong Viet Nam, Amazon Brazil, Monument Valley USA, Pamukkale Turkey, Belem tower Portugal, Coliseum Rome, Christ the Redeemer Rio, Hagia Sophia Istanbul, Statue of Liberty NY, Stonehenge UK, Taj Mahal, Machu Picchu, Kilimanjaro и др.), плюс FIFA World Cup (KM#108 Germany 2006; **KM#154–163 South Africa 2010 tri-metallic**), London Olympics 2012, Sochi 2014, Euro motif, Diamonds of Nature, Aztec Calendar, Year of the Dragon. Номиналы $1–$1000, серебро .999/.925, золото .585/.916/.999/.9999, платина.
+- Переводы: цент/цента/центов, доллар/доллара/долларов; металлы (Copper-Nickel → медно-никелевый сплав (мельхиор), Nickel Plated Steel → никелированная сталь, Brass → латунь, Aluminum-Bronze → алюминиевая бронза, Platinum → платина). Темы (series) — на английском по источнику.
+
+**Фиксы металлов/артефактов (раунд 20, `_probe_r20_s5.py`–`_probe_r20_s8.py`):**
+- **Tri-Metallic (KM#154–163, FIFA South Africa 2010 $1):** состав «Tri-Metallic Copper center, Brass inner ring, Copper-Nickel outer ring» изначально захватывался неполно как «Copper center» (непереведено). Фикс: полный захват Bi/Tri-Metallic-композиции + ru-перевод **«трёхметалл: медный центр, латунное внутреннее кольцо, мельхиоровое внешнее кольцо»** (TRIMETAL_PART_RU).
+- **Metal-переводы:** добавлены `copper`→«медь», `copper plated zinc`→«цинк, покрытый медью»; gender-aware суффикс покрытия (Copper Plated Silver → «медь, **покрытая** серебром», женский род; позолоченный/ая согласуется).
+- **«Rootball»-артефакт:** KM#108 series «XVIII FIFA World Rootball Championship» → очищено до «Football» (изолированный text-layer-артефакт, 1 раз во всём файле; FIFA = football достоверно).
+- **KM#337 «(No Composition)»:** источник явно оставляет состав unspecified (2 доллара, 27.5 mm, Gani Yatu/Peregrine Falcon + Tanoa drinking vessel, 2012—2013). Metal оставлен пустым (честно, без фабрикаций). Единичный случай в FIJI. Принят как source-accurate исключение (аналог приемлемых empty-years раундов).
+- **KM#305 «Map of Estonia» проверено как подлинное:** стр. 519 — заголовок «518 FIJI», KM#305 стоит в непрерывной последовательности фижийских 11-мм золотых landmark-памятных (KM#304 Sossusvlei/Namibia → KM#305 → KM#426 Niagara Falls), десятичный номинал + «Ruler: Elizabeth II». Тематически необычно, но source-faithful и структурно встроено — оставлено (Estonia-bleed невозможен: секции country-ordered, Estonia в E, использует центы не доллары).
+
+**Парсинг/качество (`_r20_build_fiji.py`, зонды `_probe_r20_s*.py`):**
+- Годы: фильтр [2001, 2018] (диапазон FIJI-данных 2001–2017).
+- Артефакты: 1 чанк пропущено (KM#95 «South Pacific Games … Note: Proof like examples», **без таблицы дат** = cross-ref фрагмент).
+- Дедупликация KM#: 0 коллизий.
+- Mojibake: clean_mojibake (À→fl, ¿→fi) + Rootball→Football; **0 артефактов À/¿** в файле.
+- Валидация (`_probe_r20_s3.py`): единственные 2 «структурных проблемы» = KM#337 пустой metal/metal_en (принятое исключение); **0 metal field-label bleed, 0 записей без года, 0 KM# не найдены в секции (page-scoped), 0 mojibake**; circulating-сет = ровно {49a, 50a, 119, 121, 333, 334, 335, 336}; spot-check сверен с raw (все 8 оборотных + памятные выборки: FIFA Germany, London Olympics, Diamonds of Nature, Euro motif).
+- Metal-аудит (`_probe_r20_s5.py`): 24 различимых (metal_en, metal_ru) пар; **0 непереведённых** кроме пустого KM#337.
+
+**Покрытие:** 7224/7910 (91%, 46 стран) → **+449 записей = 7673/8359 (91%), 47 стран**, integrity 0 (`_coverage.py`). russia/sssr 100%, usa 95%. Крупнейшие остаточные пробелы: ukraine 300, canada 72, belgium 30.
+
+**xaml-smoke:** `ReferenceWindow OK countries=47 entries=8359 errors=0` (en-поля: nominal=7987, series=3824, metal=7133), exit=0. Новый файл скопирован в bin-копии справочников (`src/.../bin/.../win-x64/Resources/references` и `tools/xaml-smoke/bin/.../Resources/references`, gitignored) для проверки загрузки; при реальной сборке копируется автоматически (`ReferenceCatalogService` сканирует обе папки, хардкод-списка стран нет).
+
+### App-валидация / Crawler
+- `_coverage.py`: **7673/8359 = 91%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0); второй инстанс не запускался. OCR-данные НЕ использовались.
 
 ## Completed This Round (round 19)
 
