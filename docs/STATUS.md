@@ -113,5 +113,5 @@
 
 ---
 
-**Current HEAD:** 7202e2a (round 6: Krause catalog_numbers fill + Commons crawler enhancements)  
+**Current HEAD:** c1140d6 (round 6: multilingual reference catalogs ru+en, Numista-free)  
 **Backend status:** running (health OK: cuda, vit-h-plus-16)  
