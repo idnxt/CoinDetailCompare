@@ -1,260 +1,260 @@
 {
- "issuer": "slovakia",
- "issuer_ru": "Словакия",
- "issuer_en": "Slovakia",
- "sources": [
-  "https://ru.wikipedia.org/wiki/Монеты_евро_Словакии",
-  "OpenNumismat base_regular_eu.db",
-  "OpenNumismat std_comm_ememorative_eu.db"
- ],
- "catalog_number_structure": "",
- "circulating": [
-  {
-   "nominal": "€0,01",
-   "years": "2009—2017",
-   "mints": [],
-   "metal": "сталь, плакированная медью",
-   "catalog_numbers": "KM# 95",
-   "notes": "",
-   "nominal_en": "1 euro cent",
-   "metal_en": "copper-plated steel"
-  },
-  {
-   "nominal": "€0,02",
-   "years": "2009—2017",
-   "mints": [],
-   "metal": "сталь, плакированная медью",
-   "catalog_numbers": "KM# 96",
-   "notes": "",
-   "nominal_en": "2 euro cents",
-   "metal_en": "copper-plated steel"
-  },
-  {
-   "nominal": "€0,05",
-   "years": "2009—2017",
-   "mints": [],
-   "metal": "сталь, плакированная медью",
-   "catalog_numbers": "KM# 97",
-   "notes": "",
-   "nominal_en": "5 euro cents",
-   "metal_en": "copper-plated steel"
-  },
-  {
-   "nominal": "€0,10",
-   "years": "2009—2017",
-   "mints": [],
-   "metal": "скандинавское золото (медный сплав)",
-   "catalog_numbers": "KM# 98",
-   "notes": "",
-   "nominal_en": "10 euro cents"
-  },
-  {
-   "nominal": "€0,20",
-   "years": "2009—2017",
-   "mints": [],
-   "metal": "скандинавское золото (медный сплав)",
-   "catalog_numbers": "KM# 99",
-   "notes": "",
-   "nominal_en": "20 euro cents"
-  },
-  {
-   "nominal": "€0,50",
-   "years": "2009—2017",
-   "mints": [],
-   "metal": "скандинавское золото (медный сплав)",
-   "catalog_numbers": "KM# 100",
-   "notes": "",
-   "nominal_en": "50 euro cents"
-  },
-  {
-   "nominal": "€1,00",
-   "years": "2009—2017",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — никелевая латунь, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 101",
-   "notes": "",
-   "nominal_en": "1 euro"
-  },
-  {
-   "nominal": "€2,00",
-   "years": "2009—2017",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 102",
-   "notes": "",
-   "nominal_en": "2 euros"
-  }
- ],
- "commemorative": [
-  {
-   "nominal": "",
-   "series": "20 лет с начала Бархатной Революции",
-   "years": "2009",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Монета серии «10 лет Экономическому и валютному союзу»",
-   "years": "2009",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "20 лет формирования Вишеградской группы",
-   "years": "2011",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 981 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Монета серии «10 лет наличному обращению евро»",
-   "years": "2012",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 1 000 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "1150 лет с прибытия византийской миссией Кирилла и Мефодия в Великую Моравию",
-   "years": "2013",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 1 000 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "10 лет со дня вхождения Словакии в ЕС",
-   "years": "2014",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 981 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Монета серии «30 лет флагу Европы»",
-   "years": "2015",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "200 лет со дня рождения Людовита Штура",
-   "years": "2015",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Председательство Словакии в Совете Европейского союза",
-   "years": "2016",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 986 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "550-летие Истрополитанского Университета",
-   "years": "2017",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 987 500 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "25 лет со дня основания Словацкой Республики",
-   "years": "2018",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 985 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "100 лет со дня смерти Милана Растислава Штефаника",
-   "years": "2019",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 986 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "20-летие вступления Словакии в Организацию экономического сотрудничества и развития",
-   "years": "2020",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 989 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "100 лет со дня рождения Александра Дубчека",
-   "years": "2021",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "300-летие постройки первой атмосферной паровой машины на континентальной Европе",
-   "years": "2022",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "200th anniversary of the birth of Ľudovít Štúr",
-   "years": "2015",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 986 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "20th anniversary of the “Day of fight for freedom and democracy”",
-   "years": "2009",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 103",
-   "notes": "Тираж 1 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "30th anniversary of the EU flag",
-   "years": "2015",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 1 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "Ten years of economic and monetary union (EMU) and the birth of the euro",
-   "years": "2009",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 102; KM# 103; KM# 107",
-   "notes": "Тираж 2 500 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  }
- ],
- "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Словакии»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."
+  "issuer": "slovakia",
+  "issuer_ru": "Словакия",
+  "issuer_en": "Slovakia",
+  "sources": [
+    "https://ru.wikipedia.org/wiki/Монеты_евро_Словакии",
+    "OpenNumismat base_regular_eu.db",
+    "OpenNumismat std_comm_ememorative_eu.db"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "€0,01",
+      "years": "2009—2017",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "catalog_numbers": "KM# 95",
+      "notes": "",
+      "nominal_en": "1 euro cent",
+      "metal_en": "copper-plated steel"
+    },
+    {
+      "nominal": "€0,02",
+      "years": "2009—2017",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "catalog_numbers": "KM# 96",
+      "notes": "",
+      "nominal_en": "2 euro cents",
+      "metal_en": "copper-plated steel"
+    },
+    {
+      "nominal": "€0,05",
+      "years": "2009—2017",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "catalog_numbers": "KM# 97",
+      "notes": "",
+      "nominal_en": "5 euro cents",
+      "metal_en": "copper-plated steel"
+    },
+    {
+      "nominal": "€0,10",
+      "years": "2009—2017",
+      "mints": [],
+      "metal": "скандинавское золото (медный сплав)",
+      "catalog_numbers": "KM# 98",
+      "notes": "",
+      "nominal_en": "10 euro cents"
+    },
+    {
+      "nominal": "€0,20",
+      "years": "2009—2017",
+      "mints": [],
+      "metal": "скандинавское золото (медный сплав)",
+      "catalog_numbers": "KM# 99",
+      "notes": "",
+      "nominal_en": "20 euro cents"
+    },
+    {
+      "nominal": "€0,50",
+      "years": "2009—2017",
+      "mints": [],
+      "metal": "скандинавское золото (медный сплав)",
+      "catalog_numbers": "KM# 100",
+      "notes": "",
+      "nominal_en": "50 euro cents"
+    },
+    {
+      "nominal": "€1,00",
+      "years": "2009—2017",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — никелевая латунь, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 101",
+      "notes": "",
+      "nominal_en": "1 euro"
+    },
+    {
+      "nominal": "€2,00",
+      "years": "2009—2017",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 102",
+      "notes": "",
+      "nominal_en": "2 euros"
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "",
+      "series": "20 лет с начала Бархатной Революции",
+      "years": "2009",
+      "mints": [],
+      "catalog_numbers": "KM# 107",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "Монета серии «10 лет Экономическому и валютному союзу»",
+      "years": "2009",
+      "mints": [],
+      "catalog_numbers": "KM# 103",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "20 лет формирования Вишеградской группы",
+      "years": "2011",
+      "mints": [],
+      "catalog_numbers": "KM# 114",
+      "notes": "Тираж 981 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Монета серии «10 лет наличному обращению евро»",
+      "years": "2012",
+      "mints": [],
+      "catalog_numbers": "KM# 120",
+      "notes": "Тираж 1 000 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "1150 лет с прибытия византийской миссией Кирилла и Мефодия в Великую Моравию",
+      "years": "2013",
+      "mints": [],
+      "catalog_numbers": "KM# 128",
+      "notes": "Тираж 1 000 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "10 лет со дня вхождения Словакии в ЕС",
+      "years": "2014",
+      "mints": [],
+      "catalog_numbers": "KM# 134",
+      "notes": "Тираж 981 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Монета серии «30 лет флагу Европы»",
+      "years": "2015",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "200 лет со дня рождения Людовита Штура",
+      "years": "2015",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "Председательство Словакии в Совете Европейского союза",
+      "years": "2016",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": "Тираж 986 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "550-летие Истрополитанского Университета",
+      "years": "2017",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": "Тираж 987 500 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "25 лет со дня основания Словацкой Республики",
+      "years": "2018",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": "Тираж 985 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "100 лет со дня смерти Милана Растислава Штефаника",
+      "years": "2019",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": "Тираж 986 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "20-летие вступления Словакии в Организацию экономического сотрудничества и развития",
+      "years": "2020",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": "Тираж 989 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "100 лет со дня рождения Александра Дубчека",
+      "years": "2021",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "300-летие постройки первой атмосферной паровой машины на континентальной Европе",
+      "years": "2022",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "200th anniversary of the birth of Ľudovít Štúr",
+      "years": "2015",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 986 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "20th anniversary of the “Day of fight for freedom and democracy”",
+      "years": "2009",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 103",
+      "notes": "Тираж 1 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "30th anniversary of the EU flag",
+      "years": "2015",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 1 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "Ten years of economic and monetary union (EMU) and the birth of the euro",
+      "years": "2009",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 103",
+      "notes": "Тираж 2 500 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    }
+  ],
+  "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Словакии»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."
 }

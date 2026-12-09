@@ -63,3 +63,5 @@ tools/catpdfs/*
 !tools/catpdfs/_dedup_refs.py
 !tools/catpdfs/_fill_all.py
 !tools/catpdfs/_fill_en.py
+!tools/catpdfs/_manual_map.py
+!tools/catpdfs/_apply_manual.py

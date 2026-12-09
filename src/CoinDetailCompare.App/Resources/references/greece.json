@@ -1,460 +1,460 @@
 {
- "issuer": "greece",
- "issuer_ru": "Греция",
- "issuer_en": "Greece",
- "sources": [
-  "https://ru.wikipedia.org/wiki/Монеты_евро_Греции",
-  "OpenNumismat base_regular_eu.db",
-  "OpenNumismat std_comm_ememorative_eu.db"
- ],
- "catalog_number_structure": "",
- "circulating": [
-  {
-   "nominal": "€0,01",
-   "years": "2002—2016",
-   "mints": [],
-   "metal": "сталь, плакированная медью",
-   "catalog_numbers": "KM# 181",
-   "notes": "",
-   "nominal_en": "1 euro cent",
-   "metal_en": "copper-plated steel"
-  },
-  {
-   "nominal": "€0,02",
-   "years": "2002—2016",
-   "mints": [],
-   "metal": "сталь, плакированная медью",
-   "catalog_numbers": "KM# 182",
-   "notes": "",
-   "nominal_en": "2 euro cents",
-   "metal_en": "copper-plated steel"
-  },
-  {
-   "nominal": "€0,05",
-   "years": "2002—2016",
-   "mints": [],
-   "metal": "сталь, плакированная медью",
-   "catalog_numbers": "KM# 183",
-   "notes": "",
-   "nominal_en": "5 euro cents",
-   "metal_en": "copper-plated steel"
-  },
-  {
-   "nominal": "€0,10",
-   "years": "2002—2016",
-   "mints": [],
-   "metal": "скандинавское золото (медный сплав)",
-   "catalog_numbers": "KM# 184",
-   "notes": "",
-   "nominal_en": "10 euro cents"
-  },
-  {
-   "nominal": "€0,20",
-   "years": "2002—2016",
-   "mints": [],
-   "metal": "скандинавское золото (медный сплав)",
-   "catalog_numbers": "KM# 185",
-   "notes": "",
-   "nominal_en": "20 euro cents"
-  },
-  {
-   "nominal": "€0,50",
-   "years": "2002—2016",
-   "mints": [],
-   "metal": "скандинавское золото (медный сплав)",
-   "catalog_numbers": "KM# 186",
-   "notes": "",
-   "nominal_en": "50 euro cents"
-  },
-  {
-   "nominal": "€1,00",
-   "years": "2002—2016",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — никелевая латунь, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 187",
-   "notes": "",
-   "nominal_en": "1 euro"
-  },
-  {
-   "nominal": "€2,00",
-   "years": "2002—2016",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 188",
-   "notes": "",
-   "nominal_en": "2 euros"
-  }
- ],
- "commemorative": [
-  {
-   "nominal": "",
-   "series": "Летние Олимпийские игры 2004 в Афинах",
-   "years": "2004",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 35 000 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Монета серии «50-летие подписания Римского договора»",
-   "years": "2007",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 4 000 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Монета серии «10 лет Экономическому и валютному союзу»",
-   "years": "2009",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 4 000 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "2500 лет Марафонской битве",
-   "years": "2010",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 2 492 500 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Всемирные Специальные Олимпийские игры",
-   "years": "2011",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 995 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Монета серии «10 лет наличному обращению евро»",
-   "years": "2012",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 1 000 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "2400 лет с основания Платоновской Академии",
-   "years": "2013",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "100-летие воссоединения Крита с Грецией",
-   "years": "2013",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "400-летняя годовщина со дня смерти Эль Греко",
-   "years": "2014",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "150 лет союзу Ионических островов и Греции",
-   "years": "2014",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "75 лет со дня смерти Спиридона Луиса",
-   "years": "2015",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "серия «30 лет флагу Европы»",
-   "years": "2015",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "120 лет со дня рождения Димитриса Митропулоса",
-   "years": "2016",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "150-летие холокоста монастыря Аркади",
-   "years": "2016",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "60 лет со дня смерти Никоса Казандзакиса",
-   "years": "2017",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Филиппы",
-   "years": "2017",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "75 лет со дня смерти Костиса Паламаса",
-   "years": "2018",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "70 лет с момента присоединения архипелага Додеканес к Греции",
-   "years": "2018",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "100 лет со дня рождения Манолиса Андроникоса",
-   "years": "2019",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "150 лет со дня смерти Андреаса Калваса",
-   "years": "2019",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "2500 лет битве при Фермопилах 480 года до н. э.",
-   "years": "2020",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "100-летие присоединения Западной Фракии к Греции",
-   "years": "2020",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "200 лет Греческой революции",
-   "years": "2021",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 1 500 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "200-летие первой греческой Конституции",
-   "years": "2022",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "35-летие европейской программе Erasmus",
-   "years": "2022",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "100 years since the union of Thrace with Greece",
-   "years": "2020",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "100th anniversary of the accession of Crete to Greece",
-   "years": "2013",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 215; KM# 252; KM# 253",
-   "notes": "Тираж 742 500 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "120 years from the birth of Dimitri Mitropoulos",
-   "years": "2016",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 280; KM# 281",
-   "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "150 years from the Arkadi Monastery Torching",
-   "years": "2016",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 281",
-   "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro",
-   "series_en": "150th Anniversary - Siege of Monastery of"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "150th anniversary of the Union of the Ionian Islands to Greece",
-   "years": "2014",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 269",
-   "notes": "Тираж 742 500 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro",
-   "series_en": "150th Anniversary Incorporation of Ionian"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "2400th anniversary of the Platonic Academy",
-   "years": "2013",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 215; KM# 252; KM# 253",
-   "notes": "Тираж 742 500 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "2500 years since the Battle of Thermopylae",
-   "years": "2020",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "30th anniversary of the EU flag",
-   "years": "2015",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 271; KM# 272",
-   "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "400th anniversary of the Death of Domenikos Theotokopoulos \"El Greco\"",
-   "years": "2014",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 215; KM# 259; KM# 260; KM# 269",
-   "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "60 years in memoriam of Nikos Kazantzakis",
-   "years": "2017",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "70 years since the union of the Dodecanese",
-   "years": "2018",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "75 years in memoriam of Spyros Louis",
-   "years": "2015",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 271; KM# 272",
-   "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "Andreas Kalvos — 150 years in memoriam",
-   "years": "2019",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "Archaeological site of Philippi",
-   "years": "2017",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "Centenary of the birth of Manolis Andronicos",
-   "years": "2019",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "Kostis Palamas – 75 years in memoriam",
-   "years": "2018",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  }
- ],
- "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Греции»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."
+  "issuer": "greece",
+  "issuer_ru": "Греция",
+  "issuer_en": "Greece",
+  "sources": [
+    "https://ru.wikipedia.org/wiki/Монеты_евро_Греции",
+    "OpenNumismat base_regular_eu.db",
+    "OpenNumismat std_comm_ememorative_eu.db"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "€0,01",
+      "years": "2002—2016",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "catalog_numbers": "KM# 181",
+      "notes": "",
+      "nominal_en": "1 euro cent",
+      "metal_en": "copper-plated steel"
+    },
+    {
+      "nominal": "€0,02",
+      "years": "2002—2016",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "catalog_numbers": "KM# 182",
+      "notes": "",
+      "nominal_en": "2 euro cents",
+      "metal_en": "copper-plated steel"
+    },
+    {
+      "nominal": "€0,05",
+      "years": "2002—2016",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "catalog_numbers": "KM# 183",
+      "notes": "",
+      "nominal_en": "5 euro cents",
+      "metal_en": "copper-plated steel"
+    },
+    {
+      "nominal": "€0,10",
+      "years": "2002—2016",
+      "mints": [],
+      "metal": "скандинавское золото (медный сплав)",
+      "catalog_numbers": "KM# 184",
+      "notes": "",
+      "nominal_en": "10 euro cents"
+    },
+    {
+      "nominal": "€0,20",
+      "years": "2002—2016",
+      "mints": [],
+      "metal": "скандинавское золото (медный сплав)",
+      "catalog_numbers": "KM# 185",
+      "notes": "",
+      "nominal_en": "20 euro cents"
+    },
+    {
+      "nominal": "€0,50",
+      "years": "2002—2016",
+      "mints": [],
+      "metal": "скандинавское золото (медный сплав)",
+      "catalog_numbers": "KM# 186",
+      "notes": "",
+      "nominal_en": "50 euro cents"
+    },
+    {
+      "nominal": "€1,00",
+      "years": "2002—2016",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — никелевая латунь, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 187",
+      "notes": "",
+      "nominal_en": "1 euro"
+    },
+    {
+      "nominal": "€2,00",
+      "years": "2002—2016",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 188",
+      "notes": "",
+      "nominal_en": "2 euros"
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "",
+      "series": "Летние Олимпийские игры 2004 в Афинах",
+      "years": "2004",
+      "mints": [],
+      "catalog_numbers": "KM# 209",
+      "notes": "Тираж 35 000 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Монета серии «50-летие подписания Римского договора»",
+      "years": "2007",
+      "mints": [],
+      "catalog_numbers": "KM# 216",
+      "notes": "Тираж 4 000 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Монета серии «10 лет Экономическому и валютному союзу»",
+      "years": "2009",
+      "mints": [],
+      "catalog_numbers": "KM# 227",
+      "notes": "Тираж 4 000 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "2500 лет Марафонской битве",
+      "years": "2010",
+      "mints": [],
+      "catalog_numbers": "KM# 236",
+      "notes": "Тираж 2 492 500 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Всемирные Специальные Олимпийские игры",
+      "years": "2011",
+      "mints": [],
+      "catalog_numbers": "KM# 239",
+      "notes": "Тираж 995 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Монета серии «10 лет наличному обращению евро»",
+      "years": "2012",
+      "mints": [],
+      "catalog_numbers": "KM# 245",
+      "notes": "Тираж 1 000 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "2400 лет с основания Платоновской Академии",
+      "years": "2013",
+      "mints": [],
+      "catalog_numbers": "KM# 252",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "100-летие воссоединения Крита с Грецией",
+      "years": "2013",
+      "mints": [],
+      "catalog_numbers": "KM# 253",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "400-летняя годовщина со дня смерти Эль Греко",
+      "years": "2014",
+      "mints": [],
+      "catalog_numbers": "KM# 259",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "150 лет союзу Ионических островов и Греции",
+      "years": "2014",
+      "mints": [],
+      "catalog_numbers": "KM# 269",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "75 лет со дня смерти Спиридона Луиса",
+      "years": "2015",
+      "mints": [],
+      "catalog_numbers": "KM# 271",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "серия «30 лет флагу Европы»",
+      "years": "2015",
+      "mints": [],
+      "catalog_numbers": "KM# 272",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "120 лет со дня рождения Димитриса Митропулоса",
+      "years": "2016",
+      "mints": [],
+      "catalog_numbers": "KM# 280",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "150-летие холокоста монастыря Аркади",
+      "years": "2016",
+      "mints": [],
+      "catalog_numbers": "KM# 281",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "60 лет со дня смерти Никоса Казандзакиса",
+      "years": "2017",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "Филиппы",
+      "years": "2017",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "75 лет со дня смерти Костиса Паламаса",
+      "years": "2018",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "70 лет с момента присоединения архипелага Додеканес к Греции",
+      "years": "2018",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "100 лет со дня рождения Манолиса Андроникоса",
+      "years": "2019",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "150 лет со дня смерти Андреаса Калваса",
+      "years": "2019",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "2500 лет битве при Фермопилах 480 года до н. э.",
+      "years": "2020",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "100-летие присоединения Западной Фракии к Греции",
+      "years": "2020",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "200 лет Греческой революции",
+      "years": "2021",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": "Тираж 1 500 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "200-летие первой греческой Конституции",
+      "years": "2022",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "35-летие европейской программе Erasmus",
+      "years": "2022",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "100 years since the union of Thrace with Greece",
+      "years": "2020",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "100th anniversary of the accession of Crete to Greece",
+      "years": "2013",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 253",
+      "notes": "Тираж 742 500 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "120 years from the birth of Dimitri Mitropoulos",
+      "years": "2016",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 280",
+      "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "150 years from the Arkadi Monastery Torching",
+      "years": "2016",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 281",
+      "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro",
+      "series_en": "150th Anniversary - Siege of Monastery of"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "150th anniversary of the Union of the Ionian Islands to Greece",
+      "years": "2014",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 269",
+      "notes": "Тираж 742 500 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro",
+      "series_en": "150th Anniversary Incorporation of Ionian"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "2400th anniversary of the Platonic Academy",
+      "years": "2013",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 252",
+      "notes": "Тираж 742 500 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "2500 years since the Battle of Thermopylae",
+      "years": "2020",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "30th anniversary of the EU flag",
+      "years": "2015",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 272",
+      "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "400th anniversary of the Death of Domenikos Theotokopoulos \"El Greco\"",
+      "years": "2014",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 259",
+      "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "60 years in memoriam of Nikos Kazantzakis",
+      "years": "2017",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "70 years since the union of the Dodecanese",
+      "years": "2018",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "75 years in memoriam of Spyros Louis",
+      "years": "2015",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 271",
+      "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "Andreas Kalvos — 150 years in memoriam",
+      "years": "2019",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "Archaeological site of Philippi",
+      "years": "2017",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "Centenary of the birth of Manolis Andronicos",
+      "years": "2019",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "Kostis Palamas – 75 years in memoriam",
+      "years": "2018",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 750 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    }
+  ],
+  "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Греции»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."
 }

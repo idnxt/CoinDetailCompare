@@ -78,6 +78,9 @@ for (int i = start; i < start + n; i++)
     writer.Flush();
 }
 
+// Sentinel-маркер полного завершения (для resumable-батча: файл с этим
+// маркером считается готовым и пропускается при повторном запуске).
+writer.WriteLine("=== OCR COMPLETE ===");
 writer.Close();
 Console.WriteLine($"DONE -> {outPath} ({n} pages, errors={errCount}, {sw.Elapsed:hh\\:mm\\:ss})");
 return 0;

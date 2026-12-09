@@ -1,7 +1,32 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** NACAP North-America source + OCR tooling for scanned catalogs (round 7)
+**Round:** European manual catalog fill + polluted multi-ref cleanup (round 8)
+
+## Completed This Round (round 8)
+
+### ✅ Round 8: manual validated fills — total 1751 → **1924/2682 (71%)**, integrity 0
+Manual mappings (`_manual_map.py`, apply via `_apply_manual.py --dry` then apply; each pair checked: year ∩ candidate years, theme ↔ SCOWC subject / DB / raw text / web):
+- **BE +13, LU +15, FI +19, DE +20, GR +14** (earlier sessions, committed here): eurozone €2 commemoratives through SCOWC coverage end.
+- **IT +21, SM +12, VA +12**: San Marino KM#294–296 numbering anomaly is REAL in SCOWC (web-verified; scowc_1901_2000 holds LIRA KM#294-296 1993 vs scowc_2001_p EURO KM#294-296 2013-2014 — real Krause fork); year warnings vs ['1993'] are false positives. Italy #19 years='2200' / #21 years='2000' = corrupted reference data (Plautus «2200 лет»); #21 Livy NOT fillable (no Livius €2 in raw text). Cross-country ref collisions normal (Italy KM#358=Boccaccio AND Vatican KM#358=75th Founding; Italy KM#411=St.Mark's AND Vatican KM#411=DINER).
+- **SI +8**: KM#106 (Rome Treaty 2007) / 80 (Trubar 2008, «Tubar» ligature artifact) / 82 (EMU 2009) / 94 (Botanical Gardens 2010) / 100 (Rozman-Stane 2011, «Razman») / 107 (Euro coinage 2012) / 112 (Postojna Cave 2013) / 117 (Barbara of Celje coronation 600th, raw text «Obv: Barbara von Celje»). Slovenia [3 EURO]/[30 EURO]/[100 EURO] SCOWC groups = catalog oddity (no such € denominations exist; subjects never intersect reference themes — never map).
+- **PT +12**: commemoratives KM#771/772/784/**786→#3, 785→#4** (order swapped vs ref!) /796/804/813/812/848; circulating €0.01→KM#740, €0.02→KM#741 (single design type 2002–2014+; mint sets MS32 2002 «KM#740-747», PS51 2008 «KM#740-742, 763-767»).
+- **ES +13**: KM#1063 (Don Quixote, mintage 8,000,000 = notes EXACT) / 1130 (Rome Treaty 7.935M≈8M) / **1142.1** (EMU — main «Small Stars» variant; .2 «Large Stars» rare, not main type) / 1152 (Cordoba) / 1184 (Alhambra ~7.9M≈8M) / 1252 (Euro coinage) / 1254 (Burgos) / 1305 (Escorial) / 1306 (Park Güell) / 1325 (abdication, two heads, 12M) / 1338 (EU flag) / 1337 (Altamira bison, 8M) / **1375 (Segovia — SCOWC dates it 2015 but web-verified = 2016: eurocoinscatalog «KM#1375 = Segovia = 2016», mintage 3,400,000 = notes EXACT; BOE announcement Sept 2015 explains SCOWC's year; year warning is a false positive)**. KM#1328 (Felipe VI head) = circulating type, not commemorative. Spain €2 coverage ends KM#1375 → #13–18 + en dupes unfillable.
+- **SK +6**: KM#107 (Velvet Revolution 20th) / 103 (EMU) / 114 (Visegrad 20th) / 120 (Euro coinage) / **128** (Cyrillic & Methodius, empty subject in JSON — raw text «Obv: Saints Cyril and Methodius», 1M) / **134** («Slovakia's entry into the European Union, 10th Anniversary» — raw text; ref wording «10 лет со дня вхождения Словакии в ЕС» = same subject). KM#102 = circulating type.
+- **FR +9**: KM#1460 (Rome Treaty) / 1459 (EU Presidency; KM#1542 «5th Republic 50th» = second 2008 coin, not our theme) / 1590 (EMU) / 1676 (June 18th Appeal 70th) / 1789 (Music Day 30th) / 1894 (Abbé Pierre) / 1846 (Euro coinage) / 2094 (French-German Friendship 50th) / 2102 (Coubertin 150th). France anomalous denoms ('10 EURO' x330, '1-1/2 EURO' x108) = silver/gold parse artifacts, do not affect €2 matching. Coverage ends KM#2281 (2016).
+
+### ✅ Round 8: Portugal spillover fix (`_fix_pt_spill.py`, applied to `scowc_2001_p.json`)
+7 entries moved POLAND→PORTUGAL (KM#631a, KM#634.1, KM#733, KM#733a, KM#734, KM#740, KM#741); KM#741 dates restored to full 2002–2014. Root cause: PORTUGAL section starts mid-page with intro text only (no all-caps header) → first detected header is «PORTUGAL 1129» (PDF p.1130), everything before leaked to POLAND. Parser root cause NOT fixed (regeneration would reintroduce the bug) — surgical JSON fix only; poland.json verified uncontaminated (no hits for those refs).
+
+### ✅ Round 8: polluted multi-ref cleanup — batches 1–2 (66 entries corrected, 0 skipped)
+Auto-matcher had dumped ALL same-year candidates into `catalog_numbers` for en-dupe/series entries. Resolved via verified mappings / direct subject matches / elimination (exact year's commemorative count minus already-assigned):
+- Batch 1 (+3): france#9→KM#1894 (Abbé Pierre), portugal#11→KM#873 (Brandão), portugal#12→KM#850 (Red Cross).
+- Batch 2 (+63): BE #29/39/45/46; FI #26/27/30/31/32/33/34/36/42/43 + **#35 CLEARED** (EU-flag 2015: Finland has NO SCOWC record — only FR/DE/GR/IT/ES; coin is real per web check, KM# awaited from UWC OCR); FR #18→KM#2174 (D-Day), #26→KM#1846; DE #31/32/33/39/44/45/46/47; GR #26/27/30/32/33/36; IT #25/28/29/30/32/34/37/39/42/44/45; LU #31→KM#95, **#32→KM#106 & #33→KM#121 (elimination: KM#93 = regular type 2007-2013; 2009 has exactly two €2 — EMU=107→#34; 2012 has three — 119→#35, wedding=120→#37)**, #34/35/37; PT #15/16/18/20/25/29/30/31; SM #20→KM#296 (Bramante), #28→KM#295 (Puccini); SK #18→KM#103; ES #22→KM#1337, #23→KM#1325, #24→KM#1306, #26→KM#1252.
+- Coverage effect: −1 (finland#35 cleared as unvalidated garbage). Integrity re-check: 0 issues; all Krause refs resolve in volumes.
+
+### ✅ Round 8: OCR batch (running) + crawler
+- OCR batch over 6 scans (UWC 625p, COEATUK 128p, Konros 80p, DengiRU 50p, SKMRU_1 545p, SKMRU_2 520p) → `E:\ai_tmpCat\ocr_out\*.txt`; resumable (sentinel «=== OCR COMPLETE ===», skip logic, orphan-PID kill before rebuild). RedBook_63 OCR'd = price guide with ZERO KM# tokens → skipped.
+- Commons crawler: single instance still running (not restarted, no second instance).
 
 ## Completed This Round (round 7)
 

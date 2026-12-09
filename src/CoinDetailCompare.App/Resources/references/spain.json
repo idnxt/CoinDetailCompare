@@ -1,338 +1,338 @@
 {
- "issuer": "spain",
- "issuer_ru": "Испания",
- "issuer_en": "Spain",
- "sources": [
-  "https://ru.wikipedia.org/wiki/Монеты_евро_Испании",
-  "OpenNumismat base_regular_eu.db",
-  "OpenNumismat std_comm_ememorative_eu.db"
- ],
- "catalog_number_structure": "",
- "circulating": [
-  {
-   "nominal": "€0,01",
-   "years": "1999—2017",
-   "mints": [],
-   "metal": "сталь, плакированная медью",
-   "catalog_numbers": "KM# 1040",
-   "notes": "",
-   "nominal_en": "1 euro cent",
-   "metal_en": "copper-plated steel"
-  },
-  {
-   "nominal": "€0,02",
-   "years": "1999—2017",
-   "mints": [],
-   "metal": "сталь, плакированная медью",
-   "catalog_numbers": "KM# 1041",
-   "notes": "",
-   "nominal_en": "2 euro cents",
-   "metal_en": "copper-plated steel"
-  },
-  {
-   "nominal": "€0,05",
-   "years": "1999—2017",
-   "mints": [],
-   "metal": "сталь, плакированная медью",
-   "catalog_numbers": "KM# 1042",
-   "notes": "",
-   "nominal_en": "5 euro cents",
-   "metal_en": "copper-plated steel"
-  },
-  {
-   "nominal": "€0,10",
-   "years": "1999—2017",
-   "mints": [],
-   "metal": "скандинавское золото (медный сплав)",
-   "catalog_numbers": "KM# 1043",
-   "notes": "",
-   "nominal_en": "10 euro cents"
-  },
-  {
-   "nominal": "€0,20",
-   "years": "1999—2017",
-   "mints": [],
-   "metal": "скандинавское золото (медный сплав)",
-   "catalog_numbers": "KM# 1044",
-   "notes": "",
-   "nominal_en": "20 euro cents"
-  },
-  {
-   "nominal": "€0,50",
-   "years": "1999—2017",
-   "mints": [],
-   "metal": "скандинавское золото (медный сплав)",
-   "catalog_numbers": "KM# 1045",
-   "notes": "",
-   "nominal_en": "50 euro cents"
-  },
-  {
-   "nominal": "€1,00",
-   "years": "1999—2017",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — никелевая латунь, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 1046",
-   "notes": "",
-   "nominal_en": "1 euro"
-  },
-  {
-   "nominal": "€2,00",
-   "years": "1999—2017",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 1047",
-   "notes": "",
-   "nominal_en": "2 euros"
-  }
- ],
- "commemorative": [
-  {
-   "nominal": "",
-   "series": "400-летие первого издания романа \"Дон–Кихот\" Мигеля Сервантеса",
-   "years": "2005",
-   "mints": [
-    "Madrid"
-   ],
-   "catalog_numbers": "",
-   "notes": "Тираж 8 000 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Монета серии «Римский договор»",
-   "years": "2007",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 8 000 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Монета серии «10 лет Экономическому и валютному союзу»",
-   "years": "2009",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 7 900 500 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Исторический центр города Кордова",
-   "years": "2010",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 3 915 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Альгамбра, Хенералифе и Альбасин в Гранаде",
-   "years": "2011",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 7 927 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Монета серии «10 лет наличному обращению евро»",
-   "years": "2012",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Кафедральный собор в Бургосе",
-   "years": "2012",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Монастырь Эскориал",
-   "years": "2013",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 8 000 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Парк Гуэль в Барселоне",
-   "years": "2014",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Передача Хуаном Карлосом I трона Филиппу VI",
-   "years": "2014",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Монета серии «30 лет флагу Европы»",
-   "years": "2015",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Пещера Альтамира в Кантабрии",
-   "years": "2015",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Старинный город Сеговия",
-   "years": "2016",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 3 400 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Церкви Астурии",
-   "years": "2017",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 500 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "50 лет со дня рождения короля Испании Филиппа VI",
-   "years": "2018",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Город Сантьяго-де-Компостела",
-   "years": "2018",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Исторический центр Авилы",
-   "years": "2019",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 500 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Памятники стиля мудехар в Арагоне",
-   "years": "2020",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 4 000 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Исторический город Толедо",
-   "years": "2021",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 4 000 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "30th anniversary of the EU flag",
-   "years": "2015",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 1338",
-   "notes": "Тираж 430 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro",
-   "series_en": "30th Anniversary"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "50th anniversary of King FELIPE VI",
-   "years": "2018",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 400 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "Burgos Cathedral",
-   "years": "2012",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 1254",
-   "notes": "Тираж 7 920 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro",
-   "series_en": "Burgos Cathedral"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "Cave of Altamira",
-   "years": "2015",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 1328; KM# 1337; KM# 1338; KM# 1375",
-   "notes": "Тираж 8 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "King Felipe VI's Succession to the Throne",
-   "years": "2014",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 1151; KM# 1306; KM# 1325",
-   "notes": "Тираж 12 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "Park Güell, Work of Antoni Gaudí",
-   "years": "2014",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 1151; KM# 1306; KM# 1325",
-   "notes": "Тираж 3 911 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "Santiago",
-   "years": "2018",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 300 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "Ten years of the Euro",
-   "years": "2012",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 1151; KM# 1252; KM# 1254",
-   "notes": "Тираж 8 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  }
- ],
- "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Испании»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."
+  "issuer": "spain",
+  "issuer_ru": "Испания",
+  "issuer_en": "Spain",
+  "sources": [
+    "https://ru.wikipedia.org/wiki/Монеты_евро_Испании",
+    "OpenNumismat base_regular_eu.db",
+    "OpenNumismat std_comm_ememorative_eu.db"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "€0,01",
+      "years": "1999—2017",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "catalog_numbers": "KM# 1040",
+      "notes": "",
+      "nominal_en": "1 euro cent",
+      "metal_en": "copper-plated steel"
+    },
+    {
+      "nominal": "€0,02",
+      "years": "1999—2017",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "catalog_numbers": "KM# 1041",
+      "notes": "",
+      "nominal_en": "2 euro cents",
+      "metal_en": "copper-plated steel"
+    },
+    {
+      "nominal": "€0,05",
+      "years": "1999—2017",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "catalog_numbers": "KM# 1042",
+      "notes": "",
+      "nominal_en": "5 euro cents",
+      "metal_en": "copper-plated steel"
+    },
+    {
+      "nominal": "€0,10",
+      "years": "1999—2017",
+      "mints": [],
+      "metal": "скандинавское золото (медный сплав)",
+      "catalog_numbers": "KM# 1043",
+      "notes": "",
+      "nominal_en": "10 euro cents"
+    },
+    {
+      "nominal": "€0,20",
+      "years": "1999—2017",
+      "mints": [],
+      "metal": "скандинавское золото (медный сплав)",
+      "catalog_numbers": "KM# 1044",
+      "notes": "",
+      "nominal_en": "20 euro cents"
+    },
+    {
+      "nominal": "€0,50",
+      "years": "1999—2017",
+      "mints": [],
+      "metal": "скандинавское золото (медный сплав)",
+      "catalog_numbers": "KM# 1045",
+      "notes": "",
+      "nominal_en": "50 euro cents"
+    },
+    {
+      "nominal": "€1,00",
+      "years": "1999—2017",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — никелевая латунь, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 1046",
+      "notes": "",
+      "nominal_en": "1 euro"
+    },
+    {
+      "nominal": "€2,00",
+      "years": "1999—2017",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 1047",
+      "notes": "",
+      "nominal_en": "2 euros"
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "",
+      "series": "400-летие первого издания романа \"Дон–Кихот\" Мигеля Сервантеса",
+      "years": "2005",
+      "mints": [
+        "Madrid"
+      ],
+      "catalog_numbers": "KM# 1063",
+      "notes": "Тираж 8 000 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Монета серии «Римский договор»",
+      "years": "2007",
+      "mints": [],
+      "catalog_numbers": "KM# 1130",
+      "notes": "Тираж 8 000 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Монета серии «10 лет Экономическому и валютному союзу»",
+      "years": "2009",
+      "mints": [],
+      "catalog_numbers": "KM# 1142.1",
+      "notes": "Тираж 7 900 500 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Исторический центр города Кордова",
+      "years": "2010",
+      "mints": [],
+      "catalog_numbers": "KM# 1152",
+      "notes": "Тираж 3 915 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Альгамбра, Хенералифе и Альбасин в Гранаде",
+      "years": "2011",
+      "mints": [],
+      "catalog_numbers": "KM# 1184",
+      "notes": "Тираж 7 927 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Монета серии «10 лет наличному обращению евро»",
+      "years": "2012",
+      "mints": [],
+      "catalog_numbers": "KM# 1252",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "Кафедральный собор в Бургосе",
+      "years": "2012",
+      "mints": [],
+      "catalog_numbers": "KM# 1254",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "Монастырь Эскориал",
+      "years": "2013",
+      "mints": [],
+      "catalog_numbers": "KM# 1305",
+      "notes": "Тираж 8 000 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Парк Гуэль в Барселоне",
+      "years": "2014",
+      "mints": [],
+      "catalog_numbers": "KM# 1306",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "Передача Хуаном Карлосом I трона Филиппу VI",
+      "years": "2014",
+      "mints": [],
+      "catalog_numbers": "KM# 1325",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "Монета серии «30 лет флагу Европы»",
+      "years": "2015",
+      "mints": [],
+      "catalog_numbers": "KM# 1338",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "Пещера Альтамира в Кантабрии",
+      "years": "2015",
+      "mints": [],
+      "catalog_numbers": "KM# 1337",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "Старинный город Сеговия",
+      "years": "2016",
+      "mints": [],
+      "catalog_numbers": "KM# 1375",
+      "notes": "Тираж 3 400 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Церкви Астурии",
+      "years": "2017",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": "Тираж 500 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "50 лет со дня рождения короля Испании Филиппа VI",
+      "years": "2018",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "Город Сантьяго-де-Компостела",
+      "years": "2018",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "Исторический центр Авилы",
+      "years": "2019",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": "Тираж 500 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Памятники стиля мудехар в Арагоне",
+      "years": "2020",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": "Тираж 4 000 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Исторический город Толедо",
+      "years": "2021",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": "Тираж 4 000 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "30th anniversary of the EU flag",
+      "years": "2015",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 1338",
+      "notes": "Тираж 430 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro",
+      "series_en": "30th Anniversary"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "50th anniversary of King FELIPE VI",
+      "years": "2018",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 400 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "Burgos Cathedral",
+      "years": "2012",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 1254",
+      "notes": "Тираж 7 920 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro",
+      "series_en": "Burgos Cathedral"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "Cave of Altamira",
+      "years": "2015",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 1337",
+      "notes": "Тираж 8 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "King Felipe VI's Succession to the Throne",
+      "years": "2014",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 1325",
+      "notes": "Тираж 12 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "Park Güell, Work of Antoni Gaudí",
+      "years": "2014",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 1306",
+      "notes": "Тираж 3 911 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "Santiago",
+      "years": "2018",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 300 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "Ten years of the Euro",
+      "years": "2012",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 1252",
+      "notes": "Тираж 8 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    }
+  ],
+  "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Испании»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."
 }

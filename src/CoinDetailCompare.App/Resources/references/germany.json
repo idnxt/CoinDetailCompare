@@ -1,716 +1,716 @@
 {
- "issuer": "germany",
- "issuer_ru": "Германия",
- "issuer_en": "Germany",
- "sources": [
-  "https://ru.wikipedia.org/wiki/Монеты_евро_Германии",
-  "OpenNumismat base_regular_eu.db",
-  "OpenNumismat std_comm_ememorative_eu.db"
- ],
- "catalog_number_structure": "",
- "circulating": [
-  {
-   "nominal": "€0,01",
-   "years": "2002—2017",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "metal": "сталь, плакированная медью",
-   "catalog_numbers": "KM# 207",
-   "notes": "",
-   "nominal_en": "1 euro cent",
-   "metal_en": "copper-plated steel"
-  },
-  {
-   "nominal": "€0,02",
-   "years": "2002—2017",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "metal": "сталь, плакированная медью",
-   "catalog_numbers": "KM# 208",
-   "notes": "",
-   "nominal_en": "2 euro cents",
-   "metal_en": "copper-plated steel"
-  },
-  {
-   "nominal": "€0,05",
-   "years": "2002—2017",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "metal": "сталь, плакированная медью",
-   "catalog_numbers": "KM# 209",
-   "notes": "",
-   "nominal_en": "5 euro cents",
-   "metal_en": "copper-plated steel"
-  },
-  {
-   "nominal": "€0,10",
-   "years": "2002—2017",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "metal": "скандинавское золото (медный сплав)",
-   "catalog_numbers": "KM# 210",
-   "notes": "",
-   "nominal_en": "10 euro cents"
-  },
-  {
-   "nominal": "€0,20",
-   "years": "2002—2017",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "metal": "скандинавское золото (медный сплав)",
-   "catalog_numbers": "KM# 211; KM# 255",
-   "notes": "",
-   "nominal_en": "20 euro cents"
-  },
-  {
-   "nominal": "€0,50",
-   "years": "2002—2017",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "metal": "скандинавское золото (медный сплав)",
-   "catalog_numbers": "KM# 212; KM# 256",
-   "notes": "",
-   "nominal_en": "50 euro cents"
-  },
-  {
-   "nominal": "€1,00",
-   "years": "2002—2017",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "metal": "биметалл: внешнее кольцо — никелевая латунь, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 213",
-   "notes": "",
-   "nominal_en": "1 euro"
-  },
-  {
-   "nominal": "€2,00",
-   "years": "2002—2006, 2008, 2010—2011, 2014, 2016—2017",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 258",
-   "notes": "",
-   "nominal_en": "2 euros"
-  }
- ],
- "commemorative": [
-  {
-   "nominal": "",
-   "series": "Шлезвиг-Гольштейн",
-   "years": "2006",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "catalog_numbers": "",
-   "notes": "Тираж 30 000 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Мекленбург — Передняя Померания",
-   "years": "2007",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Гамбург",
-   "years": "2008",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "catalog_numbers": "",
-   "notes": "Тираж 30 000 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Саар",
-   "years": "2009",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Бремен",
-   "years": "2010",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "catalog_numbers": "",
-   "notes": "Тираж 30 000 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Северный Рейн-Вестфалия",
-   "years": "2011",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "catalog_numbers": "",
-   "notes": "Тираж 30 000 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Бавария",
-   "years": "2012",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Баден-Вюртемберг",
-   "years": "2013",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Нижняя Саксония",
-   "years": "2014",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "catalog_numbers": "",
-   "notes": "Тираж 4 200 000—7 200 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Гессен",
-   "years": "2015",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Саксония",
-   "years": "2016",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "catalog_numbers": "",
-   "notes": "Тираж 4 200 000—7 200 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Рейнланд-Пфальц",
-   "years": "2017",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "catalog_numbers": "",
-   "notes": "Тираж 4 200 000—7 200 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Берлин",
-   "years": "2018",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Бранденбург",
-   "years": "2020",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Саксония-Анхальт",
-   "years": "2021",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "catalog_numbers": "",
-   "notes": "",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Тюрингия",
-   "years": "2022",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "«50-летие подписания Римского договора»",
-   "years": "2007",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "«10 лет Экономическому и валютному союзу»",
-   "years": "2009",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "«10 лет наличному обращению евро»",
-   "years": "2012",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "«50 лет франко-германскому договору о дружбе и сотрудничестве»",
-   "years": "2013",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "«25-летие объединения Германии»",
-   "years": "2015",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "«30 лет флагу Европейского союза»",
-   "years": "2015",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "«100 лет со дня рождения Гельмута Шмидта»",
-   "years": "2018",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "70 лет со дня учреждения Федерального Совета",
-   "years": "2019",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "30 лет со дня падения Берлинской стены",
-   "years": "2019",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "50-летие «коленопреклонения в Варшаве»",
-   "years": "2020",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "35-лет европейской программе «Эразмус»",
-   "years": "2022",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "1275 лет со дня рождения Карла Великого",
-   "years": "2023",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "175-летие Конституции Паульскирхе",
-   "years": "2024",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "35-летие немецкого единства",
-   "years": "2025",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "150-летие со дня рождения Конрада Аденауэра",
-   "years": "2026",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "100th birthday anniversary of the great German statesman and Chancellor Helmut Schmidt (1918-2015)",
-   "years": "2018",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 366; KM# 367",
-   "notes": "Тираж 4 200 000—7 200 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "25 years of German Unity",
-   "years": "2015",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 336; KM# 337; KM# 339",
-   "notes": "Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "30th anniversary of the EU flag",
-   "years": "2015",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 336; KM# 337; KM# 339",
-   "notes": "Тираж 4 200 000—7 200 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "30th anniversary of the fall of the Berlin wall",
-   "years": "2019",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 4 200 000—7 200 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "50th anniversary of Willy Brandt’s Kniefall von Warschau",
-   "years": "2020",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 4 200 000—7 200 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "50th anniversary of signing of the Treaty of Rome",
-   "years": "2007",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 259",
-   "notes": "Тираж 30 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro",
-   "series_en": "50th Anniversary Treaty of Rome"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "50th anniversary of the signing of the German-French Friendship Treaty",
-   "years": "2013",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 315",
-   "notes": "Тираж 1 540 000—2 640 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "70th anniversary of the Bundesrat’s founding",
-   "years": "2019",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 4 200 000—7 200 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "Baden-Württemberg",
-   "years": "2013",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 314; KM# 315",
-   "notes": "Тираж 4 200 000—7 200 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "Bavaria",
-   "years": "2012",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 305",
-   "notes": "Тираж 30 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "Berlin",
-   "years": "2018",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 367",
-   "notes": "Тираж 4 200 000—7 200 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "Brandenburg",
-   "years": "2020",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 4 200 000—7 200 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "Hesse",
-   "years": "2015",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 336",
-   "notes": "Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "Mecklenburg-Vorpommern",
-   "years": "2007",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 259; KM# 260",
-   "notes": "Тираж 30 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "Saarland",
-   "years": "2009",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 276; KM# 277",
-   "notes": "Тираж 30 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "Ten years of economic and monetary union (EMU) and the birth of the euro",
-   "years": "2009",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 276; KM# 277",
-   "notes": "Тираж 30 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "Ten years of the Euro",
-   "years": "2012",
-   "mints": [
-    "A — Берлин",
-    "D — Мюнхен",
-    "F — Штутгарт",
-    "G — Карлсруэ",
-    "J — Гамбург"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 305; KM# 306",
-   "notes": "Тираж 30 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  }
- ],
- "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Германии»: таблица тиражей (годы чеканки по номиналам) и буква обозначения монетного двора. Металлы в статье не указаны."
+  "issuer": "germany",
+  "issuer_ru": "Германия",
+  "issuer_en": "Germany",
+  "sources": [
+    "https://ru.wikipedia.org/wiki/Монеты_евро_Германии",
+    "OpenNumismat base_regular_eu.db",
+    "OpenNumismat std_comm_ememorative_eu.db"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "€0,01",
+      "years": "2002—2017",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "metal": "сталь, плакированная медью",
+      "catalog_numbers": "KM# 207",
+      "notes": "",
+      "nominal_en": "1 euro cent",
+      "metal_en": "copper-plated steel"
+    },
+    {
+      "nominal": "€0,02",
+      "years": "2002—2017",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "metal": "сталь, плакированная медью",
+      "catalog_numbers": "KM# 208",
+      "notes": "",
+      "nominal_en": "2 euro cents",
+      "metal_en": "copper-plated steel"
+    },
+    {
+      "nominal": "€0,05",
+      "years": "2002—2017",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "metal": "сталь, плакированная медью",
+      "catalog_numbers": "KM# 209",
+      "notes": "",
+      "nominal_en": "5 euro cents",
+      "metal_en": "copper-plated steel"
+    },
+    {
+      "nominal": "€0,10",
+      "years": "2002—2017",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "metal": "скандинавское золото (медный сплав)",
+      "catalog_numbers": "KM# 210",
+      "notes": "",
+      "nominal_en": "10 euro cents"
+    },
+    {
+      "nominal": "€0,20",
+      "years": "2002—2017",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "metal": "скандинавское золото (медный сплав)",
+      "catalog_numbers": "KM# 211; KM# 255",
+      "notes": "",
+      "nominal_en": "20 euro cents"
+    },
+    {
+      "nominal": "€0,50",
+      "years": "2002—2017",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "metal": "скандинавское золото (медный сплав)",
+      "catalog_numbers": "KM# 212; KM# 256",
+      "notes": "",
+      "nominal_en": "50 euro cents"
+    },
+    {
+      "nominal": "€1,00",
+      "years": "2002—2017",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "metal": "биметалл: внешнее кольцо — никелевая латунь, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 213",
+      "notes": "",
+      "nominal_en": "1 euro"
+    },
+    {
+      "nominal": "€2,00",
+      "years": "2002—2006, 2008, 2010—2011, 2014, 2016—2017",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 258",
+      "notes": "",
+      "nominal_en": "2 euros"
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "",
+      "series": "Шлезвиг-Гольштейн",
+      "years": "2006",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "catalog_numbers": "KM# 253",
+      "notes": "Тираж 30 000 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Мекленбург — Передняя Померания",
+      "years": "2007",
+      "mints": [],
+      "catalog_numbers": "KM# 260",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "Гамбург",
+      "years": "2008",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "catalog_numbers": "KM# 261",
+      "notes": "Тираж 30 000 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Саар",
+      "years": "2009",
+      "mints": [],
+      "catalog_numbers": "KM# 276",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "Бремен",
+      "years": "2010",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "catalog_numbers": "KM# 285",
+      "notes": "Тираж 30 000 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Северный Рейн-Вестфалия",
+      "years": "2011",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "catalog_numbers": "KM# 293",
+      "notes": "Тираж 30 000 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Бавария",
+      "years": "2012",
+      "mints": [],
+      "catalog_numbers": "KM# 305",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "Баден-Вюртемберг",
+      "years": "2013",
+      "mints": [],
+      "catalog_numbers": "KM# 314",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "Нижняя Саксония",
+      "years": "2014",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "catalog_numbers": "KM# 334",
+      "notes": "Тираж 4 200 000—7 200 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Гессен",
+      "years": "2015",
+      "mints": [],
+      "catalog_numbers": "KM# 336",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "Саксония",
+      "years": "2016",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "catalog_numbers": "KM# 347",
+      "notes": "Тираж 4 200 000—7 200 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Рейнланд-Пфальц",
+      "years": "2017",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "catalog_numbers": "KM# 356",
+      "notes": "Тираж 4 200 000—7 200 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Берлин",
+      "years": "2018",
+      "mints": [],
+      "catalog_numbers": "KM# 367",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "Бранденбург",
+      "years": "2020",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "Саксония-Анхальт",
+      "years": "2021",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "catalog_numbers": "",
+      "notes": "",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Тюрингия",
+      "years": "2022",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "«50-летие подписания Римского договора»",
+      "years": "2007",
+      "mints": [],
+      "catalog_numbers": "KM# 259",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "«10 лет Экономическому и валютному союзу»",
+      "years": "2009",
+      "mints": [],
+      "catalog_numbers": "KM# 277",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "«10 лет наличному обращению евро»",
+      "years": "2012",
+      "mints": [],
+      "catalog_numbers": "KM# 306",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "«50 лет франко-германскому договору о дружбе и сотрудничестве»",
+      "years": "2013",
+      "mints": [],
+      "catalog_numbers": "KM# 315",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "«25-летие объединения Германии»",
+      "years": "2015",
+      "mints": [],
+      "catalog_numbers": "KM# 337",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "«30 лет флагу Европейского союза»",
+      "years": "2015",
+      "mints": [],
+      "catalog_numbers": "KM# 339",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "«100 лет со дня рождения Гельмута Шмидта»",
+      "years": "2018",
+      "mints": [],
+      "catalog_numbers": "KM# 366",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "70 лет со дня учреждения Федерального Совета",
+      "years": "2019",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "30 лет со дня падения Берлинской стены",
+      "years": "2019",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "50-летие «коленопреклонения в Варшаве»",
+      "years": "2020",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "35-лет европейской программе «Эразмус»",
+      "years": "2022",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "1275 лет со дня рождения Карла Великого",
+      "years": "2023",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "175-летие Конституции Паульскирхе",
+      "years": "2024",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "35-летие немецкого единства",
+      "years": "2025",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "150-летие со дня рождения Конрада Аденауэра",
+      "years": "2026",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "100th birthday anniversary of the great German statesman and Chancellor Helmut Schmidt (1918-2015)",
+      "years": "2018",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 366",
+      "notes": "Тираж 4 200 000—7 200 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "25 years of German Unity",
+      "years": "2015",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 337",
+      "notes": "Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "30th anniversary of the EU flag",
+      "years": "2015",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 339",
+      "notes": "Тираж 4 200 000—7 200 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "30th anniversary of the fall of the Berlin wall",
+      "years": "2019",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 4 200 000—7 200 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "50th anniversary of Willy Brandt’s Kniefall von Warschau",
+      "years": "2020",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 4 200 000—7 200 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "50th anniversary of signing of the Treaty of Rome",
+      "years": "2007",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 259",
+      "notes": "Тираж 30 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro",
+      "series_en": "50th Anniversary Treaty of Rome"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "50th anniversary of the signing of the German-French Friendship Treaty",
+      "years": "2013",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 315",
+      "notes": "Тираж 1 540 000—2 640 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "70th anniversary of the Bundesrat’s founding",
+      "years": "2019",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 4 200 000—7 200 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "Baden-Württemberg",
+      "years": "2013",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 314",
+      "notes": "Тираж 4 200 000—7 200 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "Bavaria",
+      "years": "2012",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 305",
+      "notes": "Тираж 30 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "Berlin",
+      "years": "2018",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 367",
+      "notes": "Тираж 4 200 000—7 200 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "Brandenburg",
+      "years": "2020",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 4 200 000—7 200 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "Hesse",
+      "years": "2015",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 336",
+      "notes": "Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "Mecklenburg-Vorpommern",
+      "years": "2007",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 260",
+      "notes": "Тираж 30 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "Saarland",
+      "years": "2009",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 276",
+      "notes": "Тираж 30 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "Ten years of economic and monetary union (EMU) and the birth of the euro",
+      "years": "2009",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 277",
+      "notes": "Тираж 30 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "Ten years of the Euro",
+      "years": "2012",
+      "mints": [
+        "A — Берлин",
+        "D — Мюнхен",
+        "F — Штутгарт",
+        "G — Карлсруэ",
+        "J — Гамбург"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 306",
+      "notes": "Тираж 30 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    }
+  ],
+  "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Германии»: таблица тиражей (годы чеканки по номиналам) и буква обозначения монетного двора. Металлы в статье не указаны."
 }

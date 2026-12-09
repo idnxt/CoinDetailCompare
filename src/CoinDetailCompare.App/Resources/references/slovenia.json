@@ -1,268 +1,268 @@
 {
- "issuer": "slovenia",
- "issuer_ru": "Словения",
- "issuer_en": "Slovenia",
- "sources": [
-  "https://ru.wikipedia.org/wiki/Монеты_евро_Словении",
-  "OpenNumismat base_regular_eu.db",
-  "OpenNumismat std_comm_ememorative_eu.db"
- ],
- "catalog_number_structure": "",
- "circulating": [
-  {
-   "nominal": "€0,01",
-   "years": "2007—2018",
-   "mints": [],
-   "metal": "сталь, плакированная медью",
-   "catalog_numbers": "KM# 68",
-   "notes": "",
-   "nominal_en": "1 euro cent",
-   "metal_en": "copper-plated steel"
-  },
-  {
-   "nominal": "€0,02",
-   "years": "2007—2018",
-   "mints": [],
-   "metal": "сталь, плакированная медью",
-   "catalog_numbers": "KM# 69",
-   "notes": "",
-   "nominal_en": "2 euro cents",
-   "metal_en": "copper-plated steel"
-  },
-  {
-   "nominal": "€0,05",
-   "years": "2007—2018",
-   "mints": [],
-   "metal": "сталь, плакированная медью",
-   "catalog_numbers": "KM# 70",
-   "notes": "",
-   "nominal_en": "5 euro cents",
-   "metal_en": "copper-plated steel"
-  },
-  {
-   "nominal": "€0,10",
-   "years": "2007—2018",
-   "mints": [],
-   "metal": "скандинавское золото (медный сплав)",
-   "catalog_numbers": "KM# 71",
-   "notes": "",
-   "nominal_en": "10 euro cents"
-  },
-  {
-   "nominal": "€0,20",
-   "years": "2007—2018",
-   "mints": [],
-   "metal": "скандинавское золото (медный сплав)",
-   "catalog_numbers": "KM# 72",
-   "notes": "",
-   "nominal_en": "20 euro cents"
-  },
-  {
-   "nominal": "€0,50",
-   "years": "2007—2018",
-   "mints": [],
-   "metal": "скандинавское золото (медный сплав)",
-   "catalog_numbers": "KM# 73",
-   "notes": "",
-   "nominal_en": "50 euro cents"
-  },
-  {
-   "nominal": "€1,00",
-   "years": "2007—2018",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — никелевая латунь, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 74",
-   "notes": "",
-   "nominal_en": "1 euro"
-  },
-  {
-   "nominal": "€2,00",
-   "years": "2007—2018",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 75",
-   "notes": "",
-   "nominal_en": "2 euros"
-  }
- ],
- "commemorative": [
-  {
-   "nominal": "",
-   "series": "Монета серии «Римский договор»",
-   "years": "2007",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 399 010 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "500 лет со дня рождения Приможа Трубара",
-   "years": "2008",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 1 000 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Монета серии «10 лет Экономическому и валютному союзу»",
-   "years": "2009",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 1 000 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "200 лет Ботаническому саду Любляны",
-   "years": "2010",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 910 010 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "100 лет со дня рождения Франца Розмана",
-   "years": "2011",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 971 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Монета серии «10 лет наличному обращению евро»",
-   "years": "2012",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 1 000 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "800 лет со дня открытия пещеры Постойнска-Яма",
-   "years": "2013",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 1 000 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "600 лет со дня коронации Барбары Цилли",
-   "years": "2014",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 1 000 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Эмона - Любляна",
-   "years": "2015",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "30 лет флагу Европы",
-   "years": "2015",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "25 лет независимости Словении",
-   "years": "2016",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 1 000 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "10-летие обращения евро в Словении",
-   "years": "2017",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 1 000 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Всемирный день пчёл",
-   "years": "2018",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 1 000 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "100 лет Люблянскому университету",
-   "years": "2019",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 1 000 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "500 лет со дня рождения Адам Бохорич",
-   "years": "2020",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": "Тираж 1 000 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "200 лет со дня основания Провинциального музея Крайны",
-   "years": "2021",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "150-летие со дня рождения Йоже Плечника",
-   "years": "2022",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "35-летие европейской программе Erasmus",
-   "years": "2022",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "2000th anniversary of the Founding of Emona",
-   "years": "2015",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 1 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "30th anniversary of the EU flag",
-   "years": "2015",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 1 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  }
- ],
- "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Словении»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."
+  "issuer": "slovenia",
+  "issuer_ru": "Словения",
+  "issuer_en": "Slovenia",
+  "sources": [
+    "https://ru.wikipedia.org/wiki/Монеты_евро_Словении",
+    "OpenNumismat base_regular_eu.db",
+    "OpenNumismat std_comm_ememorative_eu.db"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "€0,01",
+      "years": "2007—2018",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "catalog_numbers": "KM# 68",
+      "notes": "",
+      "nominal_en": "1 euro cent",
+      "metal_en": "copper-plated steel"
+    },
+    {
+      "nominal": "€0,02",
+      "years": "2007—2018",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "catalog_numbers": "KM# 69",
+      "notes": "",
+      "nominal_en": "2 euro cents",
+      "metal_en": "copper-plated steel"
+    },
+    {
+      "nominal": "€0,05",
+      "years": "2007—2018",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "catalog_numbers": "KM# 70",
+      "notes": "",
+      "nominal_en": "5 euro cents",
+      "metal_en": "copper-plated steel"
+    },
+    {
+      "nominal": "€0,10",
+      "years": "2007—2018",
+      "mints": [],
+      "metal": "скандинавское золото (медный сплав)",
+      "catalog_numbers": "KM# 71",
+      "notes": "",
+      "nominal_en": "10 euro cents"
+    },
+    {
+      "nominal": "€0,20",
+      "years": "2007—2018",
+      "mints": [],
+      "metal": "скандинавское золото (медный сплав)",
+      "catalog_numbers": "KM# 72",
+      "notes": "",
+      "nominal_en": "20 euro cents"
+    },
+    {
+      "nominal": "€0,50",
+      "years": "2007—2018",
+      "mints": [],
+      "metal": "скандинавское золото (медный сплав)",
+      "catalog_numbers": "KM# 73",
+      "notes": "",
+      "nominal_en": "50 euro cents"
+    },
+    {
+      "nominal": "€1,00",
+      "years": "2007—2018",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — никелевая латунь, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 74",
+      "notes": "",
+      "nominal_en": "1 euro"
+    },
+    {
+      "nominal": "€2,00",
+      "years": "2007—2018",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 75",
+      "notes": "",
+      "nominal_en": "2 euros"
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "",
+      "series": "Монета серии «Римский договор»",
+      "years": "2007",
+      "mints": [],
+      "catalog_numbers": "KM# 106",
+      "notes": "Тираж 399 010 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "500 лет со дня рождения Приможа Трубара",
+      "years": "2008",
+      "mints": [],
+      "catalog_numbers": "KM# 80",
+      "notes": "Тираж 1 000 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Монета серии «10 лет Экономическому и валютному союзу»",
+      "years": "2009",
+      "mints": [],
+      "catalog_numbers": "KM# 82",
+      "notes": "Тираж 1 000 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "200 лет Ботаническому саду Любляны",
+      "years": "2010",
+      "mints": [],
+      "catalog_numbers": "KM# 94",
+      "notes": "Тираж 910 010 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "100 лет со дня рождения Франца Розмана",
+      "years": "2011",
+      "mints": [],
+      "catalog_numbers": "KM# 100",
+      "notes": "Тираж 971 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Монета серии «10 лет наличному обращению евро»",
+      "years": "2012",
+      "mints": [],
+      "catalog_numbers": "KM# 107",
+      "notes": "Тираж 1 000 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "800 лет со дня открытия пещеры Постойнска-Яма",
+      "years": "2013",
+      "mints": [],
+      "catalog_numbers": "KM# 112",
+      "notes": "Тираж 1 000 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "600 лет со дня коронации Барбары Цилли",
+      "years": "2014",
+      "mints": [],
+      "catalog_numbers": "KM# 117",
+      "notes": "Тираж 1 000 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Эмона - Любляна",
+      "years": "2015",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "30 лет флагу Европы",
+      "years": "2015",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "25 лет независимости Словении",
+      "years": "2016",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": "Тираж 1 000 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "10-летие обращения евро в Словении",
+      "years": "2017",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": "Тираж 1 000 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Всемирный день пчёл",
+      "years": "2018",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": "Тираж 1 000 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "100 лет Люблянскому университету",
+      "years": "2019",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": "Тираж 1 000 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "500 лет со дня рождения Адам Бохорич",
+      "years": "2020",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": "Тираж 1 000 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "200 лет со дня основания Провинциального музея Крайны",
+      "years": "2021",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "150-летие со дня рождения Йоже Плечника",
+      "years": "2022",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "35-летие европейской программе Erasmus",
+      "years": "2022",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "2000th anniversary of the Founding of Emona",
+      "years": "2015",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 1 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "30th anniversary of the EU flag",
+      "years": "2015",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 1 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    }
+  ],
+  "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Словении»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."
 }

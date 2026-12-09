@@ -36,6 +36,21 @@ def find_pdf(name):
     return None
 
 
+SENTINEL = "=== OCR COMPLETE ==="
+
+
+def is_complete(out_path):
+    """Файл готов, если последняя непустая строка — sentinel завершения."""
+    if not os.path.exists(out_path):
+        return False
+    try:
+        with open(out_path, encoding="utf-8") as f:
+            lines = [ln.rstrip() for ln in f if ln.strip()]
+        return bool(lines) and lines[-1] == SENTINEL
+    except OSError:
+        return False
+
+
 def main():
     os.makedirs(OUTDIR, exist_ok=True)
     for name, lang in JOBS:
@@ -45,6 +60,9 @@ def main():
             continue
         base = os.path.splitext(name)[0]
         out = os.path.join(OUTDIR, base + ".txt")
+        if is_complete(out):
+            print(f"SKIP (already complete) {name}")
+            continue
         print(f"\n=== OCR {name} ({lang}) -> {out} ===", flush=True)
         t0 = time.time()
         # count=999999 -> all pages (avoids '-1' shell-parsing issues)

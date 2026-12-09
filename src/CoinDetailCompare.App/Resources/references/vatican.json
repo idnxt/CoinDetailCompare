@@ -1,404 +1,404 @@
 {
- "issuer": "vatican",
- "issuer_ru": "Ватикан",
- "issuer_en": "Vatican City",
- "sources": [
-  "https://ru.wikipedia.org/wiki/Монеты_евро_Ватикана",
-  "OpenNumismat base_regular_eu.db",
-  "OpenNumismat std_comm_ememorative_eu.db"
- ],
- "catalog_number_structure": "",
- "circulating": [
-  {
-   "nominal": "€0,01",
-   "years": "2002—2017",
-   "mints": [],
-   "metal": "сталь, плакированная медью",
-   "catalog_numbers": "KM# 341",
-   "notes": "",
-   "nominal_en": "1 euro cent",
-   "metal_en": "copper-plated steel"
-  },
-  {
-   "nominal": "€0,02",
-   "years": "2002—2017",
-   "mints": [],
-   "metal": "сталь, плакированная медью",
-   "catalog_numbers": "KM# 342",
-   "notes": "",
-   "nominal_en": "2 euro cents",
-   "metal_en": "copper-plated steel"
-  },
-  {
-   "nominal": "€0,05",
-   "years": "2002—2017",
-   "mints": [],
-   "metal": "сталь, плакированная медью",
-   "catalog_numbers": "KM# 343",
-   "notes": "",
-   "nominal_en": "5 euro cents",
-   "metal_en": "copper-plated steel"
-  },
-  {
-   "nominal": "€0,10",
-   "years": "2002—2017",
-   "mints": [],
-   "metal": "скандинавское золото (медный сплав)",
-   "catalog_numbers": "KM# 344",
-   "notes": "",
-   "nominal_en": "10 euro cents"
-  },
-  {
-   "nominal": "€0,20",
-   "years": "2002—2017",
-   "mints": [],
-   "metal": "скандинавское золото (медный сплав)",
-   "catalog_numbers": "KM# 345",
-   "notes": "",
-   "nominal_en": "20 euro cents"
-  },
-  {
-   "nominal": "€0,50",
-   "years": "2002—2017",
-   "mints": [],
-   "metal": "скандинавское золото (медный сплав)",
-   "catalog_numbers": "KM# 346",
-   "notes": "",
-   "nominal_en": "50 euro cents"
-  },
-  {
-   "nominal": "€1,00",
-   "years": "2002—2017",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — никелевая латунь, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 347",
-   "notes": "",
-   "nominal_en": "1 euro"
-  },
-  {
-   "nominal": "€2,00",
-   "years": "2002—2017",
-   "mints": [],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 348",
-   "notes": "",
-   "nominal_en": "2 euros"
-  }
- ],
- "commemorative": [
-  {
-   "nominal": "",
-   "series": "75 лет образования Государства Ватикан",
-   "years": "2004",
-   "mints": [
-    "Rome"
-   ],
-   "catalog_numbers": "",
-   "notes": "Тираж 85 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "20-й Международный день молодёжи в Кёльне",
-   "years": "2005",
-   "mints": [
-    "Rome"
-   ],
-   "catalog_numbers": "",
-   "notes": "Тираж 100 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "500 лет швейцарской гвардии",
-   "years": "2006",
-   "mints": [
-    "Rome"
-   ],
-   "catalog_numbers": "",
-   "notes": "Тираж 100 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "80 лет Бенедикту XVI",
-   "years": "2007",
-   "mints": [
-    "Rome"
-   ],
-   "catalog_numbers": "",
-   "notes": "Тираж 100 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Апостол Павел",
-   "years": "2008",
-   "mints": [
-    "Rome"
-   ],
-   "catalog_numbers": "",
-   "notes": "Тираж 106 084 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Международный год астрономии",
-   "years": "2009",
-   "mints": [
-    "Rome"
-   ],
-   "catalog_numbers": "",
-   "notes": "Тираж 106 084 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Год священника",
-   "years": "2010",
-   "mints": [
-    "Rome"
-   ],
-   "catalog_numbers": "",
-   "notes": "Тираж 115 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Всемирный день молодёжи 2011 г. в Мадриде",
-   "years": "2011",
-   "mints": [
-    "Rome"
-   ],
-   "catalog_numbers": "",
-   "notes": "Тираж 98 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "VII Всемирная встреча семей",
-   "years": "2012",
-   "mints": [
-    "Rome"
-   ],
-   "catalog_numbers": "",
-   "notes": "Тираж 115 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "Sede Vacante",
-   "years": "2013",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "XXVIII Всемирный день молодёжи в Рио-де-Жанейро",
-   "years": "2013",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "25 лет со дня падения Берлинской стены",
-   "years": "2014",
-   "mints": [
-    "Rome"
-   ],
-   "catalog_numbers": "",
-   "notes": "Тираж 103 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "VIII Всемирная встреча семей",
-   "years": "2015",
-   "mints": [
-    "Rome"
-   ],
-   "catalog_numbers": "",
-   "notes": "Тираж 122 000 шт.",
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
-  },
-  {
-   "nominal": "",
-   "series": "200 лет жандармерии Ватикана",
-   "years": "2016",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Святой год милосердия",
-   "years": "2016",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "1950 лет со дня смерти Св. апостолов Петра и Павла",
-   "years": "2017",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "100 лет откровения в Фатиме",
-   "years": "2017",
-   "mints": [],
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "100th Anniversary of the Birth of Pope John Paul II",
-   "years": "2020",
-   "mints": [
-    "Rome"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 101 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "1950th anniversary of the martyrdom of Saint Peter and Saint Paul",
-   "years": "2017",
-   "mints": [
-    "Rome"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 105 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "200th anniversary of the Vatican Guard",
-   "years": "2016",
-   "mints": [
-    "Rome"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 105 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "28th World Youth Day - Rio de Janeiro",
-   "years": "2013",
-   "mints": [
-    "Rome"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 389; KM# 446; KM# 447",
-   "notes": "Тираж 115 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "500th Anniversary of the death of Raphael Sanzio",
-   "years": "2020",
-   "mints": [
-    "Rome"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 101 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "50th Anniversary of the death of Padre Pio",
-   "years": "2018",
-   "mints": [
-    "Rome"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 101 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "90th anniversary of the foundation of the Vatican City State",
-   "years": "2019",
-   "mints": [
-    "Rome"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 91 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "Centenary of the Fatima apparitions",
-   "years": "2017",
-   "mints": [
-    "Rome"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 105 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "Jubilee of Mercy",
-   "years": "2016",
-   "mints": [
-    "Rome"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 105 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "Sede vacante",
-   "years": "2013",
-   "mints": [
-    "Rome"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "KM# 389; KM# 446; KM# 447",
-   "notes": "Тираж 125 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "Sistine Chapel — End of the restoration 1994-2019",
-   "years": "2019",
-   "mints": [
-    "Rome"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 91 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  },
-  {
-   "nominal": "2 EUR",
-   "series": "The Laocoön group",
-   "years": "2018",
-   "mints": [
-    "Rome"
-   ],
-   "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
-   "catalog_numbers": "",
-   "notes": "Тираж 101 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
-   "nominal_en": "2 euro"
-  }
- ],
- "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Ватикана»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."
+  "issuer": "vatican",
+  "issuer_ru": "Ватикан",
+  "issuer_en": "Vatican City",
+  "sources": [
+    "https://ru.wikipedia.org/wiki/Монеты_евро_Ватикана",
+    "OpenNumismat base_regular_eu.db",
+    "OpenNumismat std_comm_ememorative_eu.db"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "€0,01",
+      "years": "2002—2017",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "catalog_numbers": "KM# 341",
+      "notes": "",
+      "nominal_en": "1 euro cent",
+      "metal_en": "copper-plated steel"
+    },
+    {
+      "nominal": "€0,02",
+      "years": "2002—2017",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "catalog_numbers": "KM# 342",
+      "notes": "",
+      "nominal_en": "2 euro cents",
+      "metal_en": "copper-plated steel"
+    },
+    {
+      "nominal": "€0,05",
+      "years": "2002—2017",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "catalog_numbers": "KM# 343",
+      "notes": "",
+      "nominal_en": "5 euro cents",
+      "metal_en": "copper-plated steel"
+    },
+    {
+      "nominal": "€0,10",
+      "years": "2002—2017",
+      "mints": [],
+      "metal": "скандинавское золото (медный сплав)",
+      "catalog_numbers": "KM# 344",
+      "notes": "",
+      "nominal_en": "10 euro cents"
+    },
+    {
+      "nominal": "€0,20",
+      "years": "2002—2017",
+      "mints": [],
+      "metal": "скандинавское золото (медный сплав)",
+      "catalog_numbers": "KM# 345",
+      "notes": "",
+      "nominal_en": "20 euro cents"
+    },
+    {
+      "nominal": "€0,50",
+      "years": "2002—2017",
+      "mints": [],
+      "metal": "скандинавское золото (медный сплав)",
+      "catalog_numbers": "KM# 346",
+      "notes": "",
+      "nominal_en": "50 euro cents"
+    },
+    {
+      "nominal": "€1,00",
+      "years": "2002—2017",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — никелевая латунь, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 347",
+      "notes": "",
+      "nominal_en": "1 euro"
+    },
+    {
+      "nominal": "€2,00",
+      "years": "2002—2017",
+      "mints": [],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 348",
+      "notes": "",
+      "nominal_en": "2 euros"
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "",
+      "series": "75 лет образования Государства Ватикан",
+      "years": "2004",
+      "mints": [
+        "Rome"
+      ],
+      "catalog_numbers": "KM# 358",
+      "notes": "Тираж 85 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "20-й Международный день молодёжи в Кёльне",
+      "years": "2005",
+      "mints": [
+        "Rome"
+      ],
+      "catalog_numbers": "KM# 374",
+      "notes": "Тираж 100 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "500 лет швейцарской гвардии",
+      "years": "2006",
+      "mints": [
+        "Rome"
+      ],
+      "catalog_numbers": "KM# 394",
+      "notes": "Тираж 100 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "80 лет Бенедикту XVI",
+      "years": "2007",
+      "mints": [
+        "Rome"
+      ],
+      "catalog_numbers": "KM# 399",
+      "notes": "Тираж 100 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Апостол Павел",
+      "years": "2008",
+      "mints": [
+        "Rome"
+      ],
+      "catalog_numbers": "KM# 404",
+      "notes": "Тираж 106 084 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Международный год астрономии",
+      "years": "2009",
+      "mints": [
+        "Rome"
+      ],
+      "catalog_numbers": "KM# 410",
+      "notes": "Тираж 106 084 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Год священника",
+      "years": "2010",
+      "mints": [
+        "Rome"
+      ],
+      "catalog_numbers": "KM# 420",
+      "notes": "Тираж 115 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Всемирный день молодёжи 2011 г. в Мадриде",
+      "years": "2011",
+      "mints": [
+        "Rome"
+      ],
+      "catalog_numbers": "KM# 426",
+      "notes": "Тираж 98 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "VII Всемирная встреча семей",
+      "years": "2012",
+      "mints": [
+        "Rome"
+      ],
+      "catalog_numbers": "KM# 435",
+      "notes": "Тираж 115 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "Sede Vacante",
+      "years": "2013",
+      "mints": [],
+      "catalog_numbers": "KM# 447",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "XXVIII Всемирный день молодёжи в Рио-де-Жанейро",
+      "years": "2013",
+      "mints": [],
+      "catalog_numbers": "KM# 446",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "25 лет со дня падения Берлинской стены",
+      "years": "2014",
+      "mints": [
+        "Rome"
+      ],
+      "catalog_numbers": "KM# 463",
+      "notes": "Тираж 103 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "VIII Всемирная встреча семей",
+      "years": "2015",
+      "mints": [
+        "Rome"
+      ],
+      "catalog_numbers": "",
+      "notes": "Тираж 122 000 шт.",
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный"
+    },
+    {
+      "nominal": "",
+      "series": "200 лет жандармерии Ватикана",
+      "years": "2016",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "Святой год милосердия",
+      "years": "2016",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "1950 лет со дня смерти Св. апостолов Петра и Павла",
+      "years": "2017",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "",
+      "series": "100 лет откровения в Фатиме",
+      "years": "2017",
+      "mints": [],
+      "catalog_numbers": "",
+      "notes": ""
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "100th Anniversary of the Birth of Pope John Paul II",
+      "years": "2020",
+      "mints": [
+        "Rome"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 101 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "1950th anniversary of the martyrdom of Saint Peter and Saint Paul",
+      "years": "2017",
+      "mints": [
+        "Rome"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 105 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "200th anniversary of the Vatican Guard",
+      "years": "2016",
+      "mints": [
+        "Rome"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 105 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "28th World Youth Day - Rio de Janeiro",
+      "years": "2013",
+      "mints": [
+        "Rome"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 389; KM# 446; KM# 447",
+      "notes": "Тираж 115 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "500th Anniversary of the death of Raphael Sanzio",
+      "years": "2020",
+      "mints": [
+        "Rome"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 101 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "50th Anniversary of the death of Padre Pio",
+      "years": "2018",
+      "mints": [
+        "Rome"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 101 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "90th anniversary of the foundation of the Vatican City State",
+      "years": "2019",
+      "mints": [
+        "Rome"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 91 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "Centenary of the Fatima apparitions",
+      "years": "2017",
+      "mints": [
+        "Rome"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 105 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "Jubilee of Mercy",
+      "years": "2016",
+      "mints": [
+        "Rome"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 105 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "Sede vacante",
+      "years": "2013",
+      "mints": [
+        "Rome"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "KM# 389; KM# 446; KM# 447",
+      "notes": "Тираж 125 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "Sistine Chapel — End of the restoration 1994-2019",
+      "years": "2019",
+      "mints": [
+        "Rome"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 91 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    },
+    {
+      "nominal": "2 EUR",
+      "series": "The Laocoön group",
+      "years": "2018",
+      "mints": [
+        "Rome"
+      ],
+      "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
+      "catalog_numbers": "",
+      "notes": "Тираж 101 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+      "nominal_en": "2 euro"
+    }
+  ],
+  "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Ватикана»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."
 }
