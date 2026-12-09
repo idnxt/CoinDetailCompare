@@ -53,13 +53,17 @@ def is_multi_nominal(nom: str) -> bool:
     return bool(MULTI_NOM_RE.search(nom))
 
 
-def collect(idx, apply_mode):
-    """Возвращает (план, статистика). План: список записей для изменения."""
+def collect(idx, apply_mode, only=None):
+    """Возвращает (план, статистика). План: список записей для изменения.
+
+    only — имя каталога (usa/canada/...) или None (все)."""
     plan = []   # (path, name, group, i, entry, ref_display, cand_info)
     stats = {}
     files = sorted(glob.glob(REF + "\\*.json"))
     for p in files:
         name = os.path.basename(p)[:-5]
+        if only and name != only:
+            continue
         countries = ISSUER_MAP.get(name)
         if not countries:
             continue
@@ -132,15 +136,20 @@ def apply_plan(plan):
 
 
 def drop_duplicate_refs(plan, stats):
-    """Если в рамках одного каталога >=2 записей матчатся в ОДИН и тот же ref —
-    не применяем ни одну (невозможно определить, какая запись какому номеру
-    соответствует; требует ручного разбора по дизайну)."""
-    by_cat_ref = Counter((name, ref) for _, name, _, _, _, ref, _ in plan)
+    """Если в рамках одного каталога И ГРУППЫ >=2 записей матчатся в ОДИН и тот
+    же ref — не применяем ни одну (невозможно определить, какая запись какому
+    номеру соответствует; требует ручного разбора по дизайну).
+
+    Дедуп PER-GROUP: одна и та же монета может быть в списках circulating И
+    commemorative справочника (напр. штатный quarter) — это две разные записи,
+    обе корректно correspondence одному KM#; их НЕ отбрасываем. Внутри одной
+    группы конфликт остаётся ambiguously и отбрасывается."""
+    by_key = Counter((name, g, ref) for _, name, g, _, _, ref, _ in plan)
     dropped = 0
     out = []
     for item in plan:
-        name, ref = item[1], item[5]
-        if by_cat_ref[(name, ref)] >= 2:
+        name, g, ref = item[1], item[2], item[5]
+        if by_key[(name, g, ref)] >= 2:
             dropped += 1
             stats[name]["dup_ref"] = stats[name].get("dup_ref", 0) + 1
             continue
@@ -150,8 +159,11 @@ def drop_duplicate_refs(plan, stats):
 
 def main():
     apply_mode = "--apply" in sys.argv
+    only = None
+    if "--catalog" in sys.argv:
+        only = sys.argv[sys.argv.index("--catalog") + 1]
     idx = load_index()
-    plan, stats = collect(idx, apply_mode)
+    plan, stats = collect(idx, apply_mode, only=only)
     plan, dropped = drop_duplicate_refs(plan, stats)
 
     print("=== статистика EXACT-кандидатов ===")

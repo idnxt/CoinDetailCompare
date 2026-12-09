@@ -57,7 +57,9 @@ tools/refcrawl/*
 # extracts, parsed JSON, and debug _*.py probe scripts stay local
 tools/catpdfs/*
 !tools/catpdfs/_parse_scowc.py
+!tools/catpdfs/_parse_nacap.py
 !tools/catpdfs/_match_krause.py
 !tools/catpdfs/_apply_krause.py
 !tools/catpdfs/_dedup_refs.py
 !tools/catpdfs/_fill_all.py
+!tools/catpdfs/_fill_en.py

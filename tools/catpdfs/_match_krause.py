@@ -32,6 +32,10 @@ VOLUMES = [
     os.path.join(HERE, "scowc_1801_1900.json"),
     os.path.join(HERE, "scowc_1901_2000.json"),
     os.path.join(HERE, "scowc_2001_p.json"),
+    # NACAP (North American Coins & Prices 28e) — та же нумерация Краузе KM#,
+    # покрывает USA/Canada/Mexico; закрывает дыры catalog_numbers, которых нет
+    # в томах SCOWC. Только для каталогов usa/canada (и mexico, если появится).
+    os.path.join(HERE, "nacap_2019.json"),
 ]
 
 # каталог-справочник -> разделы SCOWC (нормализованные имена стран)
@@ -372,13 +376,14 @@ def match_entry(e, idx, catalog, countries, group="circulating",
                 if want != dnum:
                     continue
             cands.append(cand)
-    # дедупликация по (том, ref): один KM#/Y# в РАЗНЫХ томах — это разные
-    # записи (разные типы/дизайны); объединять их даты нельзя (ложное
-    # «уникальное» совпадение). Внутри тома повтор ref (страницы-дубли) —
-    # объединяем даты.
-    by_key: dict[tuple, dict] = {}
+    # Дедупликация по ref (строка каталожного номера). Один KM#/Y#/C# — это одна
+    # и та же запись Краузе/Якушкина НЕЗАВИСИМО от тома/источника: SCOWC и NACAP
+    # используют идентичную нумерацию Краузе, поэтому один и тот же KM# в разных
+    # томах — одна монета (объединяем даты, а не плодим ложный tie). Разные
+    # монеты имеют разные ref-строки (разный префикс/номер/суффикс варианта).
+    by_key: dict[str, dict] = {}
     for c in cands:
-        key = (c.get("_vol"), c["ref"])
+        key = c["ref"]
         if key in by_key:
             merged = by_key[key]
             merged["dates"] = sorted(set(merged.get("dates") or [])
@@ -386,6 +391,17 @@ def match_entry(e, idx, catalog, countries, group="circulating",
         else:
             by_key[key] = dict(c)
     cands = list(by_key.values())
+    # Subject-дизамбигация: если у записи справочника есть серия и несколько
+    # кандидатов, сужаем до тех, чей subject совпадает с серией (напр. штат
+    # "Delaware" -> KM#293 среди всех 1999 quarters). Консервативно: сужаем
+    # ТОЛЬКО если нашлось хотя бы одно subject-совпадение (иначе оставляем всех —
+    # годовой матчинг как раньше). Разрешает AMBIG серийных/памятных записей.
+    ser = e.get("series")
+    if ser and len(cands) > 1:
+        matched = [c for c in cands
+                   if subject_matches(ser, c.get("subject", ""))]
+        if matched:
+            cands = matched
     # ранжирование по пересечению годов (с конверсией SH/AH -> примерный AD)
     scored = []
     for c in cands:
