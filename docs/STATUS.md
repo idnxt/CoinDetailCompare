@@ -1,8 +1,67 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** BRUNEI из SCOWC text-layer, p234–235 → **12444/13130 (94%)**, 88 стран, integrity 0 (round 60 — последняя закоммиченная)
-**Статус сессии:** Round 60 завершён (**BRUNEI**, 24 записи = 7 оборотных + 17 памятных). Секция = p234–235 (печатная 233–234). START = Brunei-интро «Negara Brunei Darussalam…» + «SULTANATE»/«DECIMAL COINAGE» (100 Sen = 1 Dollar Ringgit); END = Bulgaria-интро «The Republic of Bulgaria…». **Классификация по правилу r47**: circ=7 (Copper Clad Steel KM#34, Brass KM#34b, Cu-Ni ×5 incl. KM#77 w/o Subject); comm=17 (precious ИЛИ genuine Subject — 6 тем). Ключевые решения: «2 1/2 DOLLAR» → ru «2 1/2 доллара» (дробь verbatim + gen.sg, прецедент libya/greatbritain); SEN несклоняемо («5 сен»). PROOF SETS-таблица инертна («KM#77-78» без пробела после #). Следующий кандидат: BULGARIA (печатная 234, PDF p235+, интро «The Republic of Bulgaria…», lev/stotinka).
+**Round:** BULGARIA из SCOWC text-layer, p235–239 → **12543/13229 (94%)**, 88 стран, integrity 0 (round 61 — последняя закоммиченная)
+**Статус сессии:** Round 61 завершён (**BULGARIA**, +99 новых записей; merge с существующим OpenNumismat-файлом). Секция = p235–239 (печатная 234–238). START = Bulgaria-интро «The Republic of Bulgaria…»; END = Burkina Faso heading-block «DECIMAL COINAGE» (у Burkina НЕТ интро в порядке экстракции). **Классификация по правилу r47**: circ=15 (stotinki Al-Bronze/Brass Plated Steel/Cu-Ni-Zinc, Bi-Metallic KM#254, Cu-Ni ×2); comm=84 (precious ИЛИ genuine Subject — 60 тем). **КЛЮЧЕВОЕ: merge** — bulgaria.json уже существовал (r2/r6/r9, OpenNumismat: 14 исторических записей KM#1–48, 1881–1943); билдер первоначально перезаписал его (обнаружено по git status M) → старая версия восстановлена из HEAD и слита: 113 записей (circ=29 = 14 old + 15 new, comm=84), коллизий нет. Следующий кандидат: BURKINA FASO (печатная 238, PDF p239+, heading-block «REPUBLIC»/«DECIMAL COINAGE», FRANCS CFA).
+
+## Completed This Round (round 61)
+
+### ✅ Round 61: BULGARIA из SCOWC 2001-Date (text-layer, НЕ OCR) → **12543/13229 (94%)**, 88 стран, integrity 0 — +99 записей (merge с существующим файлом)
+
+**Выбор кандидата:** BULGARIA (pdf p235–239, печатная 234–238) — следующий по порядку страниц после Brunei.
+
+**⚠️ КЛЮЧЕВОЕ решение раунда — MERGE с существующим bulgaria.json:**
+- Файл **уже существовал** в репозитории (раунды 2/6/9): OpenNumismat-схема, 14 исторических записей KM#1–KM#48 (1881–1943), multi-metal строки, mints, provenance-примечание.
+- Билдер r61 первоначально **перезаписал** его (coverage дал +85 вместо +99 — обнаружено по расхождению и git status «M» на bulgaria.json).
+- Старая версия восстановлена из HEAD (`git show HEAD:...bulgaria.json`) и выполнена корректной слиянием: **14 old + 99 new = 113 записей** (circ=29, comm=84).
+- Коллизии catalog_numbers отсутствуют (старые KM#1–48 vs новые KM#237–347 — диапазоны не пересекаются); entry-level dedup проверен assert'ом.
+- Sources объединены: ['OpenNumismat bulgaria_coins.db', 'SCOWC 2001-Date … стр. 234–238']; unstructured_notes расширен (old provenance + SCOWC-добавка).
+- Прецедент r9: SCOWC 1801-1900 fills сливались в существующие страновые файлы — merge двух эпоп в одном файле устоявшаяся практика.
+- **Урок для будущих раундов**: перед билдом новой страны проверять существование целевого JSON (`git ls-files` / Test-Path) — если файл есть, планировать merge, а не перезапись.
+
+**Границы:**
+- **START** = Bulgaria-интро «The Republic of Bulgaria, formerly the Peoples Republic…» (mid-p235) + «MONETARY SYSTEM»/«REFORM COINAGE» heading-block.
+- **END** = Burkina Faso heading-block «DECIMAL COINAGE» (p239). У Burkina **НЕТ интро** в порядке экстракции (heading-block-паттерн как BAT/BIOT); running-header «CAMBODIA 239» на p240 — ложный (контент = Burundi), хедеры unreliable.
+- PIEDFORT/PROOF SETS таблицы Bulgaria инертны: «KM# Date Mintage» (нет цифры после #), «KM#237-242» (нет пробела после #); dropped=0 ✓.
+- Итог: **99 BULGARIA-чанков** (KM#237–347 + a-варианты), years 2001–2017, ambiguous=0.
+
+**Классификация (правило r47 — precious ИЛИ genuine Subject):**
+- **circ=15**: stotinki Al-Bronze ×3 + Brass Plated Steel ×3 (KM#237–239a), Cu-Ni-Zinc ×6 (KM#240/241/242 + NATO KM#272, EU KM#282, KM#291 — без Subject по правилу → circ), Bi-Metallic KM#254 LEV (St. Ivan of Rila), Cu-Ni ×2 (KM#310 Zahariy Zograf self-portrait, KM#276 rocking horse). EXPECTED_CIRC — точное множество из 15 refs.
+- **comm=84**: precious silver/gold ИЛИ genuine Subject. Rule-check assert ✓. Olympic gold series KM#258–267 ×10 (0.999 Gold, без Subject → precious).
+
+**КЛЮЧЕВЫЕ решения раунда:**
+1. **part_ru alloy-aware** — «Copper-Nickel» → «медно-никелевый сплав (мельхиор)» (НЕ «медь и никель»); составные («and»/запятые) → constituents_ru. Результаты: KM#254 «Bi-Metallic Copper-Nickel center in Brass ring» → «биметалл: медно-никелевый сплав (мельхиор) в центре, латунь в кольце»; KM#337 → «биметалл: медно-никель-цинковый сплав в центре, медно-никелевый сплав (мельхиор) в кольце».
+2. **Bi-Metallic «center WITH ring»** — новый вариант формулировки (KM#337); bm-regex расширен до `center\s+(?:in|with)\s+`.
+3. **«1.95583 LEVA» (KM#281/290)** — точный номинал по золотому паритету (silver 20 g): ru «1,95583 лева» (десятичная запятая + gen.sg); en verbatim «1.95583 leva». Subject: Bulgaria - EU / Bulgaria in the EU.
+4. **Склонения**: стотинка fem (стотинка/2 стотинки/5 стотинок), лев masc (лев/2 лева/5 левов); bare STOTINKA → «стотинка», bare LEV → «лев».
+
+**Темы (60 unique):** Olympics gold series ×10 (archer/cyclist/fencing/wrestling/gymnastics/Coubertin/running/swimming/tennis/weightlifting — без Subject, precious), Iconography series (St. George ×2, St. John the Baptist, St. Dimitar, St. Mina, St. Petka, St. Constantine/Helena, Elias, Annunciation, Exarch Anthim), Bulgarian Crafts (winemaking/Carpet Weaving/Pottery), Monasteries (Rila/Bachkovo/Troyan/St. Naum), юбилеи (Unification 125th/130th, Liberation 130th, Independence 100th, Cinema/Aircraft/Railroads 100th/150th, National Bank 125th/130th, National Theater), Khan Krum/Tervel/Simeon/Boris I/Samuel, EU-серия ×2, Artists (Boyadzhiev ×3 варианта, Debelyanov, Slaveikov, Pelin, Karamitev, Gyaurov, Christov), Baba Marta/Palm Sunday/Sourvakari/Kose Bose Tale. Опечатки verbatim: «Turino», «Annviversary», «Bnoyadzhiev», «Artisits».
+
+**Металлы (ru/en):** 0.925 Silver ×30, 0.999 Gold ×24, 0.999 Silver ×11, Cu-Ni-Zinc ×6, Cu-Ni ×6, Copper ×5 + 0.999 Copper ×1, 0.500 Silver ×4, Al-Bronze ×3 («алюминиевая бронза»), Brass Plated Steel ×3 («латунированная сталь»), bare Silver/Gold ×2 каждый, Bi-Metallic ×2. en = source verbatim.
+
+**Годы:** 2001–2017 (новые); старые OpenNumismat-записи сохранены с исходными годами 1881–1943. U+00C0/U+00BF leaks = 0. bad-empty = 0.
+
+**Manual validation: 0 skip-артефактов, 0 overrides.** Probe (_r61_probe_bulgaria.py) + spot-check raw-дампа: KM#254/257/281/290/337, Olympic series KM#258–267, инертность «Note: Prev. KM#275.» (период прилеплен → STRICT_RE не срабатывает). БЕЗ Rev-enrichment (r41).
+
+**`bulgaria.json` после merge: 113 записей (circ=29 = 14 old OpenNumismat + 15 new SCOWC; comm=84).** Тиражи не хранятся → notes='' у новых; mints=[] у новых (у старых сохранены исходные mints).
+
+**Валидация (`_r61_build_bulgaria.py` + `_r61_merge_bulgaria.py`):** circ=15/comm=84 (MATCH с probe); EXPECTED_CIRC — 15 refs точное множество; chunks=99; dropped=[] assert; rule-check; ambiguous={}; leaks=0; bad-empty=0; merge: collision check (old_refs ∩ new_refs = ∅), entry dedup, re-parse OK.
+
+**Покрытие:** 12444/13130 (94%, 88 стран) → **+99 записей = 12543/13229 (94%), 88 стран** (Болгария уже существовала), integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only, const). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=88 entries=13229 errors=0` (en-поля: nominal=12857, series=7160, metal=12003), exit=0. Дельты согласованы: +99 entries/nominal_en/metal_en, **+62 series_en** (= 84 comm − 22 precious без Subject), число стран не изменилось. Файл скопирован в bin-копии справочников (по 88 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **12543/13229 = 94%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **BURKINA FASO (печатная 238, PDF p239+)**: следующий кандидат. БЕЗ интро — heading-block «REPUBLIC»/«DECIMAL COINAGE»; silver-серия Sabre-tooth tiger KM#6–15 (1000/5000 FRANCS CFA, 0.999 Silver, Antique patina) + стандартные CFA-номиналы. END = Burundi-интро «The Republic of Burundi…».
+- **Проверка существующих файлов перед билдом** (урок r61): перед каждым новым раундом сверять целевой JSON с `git ls-files` — merge вместо перезаписи.
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / Canada 72 / USA 12 circulating / Germany 15 gaps — document-only.
+
 
 ## Completed This Round (round 60)
 
