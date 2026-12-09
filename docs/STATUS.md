@@ -1,7 +1,45 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** тематическая верификация KM# по raw-тексту SCOWC (`Subject:`) + очистка загрязнённых авто-филов; 21 правок в 8 странах → **1969/2682 (73%)**, integrity 0 (round 12)
+**Round:** систематический обзорный скан + верификация по raw-тексту SCOWC (`Subject:` + тиражи) + очистка загрязнения Belgium; 28 правок в 6 странах (23 филла, 2 исправления годов, 2 очистки, 1 переназначение) → **1990/2682 (74%)**, integrity 0 (round 13)
+
+## Completed This Round (round 13)
+
+### ✅ Round 13: систематический обзорный скан + верификация по raw-тексту SCOWC → **1990/2682 (74%)**, integrity 0
+28 правок в 6 файлах (git diff = ровно 28 строк, без форматированного шума; indent определён авто и round-trip-проверен: IE/MC/CY/NL/AT = 1 пробел, BE = 2 пробела). Зонды `_probe_r13.py`–`_probe_r13n.py`, скрипты `_r13_ireland.py`, `_r13_fills.py`, `_r13_belgium.py`, `_r13_at3.py` (выводы `r13*.txt` остаются локально по .gitignore). Покрытие: 1969 (раунд 12) → +23 филла = 1992 → −2 очистки = **1990/2682 = 74%**.
+
+**Филлы (+23):**
+- **Ireland +5** (`_r13_ireland.py`; все сверены с raw `Subject:` SCOWC + тиражами): [0] «Римский договор» 2007 → KM# 53 («50th Anniversary Treaty of Rome», тираж 4,605,112 EXACT); [1] «EMU 10 лет» 2009 → KM# 62 (тема/год уникальны в разделе; расхождение тиража задокументировано); [2] «10 лет наличному обращению евро» 2012 → KM# 71 («Euro Coinage, 10th Anniversary», 3,000,000 EXACT); [3] «30 лет флагу Европы» 2015 → KM# 84 (web-верификация из не-Numista источников: KM#84 + тираж 1,000,000 EXACT; Subject в SCOWC = опечатка Krause); [4] «Пасхальное восстание» 2016 → KM# 88 («100th Anniversary - Easter Rising», 4,555,000 ≈ 4.5M rounded).
+- **Monaco +4**: [0]→KM# 186, [1]→KM# 196, [2]→KM# 199 (тираж 100,000 EXACT), [3]→KM# 200.
+- **Cyprus +3**: [0]→KM# 89, [1]→KM# 97 (1,000,000 EXACT), [2]→KM# 102 (сумма тиражей 336K+6K+8K = 350,000 EXACT).
+- **Netherlands +5**: [0]→KM# 273 (6,333,000 EXACT), [1]→KM# 282 (5,300,000 EXACT), [3]→KM# 315, [4]→KM# 332 (твин закоммиченного [9]), [5]→KM# 324a (твин закоммиченного [6]).
+- **Austria +6**: [1]→KM# 3150 («50th Anniversary - Treaty of Rome», 8,905,000 EXACT); [2]→KM# 3175 («10th Anniversary - European Monetary Union», 4,910,000 EXACT); [3] «10 лет наличному обращению евро» 2012 → KM# 3205 (Subject SCOWC «Euro Coinage, 10th Anniversary» EXACT + позиция между KM#3175/2009 и KM#3247/2015; `dates=[]` — артефакт извлечения: таблица Date/Mintage утрачена из-за интерливинга колонтитулов PDF, повторный зонд `_probe_r13n.py` подтвердил Subject «Euro symbol on globe»; тираж 11,300,000 из DB локально не сверяем (таблица утрачена) — two-euro.com подтверждает существование монеты); [4]→KM# 3247 («30th Anniversary - European Union Flag», 2,500,000 = note закоммиченного [9] EXACT); [5]→KM# 3248; [6]→KM# 3275.
+
+**Исправления годов (Austria, 2):** [5] years 2015→**2016**, [6] 2017→**2018** — ru-годы были неверны; raw-текст SCOWC «2016 16,000,000» (KM#3248 «200th Anniversary - National Bank of Austria») и «2018» (KM#3275 «100th Anniversary - Founding of Austrian Republic») + закоммиченные en-твины [7]/[8] доказывают 2016/2018.
+
+**Очистка Belgium (`_r13_belgium.py`; −2 филла + 1 переназначение):**
+- [12]/[29] «150 лет Бельгийскому красному кресту» (ru/en-твины) 'KM# 338'→'' — **загрязнение подтверждено**: SCOWC KM#338 = regular circulating монета (бюст Филиппа, без Subject, тираж 97,000; zwei-euro.com lists её как отдельный circulation-выпуск 2014); Красный Крест €2 2014 реален (EC OJ 2014/C 262/02; выпущена 18.09.2014; тираж 287,500 = note DB в [29] EXACT; дизайн — крест с «150» по EC OJ + 2euros.org), но в SCOWC **отсутствует** (единственное упоминание — медали 2004 MS23.1/MS23.2 на p203) → верифицируемого номера Krause для темы нет → очистка.
+- [30] en «200th anniversary of Louis Braille's birth» KM# 282→**KM# 288**: строка цитировала EMU-реф (SCOWC KM#282 = «EMU, 10th Anniversary»); верный номер = KM# 288 («Louis Braille, 200th Anniversary of Birth», raw-текст SCOWC; ru-твин [5] уже имеет KM# 288).
+
+**Подозрения BE [0]/[1] разрешены — KEEP (evidence `_probe_r13k.py` + zwei-euro.com):**
+- [1] «Атомиум» 2006 → KM# 241: raw-текст SCOWC KM#241 Obv = «Atomic model» (= дизайн Атомума), тираж 4,977,000 (two-euro.com: 5,023,000) — реф верен; извлечение SCOWC просто не пометило монету как commemorative (нет строки Subject → записана как regular €2).
+- [0] «Экономический союз Бельгии и Люксембурга» 2005 → KM# 240: raw-текст SCOWC Obv = «Albert II of Belgium and Henri of Luxembourg» (две королевские головы — дизайн совпадает со страницей two-euro.com «Economic Union with Luxembourg», тиражи 6,023,000 vs SCOWC 5,977,000); строка Subject у SCOWC гласит «Schengen Agreement» — **расхождение тематической метки** (Krause vs two-euro/DB), но номер рефа остаётся валидным: реальная €2 2005 г., тот же дизайн/год. Консервативно — не изменено, задокументировано.
+- BE [2]–[11]: все Subject совпадают с SCOWC (верифицировано OK).
+
+**Открытие об артефактах извлечения (важно для будущих раундов):** в SCOWC JSON **880** памятных записей с `dates=[]` по всем странам — извлечение PDF-таблиц теряет строки Date/Mintage, когда колонтитулы страницы интерливингуются с текстом записи (примеры: AT KM#3205, NL KM#324/KM#245/246). Верификация таких записей опирается на Subject + позицию номера внутри раздела; cross-check тиража недоступен.
+
+**Фантомы/блоки подтверждены (документировано только — НЕ изменено):**
+- **BE [13]–[16]** (флаг ЕС 2015, «European Year for Development» 2015, Child Focus 2016, Рио-2016): темы реальны по zwei-euro.com, но SCOWC опускает все бельгийские €2 2015–2016 (раздел BELGIUM заканчивается p203, p204=BENIN; zero hits «Year for Development»/«Child Focus»; 2015 = только KM#347 2½ EURO Waterloo + серебро/золото, 2016 = KM#358–361 серебро/золото incl. KM#360 Рио 10 EURO тираж 10,000) → верифицируемого номера Krause нет. **Молчание SCOWC ≠ доказательство отсутствия для BE** — tiebreakers two-euro.com/2euros.org/EUR-Lex.
+- **FI [18]–[21]**: флаг ЕС 2015 (SCOWC FI 2015 €2 = только KM#230 Gallen-Kallela, заполнен как #17 + KM#233 Sibelius, #16); Лейно/фон Врайта 2016 (SCOWC 2016 = спортивная серия KM#238/243–246 5 EURO + Fazer/Cygnaeus KM#231/232 20 EURO — таких тем нет); 2017 (памятных FI в SCOWC вообще нет) → фантомы, оставлены пустыми.
+- **MT [0]** («самоуправление 1921»): цитируемый KM#155 = золотой picciolo Жана де ла Валетта — фантом; **[2]** флаг ЕС 2015 заблокирован (SCOWC KM#167 2015 Subject = «Constitution History»).
+- **USA (остаток 12)**: SCOWC UNITED STATES max date 2017W, zero записей ≥2019 → все пробелы = женские кварталы 2021–2023 + агрегат National Park «2014—2021» — заблокировано (источника нет).
+
+### App-валидация
+- `_coverage.py`: **1990/2682 = 74%**, integrity issues: 0 (все JSON парсятся; numista отсутствует). russia/sssr 100%, usa 95%.
+- xaml-smoke: `ReferenceWindow OK countries=39 entries=2682 errors=0` — справочник загружается в приложении чисто. Прогон завершается SMOKE-FAIL на шаге find-similar (InvalidOperationException Visibility окна после «no similar candidates» + карточка закрыта посреди теста) — проблема harness/UI-flow, не связанная с reference-данными (backend live, краулер параллельно пишет в catalog.db).
+
+### Crawler / OCR
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0); проверка tasklist — python-процессы активны; второй инстанс не запускался.
 
 ## Completed This Round (round 12)
 
