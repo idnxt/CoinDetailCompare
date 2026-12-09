@@ -1,8 +1,58 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** CAPE VERDE из SCOWC text-layer, p346–349 → **14544/15230 (95%)**, 93 стран, integrity 0 (round 67 — последняя закоммиченная; новый файл, +14 записей)
-**Статус сессии:** Round 67 завершён (**CAPE VERDE**, новый файл). cape_verde.json НЕ существовал (проверено git ls-files/Test-Path) → чистый build без merge (урок r61). **14 записей** (circ=0, comm=14): KM#45–56 + a-суффиксы, ESCUDOS (25/50/200/250), годы 2005–2015. Секция = pdf p346–349 (печатная 345–347): START = Cape Verde-интро «The Republic of Cape Verde…»; END = Cayman-интро «The Cayman Islands are a British Crown Colony…». Классификация r47: **circ=0** (все 14 — precious silver/gold ×10 или с Subject: Copper-Nickel/Bi-Metallic ×4). Номиналы: ESCUDOS → ru «экудо» (неизменяемое; en «escudos»). Фикс translate_metal_ru: «copper nickel» (пробел) → мельхиор (KM#55 bi-metallic «Copper nickel center with brass ring» → «биметалл: мельхиор в центре, латунь в кольце»). Покрытие: 14530/15216 (95%) → **14544/15230 (95%), 93 стран**. Следующий кандидат: CAYMAN ISLANDS (печатная 346+, интро L47787) — проверить существование cayman_islands.json (урок r61).
+**Round:** CAYMAN ISLANDS из SCOWC text-layer, p347–349 → **14574/15260 (95%)**, 94 стран, integrity 0 (round 68 — последняя закоммиченная; новый файл, +30 записей)
+**Статус сессии:** Round 68 завершён (**CAYMAN ISLANDS**, новый файл). cayman_islands.json НЕ существовал (проверено git ls-files/Test-Path) → чистый build без merge (урок r61). **30 записей** (circ=4, comm=26): KM#131–162, CENT/CENTS/DOLLARS, годы 2002–2015. Секция = pdf p347–349 (печатная 346–348): START = Cayman-интро «The Cayman Islands are a British Crown Colony…»; END = Central African Republic-интро «The Central African Republic, a landlocked country…». Классификация r47: circ=4 (KM#131–134 base-metal w/o Subject: Copper Plated Steel ×1, Nickel Plated Steel ×3); comm=26 (0.925 Silver ×24 + 0.9167 Gold ×2 — реальная экзотическая проба). Номиналы: bare CENT → явная «1 цент»/«1 cent» (конвенция r66, canada KM#289); ru_plural для центов/долларов. Фикс rule-check: mechanical-проверка разделена на comm (precious/Subject) и circ (base-metal w/o theme). Покрытие: 14544/15230 (95%) → **14574/15260 (95%), 94 стран**. Следующий кандидат: CENTRAL AFRICAN REPUBLIC (печатная 348+, интро L48016) — проверить существование central_african_republic.json (урок r61).
+
+## Completed This Round (round 68)
+
+### ✅ Round 68: CAYMAN ISLANDS из SCOWC 2001-Date (text-layer, НЕ OCR) → **14574/15260 (95%)**, 94 стран, integrity 0 — новый файл, 30 записей (4 оборотных + 26 памятных)
+
+**Выбор кандидата:** CAYMAN ISLANDS (pdf p347–349, печатная 346–348) — следующий по порядку страниц после Cape Verde.
+
+**Урок r61 применён:** cayman_islands.json проверен через `git ls-files`/Test-Path до билда — файл НЕ существует → чистый new-file build (merge не нужен).
+**Урок r64 применён:** STRICT_RE = `^[ \t]*KM#` (MULTILINE) — mid-line фантомы отсекаются.
+
+**Границы:**
+- **START** = Cayman-интро «The Cayman Islands are a British Crown Colony situated…» (p347) + RULER/MINT (Markschi-Valcambi)/MONETARY SYSTEM («100 Cents = 1 Dollar»)/BRITISH COLONY/DECIMAL COINAGE.
+- **END** = Central African Republic-интро «The Central African Republic, a landlocked country…» (p349). NOISE_RE фильтрует CAYMAN ISLANDS running-headers (обе ориентации; единственный header «348 CAYMAN ISLANDS» L48002) + indd-строки.
+- Итог: **30 чанков** (KM#131–162, без 143/144 — не листуются в издании), годы 2002–2015, dropped=0.
+
+**Классификация (правило r47):**
+- **circ=4**: KM#131 CENT (Copper Plated Steel), KM#132–134 5/10/25 CENTS (Nickel Plated Steel) — base-metal без Subject.
+- **comm=26**: 0.925 Silver ×24 + 0.9167 Gold ×2 (KM#140/142 — реальная экзотическая проба, AGW-математика сходится). KM#136/149/154/159 precious без Subject → comm по precious-правилу.
+
+**Ключевые решения раунда:**
+1. **Номиналы bare CENT → явная «1 цент»/«1 cent»** (конвенция r66: canada KM#289). ru_plural: 5/10/25 центов, 2 доллара, 5/10/50 долларов.
+2. **KM#136 «Obv: Gold plated Queen Elizabeth II»** — «Gold plated» в Obv-поле, НЕ металл; metal извлечён корректно как «0.925 Silver» (mm-regex находит левое совпадение до Obv).
+3. **KM#148 Rev «¿ eld»** mojibake — в Rev-поле, не извлекается (r41: NO Rev-enrichment).
+4. **Порядок записей в тексте**: KM#136 печатается перед KM#135 — чанкер обрабатывает по порядку встречи, ref-уникальность сохраняется.
+
+**Фикс rule-check (r68):** mechanical-проверка разделена: comm → precious/Subject; circ → base-metal w/o theme. Первоначальный вариант требовал precious/Subject для ВСЕХ чанков → ложный AssertionError на KM#131 (circ). Исправлено до записи файла.
+
+**Темы (22 чанка с Subject):** 500th Anniversary Christopher Columbus (KM#135), Royal Horticulture Society (KM#138), Elizabeth II 80th Birthday (KM#137/145), CIMA 10th Anniversary (KM#139/140), Constitutional Government 50th (KM#141/142), Royal Yacht Britannia 60th (KM#150), Heroes Day 10th (KM#151), Princess to Monarch (KM#160/161), Cayman Islands National Museum 25th (KM#162), Royal Family/Royal Yacht Britannia (KM#152/153), End of World War I 90th ×7 (KM#146–148/155–158).
+
+**Manual validation:** probe (_r68_probe_cayman.py): полный дамп всех 30 чанков сверен с raw-текстом (L47787–48015). EMPTY metal=0, NO years=0. U+00C0/U+00BF leaks=0. bad-empty=0. БЕЗ Rev-enrichment (r41).
+
+**`cayman_islands.json`** (30 записей: **4 оборотных + 26 памятных**). Тиражи не хранятся → notes=''; mints=[].
+
+**Валидация (`_r68_build_cayman.py`):** chunks=30; refs=30 unique; dropped=0 (assert); circ=4/comm=26 (MATCH с probe); rule-check разделён (comm/circ); leaks=0; bad-empty=0; JSON re-parse OK.
+
+**Покрытие:** 14544/15230 (95%, 93 стран) → **+30 записей = 14574/15260 (95%), 94 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only, const). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=94 entries=15260 errors=0` (en-поля: nominal=14888, series=8230, metal=14034), exit=0. Дельты согласованы: +30 entries/nominal_en/metal_en, **+22 series_en** (= 22 чанка с Subject; KM#136/149/154/159 precious без theme), +1 страна. Файл скопирован в bin-копии справочников (по 94 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **14574/15260 = 95%**, integrity issues: 0 (все JSON парсятся; numista отсутствует). cayman_islands 30/30 = 100% (не в списке gap-стран).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **CENTRAL AFRICAN REPUBLIC (печатная 348+, интро L48016)**: следующий кандидат. Проверить существование central_african_republic.json до билда (урок r61). Секция затем Chad (chad.json СУЩЕСТВУЕТ → merge, урок r61).
+- **«экудо» vs «эскудо»** (r67): выбрано «экудо». При появлении внешнего неверифицированного источника — пересмотреть (не Numista).
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / USA 12 circulating / Germany 15 / Poland 10 («ZàOTY» mojibake) gaps — document-only.
+
 
 ## Completed This Round (round 67)
 
