@@ -1,8 +1,58 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** BRAZIL из SCOWC text-layer, p215–218 → **12088/12774 (94%)**, 84 стран, integrity 0 (round 56 — последняя закоммиченная)
-**Статус сессии:** Round 56 завершён (**BRAZIL**, 83 записи = 8 оборотных + 75 памятных) — самый крупный раунд с раунда 47. Секция = p215–218 (печатная 214–217), четырёхстраничный диапазон. Recon: p215 сверху = «214 BOTSWANA» header + BOTSWANA-хвост (KM#30/37 — r55); Brazil-интро mid-p215 «The Federative Republic of Brazil…»; END = «BRITISH TERRITORY» heading-block (p218, после KM#670 20 REAIS) — BAT-контент KM#1/1a/5 исключается. КРИТИЧНО: p218 top = «BRITISH ANTARCTIC TERRITORY 217» header (NOISE_RE фильтрует отдельной альтернативой), но содержимое p218 = Brazil до END-маркера. **Классификация по правилу r47**: circ=8 (базовые металлы без Subject: KM#647/648/649.2/650/651/651a/683 mule/652a); comm=75 (silver 0.925/0.999 ×37, gold 0.900 ×10, Cu-Ni с Subject ×8, Bi-Metallic base с Subject ×20). Ключевые решения раунда: DENOM_KEEP_RE — явная альтернатива REAL|REAIS (REAIS НЕ содержит «REAL»!); центаво несклоняемо (прецедент Bolivia), реал masc-склонение (реал/реала/реалов); ND(2002)/ND(2003) скобочные годы захвачены. Следующий кандидат: BRITISH ANTARCTIC TERRITORY (p218+, KM#1/1a/5 2 POUNDS + KM#5; без стандартного интро — граница по «BRITISH TERRITORY»/«DECIMAL COINAGE»).
+**Round:** BRITISH ANTARCTIC TERRITORY из SCOWC text-layer, p218–219 → **12115/12801 (94%)**, 85 стран, integrity 0 (round 57 — последняя закоммиченная)
+**Статус сессии:** Round 57 завершён (**BRITISH ANTARCTIC TERRITORY**, 27 записей = 5 оборотных + 22 памятных). Секция = p218–219 (печатная 217–218). БЕЗ стандартного интро — границы по heading-block'ам: START «BRITISH TERRITORY»/«DECIMAL COINAGE» (p218, после Brazil KM#670), END «TERRITORY»/«DECIMAL COINAGE» (p219, heading-block BIOT). **Классификация по правилу r47** (механическое применение): circ=5 (KM#10/11/13/16 Cu-Ni + KM#16b Titanium без Subject — титан НЕ precious по regex); comm=22 (silver 0.925 ×10, gold 0.9999 ×2 ИЛИ genuine Subject ×14 тем). Ключевое решение раунда: **titanium добавлен в mm-regex и translate_metal_ru** («титан») — KM#16b «0.990 Titanium 0.3183 oz. Blue» (oz-split обрезает «0.3183 oz. Blue»). ru: POUNDS → фунт masc-склонение (фунт/фунта/фунтов). Следующий кандидат: BRITISH INDIAN OCEAN TERRITORY (p219–220, KM#1/1a + KM#2–9a 2 POUNDS; heading-block «TERRITORY»/«DECIMAL COINAGE»; END = BVI-интро «The Colony of the Virgin Islands…» mid-p220).
+
+## Completed This Round (round 57)
+
+### ✅ Round 57: BRITISH ANTARCTIC TERRITORY из SCOWC 2001-Date (text-layer, НЕ OCR) → **12115/12801 (94%)**, 85 стран, integrity 0 — 27 записей (5 оборотных + 22 памятных)
+
+**Выбор кандидата:** BRITISH ANTARCTIC TERRITORY (pdf p218–219, печатная 217–218) — следующий по порядку страниц после BRAZIL.
+
+**Границы (БЕЗ стандартного интро — territory-секции без интро-абзаца):**
+- **START** = «BRITISH TERRITORY» + «DECIMAL COINAGE» heading-block (p218, строка после Brazil KM#670 20 REAIS — r56 tail). Running-header p218 top «BRITISH ANTARCTIC TERRITORY 217» — NOISE_RE фильтрует.
+- **END** = «TERRITORY» + «DECIMAL COINAGE» heading-block BIOT (p219, после KM#3 20 POUNDS gold). Running-header p219 «218 BRITISH ANTARCTIC TERRITORY» — NOISE_RE фильтрует. Печатные страницы 217–218 (PDF − 1).
+- **ВАЖНО**: heading-block'ы в дампе фрагментированы («BRITISH TERRITORY», «TERRITORY» — слова потеряны при экстракции); порядок определяется их позицией + TOC (BAT=217, BIOT=218, BVI=219 печатные).
+- Итог: **27 BAT-чанков**, denom-dropped=0, ambiguous=none.
+
+**Классификация (правило r47 — precious ИЛИ genuine Subject, механическое применение):**
+- **circ=5**: KM#10/11/13/16 (Cu-Ni 2 POUNDS w/o Subject) + **KM#16b Titanium** (титан НЕ precious по regex r47). Примечание: BAT фактически = collector issues без циркуляции, но механическое правило сохранено для консистентности со всеми раундами.
+- **comm=22**: silver 0.925 ×10 (KM#1a/5a/10a/11a/12a/13a/14a/15a/16a/17a), gold 0.9999 ×2 (KM#2 4 POUNDS, KM#3 20 POUNDS) ИЛИ genuine Subject ×14 (KM#1 Letters Patent, 5 Antartic treaty, 6 Scott's Terra Nova, 8/8a Diamond Jubilee, 9 Emperor Pengiun, 12/12a Trans-Antlantic Expedition, 14/14a Shackelton, 15/15a Moby Dick, 17/17a QE II 90th Birthday).
+
+**КЛЮЧЕВОЕ решение раунда (titanium):**
+- **KM#16b «0.990 Titanium 0.3183 oz. Blue»** — titanium ОТСУТСТВОВал в mm-regex → билдер упал бы на `assert c['metal']`. Добавлено: альтернатива `Titanium` в mm-regex + `('titanium', 'титан')` в translate_metal_ru (перед generic nickel/copper). oz-split (строка 74) обрезает «0.3183 oz. Blue» → metal='0.990 Titanium' → ru «титан», en verbatim.
+- **KM#8a «0.925 Copper-Nickel»** — странная проба у Cu-Ni (источник); core-стрип префикса → «медно-никелевый сплав (мельхиор)», en verbatim «0.925 Copper-Nickel».
+
+**ru-номиналы:** **фунт — masc-склонение regular**: «2 фунта», «4 фунта», «20 фунтов» (фунт/фунта/фунтов через ru_plural). en = verbatim lowercased («2 pounds», «4 pounds», «20 pounds»).
+
+**Темы (14):** Letters Patent, Antartic treaty [sic], Scott's Terra Nova Expedition, Diamond Jubilee - Queen Elizabeth Land ×2, Emperor Pengiun [sic], Centennary of the Imperial Trans-Antlantic Expedition ×2 [sic], Shackelton's Imperial Trans-Antarctic Expedition ×2 [sic], 165th Anniversary - Moby Dick ×2, 90th Birthday - QE II ×2. Без Subject: KM#1a/5a/10a/11a/13a/16a (серебро), KM#2/3 (золото) → series_en delta +14.
+
+**Металлы (ru/en):** «медно-никелевый сплав (мельхиор)» ×14 (вкл. KM#8a), «серебро» ×10, «золото» ×2, «титан» ×1. en = source verbatim («0.925 Silver», «0.9999 Gold», «0.990 Titanium», «0.925 Copper-Nickel»).
+
+**Годы:** plain Gregorian в начале строки (KM#1 «2008 Est. 50000» — Est. prefix не мешает YEAR_RE). Диапазон 2008–2016. U+00C0/U+00BF leaks = 0 («ice À ow» KM#6 Rev — не извлекается).
+
+**Manual validation: 0 skip-артефактов, 0 overrides.** БЕЗ Rev-enrichment (r41). Опечатки/артефакты источника verbatim: «Antartic treaty», «Emperor Pengiun», «Centennary», «Trans-Antlantic», «Shackelton», «boundries» (в темах не встречается), hyphenation-артефакт KM#14a «Trans- Antarctic» (перенос строки в Subject). Notes='' (convention раундов), mints=[] (PM mint mark не извлекается).
+
+**`british_antarctic_territory.json`** (27 записей: **5 оборотных + 22 памятных**). Тиражи не хранятся → notes='' у всех; series/series_en = 14 тем.
+
+**Валидация (`_r57_build_bat.py`):** BAT circ=5/comm=22 (MATCH с raw-дамп); ambiguous={}; bad-empty=0; hard-assertions OK (EXPECTED_CIRC — точное множество из 5 refs, EXPECTED_COMM — 22 refs); U+00C0/U+00BF leaks = 0; JSON re-parse OK.
+
+**Покрытие:** 12088/12774 (94%, 84 стран) → **+27 записей = 12115/12801 (94%), 85 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=85 entries=12801 errors=0` (en-поля: nominal=12429, series=6893, metal=11575), exit=0. Дельты согласованы: +27 entries/nominal_en/metal_en, **+14 series_en** (= 14 тем), +1 страна. Файл скопирован в bin-копии справочников (по 85 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **12115/12801 = 94%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **BRITISH INDIAN OCEAN TERRITORY (p219–220)**: следующий кандидат. Heading-block «TERRITORY»/«DECIMAL COINAGE» (p219, L30871); KM#1/1a (p219) + KM#2–9a 2 POUNDS (p220, до BVI-интро). END = BVI-интро «The Colony of the Virgin Islands…» (mid-p220). **ВАЖНО**: KM# refs BIOT (1/1a/2–9a) КОЛЛИДИРУЮТ с BAT по номеру — разные issuer-файлы, коллизий нет.
+- **BRITISH VIRGIN ISLANDS (p220+)**: интро «The Colony of the Virgin Islands…» + «BRITISH COLONY»/«STANDARD COINAGE» + KM#180+ DOLLAR series (Sir Francis Drake…).
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / Canada 72 / USA 12 circulating / Germany 15 gaps — document-only.
+
 
 ## Completed This Round (round 56)
 

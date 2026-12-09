@@ -1,0 +1,312 @@
+{
+  "issuer": "british_antarctic_territory",
+  "issuer_ru": "Британская антарктическая территория",
+  "issuer_en": "British Antarctic Territory",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, стр. 217–218"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "years": "2014",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 10",
+      "notes": ""
+    },
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "years": "2013",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 11",
+      "notes": ""
+    },
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "years": "2015",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 13",
+      "notes": ""
+    },
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "years": "2016",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 16",
+      "notes": ""
+    },
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "years": "2016",
+      "mints": [],
+      "metal": "титан",
+      "metal_en": "0.990 Titanium",
+      "catalog_numbers": "KM# 16b",
+      "notes": ""
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "series": "200th Anniversary of the Granting of Letters Patent",
+      "series_en": "200th Anniversary of the Granting of Letters Patent",
+      "years": "2008",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 1",
+      "notes": ""
+    },
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "years": "2008",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 1a",
+      "notes": ""
+    },
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "series": "Antartic treaty",
+      "series_en": "Antartic treaty",
+      "years": "2009",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 5",
+      "notes": ""
+    },
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "years": "2009",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 5a",
+      "notes": ""
+    },
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "series": "Scott’s Terra Nova Expedition",
+      "series_en": "Scott’s Terra Nova Expedition",
+      "years": "2012",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 6",
+      "notes": ""
+    },
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "series": "Diamond Jubilee - Queen Elizabeth Land",
+      "series_en": "Diamond Jubilee - Queen Elizabeth Land",
+      "years": "2013",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 8",
+      "notes": ""
+    },
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "series": "Diamond Jubilee - Queen Elizabeth Land",
+      "series_en": "Diamond Jubilee - Queen Elizabeth Land",
+      "years": "2013",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "0.925 Copper-Nickel",
+      "catalog_numbers": "KM# 8a",
+      "notes": ""
+    },
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "series": "Emperor Pengiun",
+      "series_en": "Emperor Pengiun",
+      "years": "2013",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 9",
+      "notes": ""
+    },
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "years": "2014",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 10a",
+      "notes": ""
+    },
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "years": "2013",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 11a",
+      "notes": ""
+    },
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "series": "Centennary of the Imperial Trans-Antlantic Expedition",
+      "series_en": "Centennary of the Imperial Trans-Antlantic Expedition",
+      "years": "2014",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 12",
+      "notes": ""
+    },
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "series": "Centennary of the Imperial Trans-Antlantic Expedition",
+      "series_en": "Centennary of the Imperial Trans-Antlantic Expedition",
+      "years": "2014",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 12a",
+      "notes": ""
+    },
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "years": "2015",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 13a",
+      "notes": ""
+    },
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "series": "Centenary - Shackelton’s Imperial Trans-Antarctic Expedition",
+      "series_en": "Centenary - Shackelton’s Imperial Trans-Antarctic Expedition",
+      "years": "2015",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 14",
+      "notes": ""
+    },
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "series": "Centenary - Shackelton’s Imperial Trans- Antarctic Expedition",
+      "series_en": "Centenary - Shackelton’s Imperial Trans- Antarctic Expedition",
+      "years": "2015",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 14a",
+      "notes": ""
+    },
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "series": "165th Anniversary - Moby Dick",
+      "series_en": "165th Anniversary - Moby Dick",
+      "years": "2016",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 15",
+      "notes": ""
+    },
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "series": "165th Anniversary - Moby Dick",
+      "series_en": "165th Anniversary - Moby Dick",
+      "years": "2016",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 15a",
+      "notes": ""
+    },
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "years": "2016",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 16a",
+      "notes": ""
+    },
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "series": "90th Birthday - Her Majesty Queen Elizabeth II",
+      "series_en": "90th Birthday - Her Majesty Queen Elizabeth II",
+      "years": "2016",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 17",
+      "notes": ""
+    },
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "series": "90th Birthday - Her Majesty Queen Elizabeth II",
+      "series_en": "90th Birthday - Her Majesty Queen Elizabeth II",
+      "years": "2016",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 17a",
+      "notes": ""
+    },
+    {
+      "nominal": "4 фунта",
+      "nominal_en": "4 pounds",
+      "years": "2008",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.9999 Gold",
+      "catalog_numbers": "KM# 2",
+      "notes": ""
+    },
+    {
+      "nominal": "20 фунтов",
+      "nominal_en": "20 pounds",
+      "years": "2008",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.9999 Gold",
+      "catalog_numbers": "KM# 3",
+      "notes": ""
+    }
+  ],
+  "unstructured_notes": ""
+}
