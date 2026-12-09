@@ -1,8 +1,59 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** BOSNIA AND HERZEGOVINA из SCOWC text-layer, p213–214 → **11991/12677 (94%)**, 82 стран, integrity 0 (round 54 — последняя закоммиченная)
-**Статус сессии:** Round 54 завершён (**BOSNIA AND HERZEGOVINA**, 7 записей = 7 оборотных + 0 памятных). Секция = p213–214 (печатная 212–213), двухстраничный диапазон. Recon: p213 сверху = «212 BOLIVIA» header + BOLIVIA-хвост (KM#202–219 — r53); Bosnia-интро mid-p213 «The Republic of Bosnia and Herzegovina borders Croatia…»; КРИТИЧНО: p214 top = «BOTSWANA 213» header, но его содержимое = Bosnia (FENINGA/KONVERTIBLE MARKA), НЕ Botswana — заголовок ВНУТРИ сегмента, NOISE_RE фильтрует. END = Botswana-интро «The Republic of Botswana (formerly Bechuanaland)…» (p214). **Классификация по правилу r47** (precious ИЛИ genuine Subject): ВСЕ металлы Bosnia базовые (Nickel/Copper Plated Steel, Bi-Metallic Cu-Ni/Ni-Brass) — precious НЕТ, Subject НЕТ; numeric mintages у FENINGA (20M/10M/…) — НЕ сигнал → **circ=7 / comm=0** (полностью оборотная секция). Ключевое решение раунда: ru «конвертибельная марка» с согласованием прилагательного (марка/марки/марок + конвертибельная/конвертибельные/конвертибельных); FENINGA несклоняемо («фенинга»). Следующий кандидат: BOTSWANA (p214+, интро «The Republic of Botswana (formerly Bechuanaland)…»; THEBE/PULA).
+**Round:** BOTSWANA из SCOWC text-layer, p214–215 → **12005/12691 (94%)**, 83 стран, integrity 0 (round 55 — последняя закоммиченная)
+**Статус сессии:** Round 55 завершён (**BOTSWANA**, 14 записей = 13 оборотных + 1 памятная). Секция = p214–215 (печатная 213–214), двухстраничный диапазон. Recon: p214 сверху = «BOTSWANA 213» header + BOSNIA-хвост (KM#117–120 — r54); Botswana-интро mid-p214 «The Republic of Botswana (formerly Bechuanaland)…»; END = Brazil-интро «The Federative Republic of Brazil…» (p215). Хедер «214 BOTSWANA» (p215 top) — внутри сегмента, NOISE_RE фильтрует. **Классификация по правилу r47** (precious ИЛИ genuine Subject): ВСЕ металлы Botswana базовые (Copper/Nickel/Brass Plated Steel, Nickel-Brass, Bi-Metallic) — precious НЕТ; circ=13, comm=1 (KM#25a «Wildlife» — genuine Subject). Ключевое решение раунда: «латунированная сталь» для Brass Plated Steel — НЕ новая запись, а существующая конвенция (azerbaijan/rwanda/seychelles/barbados — закоммиченные данные не трогаем); bare «Bi-Metallic» (KM#37) → «биметалл»; тебе несклоняемо («тебе»), пула fem-склонение (пула/пулы/пул). Следующий кандидат: BRAZIL (p215+, интро «The Federative Republic of Brazil…»; CENTAVOS/REAL).
+
+## Completed This Round (round 55)
+
+### ✅ Round 55: BOTSWANA из SCOWC 2001-Date (text-layer, НЕ OCR) → **12005/12691 (94%)**, 83 стран, integrity 0 — 14 записей (13 оборотных + 1 памятная)
+
+**Выбор кандидата:** BOTSWANA (pdf p214–215, печатная 213–214) — следующий по порядку страниц после BOSNIA AND HERZEGOVINA.
+
+**Границы (двухстраничный диапазон p214–215):**
+- p214 сверху = «BOTSWANA 213» header + **BOSNIA tail** (KM#117–120 FENINGA/KONVERTIBLE MARKA — сделан в r54). Botswana-интро mid-p214 «The Republic of Botswana (formerly Bechuanaland), located in south central Africa between Namibia and Zimbabwe…».
+- **END** = Brazil-интро «The Federative Republic of Brazil, which comprises half the continent of South America…» (p215). Хедер «214 BOTSWANA» (p215 top) — внутри сегмента; NOISE_RE фильтрует. Печатные страницы 213–214 (PDF − 1).
+- Итог: **14 Botswana-чанков**, denom-dropped=0, ambiguous=none.
+
+**Классификация (правило r47 — precious ИЛИ genuine Subject):**
+- **ВСЕ металлы Botswana базовые** (Copper Plated Steel, Nickel Plated Steel, Brass Plated Steel, Nickel-Brass, Bi-Metallic) — precious НЕТ (нет gold/silver/platinum/palladium).
+- **circ=13**: KM#26/31 (5 THEBE), 27/32 (10 THEBE), 28/33 (25 THEBE), 29/34 (50 THEBE), 24/35 (PULA), 36 (2 PULA), 30/37 (5 PULA) — базовый металл без Subject.
+- **comm=1**: KM#25a «2 PULA» (Brass Plated Steel, 2004–2005) с genuine Subject «Wildlife» → comm (прецедент Belize KM#136/139, Bermuda KM#124).
+- Numeric mintages отсутствуют у всех чанков; bare «Bi-Metallic» (KM#37) — НЕ precious-сигнал.
+
+**КЛЮЧЕВОЕ решение раунда (латунированная сталь):**
+- **НЕ добавлялась новая запись** в translate_metal_ru: «brass plated steel» → «латунированная сталь» уже существует в таблице и используется в закоммиченных данных (azerbaijan ×3, barbados ×1, rwanda ×4, seychelles ×2) — конвенция сохранена ради согласованности; альтернатива «сталь, плакированная латунью» отклонена.
+- **Bi-Metallic «center in ring»** (KM#36 «Nickel plated steel center in Brass plated steel ring», KM#30 «Copper-Nickel center in Brass ring») — существующая bm-ветка; bare «Bi-Metallic» без состава (KM#37) → «биметалл».
+
+**ru-номиналы:** **тебе — несклоняемое заимствование на -е** («5/10/25/50 тебе», как «метро»); **пула — fem-склонение regular 2nd declension**: «пула» (bare=1), «2 пулы», «5 пул». en = verbatim lowercased («5 thebe», «pula», «2 pula», «5 pula»).
+
+**Темы (1):** KM#25a «Wildlife» (+1 series_en). Остальные 13 без Subject.
+
+**Металлы (ru/en):** «никелированная сталь» ×7, «сталь, плакированная медью» ×1 (KM#26), «латунированная сталь» ×3 (KM#35/25a + KM#36 кольцо), «никелевая латунь» ×1 (KM#24), bm-комбинации ×2 (KM#36/30), «биметалл» ×1 (KM#37). en = source verbatim («Bi-Metallic Nickel plated steel center in Brass plated steel ring» и т.д.).
+
+**Годы:** plain Gregorian в начале строки; KM#36 «(2013)» — скобочный год захвачен YEAR_RE (`\(\s*` альтернатива). Диапазон 2001–2013. U+00C0/U+00BF leaks = 0.
+
+**Manual validation: 0 skip-артефактов, 0 overrides.** БЕЗ Rev-enrichment (r41). Опечатка источника «Gernnbok» (KM#32 Rev — вероятно Gerenuk/Gemsbok) — verbatim в описании; notes='' (convention раундов), mints=[] (B - Berne mint mark не извлекается).
+
+**`botswana.json`** (14 записей: **13 оборотных + 1 памятная**). Тиражи не хранятся → notes='' у всех; series/series_en = 1 тема («Wildlife»).
+
+**Валидация (`_r55_build_botswana.py`):** botswana circ=13/comm=1 (MATCH с raw-дамп); ambiguous={}; bad-empty=0; hard-assertions OK (EXPECTED_CIRC — точное множество из 13 refs, EXPECTED_COMM={'25a'}); U+00C0/U+00BF leaks = 0; JSON re-parse OK.
+
+**Покрытие:** 11991/12677 (94%, 82 стран) → **+14 записей = 12005/12691 (94%), 83 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=83 entries=12691 errors=0` (en-поля: nominal=12319, series=6807, metal=11465), exit=0. Дельты согласованы: +14 entries/nominal_en/metal_en, **+1 series_en** (= 1 тема «Wildlife»), +1 страна. Файл скопирован в bin-копии справочников (по 83 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **12005/12691 = 94%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **BRAZIL (p215+)**: следующий кандидат. Интро «The Federative Republic of Brazil…» mid-p215; CENTAVOS + REAL; хедеры «BRAZIL 215»/«215 BRAZIL» фильтровать NOISE_RE. MINT MARKS: (a) Paris privy marks, B Bahia.
+- **ВАЖНО**: running-headers в дампе ненадёжны — порядок стран определяется интро-текстом, не заголовками.
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / Canada 72 / USA 12 circulating / Germany 15 gaps — document-only.
+
 
 ## Completed This Round (round 54)
 
