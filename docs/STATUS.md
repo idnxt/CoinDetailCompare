@@ -1,8 +1,63 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** CAMBODIA из SCOWC text-layer, p240–243 → **12621/13307 (94%)**, 91 стран, integrity 0 (round 64 — последняя закоммиченная)
-**Статус сессии:** Round 64 завершён (**CAMBODIA**, 57 записей = 0 оборотных + 57 памятных). Секция = p240–243 (печатная 239–242), крупная: KM#98–150 + A/B/C/D/E/F-префиксы (RIELS, precious silver/gold + Angkor Wat/Buddha/Pharaohs/Year of the Dog/Pig subjects). START = Cambodia-интро «The Kingdom of Cambodia…»; END = Cameroon-интро. **КЛЮЧЕВОЙ урок r64**: STRICT_RE теперь `^[ \t]*KM#` (MULTILINE) — отсекает фантомные mid-line «see image KM# 141» (Note-текст KM#142–144), которые ранее обрезали чанки и теряли годы. Bi-Metallic oz-split фикс: KM#102 «Gold center in silver ring». Классификация r47: circ=0, comm=57 (все precious ИЛИ с Subject). Номиналы: «риелей» (masc gen.pl). Следующий кандидат: CAMEROON (печатная 242+, PDF p243+, интро «The Republic of Cameroon…», FRANCS CFA).
+**Round:** CAMEROON из SCOWC text-layer, p243–245 → **12653/13339 (94%)**, 92 стран, integrity 0 (round 65 — последняя закоммиченная)
+**Статус сессии:** Round 65 завершён (**CAMEROON**, 32 записи = 3 оборотных + 29 памятных). Секция = p243–245 (печатная 242–244): KM#24–65 (FRANCS, Zodiac ×12 silver, Soccer/Mother Teresa Silver Plated Copper, Year of the Dragon, Cross River Gorillas, Black Rhino). START = Cameroon-интро «The Republic of Cameroon…»; END = Canada-интро. **SKIP KM#59** «0.999 (No Composition)» — плейсхолдер Краузе, металл не верифицируем из text-layer (консервативно). mm-regex фикс: «Silver Plated Copper» альтернатива ДО bare Silver; ru_metal: «медь, плакированная серебром». Классификация r47: circ=3 (Copper-Nickel ×3), comm=29. Номиналы: «франков» (SCOWC Cameroon без «CFA» — verbatim). Следующий кандидат: CANADA (печатная 244+, PDF p245+) — canada.json СУЩЕСТВУЕТ (36/108) → планировать MERGE (урок r61).
+
+## Completed This Round (round 65)
+
+### ✅ Round 65: CAMEROON из SCOWC 2001-Date (text-layer, НЕ OCR) → **12653/13339 (94%)**, 92 стран, integrity 0 — 32 записи (3 оборотных + 29 памятных)
+
+**Выбор кандидата:** CAMEROON (pdf p243–245, печатная 242–244) — следующий по порядку страниц после Cambodia.
+
+**Урок r61 применён:** cameroon.json проверен через `git ls-files`/Test-Path перед билдом — файл НЕ существует → чистый new-file build.
+**Урок r64 применён:** STRICT_RE = `^[ \t]*KM#` (MULTILINE) — mid-line фантомы отсекаются.
+
+**Границы:**
+- **START** = Cameroon-интро «The Republic of Cameroon, located in west-central Africa…» (p243) + MINT MARKS ((a)=Paris privy, SA=Pretoria 1943) + «100 Centimes = 1 Franc» + «REPUBLIC»/«STANDARD COINAGE».
+- **END** = Canada-интро «Canada is located to the north of the United States…» (p245). NOISE_RE фильтрует CAMEROON/CANADA running-headers (обе ориентации) + indd-строки.
+- Итог: **32 чанков** (KM#24–65), dropped=1 (плановый skip KM#59), годы 2010–2015.
+
+**⚠️ КЛЮЧЕВОЕ решение раунда — SKIP KM#59 «0.999 (No Composition)»:**
+-KM#59 1000 FRANCS «Jesus of Nazareth in color»: металл в text-layer = плейсхолдер Краузе «(No Composition)» — реальный сплав НЕ верифицируем из источника.
+- Консервативная политика («не включать неверифицируемые данные») → плановый SKIP с явным documented-аргументом в билдере (assert len(dropped)==1 и ref=='59').
+- «(No Composition)» встречается в каталоге 4 раза (L34423 Cameroon; L40997, L69891, L88390 — другие страны, бэклог для внешних tiebreaker-проверок).
+
+**Классификация (правило r47):**
+- **circ=3**: KM#24 0.925 Copper-Nickel (Papillons D'Amour butterflies), KM#49/50 Copper-Nickel (swans hologram / Monarch butterfly 3-D) — w/o Subject.
+- **comm=29**: silver-precious ×26 + Silver Plated Copper с Subject ×3 (KM#56/57 Soccer, KM#60 Mother Teresa). EXPECTED_CIRC = {24, 49, 50} assert ✓.
+
+**Ключевые решения раунда:**
+1. **mm-regex «Silver Plated Copper»** — новая альтернатива ДО bare `Silver` (KM#56/57/60): иначе regex останавливался на «Silver» и терял плакировку. ru_metal: «медь, плакированная серебром» (новый branch 'copper' в silver-plated логике r50).
+2. **Номиналы FRANCS**: 100/500/1000/1500 → ru «франков» (masc regular declension). Cameroon SCOWC-текст говорит просто «FRANCS» — БЕЗ «CFA» (в отличие от Benin «CFA FRANCS» и Burkina «FRANCS CFA») → verbatim без суффикса КФА. Проверено: в benin.json «КФА» происходит из исходного текста SCOWC («100 CFA FRANCS», L28203).
+3. **Zodiac-серия KM#25–36 ×12** — все 12 знаков Зодиака (Aries…Pisces), 0.925 Silver ×11 + 0.999 Silver (Scorpius).
+
+**Темы (21 чанков с Subject):** Soccer Championships/Championship ×2, Mother Teresa beatification ×2 (ligature «beati¿ cation»→«beatification» восстановлен), Zodiac ×12, Ange de l'amour (French verbatim), Year of the Dragon ×2, Lunar Calendar - Year of the Goat, Rare Wildlife - Black Rhino.
+
+**Годы:** 2010–2015. U+00C0/U+00BF leaks = 0 («ProoÀ ike»/«Antique patina» в mintage-колонке — не извлекаются). bad-empty = 0.
+
+**Manual validation: 0 skip-артефактов, 0 overrides.** Probe (_r65_probe_cameroon.py): полный дамп всех 32 чанков сверен с raw-дампом (L34270–34458). БЕЗ Rev-enrichment (r41).
+
+**`cameroon.json`** (32 записи: **3 оборотных + 29 памятных**). Тиражи не хранятся → notes=''; mints=[].
+
+**Валидация (`_r65_build_cameroon.py`):** circ=3/comm=29 (MATCH с probe); chunks=32; refs=32 unique; dropped=[KM#59 No-Composition] assert; rule-check; ambiguous={}; leaks=0; bad-empty=0; JSON re-parse OK.
+
+**Покрытие:** 12621/13307 (94%, 91 стран) → **+32 записи = 12653/13339 (94%), 92 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only, const). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=92 entries=13339 errors=0` (en-поля: nominal=12967, series=7217, metal=12113), exit=0. Дельты согласованы: +32 entries/nominal_en/metal_en, **+21 series_en** (= 21 чанков с Subject), +1 страна. Файл скопирован в bin-копии справочников (по 92 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **12653/13339 = 94%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **CANADA (печатная 244+, PDF p245+)**: следующий кандидат. canada.json **СУЩЕСТВУЕТ** (36/108, Commons-схема) → планировать MERGE по уроку r61, НЕ перезапись. Canada-секция крупная (стандартная + Gold/Silver/Platinum Bullion под-секции p333–344).
+- **«(No Composition)» бэклог**: L40997/L69891/L88390 — три других вхождения в каталоге; при обработке соответствующих стран рассмотреть внешние tiebreaker-проверки (не Numista).
+- **Проверка существующих файлов перед билдом** (урок r61): cape_verde/cayman_islands/central_african_republic проверить заново.
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / Canada 72 / USA 12 circulating / Germany 15 gaps — document-only.
+
 
 ## Completed This Round (round 64)
 
