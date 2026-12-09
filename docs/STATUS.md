@@ -1,8 +1,68 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** CONGO (DR) из SCOWC text-layer, p383–394 → **14834/15520 (95%)**, 101 стран, integrity 0 (round 77 — последняя закоммиченная; новый файл dr_congo.json, +162 записи — крупная секция)
-**Статус сессии:** Round 77 завершён (**CONGO, DEMOCRATIC REPUBLIC**, новый файл dr_congo.json, #101). Секция = pdf p383–394 (печатная 382–393): START = интро «The Democratic Republic of the Congo» (L53337); END = первый start-of-line «MINT SETS» (L54392) — отрезает инертные MINT/PROOF SETS таблицы и защищает годы KM#181b от загрязнения «2004» в «MS2 2004 (4)» (урок r74; проверено years=[2005]). **162 KM# монет** → circ=18 (base-metal без темы: алюминиевые сантимы реформы 1998, нержавеющая сталь, латунные/медно-никелевые франки), comm=144. **Классификация (расширенное правило, задокументировано):** comm если precious ИЛИ Subject ИЛИ Series ИЛИ нестандартный материал (акрил/дерево/железо — novelty-медали). Строгий r47 (precious OR Subject) дал бы circ=44/comm=118, но поместил бы 26 тематических/novelty монет в оборотные; EXTENDED семантически верен для ДРК. **Захват Series:** SCOWC помечает темы как «Subject:» (37) или «Series:» (42: Airplanes/Automobiles/Wild Life Protection) — оба в поле series (приоритет Subject); расширение конвенции series=Subject из-за высокой доли Series (контраст с r76 comoros, где была 1 Series-монета и она пропущена). **Фиксы экстракции:** metal-regex добавлены Iron/Acrylic(+Clear)/Wood/Silver Plated Bronze (перед bare Silver); Nickel Clad Steel через Nickel[^,\n]*. Все 162 металлы непустые после фикса (было 10 пустых). Новые переводы: Iron→«железо» (bulgaria), Acrylic→«акрил», Acrylic Clear→«прозрачный акрил», Wood Maple→«клён (дерево)», Nickel Clad Steel→«никелированная сталь» (консистентно с Plated, seychelles), Silver Plated Bronze→«бронза, плакированная серебром». **Номиналы:** «N FRANCS»→«N франков»/«N francs» (benin); «N CENTIMES»→«N сантимов»/«N centimes» (новая конвенция, стандартный русский термин, без прецедента); bare «FRANC»→«франк»/«franc» (8 монет KM#81/82/156-159/174/174a — в text-layer нет числа, возможное усечение дама, OCR запрещён, сохранено достоверно + задокументировано). **Опечатки источника сохранены:** «Big cats - Chetah» (→Cheetah, KM#225), «Wild Life protection» vs «Wild Life Protection» (регистр, KM#214 vs 215/216). Покрытие: 14672/15358 → **14834/15520 (95%), 101 стран**, integrity 0, unfilled 686 const. Следующий кандидат: CONGO REPUBLIC (интро L54395) — проверить существование congo_republic.json/congo.json (урок r61).
+**Round:** CONGO REPUBLIC из SCOWC text-layer → **14860/15546 (95%)**, 102 стран, integrity 0 (round 78 — последняя закоммиченная; новый файл congo_republic.json, +26 записи — секция только памятных, circ=0)
+**Статус сессии:** Round 78 завершён (**CONGO REPUBLIC**, новый файл congo_republic.json, #102). Секция = следует за CONGO, DEMOCRATIC REPUBLIC: START = интро «The Republic of the Congo» (L54395); END = интро Cook Islands (L54575). **26 KM# монет**, ВСЕ precious (серебро/золото) памятные → **circ=0, comm=26** (оборотных монет у Республики Конго в SCOWC 2001-Date нет — NOTE источника «For later coinage see Central African States»; circulating пуст достоверен). **Фикс годов (r78):** line-start извлечение вместо region-wide YEAR_RE — избегает загрязнения «Est. YYYY» в строке тиража (KM#67 «2002 Est. 2001» → годы [2002], не [2001,2002]). Расследование: «Est. NNNN» = оценочный тираж (не год); previous раунды были safe, т.к. Est. значения ≤2000 (вне диапазона) или 5-значные (не матчатся). Единственный DIFF среди 26 — KM#67. **Темы:** 4 монет с «Subject:» (History of aviation, Thomas W. Lawson, African Wildlife, Konrad Duden) + 1 с «Series:» (Endangered Wildlife KM#50) → 5 тематических; применена конвенция r77 (series = Subject или Series, приоритет Subject). **Новый шум:** маркеры «===== PAGE N =====» + лживый running-header «COOK ISLANDS 395» внутри секции Congo-Rep (headers unreliable подтверждено — заголовки не для границ). Номиналы 500/1000/1500 FRANCS → франк-конвенция (benin); металлы Silver/0.999 Silver/0.999 Gold все покрыты (новых переводов нет). Тираж только KM#75 (2,000). Покрытие: 14834/15520 → **14860/15546 (95%), 102 стран**, integrity 0, unfilled 686 const. Следующий кандидат: COOK ISLANDS (интро L54575) — проверить существование cook_islands.json (урок r61).
+
+## Completed This Round (round 78)
+
+### ✅ Round 78: CONGO REPUBLIC из SCOWC 2001-Date (text-layer, НЕ OCR) → **14860/15546 (95%)**, 102 стран, integrity 0 — новый файл congo_republic.json, 26 записи (0 оборотных + 26 памятных) — секция только памятных
+
+**Выбор кандидата:** CONGO REPUBLIC — следующая секция каталога после CONGO, DEMOCRATIC REPUBLIC (раунд 77). Секция небольшая (26 монет), все precious commemorate.
+
+**Новый файл (урок r61):** congo_republic.json НЕ существовал (проверено Test-Path для congo_republic/republic_of_congo/congo/congo_brazzaville: все отсутствуют; git ls-files *congo* = только dr_congo.json; git status `??` untracked) → чистый new-file build. Имя congo_republic.json отличает от dr_congo.json (ДРК).
+
+**Границы:**
+- **START** = интро «The Republic of the Congo (formerly the Peoples Republic» (L54395, уникальный startswith).
+- **END** = интро Cook Islands «Cook Islands, a self-governing dependency of New» (L54575). Важно: внутри секции есть лживый running-header «COOK ISLANDS 395» (L54522) — заголовок NEXT-секции на странице Congo-Rep; границы ищутся по интро-фразе, НЕ по headers (headers unreliable подтверждено).
+- NOISE_RE: indd-удвоенные строки + маркеры «===== PAGE N =====» (НОВЫЙ тип шума в r78) + running-header «CONGO REPUBLIC» в обе ориентации. Отфильтровано 5 noise-строк (2 indd + 2 PAGE-маркера + 1 header).
+- Итог: **26 KM# чанков** (все unique refs), годы 2001–2012.
+
+**Схема ссылок:** KM# (стандартная схема SCOWC). Дробные/суффиксные ref в этой секции отсутствуют (целые номера 47–120).
+
+**⚠️ Классификация: circ=0, comm=26 (секция только памятных):**
+- Все 26 монет precious (0.999 Silver ×15, Silver ×8, 0.999 Gold ×3) → все comm по правилу r47 (precious OR Subject OR Series). Оборотных (base-metal без темы) НЕТ.
+- **Достоверно:** у Республики Конго нет оборотных монет в SCOWC 2001-Date — NOTE источника: «For earlier and related coinage see French Equatorial Africa and the Equatorial African States. For later coinage see Central African States». Оборотные COMMONS монет под отдельной записью Central African States (не эта секция). Пустой массив `circulating: []` — корректен и достоверен.
+
+**⚠️ Фикс годов (r78) — line-start извлечение:**
+- **Проблема:** KM#67 строка тиража «2002  Est. 2001» — region-wide YEAR_RE находил оба года → years=[2001,2002] (загрязнение). Реальный год выпуска = 2002 (Date-колонка); «2001» — часть пометки тиража «Est.».
+- **Расследование конвенции «Est.»:** grep по каталогу — «Est. NNNN» = оценочный тираж (Est. 20000, Est. 2000 — числа тиража). Previous раунды (r1–r77) были safe случайно: «Est. 20000» (5 цифр) не матчится YEAR_RE ((?![0-9]) блокирует), «Est. 2000» фильтруется диапазоном [2001–2018]. Только KM#67 «Est. 2001» — год В диапазоне → единственное загрязнение.
+- **Фикс:** LINE_START_YEAR_RE `^[ \t]*((?:19|20)\d{2})(?![0-9])` (MULTILINE) — год = первый токен строки тиража (Date-колонка), встраенные года в пометках тиража не матчатся. Тест на всех 26 чанках: идентичный результат для 25, исправлен KM#67 → [2002]. Единственный DIFF.
+- KM#67 notes='' («Est.» = оценочный тираж, конвенция Колумбии KM#301 «Est. 20000» → notes='').
+
+**⚠️ Захват тем (конвенция r77 применена в r78):**
+- SCOWC помечает темы как «Subject:» (4 монеты: History of aviation KM#110, Thomas W. Lawson KM#112, African Wildlife KM#68, Konrad Duden KM#111) или «Series:» (1 монета: Endangered Wildlife KM#50).
+- **Решение:** series = Subject или Series (приоритет Subject) — конвенция r77. Всего 5 тематических монет получают поле series. Контраст с r76 (comoros, 1 Series-монета пропущена ради консистентности): здесь применена ПОСЛЕДНЯЯ конвенция r77 (capture Subject-or-Series); KM#50 «Endangered Wildlife» — явная тема (аналог DRC Wild Life Protection), захват бесспорен.
+- Остальные 21 монета без явных Subject/Series (описания в Obv/Rev, не извлекаются в series) → series отсутствует.
+
+**Номиналы / металлы (конвенции — все покрыты, новых нет):**
+- «N FRANCS» → ru «N франков» / en «N francs» (500/1000/1500; конвенция benin.json, франк-семья). Singular не встретился.
+- Металлы: Silver→«серебро»; 0.999 Silver→«серебро» (чистота удаляется в ru, сохраняется в metal_en «0.999 Silver»); 0.999 Gold→«золото» (metal_en «0.999 Gold»). Все уже покрыты (r77 conv), новых переводов не потребовалось.
+- Тиражи: только KM#75 имеет числовой тираж (2,000 → «Тираж 2 000 шт.»); остальные — dash/Est./пусто → notes=''.
+
+**Лигатура-артефакты источника:** в Obv/Rev описаниях слова «Eiffel» (KM#67) и «Flying» (KM#116) искажены PDF-лигатурой (U+00C0). НЕ извлекаются в поля; leaks-check (U+00C0/U+00BF) чист. Сырые артефакты НЕ встраивались ни в JSON, ни в STATUS (описаны вербально) — committed-данные чисты от лигатур.
+
+**Manual validation:** зонд (_r78_probe_congorep.py) + расследование (_r78_investigate.py: KM#67 repr, Est. конвенция grep, line-start тест на 26 чанках). Структурные asserts билдера: denom/metal Counters совпадают с зондом (3 denom / 3 metal типов); manual-якоря (KM#67 years=[2002] фикс + date_lines=[], KM#110 Silver+History of aviation, KM#50 Endangered Wildlife Series, KM#68/112/111 Subjects, KM#69 0.999 Gold+1500 FRANCS, KM#72 0.999 Silver без weight/mm); no empty metal/years; Subject=4/Series=1; circ=0/comm=26; themed=5; mintage-note (KM#75 «Тираж 2 000 шт.», KM#67/KM#110 ''); metal/denom spot-checks. U+00C0/U+00BF leaks=0; bad-empty=0; JSON re-parse OK.
+
+**`congo_republic.json`** (26 записи: **0 оборотных + 26 памятных**). Тираж KM#75 в notes; mints=[]. issuer_ru «Республика Конго» / issuer_en «Republic of the Congo».
+
+**Покрытие:** 14834/15520 (95%, 101 стран) → **+26 записи = 14860/15546 (95%), 102 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only, const). russia/sssr 100%, usa 95%, canada 96%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=102 entries=15546 errors=0` (en-поля: nominal=15174 **+26**, series=8363 **+5** = 5 тематических, metal=14320 **+26**), exit=0. Дельты точны по расчёту (+5 series_en = 5 тем; +26 nominal/metal = все записи; +1 страна). congo_republic.json скопирован в bin-копии справочников (по 102 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **14860/15546 = 95%**, integrity issues: 0 (все JSON парсятся; numista отсутствует). congo_republic 26/26 = 100% filled (не в списке gap-стран).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **COOK ISLANDS** (интро L54575): следующий кандидат. Проверить существование cook_islands.json до билда (урок r61). Секция начинается сразу после KM#71 Congo-Rep.
+- **line-start год-извлечение (r78):** более корректный подход против «Est. YYYY» загрязнения. Применён в r78; при необходимости ретроспективно проверяем раунды с Est. в диапазоне [2001–2018] (по grep — единичные случаи, например L3592 «2002 Est. 2002» в другой секции).
+- **circ=0 допустим:** пустой массив circulating достоверен для секций без оборотных монет (Congo-Rep → Central African States). Smoke gate подтверждает errors=0.
+- **«экудо» vs «эскудо»** (r67): выбрано «экудо». Пересмотреть при внешнем источнике.
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / USA 12 circulating / Germany 15 / Poland 10 («ZàOTY» mojibake) gaps — document-only.
+
 
 ## Completed This Round (round 77)
 
