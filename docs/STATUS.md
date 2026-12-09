@@ -1,8 +1,57 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** CANADA MERGE из SCOWC text-layer, p245–346 → **14530/15216 (95%)**, 92 стран, integrity 0 (round 66 — последняя закоммиченная; крупнейший раунд: +1877 записей)
-**Статус сессии:** Round 66 завершён (**CANADA**, MERGE). canada.json СУЩЕСТВОВАЛ (108 RCM-записей, 36 с refs) → сохранён existing + добавлено **1877 свежих SCOWC-записей** (circ=196, comm=1681) → итог **1985 записей** (205 оборотных + 1780 памятных). Секция = pdf p245–346 (печатная 244–345): START = Canada-интро «Canada is located to the north…»; END = Cape Verde-интро; TRUNCATE при первой MINT/PROOF/SPECIMEN SETS-таблице. 1980 чанков → dedupe KM#1434 (идентичен ×2) → SKIP KM#1516 «(No Composition)» → 1978 unique → **101 COLLIDE** с existing → 1877 fresh. Фиксы: mm-regex «(Gilt )?Aureate[\s-]?Bronze» ДО bare Bronze (лооновые доллары); bi-metal oz-split для без-ring (KM#496a); bare-unit → явная «1»; годы — loose finditer (юбилейные диапазоны дат «1952-2002»→2002). Классификация r47: circ=196, comm=1681. Покрытие: canada 36/108 (33%) → **1913/1985 (96%)**; ИТОГО 12653/13339 (94%) → **14530/15216 (95%)**. Следующий кандидат: CAPE VERDE (печатная 345+, PDF p346+) — проверить существование cape_verde.json (урок r61).
+**Round:** CAPE VERDE из SCOWC text-layer, p346–349 → **14544/15230 (95%)**, 93 стран, integrity 0 (round 67 — последняя закоммиченная; новый файл, +14 записей)
+**Статус сессии:** Round 67 завершён (**CAPE VERDE**, новый файл). cape_verde.json НЕ существовал (проверено git ls-files/Test-Path) → чистый build без merge (урок r61). **14 записей** (circ=0, comm=14): KM#45–56 + a-суффиксы, ESCUDOS (25/50/200/250), годы 2005–2015. Секция = pdf p346–349 (печатная 345–347): START = Cape Verde-интро «The Republic of Cape Verde…»; END = Cayman-интро «The Cayman Islands are a British Crown Colony…». Классификация r47: **circ=0** (все 14 — precious silver/gold ×10 или с Subject: Copper-Nickel/Bi-Metallic ×4). Номиналы: ESCUDOS → ru «экудо» (неизменяемое; en «escudos»). Фикс translate_metal_ru: «copper nickel» (пробел) → мельхиор (KM#55 bi-metallic «Copper nickel center with brass ring» → «биметалл: мельхиор в центре, латунь в кольце»). Покрытие: 14530/15216 (95%) → **14544/15230 (95%), 93 стран**. Следующий кандидат: CAYMAN ISLANDS (печатная 346+, интро L47787) — проверить существование cayman_islands.json (урок r61).
+
+## Completed This Round (round 67)
+
+### ✅ Round 67: CAPE VERDE из SCOWC 2001-Date (text-layer, НЕ OCR) → **14544/15230 (95%)**, 93 стран, integrity 0 — новый файл, 14 записей (0 оборотных + 14 памятных)
+
+**Выбор кандидата:** CAPE VERDE (pdf p346–349, печатная 345–347) — следующий по порядку страниц после Canada.
+
+**Урок r61 применён:** cape_verde.json проверен через `git ls-files`/Test-Path до билда — файл НЕ существует → чистый new-file build (merge не нужен).
+**Урок r64 применён:** STRICT_RE = `^[ \t]*KM#` (MULTILINE) — mid-line фантомы отсекаются.
+
+**Границы:**
+- **START** = Cape Verde-интро «The Republic of Cape Verde, Africa's smallest republic…» (p346) + RULER/MONETARY SYSTEM («100 Centavos = 1 Escudo»)/REPUBLIC/DECIMAL COINAGE.
+- **END** = Cayman-интро «The Cayman Islands are a British Crown Colony…» (p347). NOISE_RE фильтрует CAPE VERDE/CAYMAN ISLANDS running-headers (обе ориентации) + indd-строки. Ложный header «CAPE VERDE 345» над Canada-контентом отсекается.
+- Итог: **14 чанков** (KM#45–56 + a-суффиксы), годы 2005–2015, dropped=0.
+
+**Классификация (правило r47):**
+- **circ=0**: у Cape Verde в этой секции нет оборотных монет без Subject — все 14 либо precious (silver/gold), либо имеют genuine Subject.
+- **comm=14**: precious silver ×9 (0.925/0.999) + gold ×1 (0.999) + Copper-Nickel с Subject ×3 (KM#45/54/51) + Bi-Metallic с Subject ×1 (KM#55). EXPECTED: circ=0/comm=14 assert ✓.
+
+**Ключевые решения раунда:**
+1. **Номиналы ESCUDOS → ru «экудо»** (неизменяемое заимствование, мужской род): «25 экудо», «50 экудо», «200 экудо», «250 экудо». en verbatim «N escudos». Прецедента «экудо/эскудо» в существующих refs нет — выбрано «экудо» как стандартная форма для валюты Cape Verde (CVE); web-search tiebreaker недоступен (403).
+2. **translate_metal_ru фикс «copper nickel» (пробел)** → «медно-никелевый сплав (мельхиор)»: KM#55 «Bi-Metallic Copper nickel center with brass ring» → ru «биметалл: медно-никелевый сплав (мельхиор) в центре, латунь в кольце». Без фикса пробельный вариант попадал в ключ «nickel» → неверно «никель в центре».
+3. **DENOM_KEEP_RE = `(?:ESCUDOS?|CENTAVOS?)`** — все 14 записей ESCUDOS; CENTAVOS ветка defensive (в секции нет центаво-монет, monetary system «100 Centavos = 1 Escudo»).
+
+**Темы (9 чанков с Subject):** 500th Anniversary Death of Christopher Columbus (KM#48), Appearance in Grotto/Lourdes (KM#49), 30th Anniversary of Independence (KM#45/45a), Cape Verde in World Trade (KM#54/54a), Independence 35th Anniversary (KM#51), 40th Anniversary of Development 1975-2015 (KM#55/56).
+
+**Годы:** 2005–2015. U+00C0/U+00BF leaks = 0. bad-empty = 0.
+
+**Manual validation: 0 skip-артефактов, 0 overrides.** Probe (_r67_probe_cape_verde.py): полный дамп всех 14 чанков сверен с raw-дампом (L47693–47786). EMPTY metal=0, NO years=0. БЕЗ Rev-enrichment (r41).
+
+**`cape_verde.json`** (14 записей: **0 оборотных + 14 памятных**). Тиражи не хранятся → notes=''; mints=[].
+
+**Валидация (`_r67_build_cape_verde.py`):** chunks=14; refs=14 unique; dropped=0 (assert); circ=0/comm=14 (MATCH с probe); rule-check (все comm precious/Subject); leaks=0; bad-empty=0; JSON re-parse OK.
+
+**Покрытие:** 14530/15216 (95%, 92 стран) → **+14 записей = 14544/15230 (95%), 93 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only, const). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=93 entries=15230 errors=0` (en-поля: nominal=14858, series=8208, metal=14004), exit=0. Дельты согласованы: +14 entries/nominal_en/metal_en, **+9 series_en** (= 9 чанков с Subject; KM#46/47/50/52/53 precious без theme), +1 страна. Файл скопирован в bin-копии справочников (по 93 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **14544/15230 = 95%**, integrity issues: 0 (все JSON парсятся; numista отсутствует). cape_verde 14/14 = 100% (не в списке gap-стран).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **CAYMAN ISLANDS (печатная 346+, интро L47787)**: следующий кандидат. Проверить существование cayman_islands.json до билда (урок r61). Секция small (~L47787–48015), затем Central African Republic (интро L48016).
+- **«экудо» vs «эскудо»**: выбрано «экудо» (web-search tiebreaker недоступен, 403). При появлении внешнего неверифицированного источника — пересмотреть (не Numista).
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / USA 12 circulating / Germany 15 / Poland 10 («ZàOTY» mojibake) gaps — document-only.
+
 
 ## Completed This Round (round 66)
 
