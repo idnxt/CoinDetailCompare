@@ -1,8 +1,59 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** CHAD верификация (NO-OP) из SCOWC text-layer, p350–351 → **14598/15284 (95%)**, 96 стран, integrity 0 (round 71 — последняя закоммиченная; данные не изменены: chad.json уже полный)
-**Статус сессии:** Round 71 завершён (**CHAD**, NO-OP верификация). Секция Chad (pdf p350–351, печатная 349–350): START = Chad-интро «The Republic of Chad, a landlocked country…»; END = Chile-интро «The Republic of Chile, a ribbon-like country…» — ровно **15 монет** (KM#30/20/21/29/35/22/23/31–34/36/38/39/40, все silver commem). chad.json СУЩЕСТВОВАЛ (15 памятных записей, все filled) — построен из ТОГО ЖЕ SCOWC-источника в предыдущем раунде. Collision-analysis (_r71_verify_chad.py): 15/15 COLLIDE, **0 FRESH**, field-mismatches=0 (nominal+years совпадают с SCOWC-экстракцией). Добавлять нечего — дубликаты запрещены. Оборотные монеты Чада покрыты секцией Central African States (раунд 70). Покрытие НЕ изменилось: **14598/15284 (95%), 96 стран**, integrity 0. Следующий кандидат: CHILE (печатная 350+, интро L48326) — проверить существование chile.json (урок r61).
+**Round:** CHILE из SCOWC text-layer, p351–352 → **14605/15291 (95%)**, 97 стран, integrity 0 (round 72 — последняя закоммиченная; новый файл, +7 записей)
+**Статус сессии:** Round 72 завершён (**CHILE**, новый файл). chile.json НЕ существовал (проверено git ls-files/Test-Path) → чистый build без merge (урок r61). **7 записей** (circ=5, comm=2): KM#231/232/228.2/219.2/219.3/236/235, PESOS, годы 2001–2015. Секция = pdf p351–352 (печатная 350–351): START = Chile-интро «The Republic of Chile, a ribbon-like country…»; END = China-интро «The Peoples Republic of China, located in eastern Asia…». Ложный header «CHINA, PEOPLES REPUBLIC 351» (L48361) ВНУТРИ секции над чилийским контентом — отфильтрован NOISE_RE (паттерн r67/r70). Классификация r47: circ=5 (base-metal w/o Subject: Aluminum ×1, Aluminum-Bronze ×4); comm=2 (KM#236/235 Bi-Metallic с Subject: Native people/Cardinal Raul Silva Henriquez). **ФИКС r72:** дефисные переносы в би-металлах («Aluminum-\nBronze» → «Aluminum- Bronze») склеиваются `-\s+`→'-' (KM#236/235) — иначе ru-перевод терял компонент («бронза» вместо «алюминиевая бронза»). Номиналы: bare PESO → явная «1 песо»; песо несклоняемое («5 песо», «100 песо»); en «1 peso»/«N pesos». Покрытие: 14598/15284 (95%) → **14605/15291 (95%), 97 стран**. Следующий кандидат: CHINA, PEOPLES REPUBLIC (печатная 351+, интро L48471) — china.json СУЩЕСТВУЕТ → планировать MERGE (урок r61).
+
+## Completed This Round (round 72)
+
+### ✅ Round 72: CHILE из SCOWC 2001-Date (text-layer, НЕ OCR) → **14605/15291 (95%)**, 97 стран, integrity 0 — новый файл, 7 записей (5 оборотных + 2 памятных)
+
+**Выбор кандидата:** CHILE (pdf p351–352, печатная 350–351) — следующая секция каталога после Chad (NO-OP верификация раунда 71).
+
+**Урок r61 применён:** chile.json проверен через `git ls-files`/Test-Path до билда — файл НЕ существует → чистый new-file build (merge не нужен).
+**Урок r64 применён:** STRICT_RE = `^[ \t]*KM#` (MULTILINE) — mid-line фантомы отсекаются.
+
+**Границы:**
+- **START** = Chile-интро «The Republic of Chile, a ribbon-like country on the Pacifi c coast…» (L48326) + MINT MARK (So – Santiago, (ml) – RCM)/REFORM COINAGE («100 Centavos = 1 Peso; 1000 Old Escudos = 1 Peso»).
+- **END** = China-интро «The Peoples Republic of China, located in eastern Asia…» (L48471). NOISE_RE фильтрует CHINA/CHILE running-headers (обе ориентации) + indd.
+- **Ложный header «CHINA, PEOPLES REPUBLIC 351»** (L48361) — ВНУТРИ секции, над чилийским контентом KM#232 PESO после PAGE 352 маркера; паттерн r67/r70. Отфильтрован NOISE_RE.
+- Итог: **7 чанков** (KM#231/232/228.2/219.2/219.3/236/235), годы 2001–2015, dropped=0.
+
+**Классификация (правило r47):**
+- **circ=5**: KM#231 PESO (Aluminum), KM#232/228.2/219.2/219.3 PESOS (Aluminum-Bronze) — base-metal без Subject.
+- **comm=2**: KM#236 100 PESOS Bi-Metallic Copper-Nickel-Zinc center in Aluminum-Bronze ring «Native people» (Mapuche girl) + KM#235 500 PESOS Bi-Metallic Aluminum-Bronze center in Copper-Nickel-Zinc ring «Cardinal Raul Silva Henriquez» — base-metal bi-metallic с genuine Subject → comm.
+
+**⚠️ Ключевой фикс раунда — дефисные переносы в би-металлах:**
+- Raw-текст содержит переносы строк с дефисом: «Aluminum-\nBronze» (KM#236), «Copper-Nickel-\nZinc» (KM#235). После `\s+`→' ' нормализации получаются «Aluminum- Bronze» / «Copper-Nickel- Zinc» (лишний пробел после дефиса).
+- **Без фикса** ru-перевод терял компонент: translate_metal_ru('aluminum- bronze') → ключ 'bronze' → «бронза» (терялось «алюминиевая»); 'copper-nickel- zinc' → ключ 'copper-nickel' → «мельхиор» (терялось «цинковый»).
+- **Фикс**: `metal = re.sub(r'-\s+', '-', metal)` после извлечения (применяется к en и ru) → «Aluminum-Bronze» / «Copper-Nickel-Zinc». Верифицировано: KM#236 → «биметалл: медно-никель-цинковый сплав в центре, алюминиевая бронза в кольце»; KM#235 → «биметалл: алюминиевая бронза в центре, медно-никель-цинковый сплав в кольце».
+
+**Ключевые решения раунда:**
+1. **Номиналы PESO** — bare PESO → явная «1 песо»/«1 peso» (конвенция r66); «песо» несклоняемое заимствование (как экудо): «5 песо», «10 песо», «50 песо», «100 песо», «500 песо». en: «1 peso»/«N pesos».
+2. **KM#235 2002 ×2** (4.1mm/5.2mm date varieties) → годы дедуплицированы в {2002}. KM#219.3 — «Error spelling CHIIE» note- variety (Note-поле не извлекается).
+3. **KM#231/232 «Narrow date»/«Wide date»** varieties — в Date-Mintage region, годаы извлечены корректно (2001–2013 с пропусками 2007/2010 у KM#231).
+
+**Manual validation:** probe (_r72_probe_chile.py): полный дамп всех 7 чанков сверен с raw-текстом (L48326–48470). EMPTY metal=0, NO years=0. U+00C0/U+00BF leaks=0. bad-empty=0. БЕЗ Rev-enrichment (r41).
+
+**`chile.json`** (7 записей: **5 оборотных + 2 памятных**). Тиражи не хранятся → notes=''; mints=[].
+
+**Валидация (`_r72_build_chile.py`):** chunks=7; refs=7 unique; dropped=0 (assert); circ=5/comm=2 (MATCH с probe); rule-check разделён (comm/circ); leaks=0; bad-empty=0; JSON re-parse OK.
+
+**Покрытие:** 14598/15284 (95%, 96 стран) → **+7 записей = 14605/15291 (95%), 97 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only, const). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=97 entries=15291 errors=0` (en-поля: nominal=14919, series=8242, metal=14065), exit=0. Дельты согласованы: +7 entries/nominal_en/metal_en, **+2 series_en** (= KM#236/235 с Subject), +1 страна. Файл скопирован в bin-копии справочников (по 97 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **14605/15291 = 95%**, integrity issues: 0 (все JSON парсятся; numista отсутствует). chile 7/7 = 100% (не в списке gap-стран).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **CHINA, PEOPLES REPUBLIC (печатная 351+, интро L48471)**: следующий кандидат. china.json СУЩЕСТВУЕТ → планировать MERGE (урок r61): сохранить existing + добавить fresh SCOWC-записи без коллизий. Секция крупная (KM#1 FEN, KM#1210/1210a/1210b JIAO, KM#336/1411 5 JIAO, KM#1212 YUAN и далее — страницы 352–369+). Номиналы: FEN/JIAO/YUAN → ru «фань»/«цзяо»/«юань» (проверить прецеденты в china.json).
+- **«экудо» vs «эскудо»** (r67): выбрано «экудо». При появлении внешнего неверифицированного источника — пересмотреть (не Numista).
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / USA 12 circulating / Germany 15 / Poland 10 («ZàOTY» mojibake) gaps — document-only.
+
 
 ## Completed This Round (round 71)
 

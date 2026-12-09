@@ -1,0 +1,88 @@
+{
+  "issuer": "chile",
+  "issuer_ru": "Чили",
+  "issuer_en": "Chile",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, стр. 350–351"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "1 песо",
+      "nominal_en": "1 peso",
+      "years": "2001, 2002, 2003, 2004, 2005, 2006, 2008, 2009, 2011, 2012, 2013",
+      "mints": [],
+      "metal": "алюминий",
+      "metal_en": "Aluminum",
+      "catalog_numbers": "KM# 231",
+      "notes": ""
+    },
+    {
+      "nominal": "5 песо",
+      "nominal_en": "5 pesos",
+      "years": "2001—2013",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 232",
+      "notes": ""
+    },
+    {
+      "nominal": "10 песо",
+      "nominal_en": "10 pesos",
+      "years": "2002—2013",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 228.2",
+      "notes": ""
+    },
+    {
+      "nominal": "50 песо",
+      "nominal_en": "50 pesos",
+      "years": "2001, 2002, 2005, 2006, 2007, 2009, 2010, 2011, 2012, 2013",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 219.2",
+      "notes": ""
+    },
+    {
+      "nominal": "50 песо",
+      "nominal_en": "50 pesos",
+      "years": "2008, 2015",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 219.3",
+      "notes": ""
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "100 песо",
+      "nominal_en": "100 pesos",
+      "series": "Native people",
+      "series_en": "Native people",
+      "years": "2001, 2003, 2004, 2005, 2006, 2008, 2009, 2010, 2011, 2012, 2013",
+      "mints": [],
+      "metal": "биметалл: медно-никель-цинковый сплав в центре, алюминиевая бронза в кольце",
+      "metal_en": "Bi-Metallic Copper-Nickel-Zinc center in Aluminum-Bronze ring",
+      "catalog_numbers": "KM# 236",
+      "notes": ""
+    },
+    {
+      "nominal": "500 песо",
+      "nominal_en": "500 pesos",
+      "series": "Cardinal Raul Silva Henriquez",
+      "series_en": "Cardinal Raul Silva Henriquez",
+      "years": "2001, 2002, 2003, 2008, 2009, 2010, 2011, 2012, 2013",
+      "mints": [],
+      "metal": "биметалл: алюминиевая бронза в центре, медно-никель-цинковый сплав в кольце",
+      "metal_en": "Bi-Metallic Aluminum-Bronze center in Copper-Nickel-Zinc ring",
+      "catalog_numbers": "KM# 235",
+      "notes": ""
+    }
+  ],
+  "unstructured_notes": ""
+}
