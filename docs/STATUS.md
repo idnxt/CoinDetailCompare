@@ -1,8 +1,53 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** BARBADOS из SCOWC text-layer, p166–167 → **11740/12426 (94%)**, 76 стран, integrity 0 (round 48 — последняя закоммиченная)
-**Статус сессии:** Round 48 завершён (**BARBADOS**, 19 записей = 11 оборотных + 8 памятных). Секция = p166–167 (печатная 165–166), мульти-страничный диапазон. КРИТИЧНО: p166 сверху = running-header «BARBADOS 165» + **хвост BANGLADESH** (KM#26.2…34 — уже сделан в r47); Barbados-интро mid-p166 «Barbados, a Constitutional Monarchy within the Commonwealth…»; END = Belarus-интро «Belarus (Byelorussia, Belorussia, or White Russia-…» (p167) после KM#79. **КРИТИЧНО 2**: p167 сверху = running-header «166 BARBADOS» ВНУТРИ сегмента — NOISE_RE фильтрует. Правило классификации r47 (precious ИЛИ genuine Subject) сработало БЕЗ country-specific оверрайда: 8 памятных = silver 0.925 ×4 (UNICEF / Bridgetown 375th / 3 W's / Garfield Sobers) + gold 0.9167 ×4 (те же темы); 11 circulating = базовый металл без Subject. **Ligature-repair**: KM#78/79 Subject «Gar¿ eld» (=«Garfield», Sir Garfield Sobers) — перенесён r45-вариант, но УСИЛЕННЫЙ: `¿\s*`→'fi' ловит И word-initial («¿ ghters»→«fighters») И mid-word («Gar¿ eld»→«Garfield») — r45-коллапс `\bfi\s+([a-z])` mid-word НЕ чинит (нет word-boundary внутри «Garfi»). Новые металлы: Copper Plated Zinc → «цинк, плакированный медью» (добавлен В ПЕРЕД bare 'copper' в таблице, иначе ложный маршрут в «медь»); precedent-переводы copper plated steel / brass plated steel / nickel plated steel / copper-nickel / brass уже были в таблице. ru: цент declines (цент/цента/центов), доллар bare «доллар» (m), numbered → «долларов»; en verbatim lowercased. Даты plain Gregorian 2001–2016 (без AH). Печатные страницы 165–166. Следующие кандидаты: BENIN, BERMUDA, BHUTAN… (~81 секция).
+**Round:** BELIZE из SCOWC text-layer, p203–204 → **11751/12437 (94%)**, 77 стран, integrity 0 (round 49 — последняя закоммиченная)
+**Статус сессии:** Round 49 завершён (**BELIZE**, 11 записей = 6 оборотных + 5 памятных). Секция = p203–204 (печатная 202–203), мульти-страничный диапазон. Recon открыл НОВУЮ секцию: между Belgium-хвостом и Benin-интро лежит **BELIZE** («Belize, formerly British Honduras…» mid-p203; хвост KM#138/137 Maya Heartland на p204 ПОСЛЕ running-header «BENIN 203» — NOISE_RE фильтрует). END = Benin-интро «The Republic of Benin (formerly the Republic of Dahomey)» (p204). Правило r47 (precious ИЛИ genuine Subject) сработало: 5 памятных = KM#134 silver «Mayan King» + KM#138 silver/KM#137 gold «Maya Heartland» + **KM#136/139 базовый металл НО с настоящими юбилейными темами** («Central Bank, 30th Anniversary», «30th Anniversary of Indepedence» [опечатка источника — сохранена verbatim, не правим без rock-solid верификации]) => comm (отличие от Bahrain generic «Kingdom»). Металлы все уже в таблице переводов (Aluminum/Nickel-Brass/Copper-Nickel). ru: цент declines, доллар «2 доллара»/«10 долларов»/«250 долларов». Лигатуры («À ight»/«À ag»/«À anked») только в Obv/Rev — не извлекаются. Belgium SCOWC-секция (p196–203) отложена: belgium.json = Commons-схема (ru-wiki + OpenNumismat), спилл-оверфлоу отложен по политике Armenia/Latvia (ожидает решения схемы). Следующий кандидат: BENIN (p204+).
+
+## Completed This Round (round 49)
+
+### ✅ Round 49: BELIZE из SCOWC 2001-Date (text-layer, НЕ OCR) → **11751/12437 (94%)**, 77 стран, integrity 0 — 11 записей (6 оборотных + 5 памятных)
+
+**Выбор кандидата:** BELIZE (pdf p203–204, печатная 202–203). Recon открыл новую секцию: бэклог говорил «BENIN следующий», но по порядку страниц между Belgium-хвостом и Benin-интро лежит **BELIZE** («Belize, formerly British Honduras…» — Maya-тематики KM#134/137/138 подтверждают).
+
+**Границы (мульти-страничный диапазон p203–204):**
+- p203 сверху = «202 BELGIUM» header + **BELGIUM tail** (KM#329/346/356 100 EURO gold + MINT SETS + PROOF SETS блоки — STRICT_RE-инартные: «KM#148.1, 149.1», «KM#224-231» без пробела после #; и до START anyway). Belize-интро mid-p203 «Belize, formerly British Honduras, but now a Constitutional Monarchy within the Commonwealth…» + MONETARY SYSTEM «Commencing 1864 / 100 Cents = 1 Dollar» / Mint Marks (b) / COMMONWEALTH / DECIMAL COINAGE.
+- **КРИТИЧНО**: p204 сверху = running-header «BENIN 203» ВНУТРИ сегмента (между KM#139 и KM#138) — NOISE_RE `\d{2,4}\s+BENIN` фильтрует. Хвост Belize KM#138 10 DOLLARS + KM#137 250 DOLLARS на p204.
+- **END** = Benin-интро «The Republic of Benin (formerly the Republic of Dahomey), located on the south side of the African bulge…» (p204). Печатные страницы 202–203 (PDF − 1).
+- Итог: **11 Belize-чанков**, denom-dropped=0, ambiguous=none.
+
+**Классификация:** правило r47 «precious-metal ИЛИ genuine Subject» — итог **circ=6 / comm=5**.
+- **Circulating (6)**: KM#33a CENT + KM#34a/KM#115 5 CENTS (Aluminum), KM#36 25 CENTS + KM#37 50 CENTS (Copper-Nickel), KM#99 DOLLAR (Nickel-Brass, 10-sided). Базовый металл, без Subject.
+- **Commemorative (5)**: KM#134 DOLLAR «Mayan King» (0.999 Silver, 2002), KM#136 DOLLAR «Central Bank, 30th Anniversary» (Nickel-Brass, 2012), KM#139 2 DOLLARS «30th Anniversary of Indepedence» [sic] (Copper-Nickel, 2011), KM#138 10 DOLLARS «Maya Heartland» (0.925 Silver, 2012), KM#137 250 DOLLARS «Maya Heartland» (0.916 Gold, 2012).
+
+**КЛЮЧЕВОЕ решение раунда (KM#136/139 — базовый металл с Subject):** в отличие от Bahrain r46 (generic «Kingdom» = design-descriptor → circulating), KM#136/139 несут НАСТОЯЩИЕ юбилейные темы («Central Bank of Belize 30th Anniversary 1982-2012», «30th Anniversary of Independence») — это commemorative-выпуски в базовом металле. Правило r47 (precious ИЛИ genuine Subject) относит их к памятным: comm=5. **Опечатка источника «Indepedence» сохранена verbatim** (принцип: не altering без rock-solid верификации; ligature-repair чинит только encoding-артефакты ¿/À, не контентные опечатки).
+
+**Металлы (ru/en):** все переводы уже в таблице — Aluminum → «алюминий» ×3, Copper-Nickel → «медно-никелевый сплав (мельхиор)» ×3, Nickel-Brass → «никелевая латунь» ×2, 0.999/0.925 Silver → «серебро» ×2, 0.916 Gold → «золото» ×1. Fineness в metal_en («0.999 Silver», «0.925 Silver», «0.916 Gold»), ru без него.
+
+**ru-номиналы:** цент declines (цент/цента/центов): bare CENT → «цент», 5/25/50 CENTS → «5 центов / 25 центов / 50 центов». доллар masculine: bare DOLLAR → «доллар», **2 DOLLARS → «2 доллара»** (ru_plural few), 10/250 DOLLARS → «10 долларов / 250 долларов». en = verbatim lowercased («cent», «5 cents», «dollar», «2 dollars», «250 dollars»).
+
+**Годы:** plain Gregorian в начале строки (без AH). Диапазон 2002–2015. KM#99: 2003, 2007, 2012, 2015 (comma-list); KM#33a: 2002, 2005, 2007, 2010; KM#34a: 2002, 2003, 2005, 2006, 2009. MINT MARKS/intro-строки не чанки.
+
+**Manual validation: 0 skip-артефактов, 0 overrides.** БЕЗ Rev-enrichment (r41). Лигатуры «À ight» (KM#136 Rev), «À ag» (KM#139 Rev), «À anked» (KM#138/137 Obv) — только в описаниях, НЕ извлекаются. U+00C0/U+00BF leaks = 0.
+
+**`belize.json`** (11 записей: **6 оборотных + 5 памятных**). Тиражи не хранятся → notes='' у всех; mints=[] (convention раундов). series/series_en = темы 5 памятных (Mayan King / Central Bank, 30th Anniversary / 30th Anniversary of Indepedence [sic] / Maya Heartland ×2); circulating без series.
+
+**Валидация (`_r49_build_belize.py`):** belize circ=6/comm=5 (MATCH с raw-дамп); ambiguous={}; bad-empty=0; hard-assertions OK (EXPECTED_CIRC/EXPECTED_COMM — точные множества из 11 refs); U+00C0/U+00BF leaks = 0; JSON re-parse OK. Denom-census: цент ×1, центов ×3, доллар ×3, доллара ×1, долларов ×3 (=11). Metal-census: алюминий ×3, мельхиор ×3, никелевая латунь ×2, серебро ×2, золото ×1 (=11).
+
+**Покрытие:** 11740/12426 (94%, 76 стран) → **+11 записей = 11751/12437 (94%), 77 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=77 entries=12437 errors=0` (en-поля: nominal=12065, series=6653, metal=11211), exit=0. Дельты согласованы: +11 entries/nominal_en/metal_en, **+5 series_en** (= 5 памятных тем), +1 страна. Файл скопирован в bin-копии справочников (по 77 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **11751/12437 = 94%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема (ru-wiki «Монеты евро Бельгии» + OpenNumismat DB, circ=8/comm=47). SCOWC-спилл (KM#148.1…356 + MINT/PROOF SETS) не добавлен — та же политика, что Armenia/Latvia (ожидает решения по схеме слияния).
+- **BENIN (p204+)**: следующий кандидат по порядку страниц (интро «The Republic of Benin (formerly the Republic of Dahomey)» mid-p204; чанки KM#53/53a/71/74/75/76/63/72/64/65/66/54… — CFA FRANCS, silver/gold/silver-plated). Затем BERMUDA (p206+), BHUTAN…
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / Canada 72 / USA 12 circulating / Germany 15 gaps — document-only.
+
 
 ## Completed This Round (round 48)
 
