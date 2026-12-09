@@ -1,8 +1,50 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** AZERBAIJAN из SCOWC text-layer, p162–163 → **11685/12371 (94%)**, 73 стран, integrity 0 (round 45 — последняя закоммиченная)
-**Статус сессии:** Round 45 завершён (**AZERBAIJAN**, 19 записей = 6 оборотных + 13 памятных). Секция = p162–163 (печатная 161–162), мульти-страничный диапазон. КРИТИЧНО: p162 сверху = **хвост AUSTRIA** (евро Vienna Philharmonic KM#3093–3123 — НЕ Азербайджан). Azerbaijan-интро mid-p162 «The Republic of Azerbaijan (formerly Azerbaijan S.S.R.)»; END = Bahamas-интро «The Commonwealth of the Bahamas» (p163); между KM#47 и Bahamas — PATTERNS/MINT SETS (инартные STRICT_RE). **Классификация: commemorative = precious ИЛИ есть Subject**; circulating = базовый металл без Subject (KM#39–44 qapik) = 6. Итог circ=6 / comm=13. ru-номиналы: гяпик склоняется как мужской род (1 гяпик / 3 гяпика / 5+ гяпиков); манат склоняется как мужской род (1 манат / 5 манатов). en = вербатим нижним регистром («qapik», «manat»). Металлы: Copper Plated Steel → «сталь, плакированная медью» ×3, Brass Plated Steel → «латунированная сталь» ×2 + биметалл (KM#44), серебро 0.925/0.9999 ×5, золото 0.9167/0.9999 ×7, платина 0.999 ×1. БЕЗ Rev-enrichment (решение r41): 13 чанков с Subject получают темы (series_en +13), circulating без тем → series=. Лигатурный артефакт «¿ rst» в KM#55 Subject → исправлен на «first» (U+00BF→fi, collapse space) → U+00C0/U+00BF leaks = 0. Даты 2004–2012. Печатные страницы 161–162. Следующие кандидаты: section-map бэклог; BAHRAIN p164, BARBADOS p166 (следующие по порядку страниц).
+**Round:** BAHRAIN из SCOWC text-layer, p164–165 → **11706/12392 (94%)**, 74 стран, integrity 0 (round 46 — последняя закоммиченная)
+**Статус сессии:** Round 46 завершён (**BAHRAIN**, 21 записей = 13 оборотных + 8 памятных). Секция = p164–165 (печатная 163–164), мульти-страничный диапазон. КРИТИЧНО: p164 сверху = **хвост BAHAMAS** (KM#221–225 — НЕ Бахрейн). Bahrain-интро mid-p164 «The Kingdom of Bahrain, a group of islands in the Persian Gulf»; END = Bangladesh-интро «The Peoples Republic of Bangladesh» (p165); между KM#27a и Bangladesh — PROOF SETS блок (инартные STRICT_RE). **КЛЮЧЕВОЕ решение раунда: правило классификации уточнено** — «precious ИЛИ есть Subject» дало ложные positives на KM#25.1/25.2/26.1/26.2/27 с generic `Subject: Kingdom`; это базово-металлические circulating-монеты с пустым тиражом (Copper-Nickel/Bi-Metallic, grades VF/XF/MS, годы 2002–2010), «Kingdom» = design-descriptor Krause для стандартной circulating-серии, НЕ памятная тема. Новое правило: **commemorative = precious ИЛИ числовой тираж** (SCOWC-конвенция: пустой тираж = regular circulation) → circ=13 / comm=8. Generic «Kingdom» отброшен из circulating (series отсутствует). Годы извлечены из AH hijri-дат вида «AH1426-2005» (Gregorian-часть после дефиса) + plain-year-at-line-start; YEAR_RE один не ловил AH-строки. ru: филс склоняется как мужской род (все номиналы → «филсов», т.к. n%10 ∈ {0,5}); en = вербатим нижним регистром. Металлы: латунь ×4, мельхиор ×4, биметалл CuNi-центр ×5, биметалл Brass-центр ×2, серебро 0.925 ×6. U+00C0/U+00BF leaks = 0 (лигатуры «ku¿ c» только в Obv/Rev-легендах, не в output-полях). Печатные страницы 163–164. Следующие кандидаты: BARBADOS p166 (нужна END-граница/Belarus-маркер), BANGLADESH p165, BENIN, BERMUDA…
+
+## Completed This Round (round 46)
+
+### ✅ Round 46: BAHRAIN из SCOWC 2001-Date (text-layer, НЕ OCR) → **11706/12392 (94%)**, 74 стран, integrity 0 — 21 записей (13 оборотных + 8 памятных)
+
+**Выбор кандидата:** BAHRAIN (pdf p164–165, печатная 163–164) — первая непокрытая секция по порядку страниц из section-map бэклога после AZERBAIJAN. Recon: `_probe_r46_seg.py` → `r46_seg.txt` (intro-positions + segment census BAHRAIN/BANGLADESH/BARBADOS), `_probe_r46_bb.py` → `r46_bb.txt` (chunk details BAHRAIN 21 + BARBADOS+Belarus tail 27), `_probe_r46_bhr_chunks.py` → `r46_bhr_chunks.txt` (полный raw-дамп всех 21 Bahrain-чанков — разрешены все 3 блокера).
+
+**Границы (мульти-страничный диапазон p164–165):**
+- **КРИТИЧНО**: p164 сверху = **хвост BAHAMAS** (KM#221–225 — НЕ Бахрейн). Bahrain-интро mid-p164 «The Kingdom of Bahrain, a group of islands in the Persian Gulf…» + MONETARY SYSTEM / RULER.
+- **END** = Bangladesh-интро «The Peoples Republic of Bangladesh…» (p165). Между KM#27a и Bangladesh — PROOF SETS блок: **инартные STRICT_RE** («KM#30a, 28a, 24a, 25a, 26a, 27a» без пробела после #; строки начинаются с PS4, не с года).
+- NOISE_RE фильтрует running headers «BAHRAIN 163 / 164 BAHRAIN» + indd. Печатные страницы 163–164 (PDF − 1).
+- Итог: **21 Bahrain-чанков**, denom-dropped=0, ambiguous=none.
+
+**КЛЮЧЕВОЕ решение раунда (классификация):** правило «precious ИЛИ есть Subject» (r44/r45) дало **ложные positives** — KM#25.1/25.2/26.1/26.2/27 несут generic `Subject: Kingdom`, но это **базово-металлические circulating-монеты с пустым тиражом** (Copper-Nickel / Bi-Metallic, grades VF/XF/MS, годы 2002–2010). «Kingdom» = design-descriptor Krause для стандартной circulating-серии (разные обверсы: sailboats/national arms/monument), НЕ памятная тема. **Правило уточнено: `commemorative = precious-metal ИЛИ числовой тираж`** (SCOWC-конвенция: пустой тираж «—» = regular circulation, числовой = limited/commemorative). Generic «Kingdom» subject отброшен из circulating-записей (series отсутствует, schema-optional). Итог **circ=13 / comm=8**.
+- **Circulating (13)**: 5/10 FILS Brass (KM#30.1/30.2/28.1/28.2), 25/50 FILS Copper-Nickel (KM#24.1/24.2/25.1/25.2), 100/500 FILS Bi-Metallic (KM#20/26.1/26.2/22/27). Все blank-mintage.
+- **Commemorative (8)**: 6 silver-proof 0.925 «a»-suffix (KM#30.1a/28.1a/24.1a/25.1a/26.1a/27a, тираж 500, PF65/PF67) + KM#29 «1st Bahrain Grand Prix» (тираж 30 000, 2004) + KM#31 «Celebrating 10 Years Bahrain International Circuit 2004-2014 Formula 1 Grand Prix» (тираж 31 000, 2014).
+
+**Годы (AH hijri — решение раунда):** SCOWC использует хиджра-даты «AH1426-2005». YEAR_RE (`^\s*(?:ND…)?((?:19|20)\d{2})`) не ловит их (строка начинается с «AH»). Добавлено извлечение Gregorian-года из паттерна `AH\s*\d+\s*-\s*((?:19|20)\d{2})` + сохранён plain-year-at-line-start. Все 21 чанков получили годы (диапазон 2001–2014). Метод верифицирован на raw-дампе: KM#26.1 → 8 лет, KM#31 → 2014, KM#20/22 → 2001.
+
+**ru-номиналы (решения раунда):** **филс склоняется** как мужской род; все номиналы Бахрейна (5/10/25/50/100/500) дают «филсов» (n%10 ∈ {0,5} → форма many). ru_plural с формами филс/филса/филсов. Прецедента филса в корпусе не было → ru-wiki «Филс (валюта)» / инфобокс «Бахрейнский динар» («5, 10, 25, 50, 100 и 500 филсов») верифицировано этот раунд. en = source verbatim lowercased («5 fils», «10 fils», «25 fils», «50 fils», «100 fils», «500 fils»).
+
+**Металлы (ru/en):** Brass → «латунь» / «Brass» ×4 (KM#30.1/30.2/28.1/28.2); Copper-Nickel → «медно-никелевый сплав (мельхиор)» / «Copper-Nickel» ×4 (KM#24.1/24.2/25.1/25.2); Bi-Metallic CuNi-center/Brass-ring → «биметалл: медно-никелевый сплав (мельхиор) в центре, латунь в кольце» ×5 (KM#20/26.1/26.2 + KM#29/31); Bi-Metallic Brass-center/CuNi-ring → «биметалл: латунь в центре, медно-никелевый сплав (мельхиор) в кольце» ×2 (KM#22/27); серебро 0.925 → «серебро» / «0.925 Silver» ×6 (a-suffix proofs). Fineness в metal_en, ru без него.
+
+**Manual validation: 0 skip-артефактов, 0 overrides.** БЕЗ Rev-enrichment (решение r41). Лигатурные артефакты «ku¿ c» (=«kufic», U+00BF) присутствуют в raw Obv/Rev-легендах, но НЕ попадают в output-поля (Subject/metal/denom) → U+00C0/U+00BF leaks = 0. KM#29/31 Subject чистые («1st Bahrain Grand Prix», «Celebrating 10 Years…»).
+
+**`bahrain.json`** (21 записей: **13 оборотных + 8 памятных**). Тиражи не хранятся → notes='' у всех; mints=[] (convention раундов). circulating без тем → series отсутствует (schema-optional, как в azerbaijan.json); только KM#29/31 получают series/series_en.
+
+**Валидация (`_r46_build_bahrain.py`):** bahrain circ=13/comm=8 (MATCH с raw-дамп); ambiguous={}; bad-empty=0; hard-assertions OK (EXPECTED_CIRC/EXPECTED_COMM — точные множества из raw-дампа); U+00C0/U+00BF leaks = 0; JSON re-parse OK. Denom-census: филсов ×21 (=21). Metal-census: латунь ×4, мельхиор ×4, биметалл CuNi-центр ×5, биметалл Brass-центр ×2, серебро ×6 (=21).
+
+**Покрытие:** 11685/12371 (94%, 73 стран) → **+21 записей = 11706/12392 (94%), 74 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=74 entries=12392 errors=0` (en-поля: nominal=12020, series=6632, metal=11166), exit=0. Дельты согласованы: +21 entries/nominal_en/metal_en, **+2 series_en** (= KM#29/31 с реальными темами; 6 silver-proof без тем, circulating Kingdom отброшен), +1 страна. Файл скопирован в bin-копии справочников (по 74 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **11706/12392 = 94%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **BARBADOS (p166–167)**: сегмент найден (27 чанков incl. KM#10a/10b CENT … KM#79 gold 50 DOLLARS), но END-граница не определена — нужен Belarus-intro или жёсткий разделитель на p167 (хвост BELARUS KOPECK/ROUBLE KM#561–566/KM#47/50 должен быть исключён). Отдельный кандидат после resolution границы. В Barbados Subject есть лигатура «¿ eld» (=«Gerald», Sir Garfield Sobers) → потребует ligature-repair.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark silver/gold series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- section-map бэклог: ~83 непокрытых секций (BANGLADESH p165, BENIN, BERMUDA, BHUTAN, BOLIVIA, BOTSWANA, BRAZIL, BRUNEI, CAMBODIA, …). Продолжаю по порядку страниц.
+
 
 ## Completed This Round (round 45)
 
