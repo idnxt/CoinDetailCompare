@@ -1,0 +1,23 @@
+{
+  "issuer": "saharawi",
+  "issuer_ru": "Сахарская Арабская Демократическая Республика",
+  "issuer_en": "Saharawi Arab Democratic Republic",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, стр. 1214"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [],
+  "commemorative": [
+    {
+      "nominal": "1000 песет",
+      "nominal_en": "1000 pesetas",
+      "years": "2002",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 54",
+      "notes": ""
+    }
+  ],
+  "unstructured_notes": ""
+}

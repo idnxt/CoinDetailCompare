@@ -1,8 +1,42 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** 2 новые страны из одной страницы SCOWC text-layer (gabon 25 + gambia 3) → **11620/12306 (94%)**, 70 стран, integrity 0 (round 42 — последняя закоммиченная)
-**Статус сессии:** Round 42 завершён (ДВЕ страны из одной страницы p584: **GABON 25 памятных + GAMBIA 2 оборотных + 1 памятный**). Секция-страница p584 (печатная 583) содержит ДВЕ полные секции: GABON сверху (интро «The Gabonese Republic, a member of the French Community» + MINT MARKS + REPUBLIC/DECIMAL COINAGE → 25 precious-чанков CFA-franc KM#15.1–15.5/18–38.x/A21/23–27/31.x/24/32/25, все = commemorative: серебро/золото PF/MS-only → **circ=[]**, прецедент alderney/belarus/chad/bvi/cookislands) и GAMBIA снизу (интро «The Republic of The Gambia» + RULER/REPUBLIC/DECIMAL COINAGE + «100 Bututs = 1 Dalasi» → 3 чанка: KM#58a 50 BUTUTS circ, KM#72 DALASI gold AU-commemorative comm, KM#59a DALASI 7-sided circ; секция заканчивается границей страницы p584, p585 = GEORGIA вне диапазона). Границы: Gabon START «The Gabonese Republic» (unique, line 80210); Gabon END = Gambia START «The Republic of The Gambia»; NOISE_RE фильтрует running header «GAMBIA, THE 583» + indd. **Классификация GAMBIA через ru-wiki «Даласи»**: circulating = «1, 5, 10, 25 и 50 бутутов 1 даласи»; ТОЧНЫЕ физические совпадения: KM#59a «8.67 g., Nickel Plated Steel, 28 mm» 2008/2011 ↔ вики «1 даласи … 8,67 г сталь плак. никелем 2008 2011»; KM#58a «9.84 g., Nickel Plated Steel, 28.8 mm» 2008/2011 ↔ вики «50 бутутов … 2008 2011». ru-номиналы: франк склоняется (1000/2000/5000/10000 → «франков», m10=0); **CFA заглавными в обоих языках** по прецеденту chad.json («1000 франков CFA» / «1000 francs CFA» — исключение из правила нижнего регистра); бутут склоняется (50 → «бутутов», вики «50 бутутов»); даласи безличный единственный → «даласи». Металлы: Gabon всё Silver/Gold (fineness в metal_en «0.999 Silver», ru без него); Gambia Nickel Plated Steel → «никелированная сталь» (существующий ключ), KM#72 голое «Gold» → золото. БЕЗ Rev-enrichment (решение r41): Gabon 5 чанков с Subject «65th Anniversary - Springbock on South African Coinage» получают темы; остальные 20 Gabon + 2 Gambia circ — series=''. Лигатурный артефакт «¿ eld» (KM#15.5 Rev) в чанке С Subject → не протекает; U+00C0/U+00BF leaks = 0. Даты: Gabon 2012–2016, Gambia 2006–2011. Печатная страница 583 (indd «0583-0626_R7731.indd 583»). Следующие кандидаты: SAHARAWI (mid-p1215, песеты); section-map бэклог (~100 секций).
+**Round:** SAHARAWI (Western Sahara) из SCOWC text-layer, mid-p1215 → **11621/12307 (94%)**, 71 стран, integrity 0 (round 43 — последняя закоммиченная)
+**Статус сессии:** Round 43 завершён (**SAHARAWI ARAB DEMOCRATIC REPUBLIC / Western Sahara**, 1 памятный, circ=[] — спорная территория, полное официальное название по прецеденту abkhazia.json). Секция = mid-p1215 (печатная 1214): интро «The Saharawi Arab Democratic Republic, located in…» L175 после хвоста RWANDA (KM#39/44/29/45 покрыты rwanda.json); **ровно 1 чанк** — KM#54 1000 PESETAS (серебро 0.999, футбольная тема в Rev, PF-only цены, тираж «—», 2002) → comm=1, circ=[] (прецедент пустого circulating: gabon/chad/belarus/…). секция заканчивается границей страницы p1215 (p1216 = SAINT HELENA). START-only truncation over range(1215,1216); NOISE_RE фильтрует running header «RWANDA 1214» + indd. ru-номинал: песета склоняется (вики «Песета»: 1 песета / 2 песеты / 5+ песет; после 1000 → «песет») → «1000 песет»; en = «1000 pesetas» (вербатим нижним регистром). Прецедента «песета» в корпусе не было (spain.json использует евро, mexico.json «песо» — другая валюта) → ru-wiki верифицировано этот раунд. Металл: 0.999 Silver → metal_en с fineness, ru «серебро». БЕЗ Rev-enrichment (решение r41): у KM#54 нет Subject/Series → series='' (футбольная тема живёт в Rev — не извлекается). Лигатурный артефакт «fi shing» в интро (вне чанка) → U+00C0/U+00BF leaks = 0. Печатная страница 1214 (PDF − 1). Следующие кандидаты: section-map бэклог (~100 секций); Latvia/Armenia commem gaps probe.
+
+## Completed This Round (round 43)
+
+### ✅ Round 43: SAHARAWI ARAB DEMOCRATIC REPUBLIC (Western Sahara) из SCOWC 2001-Date (text-layer, НЕ OCR) → **11621/12307 (94%)**, 71 стран, integrity 0 — 1 памятная запись, circ=[]
+
+**Выбор кандидата:** SAHARAWI — секция mid-p1215 (печатная 1214), пропущенная header-based section-map (running header на странице = «RWANDA 1214»). Recon: `_probe_r43_sahara.py` → `r43_sahara.txt` (SAHARA-скан по всему тексту + полный дамп p1214–1216). Единственный интро-хит >p20 вне incidental-упоминаний («Sahara lizard» на малавийской монете p886, «Western Sahara» в контексте Нигера p900/979): L175 p1215.
+
+**Границы (p1215, одиночный диапазон):**
+- **START**: «The Saharawi Arab Democratic Republic, located in…» (mid-p1215, после хвоста RWANDA).
+- **END**: граница страницы p1215 (p1216 = SAINT HELENA & ASCENSION, вне диапазона) → START-only truncation over range(1215,1216).
+- NOISE_RE фильтрует running header «RWANDA 1214» + indd-строки. Хвост RWANDA на p1215 (KM#39/44/29/45) проверен как покрытый rwanda.json → страница полностью закрыта, кроме Saharawi.
+- Печатная страница 1214 (PDF − 1; TOC «Saharawi Arab Democratic Republic … 1214» подтверждает).
+
+**Классификация:** секция = **ровно 1 чанк** — KM#54 1000 PESETAS: серебро 0.999, Rev: Soccer player and stadium (футбольная тема), PF63/PF65-only цены, тираж «—», 2002 → **comm=1; базово-металлических оборотных чанков нет → circ=[]** (прецедент пустого circulating: alderney/belarus/chad/bvi/cookislands/gabon).
+
+**Статус территории:** Western Sahara / SADR — спорная территория (бывшая испанская колония; каталог Krause выделяет её отдельной страной). Имя по прецеденту abkhazia.json (полное официальное название для спорного образования): issuer=`saharawi`, display «Сахарская Арабская Демократическая Республика» / «Saharawi Arab Democratic Republic».
+
+**ru-номинал:** песета склоняется как женский род (вики «Песета»: 1 песета / 2 песеты / 5+ песет; после 1000 → «песет», инфобокс «1000 … песет») → «1000 песет» через ru_plural. en = «1000 pesetas» (вербатим, нижний регистр). **Прецедента «песета» в корпусе не было** (spain.json использует евро; mexico.json «песо» — другая валюта) → ru-wiki верифицировано этот раунд.
+
+**Металл:** 0.999 Silver → metal_en «0.999 Silver» (fineness сохранён), ru «серебро» (fineness отброшена). Даты: 2002.
+
+**Manual validation: 0 skip-артефактов, 0 overrides.** БЕЗ Rev-enrichment (решение r41): у KM#54 нет Subject/Series полей → series='' (schema-optional); футбольная тема живёт в Rev — не извлекается. Лигатурный артефакт «fi shing» (интро, вне чанка) → U+00C0/U+00BF leaks = 0.
+
+**`sahara.json`** (1 запись: **0 оборотных + 1 памятная**): KM#54 1000 песет серебро 2002. Тиражи не хранятся → notes=''.
+
+**Валидация (`_r43_build_sahara.py` + `_r43_check.py`):** sahara circ=0/comm=1 (MATCH с прогнозом); ambiguous={}; bad-empty=0; literals check OK (nominal/metal — кириллица, nominal_en — без кириллицы); hard-assertions OK (KM#54 «1000 песет» / «1000 pesetas» 2002 серебро/0.999 Silver); U+00C0/U+00BF leaks = 0; JSON re-parse OK.
+
+**Покрытие:** 11620/12306 (94%, 70 стран) → **+1 запись = 11621/12307 (94%), 71 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=71 entries=12307 errors=0` (en-поля: nominal=11935, series=6590, metal=11081), exit=0. Дельты согласованы: +1 entry/nominal_en/metal_en, series_en без изменений (нет темы у KM#54), +1 страна. Файл скопирован в bin-копии справочников (по 71 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **11621/12307 = 94%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
 
 ## Completed This Round (round 42)
 
