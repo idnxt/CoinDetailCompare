@@ -1,0 +1,153 @@
+{
+  "issuer": "poarch_creek_indians",
+  "issuer_ru": "Индейцы Поарч-Крик",
+  "issuer_en": "Poarch Creek Indians",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция POARCH CREEK INDIANS (L60777–L60894)"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [],
+  "commemorative": [
+    {
+      "nominal": "доллар",
+      "nominal_en": "dollar",
+      "series": "Peace",
+      "series_en": "Peace",
+      "years": "2004",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 1",
+      "notes": ""
+    },
+    {
+      "nominal": "доллар",
+      "nominal_en": "dollar",
+      "series": "20th Anniversary of Recognition",
+      "series_en": "20th Anniversary of Recognition",
+      "years": "2004",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 2",
+      "notes": ""
+    },
+    {
+      "nominal": "доллар",
+      "nominal_en": "dollar",
+      "years": "2005",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 7",
+      "notes": ""
+    },
+    {
+      "nominal": "доллар",
+      "nominal_en": "dollar",
+      "years": "2005",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 8",
+      "notes": ""
+    },
+    {
+      "nominal": "доллар",
+      "nominal_en": "dollar",
+      "years": "2006",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 10",
+      "notes": ""
+    },
+    {
+      "nominal": "доллар",
+      "nominal_en": "dollar",
+      "years": "2006",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 11",
+      "notes": ""
+    },
+    {
+      "nominal": "доллар",
+      "nominal_en": "dollar",
+      "years": "2007",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 13",
+      "notes": ""
+    },
+    {
+      "nominal": "5 долларов",
+      "nominal_en": "5 dollars",
+      "series": "Peace",
+      "series_en": "Peace",
+      "years": "2004",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 4",
+      "notes": ""
+    },
+    {
+      "nominal": "5 долларов",
+      "nominal_en": "5 dollars",
+      "years": "2005",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 9",
+      "notes": "Тираж 2 500 шт."
+    },
+    {
+      "nominal": "5 долларов",
+      "nominal_en": "5 dollars",
+      "years": "2006",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 12",
+      "notes": "Тираж 2 500 шт."
+    },
+    {
+      "nominal": "5 долларов",
+      "nominal_en": "5 dollars",
+      "years": "2007",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 14",
+      "notes": "Тираж 2 500 шт."
+    },
+    {
+      "nominal": "10 долларов",
+      "nominal_en": "10 dollars",
+      "series": "20th Anniversary of Recognition",
+      "series_en": "20th Anniversary of Recognition",
+      "years": "2004",
+      "mints": [],
+      "metal": "палладий",
+      "metal_en": "0.9995 Palladium",
+      "catalog_numbers": "KM# 5",
+      "notes": "Тираж 250 шт."
+    },
+    {
+      "nominal": "100 долларов",
+      "nominal_en": "100 dollars",
+      "series": "Treaty for Autonomy, 20th Anniversary",
+      "series_en": "Treaty for Autonomy, 20th Anniversary",
+      "years": "2004",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 6",
+      "notes": "Тираж 250 шт."
+    }
+  ],
+  "unstructured_notes": "Секция POARCH CREEK INDIANS / SOVEREIGN NATION (MILLED COINAGE) каталога SCOWC 2001-Date — суверенное племенное образование (не страна), printed pages ~449–450. START = заголовок «POARCH CREEK INDIANS» (L60777); END = интро «The Republic of Croatia» (L60895). 13 монет KM# (собственная нумерация секции, не каталог США): DOLLAR ×7 (серебро 0.999), 5 DOLLARS ×4 (золото 0.999), 10 DOLLARS ×1 (палладий 0.9995), 100 DOLLARS ×1 (золото 0.999) — ВСЕ precious → circulating=0, commemorative=13. Легенда монет «CREEK NATION OF INDIANS»; issuer «Panda America» указан только у KM#4. Темы (Subject → series по конвенции r77): Peace (KM#1, KM#4), 20th Anniversary of Recognition (KM#2, KM#5), Treaty for Autonomy, 20th Anniversary (KM#6) — 5 тематических. Номиналы: bare «DOLLAR» захвачен честно как «доллар»/«dollar» без цифры (прецедент r77 bare-FRANC; источник не указывает «1»); «N DOLLARS»→«N долларов»/«N dollars». Proof-строки внутри date-lines (тираж 10,000 у серебряных долларов и пр.) → при нескольких строках notes='' (конвенция mintage_note); одиночные числовые тиражи: KM#9/12/14 «Тираж 2 500 шт.», KM#5/6 «Тираж 250 шт.»; KM#4/KM#13 — прочерк/склейка «————35.0040.00» → notes=''. Garbled running-headers «CREEK NATION 449POARCH CREEK INDIANS» (L60694, в секции Costa Rica) и «450 CREEK NATION POARCH CREEK INDIANS» (L60802) отфильтрованы как noise. Имя issuer_ru — транслитерация «Индейцы Поарч-Крик» (устоявшегося русского эквивалента нет; источник: «POARCH CREEK INDIANS»)."
+}

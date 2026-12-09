@@ -1,0 +1,151 @@
+{
+  "issuer": "costa_rica",
+  "issuer_ru": "Коста-Рика",
+  "issuer_en": "Costa Rica",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция COSTA RICA (L60629–L60776)"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "5 колонов",
+      "nominal_en": "5 colones",
+      "years": "2001",
+      "mints": [
+        "Armant Metalurgica, Santiago, Chile (a)"
+      ],
+      "metal": "латунь",
+      "metal_en": "Brass",
+      "catalog_numbers": "KM# 227a.2",
+      "notes": "Тираж 35 000 000 шт."
+    },
+    {
+      "nominal": "5 колонов",
+      "nominal_en": "5 colones",
+      "years": "2005, 2008, 2012",
+      "mints": [],
+      "metal": "алюминий",
+      "metal_en": "Aluminum",
+      "catalog_numbers": "KM# 227b",
+      "notes": ""
+    },
+    {
+      "nominal": "10 колонов",
+      "nominal_en": "10 colones",
+      "years": "2002",
+      "mints": [
+        "Armant Metalurgica, Santiago, Chile (a)"
+      ],
+      "metal": "медно-алюминиево-никелевый сплав",
+      "metal_en": "Copper-Aluminum-Nickel",
+      "catalog_numbers": "KM# 228.2",
+      "notes": "Тираж 15 000 000 шт."
+    },
+    {
+      "nominal": "10 колонов",
+      "nominal_en": "10 colones",
+      "years": "2005, 2008, 2012, 2016",
+      "mints": [],
+      "metal": "алюминий",
+      "metal_en": "Aluminum",
+      "catalog_numbers": "KM# 228b",
+      "notes": ""
+    },
+    {
+      "nominal": "25 колонов",
+      "nominal_en": "25 colones",
+      "years": "2001, 2003",
+      "mints": [
+        "Armant Metalurgica, Santiago, Chile (a)"
+      ],
+      "metal": "медно-алюминиево-никелевый сплав",
+      "metal_en": "Copper-Aluminum-Nickel",
+      "catalog_numbers": "KM# 229a",
+      "notes": ""
+    },
+    {
+      "nominal": "25 колонов",
+      "nominal_en": "25 colones",
+      "years": "2005",
+      "mints": [],
+      "metal": "латунь",
+      "metal_en": "Brass",
+      "catalog_numbers": "KM# 229b",
+      "notes": "Тираж 30 000 000 шт."
+    },
+    {
+      "nominal": "25 колонов",
+      "nominal_en": "25 colones",
+      "years": "2007, 2014",
+      "mints": [],
+      "metal": "латунированная сталь",
+      "metal_en": "Brass Plated Steel",
+      "catalog_numbers": "KM# 229c",
+      "notes": ""
+    },
+    {
+      "nominal": "50 колонов",
+      "nominal_en": "50 colones",
+      "years": "2002",
+      "mints": [],
+      "metal": "медно-алюминиево-никелевый сплав",
+      "metal_en": "Copper-Aluminum-Nickel",
+      "catalog_numbers": "KM# 231.1a",
+      "notes": "Тираж 15 000 000 шт."
+    },
+    {
+      "nominal": "50 колонов",
+      "nominal_en": "50 colones",
+      "years": "2006, 2007, 2012, 2015",
+      "mints": [],
+      "metal": "латунированная сталь",
+      "metal_en": "Brass Plated Steel",
+      "catalog_numbers": "KM# 231.1b",
+      "notes": ""
+    },
+    {
+      "nominal": "100 колонов",
+      "nominal_en": "100 colones",
+      "years": "2006, 2007, 2014",
+      "mints": [],
+      "metal": "латунированная сталь",
+      "metal_en": "Brass Plated Steel",
+      "catalog_numbers": "KM# 240a",
+      "notes": ""
+    },
+    {
+      "nominal": "500 колонов",
+      "nominal_en": "500 colones",
+      "years": "2003, 2005",
+      "mints": [
+        "Armant Metalurgica, Santiago, Chile (a)"
+      ],
+      "metal": "медно-алюминиево-никелевый сплав",
+      "metal_en": "Copper-Aluminum-Nickel",
+      "catalog_numbers": "KM# 239.1",
+      "notes": ""
+    },
+    {
+      "nominal": "500 колонов",
+      "nominal_en": "500 colones",
+      "years": "2003",
+      "mints": [],
+      "metal": "латунь",
+      "metal_en": "Brass",
+      "catalog_numbers": "KM# 239.2",
+      "notes": "Тираж 100 шт."
+    },
+    {
+      "nominal": "500 колонов",
+      "nominal_en": "500 colones",
+      "years": "2006—2007",
+      "mints": [],
+      "metal": "латунированная сталь",
+      "metal_en": "Brass Plated Steel",
+      "catalog_numbers": "KM# 239.1a",
+      "notes": ""
+    }
+  ],
+  "commemorative": [],
+  "unstructured_notes": "Секция COSTA RICA каталога SCOWC 2001-Date (printed pages ~447–448). START = интро «The Republic of Costa Rica» (L60629); END = заголовок секции POARCH CREEK INDIANS (L60777). Под-секция REFORM COINAGE («1920, 100 Centimos = 1 Colon» — monetary-system строка, не монета): 13 оборотных монет KM# (5/10/25/50/100/500 COLONES, 2001–2016), все базовые металлы (латунь, алюминий, медно-алюминиево-никелевый сплав, латунированная сталь), без Subject/Series → circulating=13, commemorative=0. Блок KEY TO MINT IDENTIFICATION (L60635–60665): буквы монетных дворов; в date-lines встречается только «(a)» = Armant Metalurgica, Santiago, Chile (захвачен в mints; формат «имя (буква)» по прецеденту usa.json). Варианты KM#228b («Note: Fine letters» 2005 / «Note: Bold letters» 2008) и перекрёстная ссылка KM#229b («Note: Prev.#229a.1») — не извлекаются в поля (notes reserved for mintage per convention). KM#239.2 (500 COLONES, Brass): тираж 100 — аниомалия (низкий тираж), но faithful to source text-layer → «Тираж 100 шт.». Номиналы: «N COLONES»→«N колонов»/«N colones» (ru.wikipedia «Коста-риканский колон»: «500 колонов»). Металл Copper-Aluminum-Nickel→«медно-алюминиево-никелевый сплав» (по прецеденту copper-nickel-zinc из r77). Garbled running-header на printed page 449 «CREEK NATION 449POARCH CREEK INDIANS» (L60694) — bleed заголовков соседней племенной секции, отфильтрован как noise; контент страницы — Costa Rica. r80 KM regex fix: refs вида «227a.2»/«231.1a»/«239.1a» (буква перед десятичной точкой) перехвачены исправленным паттерном (r78 паттерн их терял)."
+}
