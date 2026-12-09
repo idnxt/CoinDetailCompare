@@ -97,16 +97,22 @@ UNIT_MAP = {
     "russia": {"рубль": ["RUBLE", "ROUBLE"], "рубля": ["RUBLE", "ROUBLE"],
                "рублей": ["RUBLE", "ROUBLE"], "рубли": ["RUBLE", "ROUBLE"],
                "копейка": ["KOPEK", "KOPECK"], "копейки": ["KOPEK", "KOPECK"],
-               "копеек": ["KOPEK", "KOPECK"]},
+               "копеек": ["KOPEK", "KOPECK"],
+               "червонец": ["CHERVONETZ", "CHERVONETS"],
+               "полтинник": ["POULTIN", "POLUTIN", "50 KOPEK"]},
     "sssr": {"рубль": ["RUBLE", "ROUBLE"], "рубля": ["RUBLE", "ROUBLE"],
              "рублей": ["RUBLE", "ROUBLE"], "копейка": ["KOPEK", "KOPECK"],
-             "копейки": ["KOPEK", "KOPECK"], "копеек": ["KOPEK", "KOPECK"]},
+             "копейки": ["KOPEK", "KOPECK"], "копеек": ["KOPEK", "KOPECK"],
+             "червонец": ["CHERVONETZ", "CHERVONETS"],
+             "полтинник": ["POULTIN", "POLUTIN", "50 KOPEK"]},
     "ukraine": {"гривна": ["HRIVNA", "HRYVNIA", "HRYVEN", "HRYVNI", "GRIVN"],
                 "гривны": ["HRIVNA", "HRYVNIA", "HRYVEN", "HRYVNI", "GRIVN"],
                 "гривень": ["HRIVNA", "HRYVNIA", "HRYVEN", "HRYVNI", "GRIVN"],
                 "гривен": ["HRIVNA", "HRYVNIA", "HRYVEN", "HRYVNI", "GRIVN"],
                 "карбованцев": ["KARBOVANETS", "KARBOVANTS", "KARBON"],
-                "карбованец": ["KARBOVANETS", "KARBOVANTS", "KARBON"]},
+                "карбованец": ["KARBOVANETS", "KARBOVANTS", "KARBON"],
+                "копійка": ["KOPIYKA"], "копійки": ["KOPIYKY", "KOPIYOK"],
+                "копійок": ["KOPIYOK", "KOPIYKY"]},
     # США: номиналы заданы секциями-заголовками (CENT/DIME/QUARTER/HALF DOLLAR/
     # DOLLAR), а не числом в denom. Маппинг юнита -> список denom-ключей,
     # которые считаются эквивалентными данному юниту.
@@ -144,11 +150,13 @@ def euro_denom_match(denom: str, val: float) -> bool:
     return dn == val
 
 NOM_RE = re.compile(r"^(\d+(?:[.,]\d+)?)\s+(.+)$")
+FRAC_RE = re.compile(r"^(\d+)/(\d+)\s+(.+)$")
 EUR_RE = re.compile(r"^€\s*(\d+(?:[.,]\d+)?)$")
 EUR_RE_T = re.compile(r"^(\d+(?:[.,]\d+)?)\s*€$")  # формат "0,01 €" (символ сзади)
 YEAR_RE = re.compile(r"(1[89]\d{2}|20\d{2})")
 # юниты-евро в написаниях "N eur"/"N euro"/"N €" -> значение евро
 EURO_UNITS = {"eur", "euro", "евро", "e", "€"}
+PAREN_RE = re.compile(r"\s*\([^)]*\)\s*$")  # хвост-пояснение "(10 рублей)"
 
 
 def sh_to_ad(sh: int) -> int:
@@ -200,18 +208,29 @@ def load_index():
 
 
 def parse_nominal(nom: str):
-    """-> (число|None, юнит-хвост lower|None, euro_значение|None)."""
+    """-> (число|None, юнит-хвост lower|None, euro_значение|None).
+
+    Поддерживает дроби ("1/2 копейки" -> 0.5) и хвост-пояснения в скобках
+    ("1 червонец (10 рублей)" -> юнит "червонец")."""
     nom = (nom or "").strip()
     m = EUR_RE.match(nom) or EUR_RE_T.match(nom)
     if m:
         return None, None, float(m.group(1).replace(",", "."))
+    m = FRAC_RE.match(nom)
+    if m:
+        try:
+            val = float(m.group(1)) / float(m.group(2))
+        except ZeroDivisionError:
+            return None, None, None
+        unit = PAREN_RE.sub("", m.group(3)).strip().lower()
+        return val, unit, None
     m = NOM_RE.match(nom)
     if m:
         try:
             num = float(m.group(1).replace(",", "."))
         except ValueError:
             return None, None, None
-        unit = m.group(2).strip().lower()
+        unit = PAREN_RE.sub("", m.group(2)).strip().lower()
         if unit in EURO_UNITS:
             return None, None, num  # "1 eur"/"2 euro" -> euro-значение
         return num, unit, None
@@ -257,14 +276,44 @@ def denom_has_num(denom: str):
 USA_HAWAII_EXCLUDE = {("scowc_1801_1900", p) for p in range(1222, 1224)}
 
 
-def match_entry(e, idx, catalog, countries, group="circulating"):
+def norm_subject(s: str) -> str:
+    """Нормализация для сравнения серий/тем: верхний регистр, без пунктуации."""
+    s = re.sub(r"[^A-Za-z0-9 ]+", " ", (s or "").upper())
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def subject_matches(series: str, subject: str) -> bool:
+    """Совпадение серии записи со subject-текстом записи SCOWC.
+
+    Короткая серия (<=3 значимых слов) — точное вхождение; длинная — по
+    самому длинному токену (напр. 'Delaware', 'Abraham Lincoln'). Работает
+    для латинских написаний; кириллица против английского не матчится
+    (такие записи остаются на ручной разбор)."""
+    a, b = norm_subject(series), norm_subject(subject)
+    if not a or not b:
+        return False
+    if a in b or b in a:
+        return True
+    ta = [t for t in a.split() if len(t) > 3]
+    tb = [t for t in b.split() if len(t) > 3]
+    if not ta or not tb:
+        return False
+    longest = max(ta, key=len)
+    return any(longest in t or t in longest for t in tb)
+
+
+def match_entry(e, idx, catalog, countries, group="circulating",
+                allow_commem=False):
     """Подбор кандидатов для записи reference-каталога.
 
     group — раздел справочника ("circulating"/"commemorative"): оборотные
     монеты ищутся только среди записей томов БЕЗ Subject (оборотные серии),
     памятные — среди всех. Отсекает серебряные тематические серии
     («Subject: Golden Eagle» и т.п.) от оборотных номиналов.
-    """
+
+    allow_commem=True — второй проход: не фильтровать памятные записи по
+    группе (для записей справочника, помеченных как circulating, но являющихся
+    памятками — напр. state quarters США)."""
     num, unit, euro_val = parse_nominal(e.get("nominal"))
     years = entry_years(e)
     cands = []
@@ -277,7 +326,8 @@ def match_entry(e, idx, catalog, countries, group="circulating"):
                     in USA_HAWAII_EXCLUDE:
                 continue
             # групповая фильтрация: circulating — только записи без «Subject:»
-            if group == "circulating" and cand.get("commemorative"):
+            if group == "circulating" and cand.get("commemorative") \
+                    and not allow_commem:
                 continue
             # юнит/евро-фильтр
             if euro_val is not None:

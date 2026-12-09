@@ -151,16 +151,27 @@ def _finalize(entry):
     Krause помечает памятные/тематические серии литералом «Subject:» (или
     «Series:»). Оборотные монеты его не имеют. Это надёжный признак для
     групповой фильтрации при матчинге (circulating ищет только без Subject).
+
+    Текст после маркера (название типа/серии, напр. "Abraham Lincoln",
+    "50 State Quarters") сохраняется как факт каталога — для разрешения
+    спорных матчей по серии; авторские примечания НЕ извлекаются.
     """
     entry["dates"] = _extract_dates(entry["_buf"])
     has_subject = False
+    subject = ""
     for ln in entry["_buf"]:
         s = ln.strip()
         if "Subject:" in s or "Series:" in s:
             has_subject = True
+            part = re.split(r"Subject:|Series:", s, 1)[1].strip(" •-–—")
+            # название может продолжаться на следующей строке блока
+            if part and not subject:
+                subject = part
             break
     if has_subject:
         entry["commemorative"] = True
+        if subject:
+            entry["subject"] = subject[:90]
     del entry["_buf"]
 
 

@@ -17,7 +17,8 @@
    "nominal": "10 dram",
    "years": "1998",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_10_dram_Ag_1998_Spitak_a.png",
-   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_10_dram_Ag_1998_Spitak_b.png"
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_10_dram_Ag_1998_Spitak_b.png",
+   "catalog_numbers": "KM# 82"
   },
   {
    "nominal": "25 dram",
@@ -29,7 +30,8 @@
   {
    "nominal": "50 dram",
    "years": "2012",
-   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM-2012-50dram-Yerevan.png"
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM-2012-50dram-Yerevan.png",
+   "catalog_numbers": "KM# 219; KM# 220; KM# 221; KM# 222"
   },
   {
    "nominal": "75 dram",
@@ -41,7 +43,8 @@
    "nominal": "100 dram",
    "years": "1996, 1997, 1998, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2017, 2019, 2020, 2023",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_100_dram_Ag_1996_Chess_a.png",
-   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_100_dram_Ag_2001_Council_b.png"
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_100_dram_Ag_2001_Council_b.png",
+   "catalog_numbers": "KM# 119; KM# 120; KM# 121; KM# 122; KM# 153; KM# 154; KM# 155; KM# 86; KM# 86a; KM# 95; KM# 98; KM# 99"
   },
   {
    "nominal": "200 dram",
@@ -61,7 +64,8 @@
    "nominal": "1000 dram",
    "years": "1994, 1998, 2003, 2006, 2008, 2009, 2010, 2011, 2012, 2017, 2019, 2020, 2021, 2022, 2023",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_1000_dram_Ag_1994_Banknote_a.png",
-   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_1000_dram_Ag_2017_Army_25_b.png"
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_1000_dram_Ag_2017_Army_25_b.png",
+   "catalog_numbers": "KM# 109; KM# 199; KM# 202; KM# 208; KM# 258"
   },
   {
    "nominal": "5 dram",
@@ -79,19 +83,22 @@
    "nominal": "5000 dram",
    "years": "1999, 2005, 2006, 2007, 2008, 2016, 2017, 2018, 2021",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_5000_dram_Ag_1999_all_a.png",
-   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_5000_dram_Ag_2008_Valuta_b.PNG"
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_5000_dram_Ag_2008_Valuta_b.PNG",
+   "catalog_numbers": "KM# 101; KM# 103; KM# 104"
   },
   {
    "nominal": "10000 dram",
    "years": "1998, 2002, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2017, 2019, 2020, 2022",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_10000_dram_Au_2007_Shushi_a.png",
-   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_10000_dram_Au_2017_Army_25_b.png"
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_10000_dram_Au_2017_Army_25_b.png",
+   "catalog_numbers": "KM# 107; KM# 108"
   },
   {
    "nominal": "25000 dram",
    "years": "1997",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_25000_dram_Au_1997_Anahit_a.png",
-   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_25000_dram_Au_1997_Anahit_b.png"
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_25000_dram_Au_1997_Anahit_b.png",
+   "catalog_numbers": "KM# 75.1; KM# 75.2"
   },
   {
    "nominal": "100000 dram",
