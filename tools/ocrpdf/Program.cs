@@ -42,39 +42,68 @@ using var writer = new StreamWriter(outPath, append: false, System.Text.Encoding
 var sw = Stopwatch.StartNew();
 int errCount = 0;
 
+// Лимит размеров для Windows OCR (MaxImageDimension) неизвестен заранее и
+// зависит от формата страницы: крупные сканы (напр. 1400x1832 pt при scale=3.0)
+// падают с «Image dimensions are too large». Поэтому на такую ошибку
+// уменьшаем scale вдвое и повторяем (до 4 раз) — лимит находится автоматически.
+double knownGood = 0;   // масштаб, уже точно прошедший OCR (кэш между страницами)
+
 for (int i = start; i < start + n; i++)
 {
+    OcrResult? res = null;
+    Exception? lastEx = null;
+    double effScale = knownGood > 0 ? Math.Min(scale, knownGood * 2) : scale;
     try
     {
         var page = pdf.GetPage((uint)i);
         var size = page.Size;
-        var opts = new PdfPageRenderOptions
+        for (int attempt = 0; attempt < 5; attempt++)
         {
-            DestinationWidth = (uint)Math.Max(1, size.Width * scale),
-            DestinationHeight = (uint)Math.Max(1, size.Height * scale),
-        };
-        using var stream = new InMemoryRandomAccessStream();
-        await page.RenderToStreamAsync(stream, opts);
-        stream.Seek(0);
-        var decoder = await BitmapDecoder.CreateAsync(stream);
-        using var bmp = await decoder.GetSoftwareBitmapAsync();
-        OcrResult res = await ocr.RecognizeAsync(bmp);
-
-        writer.WriteLine($"=== PAGE {i} ===");
-        foreach (var line in res.Lines)
-            writer.WriteLine(line.Text);
-
-        int done = i - start + 1;
-        if (done % 20 == 0 || done == n)
-            Console.WriteLine($"  {done}/{n} pages, errors={errCount}, {sw.Elapsed:hh\\:mm\\:ss}");
+            try
+            {
+                var opts = new PdfPageRenderOptions
+                {
+                    DestinationWidth = (uint)Math.Max(1, size.Width * effScale),
+                    DestinationHeight = (uint)Math.Max(1, size.Height * effScale),
+                };
+                using var stream = new InMemoryRandomAccessStream();
+                await page.RenderToStreamAsync(stream, opts);
+                stream.Seek(0);
+                var decoder = await BitmapDecoder.CreateAsync(stream);
+                using var bmp = await decoder.GetSoftwareBitmapAsync();
+                res = await ocr.RecognizeAsync(bmp);
+                break;
+            }
+            catch (Exception ex) when (ex.Message.Contains("too large", StringComparison.OrdinalIgnoreCase))
+            {
+                lastEx = ex;
+                effScale /= 2.0;
+                if (effScale < 0.2) { res = null; break; }
+            }
+        }
     }
     catch (Exception ex)
     {
-        errCount++;
-        writer.WriteLine($"=== PAGE {i} ===");
-        writer.WriteLine($"!! OCR ERROR: {ex.Message}");
-        Console.WriteLine($"ERR page {i}: {ex.Message}");
+        lastEx = ex;
     }
+
+    writer.WriteLine($"=== PAGE {i} ===");
+    if (res != null)
+    {
+        foreach (var line in res.Lines)
+            writer.WriteLine(line.Text);
+        if (knownGood == 0 || effScale > knownGood) knownGood = effScale;
+    }
+    else
+    {
+        errCount++;
+        writer.WriteLine($"!! OCR ERROR: {lastEx?.Message}");
+        Console.WriteLine($"ERR page {i}: {lastEx?.Message}");
+    }
+
+    int done = i - start + 1;
+    if (done % 20 == 0 || done == n)
+        Console.WriteLine($"  {done}/{n} pages, errors={errCount}, scale~{effScale:F2}, {sw.Elapsed:hh\\:mm\\:ss}");
     writer.Flush();
 }
 

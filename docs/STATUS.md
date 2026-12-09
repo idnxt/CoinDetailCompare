@@ -1,7 +1,38 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** European manual catalog fill + polluted multi-ref cleanup (round 8)
+**Round:** SCOWC 1801–1900 pre-1900 fills + systematic spill audit (round 9)
+
+## Completed This Round (round 9)
+
+### ✅ Round 9: SCOWC 1801–1900 volume — pre-1900 gap fills (+8) → **1932/2682 (72%)**, integrity 0
+- **Новый источник**: `SCOWC_1801-1900_08.pdf` (1298 стр., ЕСТЬ текстовый слой — OCR не нужен). Извлечён `_extract_pdf.py` (~0.7 мин) → распарсен `_parse_scowc.py` → `scowc_1801_1900.json` (19,079 записей / 151 стран; 18,774 после очистки артефактов). Добавлен в VOLUMES матчера.
+- **Филлы** (`_manual_map.py`; все проверены: ТОЧНОЕ объединение годов кандидатов + ТОЧНЫЕ тиражи по raw-тексту обоих томов):
+  - **bulgaria +6**: #3 «2 стотинки» 1881/1901/1912 = KM#1 (новый том, тираж 4,996,345 = точная нижняя граница диапазона reference) + KM#23.1/KM#23.2 (старый том); #4 «2,5 стотинки» 1888 = KM#8 (тираж 11,646,666 — ТОЧНОЕ совпадение); #6 5 стотинок = KM#2+KM#9 (новый) + KM#24/KM#24a (старый); #8 10 стотинок = KM#3+KM#10 + KM#25/KM#25a; #10 20 стотинок = KM#11 (типа 1881 НЕТ — точно соответствует годам записи) + KM#26/KM#26a; #12 50 стотинок = KM#6+KM#12 + KM#27/KM#30/KM#46.
+  - **canada +1**: #4 «½ цента» 1861/1864 = композит ДВУХ провинций: New Brunswick KM#5 (1861 бронза, 222,800 = точная нижняя граница) + Nova Scotia KM#7 (1861+1864, 400,000 = точная верхняя граница); NACAP подтверждает независимо. Третий HALF CENT в томе — США Draped Bust (не наш случай).
+  - **algeria +1**: #0 «5 asper» 1839 = KM#85 «5 ASPER/KHARUBA» (биллон; даты AH1250–1257 включают AH1255; подраздел FRENCH COLONIAL/Abdel Kader совпадает с image reference «5_Asper_-_Abdel_Kader_-_1255_(1839)»; KM#71 регентство исключён — нет AH1255).
+- **UNIT_MAP fix** (`_match_krause.py`): тома используют мн.ч. «STOTINKI» (добавлено к STOTINKA/STOTINCI) — иначе integrity-check помечал бы стотиночные записи.
+- Годовые предупреждения `_apply_manual.py` по этим филлам = известные ложные срабатывания: монеты Бурунди («KM#1 5 FRANCS 1962») и Буркино-Фасо («KM#8 1000 FRANCS CFA 2013»), протекавшие в ключ BULGARIA (исправлены ниже), + коллизии номеров старого тома.
+
+### ✅ Round 9: ocrpdf — авто-даунскейл больших страниц + повторный batch
+- `Program.cs`: при ошибке Windows OCR «Image dimensions are too large» — уменьшение scale вдвое и повтор (≤4 попыток) + knownGood-кэш; лимит OCR находится автоматически (страницы UWC 1400×1832 pt теперь успешны при scale ~1.50). `_run_all.py`: `errors="replace"` у reader'а подпроцесса (OEM-байты консоли роняли его).
+- **UWC discovery**: `SCOWC_UWC_05E.pdf` = «Unusual World Coins» 5-е изд. (2007) — companion-том фэнтези/микронаций/эмигрантских королевских монет, НЕ апдейт SCOWC → европейские пробелы 2015+ им не закрыть; полностью OCR-ится/парсится по директиве.
+- OCR batch перезапущен с исправленным exe: UWC 625p + COEATUK 128p (в работе на момент коммита; старые неудачные выводы удалены). SKMRU/Konros/DengiRU OCR завершены, но для филлов бесполезны (KM#=0 — аукционный каталог имперской ЮНОНА-МОНЕТЫ «Деньги России»).
+
+### ✅ Round 9: систематический аудит перетеканий + верифицированные переносы стран (`_audit_spill.py`, `_fix_spill3.py`)
+- **Причина** (парсер `_parse_scowc.py`): (a) секции на ОДНОЙ странице — running-заголовок встречается 1 раз → отбрасывается правилом `count>=2` → записи наследуют ПРЕДЫДУЩУЮ страну; (b) хвосты — хвост предыдущей секции лежит под running-заголовком НОВОГО раздела («BULGARIA 277» над хвостом Brunei).
+- **Аудит** всех трёх томов: ~850 записей с неверной страной. Верифицировано и исправлено (raw-текст + COUNTRY INDEX; PDF = стр. книги + 1):
+  - `scowc_1901_2000`: BRUNEI +4 (хвост p278, Sultan Hassanal Bolkiah), BURUNDI +14 (p295, заголовок «294 BURUNDI» в raw-тексте, Mwambutsa IV Kingdom+Republic).
+  - `scowc_2001_p`: BURKINA FASO +10 (p239 серебро CFA, index=238), BURUNDI +11 (p240 франки, index=239 — интро на стр.), CAMEROON +33 (p243–244 франки, index=242; хвост Cambodia = 4 RIELS корректно остались под CAMBODIA).
+  - Во всех трёх томах удалено **1434 артефакта** заголовков таблиц дат (ref='KM#Date' / denom 'Mintage…': 938+191+305) — инертны для матчинга, но мусор.
+- Покрытие/integrity после фиксов не изменились: 1932/2682, 0 issues. Итоговые объёмы: 36,156 / 27,837 / 18,774 записей.
+- **Backlog** (задокументировано, не исправляется): остальные ~800 перетеканий — секции без reference-каталогов в проекте (SWISS CANTONS→SWEDEN, ANGOLA→ALGERIA ALGIERS, штаты INDIA→неверные родители, ARUBA→ARMENIA, DAHOMEY→CZECHOSLOVAKIA и т.п.); на текущие пробелы влияния НЕТ (russia=100%, canada-пробелы = композитные стабы, Hawaii-under-US для USA корректен). Причина в парсере НЕ исправлена — регенерация вернёт баг; только хирургические фиксы + аудит-инструмент.
+
+### ✅ Round 9: minor / заблокированное (перенос из раунда 8)
+- Euphrosyne-зонд: p196 BELARUS KM#171 «1000 ROUBLES» — легитимная запись хвоста Беларуси (перенесена из BELGIUM в раунде 8); информационно, влияния нет.
+- Ukraine (300 пробелов): у записей reference НЕТ поля subject/person; локального кроссовка NBU↔Krause нет → заблокировано, ожидается источник.
+- Европейские пробелы 2015+/2018+: локального апдейт-тома SCOWC нет; UWC оказался Unusual World Coins. Andorra: SCOWC не содержит НИОДНОЙ €2纪念ной → 26 пробелов не заполнимы из SCOWC.
+- Commons crawler: единственный инстанс продолжает работу (gentle mode, не перезапущен).
 
 ## Completed This Round (round 8)
 
@@ -156,5 +187,5 @@ Auto-matcher had dumped ALL same-year candidates into `catalog_numbers` for en-d
 
 ---
 
-**Current HEAD:** ab013d1 (round 7: NACAP USA fill +137 → usa 83%, total 65%; OCR tooling for 7 scanned PDFs)  
+**Current HEAD:** round 9 (см. git log): SCOWC 1801–1900 volume +8 pre-1900 fills → 1932/2682 (72%); ocrpdf dimension-clamp fix; spill audit + verified reassignments (BRUNEI/BURUNDI/BURKINA FASO/CAMEROON) + 1434 artifacts removed  
 **Backend status:** running (health OK: cuda, vit-h-plus-16)  

@@ -66,8 +66,11 @@ def main():
         print(f"\n=== OCR {name} ({lang}) -> {out} ===", flush=True)
         t0 = time.time()
         # count=999999 -> all pages (avoids '-1' shell-parsing issues)
+        # errors="replace": ocrpdf печатает часть сообщений в OEM-кодировке консоли,
+        # иначе subprocess падает с UnicodeDecodeError на байтах >0x7F
         r = subprocess.run([EXE, pdf, out, lang, "0", "999999", "3.0"],
-                           capture_output=True, text=True, encoding="utf-8")
+                           capture_output=True, text=True, encoding="utf-8",
+                           errors="replace")
         tail = (r.stdout or "").strip().splitlines()
         for ln in tail[-3:]:
             print("  " + ln)
