@@ -1,8 +1,34 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** 1 новая страна из SCOWC text-layer (libya 9) → **10907/11593 (94%)**, 58 стран, integrity 0 (round 31 — последняя закоммиченная)
-**Статус сессии:** Round 31 завершён (LIBYA 9: **9 оборотных + 0 памятных** — стандартная чеканка Jamahiriya периода, только STANDARD COINAGE; в выборке раунда нет ни одной памятной монеты). Ключевые находки раунда: LIBYA стартает MID-PAGE на p867 (хвост LIBERIA KM#844–847 100 DOLLARS + KM#727 2500 DOLLARS + PATTERNS-appendix Pn58–60 инертен под stale-заголовком «866 LIBERIA»; Libya-intro L46–59 с TITLES + **STANDARD COINAGE** L58 + «1000 Dirhams = 1 Dinar» L59, KM#28 50 DIRHAMS с L61); продолжается p868 (stale-заголовок «LITHUANIA 867») чанками KM#26/30/34 1/4 DINAR + KM#27/31/35 1/2 DINAR; заканчивается p868 L44 (KM#35), **truncation at «The Principality of Liechtenstein» (L45)** → LIECHTENSTEIN (Y#24/Y#25) и LITHUANIA (KM#106–108 CENTǏ-mojibake + straddle p869) исключены; denom-фильтр DIRHAMS/DINAR отсекает Liberia DOLLAR ×5 (kept=10 чанков). **KM#26 «MD1369» без CE-эквивалента (+ «Note: Restruck in 2001-2002») → пропущен консервативно** → 9 записей. Даты MD/AH с CE-эквивалентом на той же строке («MD1377-2009» / «AH1435-2014» / «MD1372 (2004)») — строка НЕ начинается с CE-года → нужен MD/AH-толерантный year-regex `^\s*(?:(?:MD|AH)\d{3,4}\s*\(?\s*-?\s*)?((?:19|20)\d{2})(?![0-9])`; «MD1369» не матчится → skip. Классификация — **region-правило по заголовку «STANDARD COINAGE»** (Liberia r28 / Alderney r29): все 9 чанков base-metal (Cu-Ni ×4 / Nickel-Brass ×3 / Bi-Metallic Aluminum-Bronze ×3) без Subject/Series → region не закрывается → **circ=9, comm=0**. Typo-фикс источника «Aluminumn bronze»→«Aluminum-Bronze» (KM#27; siblings KM#31/35 уже «Aluminum-Bronze»). ru-номиналы: «дирхам» склоняется (50/100 дирхамов); дробный динар — генитив («1/4 динара», «1/2 динара»); en: «50 dirhams / 1/4 dinar». Следующие кандидаты: LIECHTENSTEIN (Y#24/Y#25, p868 L59–71, префикс «Y#!» + ND (2006), 2 памятных Subject «200 Years of Sovereignty» — соседний быстрый раунд) / CHAD ~28 / INDIA-REPUBLIC 149 / ISRAEL 209 / SIERRA LEONE 224. ISLE OF MAN/GIBRALTAR/KOREA-NORTH отложены.
+**Round:** 1 новая страна из SCOWC text-layer (liechtenstein 2) → **10909/11595 (94%)**, 59 стран, integrity 0 (round 32 — последняя закоммиченная)
+**Статус сессии:** Round 32 завершён (LIECHTENSTEIN 2: **0 оборотных + 2 памятных** — только две commemorative-монеты ND (2006) в секции SCOWC; пустой circulating-сет, прецедент Alderney r29). Ключевые находки раунда — новая машинерия: **префикс «Y#!» вместо KM#** (header-regex `Y#\s+(\d+(?:\.\d+)?[a-z]?)\s+\S`, catalog_numbers = «Y# NN» — нумерация Yeoman; LIBYA KM#-чанки на той же p868 инертны для Y#-regex → чисто исключены) + **ND (No Date) year-pattern** (`^\s*ND\s*\(?\s*((?:19|20)\d{2})` — год в скобках после «ND», строка «ND (2006)  B — PF63...»); LIECHTENSTEIN-секция = ровно p868 L45–71 (intro + RULERS/MINT MARKS/PRINCIPALITY/REFORM COINAGE + «100 Rappen = 1 Frank» + Y#24 10 FRANKEN серебро + Y#25 50 FRANKEN золото), truncation at «The Republic of Lithuania» (L72); обе монеты precious + Subject («200 Years of Sovereignty» / «200th Anniversary of Sovereignty») → commemorative, circ=0; ru-номиналы: франк склоняется (10/50 франков); металлы серебро/золото (проба в ru опускается). Печатная страница 867. Следующие кандидаты: CHAD ~28 / INDIA-REPUBLIC 149 / ISRAEL 209 / SIERRA LEONE 224 (нужна recon-разведка границ); section-map gaps p1216–1217 (RWANDA→SAINT HELENA) и p1388–1389 (TURKMENISTAN→TUVALU) — dedicated probes. ISLE OF MAN/GIBRALTAR/KOREA-NORTH отложены.
+
+## Completed This Round (round 32)
+
+### ✅ Round 32: 1 новая страна из SCOWC 2001-Date (text-layer, НЕ OCR) → **10909/11595 (94%)**, 59 стран, integrity 0
+
+**Выбор кандидата:** LIECHTENSTEIN — соседний быстрый раунд после LIBYA (полностью разведан в r30_s1: p868 dump + Y# scan). Boundary-форенсика (`_probe_r30_s1.py`): LIBYA tail p868 L4–44 (KM# DIRHAM/DINAR — инертны для Y#-regex); stale-заголовок «LITHUANIA 867» L2; **LIECHTENSTEIN intro L45** («The Principality of Liechtenstein») + RULERS/MINT MARKS/PRINCIPALITY/REFORM COINAGE L51–56 + «100 Rappen = 1 Frank» L57 + Y#24 10 FRANKEN L59 + Y#25 50 FRANKEN L67; заканчивается L71 (Y#25 ND line), далее «The Republic of Lithuania» intro L72 → TRUNCATION. Печатная страница 867 (PDF − 1).
+
+**Ключевые находки раунда (`_r32_build_liechtenstein.py`) — новая машинерия:**
+- **Префикс «Y#!» вместо KM#**: header-regex `Y#\s+(\d+(?:\.\d+)?[a-z]?)\s+\S`; catalog_numbers = «Y# NN» (нумерация Yeoman, не Krause KM#). LIBYA KM#-чанки на той же p868 инертны для Y#-regex → чисто исключены.
+- **ND (No Date) year-pattern**: дата «ND (2006)  B — PF63 45.00 PF65 55.00» — год в скобках после «ND». Regex `^\s*ND\s*\(?\s*((?:19|20)\d{2})`. Литовские plain-year строки («2003 ...») не начинаются с ND → утечки нет (и truncation их убирает).
+- **Классификация**: обе монеты precious (0.900 Silver / 0.999 Gold) + Subject → commemorative; base-metal+no-theme правило даёт circ=0 (**пустой circulating-сет**, прецедент Alderney r29 — ReferenceCatalogService обрабатывает корректно, smoke errors=0).
+- **ru-номиналы**: «франк» склоняется (1 франк / 2–4 франка / 5+ франков → «10 франков», «50 франков»). en: «10 francs / 50 francs». Металлы: серебро/золото (проба в ru опускается, конвенция).
+
+**`liechtenstein.json`** (2 записи: **0 оборотных + 2 памятных**), секция SCOWC LIECHTENSTEIN (стр. 867):
+- Памятные (2): Y#24 10 FRANKEN (0.900 Silver, «200 Years of Sovereignty», ND 2006, proof PF63/PF65) / Y#25 50 FRANKEN (0.999 Gold, «200th Anniversary of Sovereignty», ND 2006, proof PF63/PF65).
+- Металлы (2 вида, empty=0): серебро ×1 / золото ×1. Номиналы: 10 FRANKEN ×1 / 50 FRANKEN ×1. Годы 2006. Темы (series=2): 200 Years of Sovereignty / 200th Anniversary of Sovereignty. Тиражи «—» → notes=''.
+
+**Валидация (`_r32_build_liechtenstein.py` вывод):** circulating=[] (MATCH); commemorative={Y#24, Y#25}; ND-год извлечён (2006) у обеих; metal en/ru чистые (0.900 Silver→серебро, 0.999 Gold→золото); nominal/nominal_en + series/series_en спарены; JSON re-parse OK.
+
+**Покрытие:** 10907/11593 (94%, 58 стран) → **+2 записи = 10909/11595 (94%), 59 стран**, integrity 0 (`_coverage_all.py` + `_coverage.py`). unfilled осталось 686 (document-only). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=59 entries=11595 errors=0` (en-поля: nominal=11223, series=6001, metal=10369), exit=0. Дельты согласованы: +2 entries/nominal_en/metal_en/series_en (= 2 тематизированные). Новый файл скопирован в bin-копии справочников (по 59 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **10909/11595 = 94%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
 
 ## Completed This Round (round 31)
 
