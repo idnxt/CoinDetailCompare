@@ -1,8 +1,57 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** CONGO REPUBLIC из SCOWC text-layer → **14860/15546 (95%)**, 102 стран, integrity 0 (round 78 — последняя закоммиченная; новый файл congo_republic.json, +26 записи — секция только памятных, circ=0)
-**Статус сессии:** Round 78 завершён (**CONGO REPUBLIC**, новый файл congo_republic.json, #102). Секция = следует за CONGO, DEMOCRATIC REPUBLIC: START = интро «The Republic of the Congo» (L54395); END = интро Cook Islands (L54575). **26 KM# монет**, ВСЕ precious (серебро/золото) памятные → **circ=0, comm=26** (оборотных монет у Республики Конго в SCOWC 2001-Date нет — NOTE источника «For later coinage see Central African States»; circulating пуст достоверен). **Фикс годов (r78):** line-start извлечение вместо region-wide YEAR_RE — избегает загрязнения «Est. YYYY» в строке тиража (KM#67 «2002 Est. 2001» → годы [2002], не [2001,2002]). Расследование: «Est. NNNN» = оценочный тираж (не год); previous раунды были safe, т.к. Est. значения ≤2000 (вне диапазона) или 5-значные (не матчатся). Единственный DIFF среди 26 — KM#67. **Темы:** 4 монет с «Subject:» (History of aviation, Thomas W. Lawson, African Wildlife, Konrad Duden) + 1 с «Series:» (Endangered Wildlife KM#50) → 5 тематических; применена конвенция r77 (series = Subject или Series, приоритет Subject). **Новый шум:** маркеры «===== PAGE N =====» + лживый running-header «COOK ISLANDS 395» внутри секции Congo-Rep (headers unreliable подтверждено — заголовки не для границ). Номиналы 500/1000/1500 FRANCS → франк-конвенция (benin); металлы Silver/0.999 Silver/0.999 Gold все покрыты (новых переводов нет). Тираж только KM#75 (2,000). Покрытие: 14834/15520 → **14860/15546 (95%), 102 стран**, integrity 0, unfilled 686 const. Следующий кандидат: COOK ISLANDS (интро L54575) — проверить существование cook_islands.json (урок r61).
+**Round:** COOK ISLANDS additive-fill (+6 записей в cookislands.json) → **14866/15552 (95%)**, 102 стран, integrity 0 (round 79 — заполнение gap существующего файла, НЕ новый страна; Cook Islands уже был учтён ранее)
+**Статус сессии:** Round 79 завершён (**COOK ISLANDS additive-fill**, +6 записей в cookislands.json 940→946). Открытие: следующая в порядке страниц SCOWC после Congo-Rep — Cook Islands, но cookislands.json УЖЕ существует (SCOWC-schema, KM#, построен ранее; урок r61 сработал — проверил существование до билда, git ls-files показал cookislands.json). Секция Cook Islands огромная: printed pages 395–448 (L54575–L60629, ~6000 строк, под-секции DECIMAL/BULLION/MAUNDY/PROOF SETS). SCOWC-секция = **946 KM# чанков**; cookislands.json имел 940 → точный gap из **6 монет**: KM#449-452 (MAUNDY MONEY: PENNY/2/3/4 PENCE, Subject: Maundy) + KM#729/730 (5 DOLLARS, Martin Luther King / Barack Obama, пара «Fits together»). **Additive-fill** (+6, НЕ alter существующих 940): round-trip guard byte-identical (пере-дамп совпадает с оригиналом), git diff = 68 insertions / 0 deletions, re-investigate missing=0/extra=0 (секция полностью разобрана). Вставка сохраняет source-order: KM#729/730 после KM#728; Maundy в конец (MAUNDY следует за BULLION в источнике). Конвенции: PENNY/PENCE из guernsey.json («1 пенни»/«1 penny», «N пенса»/«N pence»); metal_en сохраняет чистоту (конвенция cookislands, совпадает с r77/r78); Maundy series=Maundy захвачен; KM#729/730 notes='' («Antique finish» прерывает парс тиража, консистентно с r78 Congo-Rep KM#73/74). Покрытие: 14860/15546 → **14866/15552 (95%), 102 стран**, integrity 0. Следующий кандидат: COSTA RICA (интро L60629) — проверить существование costa_rica.json (урок r61).
+
+## Completed This Round (round 79)
+
+### ✅ Round 79: COOK ISLANDS additive-fill (+6 в cookislands.json) → **14866/15552 (95%)**, 102 стран, integrity 0 — заполнение gap существующего файла (НЕ новый страна)
+
+**Открытие (урок r61 сработал):** следующая в порядке страниц SCOWC после CONGO REPUBLIC (r78) — COOK ISLANDS. Но cookislands.json УЖЕ существует (SCOWC-schema, KM#, sources «стр. 395–448», построен в раннем раунде, уже учтён в 101 странах до r78). Проверил существование ДО билда: Test-Path cook_islands/cook/islands/cook_island = False (неверные имена), но git ls-files *cook*/*island* показал **cookislands.json** (без подчёркивания) → это НЕ new-file build, а заполнение gap существующего файла.
+
+**Размер секции Cook Islands:** огромная — printed pages **395–448** (L54575 интро → L60629 интро Costa Rica), ~6000 строк, 54 running-headers. Под-секции: DECIMAL COINAGE (центы/доллары), BULLION COINAGE (L60548), MAUNDY MONEY (L60594), PROOF SETS (L60624, инертная). cookislands.json покрывает «стр. 395–448» — вся секция.
+
+**Gap-анализ (сравнение refs):** SCOWC-секция = **946 KM# чанков** (уникальные refs, без дублей); cookislands.json = **940 записей** (circ=0, comm=940). Разница = точный gap из **6 монет**: MISSING=['449','450','451','452','729','730'], EXTRA=[]. Пропущены: (а) KM#449-452 = MAUNDY MONEY под-секция (PENNY, 2/3/4 PENCE, Subject: Maundy,ceremonial sterling pence); (б) KM#729/730 = 5 DOLLARS silver (Rev: Martin Luther King / Barack Obama, пара «Note: Fits together with KM#730/729»). Соседи KM#726-728/731-732 в JSON есть — пропущены именно 729/730 (специфический gap, не систематический).
+
+**⚠️ Additive-fill (НЕ alter существующих данных):**
+- Добавил 6 записей в commemorative (940→946). Существующие 940 записей НЕ изменены.
+- **Round-trip guard:** пере-дамп json.dumps(data, indent=2, ensure_ascii=False)+'\n' побайтово совпадает с оригиналом (True) → форматирование существующих записей сохранено. Guard aborts без записи при mismatch.
+- **Assert «existing 940 unchanged»:** после вставки каждая исходная запись сверена по dict-equality (по catalog_numbers) — все идентичны, changed=[].
+- **git diff:** 68 insertions(+), **0 deletions** — чисто additive.
+- **Re-investigate:** missing=0, extra=0 → секция Cook Islands полностью разобрана (946/946).
+
+**Вставка (source-order сохранён):** cookislands.json в source-order (не сортировка; 66 inversions). KM#729/730 вставлены после KM#728 (перед KM#731, assert i731==i728+1); KM#449-452 (Maundy) добавлены в конец (MAUNDY MONEY следует за BULLION COINAGE в источнике — bullion-записи были последними в JSON).
+
+**Конвенции (6 новых записей):**
+- **PENNY/PENCE** (нет в cookislands.json; прецедент guernsey.json): «1 пенни»/«1 penny» (KM#449), «2 пенса»/«2 pence» (KM#450), «3 пенса»/«3 pence» (KM#451), «4 пенса»/«4 pence» (KM#452).
+- **DOLLARS** (cookislands конвенция): KM#729/730 «5 долларов»/«5 dollars».
+- **metal_en сохраняет чистоту** (конвенция cookislands.json: «0.999 Silver» ×509 и т.д.; ru strips → «серебро») — совпадает с r77/r78. Все 6 монет: metal=«серебро», metal_en=«0.999 Silver».
+- **series:** Maundy KM#449-452 имеют Subject: Maundy → series=«Maundy»/«Maundy» (конвенция cookislands захвата Subject в series, аналог KM#389 Moby Dick / KM#726 Imperial Eggs). KM#729/730 БЕЗ Subject/Series (Rev MLK/Obama + Note) → без series (аналог KM#732 Holy Trinity icon).
+- **notes (тираж):** Maundy KM#449-452 — чистый тираж 5,000 → «Тираж 5 000 шт.» (date_lines=[('2002','5,000')]). KM#729/730 — date_line «2010 Antique finish 2,500» («Antique finish» прерывает парс года→тиража) → date_lines=[] → notes='' (консистентно с r78 Congo-Rep KM#73/74 «Antique patina» precedent; conservative skip uncertain mintage).
+- **key order** совпадает с cookislands.json: nominal/nominal_en/[series/series_en]/years/mints/metal/metal_en/catalog_numbers/notes (assert на ключах новых записей).
+
+**Manual validation:** зонд-сравнение (_r79_investigate.py: 946 SCOWC vs 940 JSON, missing/extra), анализ конвенций (_r79_analyze.py: ordering=source-order, denom/metal Counter, sample entries), conv-check (_r79_conv.py: metal_en purity ×509 «0.999 Silver», соседние записи KM#726-732/389/548, series/notes прецеденты), grep penny/pence (guernsey.json прецедент). Fill-скрипт (_r79_fill.py): round-trip guard + asserts (existing 940 unchanged по dict-equality, no dupes, spot-checks номиналов/series/notes/metal/key-order) → write только после всех asserts. Re-investigate: missing=0/extra=0.
+
+**`cookislands.json`** (946 записей: 0 оборотных + 946 памятных; +6 к раунду 79). Issuer «Острова Кука»/«Cook Islands» (без изменений).
+
+**Покрытие:** 14860/15546 (95%, 102 стран) → **+6 записей = 14866/15552 (95%), 102 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only, const). russia/sssr 100%, usa 95%, canada 96%. Cook Islands теперь 946/946 SCOWC = полностью покрыт.
+
+**xaml-smoke:** `ReferenceWindow OK countries=102 entries=15552 errors=0` (en-поля: nominal=15180 **+6**, series=8367 **+4** = 4 Maundy монеты, metal=14326 **+6**), exit=0. Дельты точны по расчёту (+4 series_en = Maundy; +6 nominal/metal = все новые записи; страны без изменений — cookislands уже учтён). cookislands.json скопирован в bin-копии справочников (по 102 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **14866/15552 = 95%**, integrity issues: 0 (все JSON парсятся; numista отсутствует). cookislands 946 записей, все с catalog_numbers.
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **COSTA RICA** (интро L60629): следующий кандидат в порядке страниц SCOWC после Cook Islands. Проверить существование costa_rica.json до билда (урок r61) — возможное имя costa_rica.json/costarica.json.
+- **Gap-fill политика (r79):** additive-fill пропущенных монет в существующие SCOWC-schema файлы допустим (round-trip guard + existing-unchanged asserts + git diff 0 deletions). Применять к другим странам при обнаружении gap (проверять через сравнение SCOWC refs vs JSON refs).
+- **KM#729/730 notes=''**: тираж 2,500 присутствует в источнике (параллельно соседям KM#726-728 «Тираж 2 500 шт.»), но «Antique finish» прерывает чистый парс → не захвачен (conservative). При внешнем верифицированном источнике — уточнить.
+- **«экудо» vs «эскудо»** (r67): выбрано «экудо». Пересмотреть при внешнем источнике.
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / USA 12 circulating / Germany 15 / Poland 10 («ZàOTY» mojibake) gaps — document-only.
+
 
 ## Completed This Round (round 78)
 

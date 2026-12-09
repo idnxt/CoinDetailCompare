@@ -6113,6 +6113,26 @@
     {
       "nominal": "5 долларов",
       "nominal_en": "5 dollars",
+      "years": "2010",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 729",
+      "notes": ""
+    },
+    {
+      "nominal": "5 долларов",
+      "nominal_en": "5 dollars",
+      "years": "2010",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 730",
+      "notes": ""
+    },
+    {
+      "nominal": "5 долларов",
+      "nominal_en": "5 dollars",
       "series": "Tender Love",
       "series_en": "Tender Love",
       "years": "2010",
@@ -10753,6 +10773,54 @@
       "metal_en": "0.999 Silver",
       "catalog_numbers": "KM# 1472",
       "notes": ""
+    },
+    {
+      "nominal": "1 пенни",
+      "nominal_en": "1 penny",
+      "series": "Maundy",
+      "series_en": "Maundy",
+      "years": "2002",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 449",
+      "notes": "Тираж 5 000 шт."
+    },
+    {
+      "nominal": "2 пенса",
+      "nominal_en": "2 pence",
+      "series": "Maundy",
+      "series_en": "Maundy",
+      "years": "2002",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 450",
+      "notes": "Тираж 5 000 шт."
+    },
+    {
+      "nominal": "3 пенса",
+      "nominal_en": "3 pence",
+      "series": "Maundy",
+      "series_en": "Maundy",
+      "years": "2002",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 451",
+      "notes": "Тираж 5 000 шт."
+    },
+    {
+      "nominal": "4 пенса",
+      "nominal_en": "4 pence",
+      "series": "Maundy",
+      "series_en": "Maundy",
+      "years": "2002",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 452",
+      "notes": "Тираж 5 000 шт."
     }
   ],
   "unstructured_notes": ""
