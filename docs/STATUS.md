@@ -1,8 +1,39 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** 1 новая страна из SCOWC text-layer (solomonislands 186) → **8568/9254 (92%)**, 50 стран, integrity 0 (round 23 — последняя закоммиченная)  
-**Статус сессии:** Round 23 завершён (SOLOMON ISLANDS 186). Следующие кандидаты: CHINA PRC p352–379 (~700+ YUAN-чанков, покрытие не проверено) / CHAD ~30 (franc CFA, p350–351). Reconnoiter r23 выявил межстрановую контаминацию text-layer — BARBADOS (TAKA), ARUBA (DRAM), CHAD/CHINA-граница (чилийские PESOS), MALDIVE (RINGGIT), GIBRALTAR (CEDI), ISLE OF MAN p733 (AGOROT/NOBLE) → исключены как грязные; ISLE OF MAN/GIBRALTAR также CROWN-доминированы. KOREA-NORTH отложен.
+**Round:** 1 новая страна из SCOWC text-layer (china 717) → **9285/9971 (93%)**, 51 стран, integrity 0 (round 24 — последняя закоммиченная)  
+**Статус сессии:** Round 24 завершён (CHINA PRC 717: 16 оборотных + 701 памятных). Ключевые находки раунда: строгий KM#-regex отсеял 9 ложных Note-ссылок («Prev. KM#Y.»), year-guard ошибочно убивал legit «2000 YUAN» ×47 (золото), конкатенация страниц восстановила KM#1367 (Date-Mintage на след. странице). Следующие кандидаты: CHAD ~30 (franc CFA, p350–351 — проверить контаминацию PESO на p351) / SOUTH AFRICA 394 (RAND/CENT + 88 empty denoms, p1286–1301) / ALDERNEY 284 (p18–26) / GUERNSEY 269 (p664–671). MEXICO/INDIA-REPUBLIC — RUPEE/RUPIAH bleed; KOREA-NORTH/ISLE OF MAN/GIBRALTAR отложены.
+
+## Completed This Round (round 24)
+
+### ✅ Round 24: 1 новая страна из SCOWC 2001-Date (text-layer, НЕ OCR) → **9285/9971 (93%)**, 51 стран, integrity 0
+
+**Источник:** локальный текстовый дамп `scowc_2001_p.txt` (Standard Catalog of World Coins 2001-Date, 13th ed., Krause, 2019 — встроенный текстовый слой PDF, НЕ ocrpdf; по директиве пользователя OCR-данные не используются). **CHINA, PEOPLES REPUBLIC** — крупнейшая оставшаяся несобранная секция (asian decimal-free units YUAN/JIAO/FEN). Границы проверены header-зондом (`_probe_r24_s1.py`): CAYMAN → p349, CHAD → p350–351, **CHINA PRC → p352–379** (печатные 351–378), CHINA TAIWAN → p380–381, COLOMBIA → p382+.
+
+**Контаминация/фильтры:** p352 (первая страница CHINA PRC) содержит **6 чилийских PESOS-чанков** (KM#232/228.2/219.2/219.3/236/235 — O'Higgins, би-металл под заголовком CHINA; bleed с границы CHAD) → исключены denom-фильтром «только YUAN/JIAO/FEN». Остальные 27 страниц (p353–379) полностью чисты (foreign-token=0). Denom census: 10 YUAN ×214, 50 ×91, 100 ×65, 200 ×65, 2000 ×47, 300 ×38, bare YUAN ×29, 10000 ×28, 3 ×26, 15 ×25, 5 ×23, 20 ×21, 150 ×20, 500 ×15, JIAO ×3, 5 JIAO ×2, 100000 ×2, FEN ×1, 3000 ×1, 30 ×1.
+
+**Фиксы парсера/качества (ключевые находки раунда, `_r24_build_china.py`, зонды `_probe_r24_s1–s10.py`):**
+- **Ложные Note-ссылки (строгий KM#-regex):** 9 «empty-denom» чанков оказались ссылками внутри полей Note («Note: Prev. Y#X; KM#Y.» — форма «KM#1212.» без пробела после # и с точкой сразу после ref). Строгий regex заголовка `KM#\s+<ref>\s+\S` отсекает их; родительские чанки (KM#1570, 1677, 1679–1682, 1685–1687) возвращают себе хвосты Date-Mintage. Строгий парсинг: **723 чанков, все ref уникальны** (ambiguous-дубликатов нет — политика r23 не потребовалась).
+- **Year-guard баг:** защитный regex `^(19|20)\d{2}` ошибочно убивал legit номинал **«2000 YUAN»** (47 золотых памятных ×155 г!) как «год». Убран: при строгом парсинге year-bleed структурно невозможен (чанк всегда начинается с реального заголовка «KM# <ref>»).
+- **Split на границе страниц:** KM#1367 (50 YUAN, золото, панда Temple of Heaven 2001) — заголовок на p374, а блок Date-Mintage («2001 D 150,000 / 2001 50,000») продолжался на p375 после строки заголовка секции. Пер-страничный парсер терял continuations → **страницы конкатенируются** в parse_section (зонд `_probe_r24_s10.py`: ровно ОДИНА orphan-continuation регион на всю секцию — p375; header-строки/InDesign-footer не несут field-токенов и 4-значных годов).
+- **Metal-regex фиксы:** `Brass[^,\n]*` (KM#1411 «Brass Plated Steel» → сталь, покрытая латунью), `Stainless[^,\n]*` (KM#1210b «Stainless Steel, 19 mm.» — остановка на запятой, без утечки размера); size-bleed safety net.
+- **Ru-переводы металлов:** platinum/palladium fallthrough («0.999 Platinum» → платина, KM#1573 «0.9995 Platinum» → платина, KM#1534 «0.999 Palladium» → палладий); METAL_RU += nickel plated brass (латунь, покрытая никелем), nickel clad steel / brass plated steel (сталь, покрытая никелем/латунью); TRIMETAL_WHOLE_RU += KM#2096 «Nickel-steel center with Nickel-brass ring» → «биметалл: стально-никелевый центр в кольце из никелевой латуни».
+- **Опечатка:** Bejing→Beijing (×29 опечаток vs ×41 корректных вхождений в секции — подтверждено; KM#1671–1673 «29th Summer Olympics, Beijing»).
+
+**`china.json`** (717 записей: **16 оборотных + 701 памятных**), секция SCOWC CHINA PRC (стр. 351–378):
+- Оборотные (16): base metal + низкий номинал {YUAN, JIAO, FEN, 5 JIAO} + нет Subject/Series + не proof-only: KM#1 (1 фэнь, Aluminum, 2005–2011), KM#1210/1210a/1210b (1 цзяо, Aluminum/Copper-Nickel/Stainless Steel), KM#336/1411 (5 цзяо, Brass/Brass Plated Steel), KM#1212 (1 юань, Nickel Plated Steel, «Chrysanthemum», 2001–2015), KM#1465/1521/1522/1574/1810–1813/2080 (1 юань, Brass/Nickel Plated Steel/Nickel Clad Steel). Base-metal «5 YUAN» ×19 — коллекционные выпуски (у КНР нет регулярного оборотного 5-юаня) → памятные.
+- Памятные (701): precious .999/.9999 серебро/золото + платина/палладий; темы — Year of the Zodiac (Rooster/Dog/Pig/Bull/Rabbit/Snake…), 29th Summer Olympics Beijing, панды, Temple of Heaven, Mogao/Yungang Grottoes, P.R.C. anniversaries, Chinese Space Program (KM#2096 би-металл), номиналы до 100000 юаней (1 кг золото).
+- Переводы: **юань/цзяо/фэнь несклоняемы в ru** (форм plural нет), yuan/jiao/fen инвариантны в en; проба в ru опускается («0.999 Silver» → «серебро») — консистентно с конвенцией всех стран; темы (series) — на английском по источнику.
+
+**Валидация (`_probe_r24_val.py`):** **0 структурных проблем, 0 nominal ASCII-leak, 0 metal-ru ASCII-leak, 0 metal field-label bleed, 0 series field-label bleed, 0 записей без года, 0 KM# не найдены в секции, 0 mojibake; 0 непереведённых металлов** (все 17 пар en/ru полностью переведены). Circulating-сет = ожидаемые 16 refs. Spot-checks vs raw совпадают (KM#1523/1864/2068/1695/1968/1818).
+
+**Покрытие:** 8568/9254 (92%, 50 стран) → **+717 записей = 9285/9971 (93%), 51 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only: ukraine 300, canada 72 и т.д. — не уменьшаются от добавления стран). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=51 entries=9971 errors=0` (en-поля: nominal=9599, series=4880, metal=8745), exit=0. Дельты согласованы: +717 entries/nominal_en/metal_en, +503 series_en (= 505 тематизированных − 2 PESOS-чанков с темами). Новый файл скопирован в bin-копии справочников (`src/.../bin/.../win-x64/Resources/references` и `tools/xaml-smoke/bin/.../Resources/references`, gitignored) для проверки загрузки; при реальной сборке копируется автоматически (`ReferenceCatalogService` сканирует обе папки, хардкод-списка стран нет).
+
+### App-валидация / Crawler
+- `_coverage.py`: **9285/9971 = 93%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
 
 ## Completed This Round (round 23)
 
