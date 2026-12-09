@@ -1,8 +1,52 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** BANGLADESH из SCOWC text-layer, p165–166 → **11721/12407 (94%)**, 75 стран, integrity 0 (round 47 — последняя закоммиченная)
-**Статус сессии:** Round 47 завершён (**BANGLADESH**, 15 записей = 10 оборотных + 5 памятных). Секция = p165–166 (печатная 164–165), мульти-страничный диапазон. КРИТИЧНО: p165 сверху = **хвост BAHRAIN** (KM#25.1…27a — уже сделан в r46). Bangladesh-интро mid-p165 «The Peoples Republic of Bangladesh (formerly East Pakistan)»; END = Barbados-интро «Barbados, a Constitutional Monarchy within the Commonwealth…» (p166); между KM#34 и Barbados — MINT SETS блок (инартные STRICT_RE: «KM#31.1, 32, 33» без пробела после #). **КЛЮЧЕВОЕ решение раунда: правило классификации country-specific** — правило r46 «precious ИЛИ числовой тираж» ЗДЕСЬ НЕ работает (у бангладешских circulating steel-монет есть тиражи: KM#32=500 000, KM#31.2=500M, KM#33=600M). Верное для BD = **precious ИЛИ genuine Subject** (правило r44/r45): 5 памятных = silver 0.925/0.999 с реальными темами (Cricket World Cup / Tagore / Nationhood / Bidrohi / National Museum); 10 circulating = базовый металл без Subject. Series «F.A.O.» (KM#24/9c/25) НЕ триггерит comm (design-серия на circulating), но **переносится в series** (faithful extraction; +3 series_en) — отличие от Bahrain «Kingdom» (generic-лейбл, отброшен): F.A.O. = конкретная тематическая программа. Итог circ=10 / comm=5. Даты — plain Gregorian (без AH hijri), YEAR_RE работает как есть. ru: така → numbered «так» (инфобкс ru-wiki «Монеты 1, 2, 5 так», банкноты «…1000 так»), bare (=1) → «така» (r45 bare-unit convention); 50 POISHA → «50 пойша» (ru-wiki «25 и 50 пойша отчеканены из стали»). Металлы: нержавеющая сталь ×5, сталь ×5, серебро 0.925/0.999 ×5. U+00C0/U+00BF leaks = 0 (лигатура «¿ ghters» в KM#29 Rev-описании, не в output). Печатные страницы 164–165. Следующие кандидаты: BARBADOS p166 (END-граница: хвост BELARUS KOPECK/ROUBLE на p167 нужно отсечь), BENIN, BERMUDA, BHUTAN…
+**Round:** BARBADOS из SCOWC text-layer, p166–167 → **11740/12426 (94%)**, 76 стран, integrity 0 (round 48 — последняя закоммиченная)
+**Статус сессии:** Round 48 завершён (**BARBADOS**, 19 записей = 11 оборотных + 8 памятных). Секция = p166–167 (печатная 165–166), мульти-страничный диапазон. КРИТИЧНО: p166 сверху = running-header «BARBADOS 165» + **хвост BANGLADESH** (KM#26.2…34 — уже сделан в r47); Barbados-интро mid-p166 «Barbados, a Constitutional Monarchy within the Commonwealth…»; END = Belarus-интро «Belarus (Byelorussia, Belorussia, or White Russia-…» (p167) после KM#79. **КРИТИЧНО 2**: p167 сверху = running-header «166 BARBADOS» ВНУТРИ сегмента — NOISE_RE фильтрует. Правило классификации r47 (precious ИЛИ genuine Subject) сработало БЕЗ country-specific оверрайда: 8 памятных = silver 0.925 ×4 (UNICEF / Bridgetown 375th / 3 W's / Garfield Sobers) + gold 0.9167 ×4 (те же темы); 11 circulating = базовый металл без Subject. **Ligature-repair**: KM#78/79 Subject «Gar¿ eld» (=«Garfield», Sir Garfield Sobers) — перенесён r45-вариант, но УСИЛЕННЫЙ: `¿\s*`→'fi' ловит И word-initial («¿ ghters»→«fighters») И mid-word («Gar¿ eld»→«Garfield») — r45-коллапс `\bfi\s+([a-z])` mid-word НЕ чинит (нет word-boundary внутри «Garfi»). Новые металлы: Copper Plated Zinc → «цинк, плакированный медью» (добавлен В ПЕРЕД bare 'copper' в таблице, иначе ложный маршрут в «медь»); precedent-переводы copper plated steel / brass plated steel / nickel plated steel / copper-nickel / brass уже были в таблице. ru: цент declines (цент/цента/центов), доллар bare «доллар» (m), numbered → «долларов»; en verbatim lowercased. Даты plain Gregorian 2001–2016 (без AH). Печатные страницы 165–166. Следующие кандидаты: BENIN, BERMUDA, BHUTAN… (~81 секция).
+
+## Completed This Round (round 48)
+
+### ✅ Round 48: BARBADOS из SCOWC 2001-Date (text-layer, НЕ OCR) → **11740/12426 (94%)**, 76 стран, integrity 0 — 19 записей (11 оборотных + 8 памятных)
+
+**Выбор кандидата:** BARBADOS (pdf p166–167, печатная 165–166) — первая непокрытая секция по порядку страниц после BANGLADESH. Recon: границы найдены в `r47_bd_dump.txt` (L256 START, L449 END) + сверка с `scowc_2001_p.txt` (PAGE-маркеры L22830/L22999).
+
+**Границы (мульти-страничный диапазон p166–167):**
+- **КРИТИЧНО**: p166 сверху = running-header «BARBADOS 165» + **хвост BANGLADESH** (KM#26.2…34 + MINT SETS — уже сделан в r47). Barbados-интро mid-p166 «Barbados, a Constitutional Monarchy within the Commonwealth of Nations…» + MONETARY SYSTEM «100 Cents = 1 Dollar» / MINT MARKS (brm/O/v) / COMMONWEALTH / DECIMAL COINAGE.
+- **КРИТИЧНО 2**: p167 сверху = running-header «166 BARBADOS» ВНУТРИ сегмента (между KM#12a и KM#13) — NOISE_RE `\d{2,4}\s+BARBADOS` фильтрует. Без фильтра заголовок попал бы в chunk-регион.
+- **END** = Belarus-интро «Belarus (Byelorussia, Belorussia, or White Russia-…» (p167) после последнего Barbados-чанка KM#79 50 DOLLARS gold (2007). p168 сверху = «BELARUS 167» — вне диапазона.
+- Итог: **19 Barbados-чанков**, denom-dropped=0, ambiguous=none. Печатные страницы 165–166 (PDF − 1).
+
+**Классификация:** правило r47 «precious-metal ИЛИ genuine Subject» сработало **без country-specific оверрайда** — итог **circ=11 / comm=8**.
+- **Circulating (11)**: KM#10a CENT (Copper Plated Zinc), KM#10b CENT (Copper Plated Steel), KM#11/11a 5 CENTS (Brass / Brass Plated Steel), KM#12/12a 10 CENTS (Copper-Nickel / Nickel Plated Steel), KM#13/13a 25 CENTS (Copper-Nickel / Nickel Plated Steel), KM#14.2/14.2a/14.2b DOLLAR (Copper-Nickel / Nickel Plated Steel ×2). Базовый металл, без Subject.
+- **Commemorative (8)**: silver 0.925 ×5 DOLLARS — KM#69 «UNICEF» (2001), KM#73 «375th Anniversary of the City of Bridgetown» (2003), KM#76 «3 W's (Sirs Clyde Walcott, Everton Weekes and Frank Worrell)» (2007), KM#78 «The Right Excellent Sir Garfield Sobers» (2007); gold 0.9167 ×50 DOLLARS — KM#74 «375th Anniversary of the City of Bridgetown» (2003), KM#75 «350th Anniversary of the Bridgetown Synagogue» (2004), KM#77 «Sirs Clyde Walcott, Everton Weekes and Frank Worrell» (2007), KM#79 «The Right Excellent Sir Garfield Sobers» (2007).
+
+**Ligature-repair (решение раунда):** KM#78/79 Subject = «The Right Excellent Sir Gar¿ eld Sobers» (=«Garfield», знаменитый барбадосский крикер Sir Garfield Sobers). r45-рецепт `.replace('\u00bf','fi')` + коллапс `\bfi\s+([a-z])` **НЕ чинит mid-word** случай (в «Garfi eld» нет word-boundary перед 'f'). Усиленное правило `re.sub(r'\u00bf\s*', 'fi', s)` (+ аналогично `\u00c0\s*`→'fl') ловит И word-initial («¿ ghters»→«fighters»), И mid-word («Gar¿ eld»→«Garfield»). Итог: тема KM#78/79 = «The Right Excellent Sir Garfield Sobers». Прочие лигатуры («Monte¿ ore», «cricket ¿ eld», «Tern À ying») — только в Rev-описаниях, НЕ извлекаются (r41: no Rev-enrichment).
+
+**Металлы (ru/en):** новые переводы — Copper Plated Zinc → «цинк, плакированный медью» (добавлен В ПЕРЕД bare 'copper' в translate_metal_ru, иначе `if k in core` ложно срабатывал на 'copper'→«медь»); Copper Plated Steel → «сталь, плакированная медью», Brass Plated Steel → «латунированная сталь», Nickel Plated Steel → «никелированная сталь», Copper-Nickel → «медно-никелевый сплав (мельхиор)», Brass → «латунь» (прецеденты azerbaijan/bahrain). Precious: 0.925 Silver → «серебро» ×4, 0.9167 Gold → «золото» ×4 (fineness в metal_en, ru без него). en = source verbatim («Copper Plated Zinc», «0.925 Silver», «0.9167 Gold»).
+
+**ru-номиналы:** **цент** — declines (цент/цента/центов): bare CENT → «цент», 5/10/25 CENTS → «5 центов / 10 центов / 25 центов» (ru_plural). **доллар** — masculine: bare DOLLAR → «доллар», 5/50 DOLLARS → «5 долларов / 50 долларов». en = verbatim lowercased («cent», «5 cents», «dollar», «5 dollars»).
+
+**Годы:** все даты plain Gregorian в начале строки (без AH hijri). Диапазон 2001–2016. format_years: непрерывные ряды → «2001—2007» и т.п., разрывы → comma-list (KM#11: 2001, 2002, 2004…2007; KM#11a: …2014, 2016). KM#77/79 = 2007. MINT MARKS-строки intro-региона и «100 Cents = 1 Dollar» не чанки (до первого STRICT_RE).
+
+**Manual validation: 0 skip-артефактов, 0 overrides.** БЕЗ Rev-enrichment (решение r41). U+00C0/U+00BF leaks = 0 после repair.
+
+**`barbados.json`** (19 записей: **11 оборотных + 8 памятных**). Тиражи не хранятся → notes='' у всех; mints=[] (convention раундов). series/series_en = темы 8 памятных (UNICEF / Bridgetown 375th ×2 / Synagogue 350th / 3 W's / Sirs Walcott-Weekes-Worrell ×2 / Garfield Sobers ×2); circulating без series.
+
+**Валидация (`_r48_build_barbados.py`):** barbados circ=11/comm=8 (MATCH с raw-дамп); ambiguous={}; bad-empty=0; hard-assertions OK (EXPECTED_CIRC/EXPECTED_COMM — точные множества из 19 refs); U+00C0/U+00BF leaks = 0; JSON re-parse OK. Denom-census: цент ×2, центов ×6, доллар ×3, долларов ×8 (=19). Metal-census: плакированные медью цинк/сталь ×2, латунь/латунированная сталь ×2, мельхиор ×3, никелированная сталь ×4, серебро ×4, золото ×4 (=19).
+
+**Покрытие:** 11721/12407 (94%, 75 стран) → **+19 записей = 11740/12426 (94%), 76 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=76 entries=12426 errors=0` (en-поля: nominal=12054, series=6648, metal=11200), exit=0. Дельты согласованы: +19 entries/nominal_en/metal_en, **+8 series_en** (= 8 памятных тем; circulating без series — в отличие от r47 F.A.O.), +1 страна. Файл скопирован в bin-копии справочников (по 76 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **11740/12426 = 94%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **Следующие кандидаты по порядку страниц**: BENIN, BERMUDA, BHUTAN (~81 непокрытых секция). Продолжаю.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark silver/gold series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / Canada 72 / USA 12 circulating / Germany 15 gaps — document-only.
+
 
 ## Completed This Round (round 47)
 

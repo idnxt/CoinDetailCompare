@@ -1,0 +1,220 @@
+{
+  "issuer": "barbados",
+  "issuer_ru": "Барбадос",
+  "issuer_en": "Barbados",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, стр. 165–166"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "цент",
+      "nominal_en": "cent",
+      "years": "2001—2007",
+      "mints": [],
+      "metal": "цинк, плакированный медью",
+      "metal_en": "Copper Plated Zinc",
+      "catalog_numbers": "KM# 10a",
+      "notes": ""
+    },
+    {
+      "nominal": "цент",
+      "nominal_en": "cent",
+      "years": "2008—2012",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "metal_en": "Copper Plated Steel",
+      "catalog_numbers": "KM# 10b",
+      "notes": ""
+    },
+    {
+      "nominal": "5 центов",
+      "nominal_en": "5 cents",
+      "years": "2001, 2002, 2004, 2005, 2006, 2007",
+      "mints": [],
+      "metal": "латунь",
+      "metal_en": "Brass",
+      "catalog_numbers": "KM# 11",
+      "notes": ""
+    },
+    {
+      "nominal": "5 центов",
+      "nominal_en": "5 cents",
+      "years": "2008, 2009, 2010, 2011, 2012, 2014, 2016",
+      "mints": [],
+      "metal": "латунированная сталь",
+      "metal_en": "Brass Plated Steel",
+      "catalog_numbers": "KM# 11a",
+      "notes": ""
+    },
+    {
+      "nominal": "10 центов",
+      "nominal_en": "10 cents",
+      "years": "2001, 2003, 2004, 2005",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 12",
+      "notes": ""
+    },
+    {
+      "nominal": "10 центов",
+      "nominal_en": "10 cents",
+      "years": "2007, 2008, 2009, 2012",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Plated Steel",
+      "catalog_numbers": "KM# 12a",
+      "notes": ""
+    },
+    {
+      "nominal": "25 центов",
+      "nominal_en": "25 cents",
+      "years": "2001, 2003, 2004, 2005, 2006",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 13",
+      "notes": ""
+    },
+    {
+      "nominal": "25 центов",
+      "nominal_en": "25 cents",
+      "years": "2007, 2008, 2009, 2011",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Plated Steel",
+      "catalog_numbers": "KM# 13a",
+      "notes": ""
+    },
+    {
+      "nominal": "доллар",
+      "nominal_en": "dollar",
+      "years": "2004—2005",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 14.2",
+      "notes": ""
+    },
+    {
+      "nominal": "доллар",
+      "nominal_en": "dollar",
+      "years": "2007—2009",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Plated Steel",
+      "catalog_numbers": "KM# 14.2a",
+      "notes": ""
+    },
+    {
+      "nominal": "доллар",
+      "nominal_en": "dollar",
+      "years": "2012, 2015, 2016",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Plated Steel",
+      "catalog_numbers": "KM# 14.2b",
+      "notes": ""
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "5 долларов",
+      "nominal_en": "5 dollars",
+      "series": "UNICEF",
+      "series_en": "UNICEF",
+      "years": "2001",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 69",
+      "notes": ""
+    },
+    {
+      "nominal": "5 долларов",
+      "nominal_en": "5 dollars",
+      "series": "375th Anniversary of the City of Bridgetown",
+      "series_en": "375th Anniversary of the City of Bridgetown",
+      "years": "2003",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 73",
+      "notes": ""
+    },
+    {
+      "nominal": "5 долларов",
+      "nominal_en": "5 dollars",
+      "series": "3 W’s (Sirs Clyde Walcott, Everton Weekes and Frank Worrell)",
+      "series_en": "3 W’s (Sirs Clyde Walcott, Everton Weekes and Frank Worrell)",
+      "years": "2007",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 76",
+      "notes": ""
+    },
+    {
+      "nominal": "5 долларов",
+      "nominal_en": "5 dollars",
+      "series": "The Right Excellent Sir Garfield Sobers",
+      "series_en": "The Right Excellent Sir Garfield Sobers",
+      "years": "2007",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 78",
+      "notes": ""
+    },
+    {
+      "nominal": "50 долларов",
+      "nominal_en": "50 dollars",
+      "series": "375th Anniversary of the City of Bridgetown",
+      "series_en": "375th Anniversary of the City of Bridgetown",
+      "years": "2003",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.9167 Gold",
+      "catalog_numbers": "KM# 74",
+      "notes": ""
+    },
+    {
+      "nominal": "50 долларов",
+      "nominal_en": "50 dollars",
+      "series": "350th Anniversary of the Bridgetown Synagogue",
+      "series_en": "350th Anniversary of the Bridgetown Synagogue",
+      "years": "2004",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.9167 Gold",
+      "catalog_numbers": "KM# 75",
+      "notes": ""
+    },
+    {
+      "nominal": "50 долларов",
+      "nominal_en": "50 dollars",
+      "series": "Sirs Clyde Walcott, Everton Weekes and Frank Worrell",
+      "series_en": "Sirs Clyde Walcott, Everton Weekes and Frank Worrell",
+      "years": "2007",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.9167 Gold",
+      "catalog_numbers": "KM# 77",
+      "notes": ""
+    },
+    {
+      "nominal": "50 долларов",
+      "nominal_en": "50 dollars",
+      "series": "The Right Excellent Sir Garfield Sobers",
+      "series_en": "The Right Excellent Sir Garfield Sobers",
+      "years": "2007",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.9167 Gold",
+      "catalog_numbers": "KM# 79",
+      "notes": ""
+    }
+  ],
+  "unstructured_notes": ""
+}
