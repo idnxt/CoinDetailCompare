@@ -1,8 +1,57 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** BOTSWANA из SCOWC text-layer, p214–215 → **12005/12691 (94%)**, 83 стран, integrity 0 (round 55 — последняя закоммиченная)
-**Статус сессии:** Round 55 завершён (**BOTSWANA**, 14 записей = 13 оборотных + 1 памятная). Секция = p214–215 (печатная 213–214), двухстраничный диапазон. Recon: p214 сверху = «BOTSWANA 213» header + BOSNIA-хвост (KM#117–120 — r54); Botswana-интро mid-p214 «The Republic of Botswana (formerly Bechuanaland)…»; END = Brazil-интро «The Federative Republic of Brazil…» (p215). Хедер «214 BOTSWANA» (p215 top) — внутри сегмента, NOISE_RE фильтрует. **Классификация по правилу r47** (precious ИЛИ genuine Subject): ВСЕ металлы Botswana базовые (Copper/Nickel/Brass Plated Steel, Nickel-Brass, Bi-Metallic) — precious НЕТ; circ=13, comm=1 (KM#25a «Wildlife» — genuine Subject). Ключевое решение раунда: «латунированная сталь» для Brass Plated Steel — НЕ новая запись, а существующая конвенция (azerbaijan/rwanda/seychelles/barbados — закоммиченные данные не трогаем); bare «Bi-Metallic» (KM#37) → «биметалл»; тебе несклоняемо («тебе»), пула fem-склонение (пула/пулы/пул). Следующий кандидат: BRAZIL (p215+, интро «The Federative Republic of Brazil…»; CENTAVOS/REAL).
+**Round:** BRAZIL из SCOWC text-layer, p215–218 → **12088/12774 (94%)**, 84 стран, integrity 0 (round 56 — последняя закоммиченная)
+**Статус сессии:** Round 56 завершён (**BRAZIL**, 83 записи = 8 оборотных + 75 памятных) — самый крупный раунд с раунда 47. Секция = p215–218 (печатная 214–217), четырёхстраничный диапазон. Recon: p215 сверху = «214 BOTSWANA» header + BOTSWANA-хвост (KM#30/37 — r55); Brazil-интро mid-p215 «The Federative Republic of Brazil…»; END = «BRITISH TERRITORY» heading-block (p218, после KM#670 20 REAIS) — BAT-контент KM#1/1a/5 исключается. КРИТИЧНО: p218 top = «BRITISH ANTARCTIC TERRITORY 217» header (NOISE_RE фильтрует отдельной альтернативой), но содержимое p218 = Brazil до END-маркера. **Классификация по правилу r47**: circ=8 (базовые металлы без Subject: KM#647/648/649.2/650/651/651a/683 mule/652a); comm=75 (silver 0.925/0.999 ×37, gold 0.900 ×10, Cu-Ni с Subject ×8, Bi-Metallic base с Subject ×20). Ключевые решения раунда: DENOM_KEEP_RE — явная альтернатива REAL|REAIS (REAIS НЕ содержит «REAL»!); центаво несклоняемо (прецедент Bolivia), реал masc-склонение (реал/реала/реалов); ND(2002)/ND(2003) скобочные годы захвачены. Следующий кандидат: BRITISH ANTARCTIC TERRITORY (p218+, KM#1/1a/5 2 POUNDS + KM#5; без стандартного интро — граница по «BRITISH TERRITORY»/«DECIMAL COINAGE»).
+
+## Completed This Round (round 56)
+
+### ✅ Round 56: BRAZIL из SCOWC 2001-Date (text-layer, НЕ OCR) → **12088/12774 (94%)**, 84 стран, integrity 0 — 83 записи (8 оборотных + 75 памятных)
+
+**Выбор кандидата:** BRAZIL (pdf p215–218, печатная 214–217) — следующий по порядку страниц после BOTSWANA. Самый крупный раунд с r47 (83 чанка).
+
+**Границы (четырёхстраничный диапазон p215–218):**
+- p215 сверху = «214 BOTSWANA» header + **BOTSWANA tail** (KM#30/37 — сделан в r55). Brazil-интро mid-p215 «The Federative Republic of Brazil, which comprises half the continent of South America…».
+- **END** = «BRITISH TERRITORY» heading-block (p218, строка после KM#670 20 REAIS) + «DECIMAL COINAGE»; BAT-контент (KM#1/1a/5 2 POUNDS Elizabeth II, KM#5 Antartic treaty) исключён. У BAT НЕТ стандартного интро — граница определяется heading-block'ом.
+- **КРИТИЧНО**: p218 top = «BRITISH ANTARCTIC TERRITORY 217» running-header, но содержимое p218 = Brazil (KM#700–670) до END-маркера — header ВНУТРИ сегмента; NOISE_RE дополнен отдельной альтернативой `BRITISH\s+ANTARCTIC\s+TERRITORY\s+\d{2,4}`. Печатные страницы 214–217 (PDF − 1).
+- Итог: **83 Brazil-чанков**, denom-dropped=0, ambiguous=none.
+
+**Классификация (правило r47 — precious ИЛИ genuine Subject):**
+- **circ=8**: KM#647/648 (Copper Plated Steel), 649.2/650 (Bronze Plated Steel), 651 (Cu-Ni), 651a/683 (Stainless; 683 = mule w/o Subject — «Note: Mule with the reverse for the 5 centavos coin on the 50 centavos planchet» не извлекается, convention notes=''), 652a (Bi-Metallic base) — все без Subject.
+- **comm=75**: silver 0.925/0.999 ×37 («серебро»), gold 0.900 ×10 («золото»), Cu-Ni с Subject ×8 (KM#672/675/691–696 — FIFA/Pan-American темы), Bi-Metallic base с Subject ×20 (KM#656/668/679/687–690 Bronze-ring, KM#704–711/723–727 Brass-ring).
+- Numeric mintages (сотни миллионов у центаво) — НЕ сигнал классификации (r47).
+
+**КЛЮЧЕВОЕ решение раунда (DENOM_KEEP_RE):**
+- **Явная альтернатива `CENTAVO|REAL|REAIS`**: «REAIS» НЕ содержит подстроку «REAL» (R-E-A-**I**-S vs R-E-A-L) — первая попытка `(?:CENTAVO|REAL)` отфильтровала 55 REAIS-чанков, вторая `(?:CENTAVO|REAI)` отфильтровала 21 bare-REAL. Исправлено явной альтернативой.
+- **ru-номиналы**: центаво — несклоняемое заимствование на -о (прецедент Bolivia r53): «центаво», «5/10/25/50 центаво». реал — masc-склонение regular: «реал» (bare=1), «2 реала», «5/10/20 реалов». en = verbatim lowercased.
+
+**Темы (72):** FIFA Centennial, 2014 FIFA World Cup (Brazil/Brasil — verbatim разнобой источника), Olympics and Paralympics - 2016 Brazil, 2016 Summer Olympics - Brazil, UNESCO World Heritage Sites (Brasilia/Ouro Preto/Goiás/Diamantina/São Luís/Olinda/Salvador), Centennial серии (Drummond/Kubitschek/Portinari/Ary Barroso), Pan-American Games XV, Olympic Flag Delivery и др. Без Subject: KM#663 (серебро, piano player), KM#659/660 (золото, портреты) → series_en delta +72.
+
+**Металлы (ru/en):** circ — «сталь, плакированная медью» ×2, «сталь, плакированная бронзой» ×2, «медно-никелевый сплав (мельхиор)» ×1, «нержавеющая сталь» ×2, bm Bronze-ring ×1; comm — «серебро» ×37, «золото» ×10, «мельхиор» ×8, bm Bronze-ring ×7, bm Brass-ring ×13 («латунированная сталь в кольце» — конвенция azerbaijan/rwanda/seychelles). Пробы «0.925 Silver»/«0.999 Silver»/«0.900 Gold» → core-стрип цифр → «серебро»/«золото»; en = source verbatim.
+
+**Годы:** plain Gregorian + **ND(2002)/ND(2003) скобочные годы** (YEAR_RE `\(\s*` альтернатива — KM#657/660/665). Диапазон 2001–2017. KM#651a — пропуск 2004 → comma-list (не consecutive range). U+00C0/U+00BF leaks = 0 («À ag»/«¿ ghting»/«ButterÀ y» — только в Obv/Rev, не извлекаются; ¿-лигатура в KM#711 «Judokas ¿ ghting» — в Obv).
+
+**Manual validation: 0 skip-артефактов, 0 overrides.** БЕЗ Rev-enrichment (r41). Опечатки/артефакты источника verbatim: «50 th Anniversary of Central Bank» (KM#723), «Foundling of the Pilar Vila Rica» (KM#678 — Founding), «Pan- American Games XV» (KM#673 — hyphenation-артефакт переноса строки), «Cándido Con Portinari» (KM#665), «Brasil»/«Brazil» разнобой в темах FIFA. Notes источника (mule KM#683, Edge Lettering «BRASIL ORDEM E PROGRESSO») — не извлекаются (convention: notes='').
+
+**`brazil.json`** (83 записи: **8 оборотных + 75 памятных**). Тиражи не хранятся → notes='' у всех; mints=[] ((a) Paris privy, B Bahia — не извлекаются). series/series_en = 72 темы.
+
+**Валидация (`_r56_build_brazil.py`):** brazil circ=8/comm=75 (MATCH с raw-дамп); ambiguous={}; bad-empty=0; hard-assertions OK (EXPECTED_CIRC — точное множество из 8 refs, EXPECTED_COMM — 75 refs); U+00C0/U+00BF leaks = 0; JSON re-parse OK.
+
+**Покрытие:** 12005/12691 (94%, 83 стран) → **+83 записи = 12088/12774 (94%), 84 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=84 entries=12774 errors=0` (en-поля: nominal=12402, series=6879, metal=11548), exit=0. Дельты согласованы: +83 entries/nominal_en/metal_en, **+72 series_en** (= 72 темы), +1 страна. Файл скопирован в bin-копии справочников (по 84 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **12088/12774 = 94%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **BRITISH ANTARCTIC TERRITORY (p218+)**: следующий кандидат. БЕЗ стандартного интро — граница по «BRITISH TERRITORY»/«DECIMAL COINAGE» heading-block; KM#1/1a (2 POUNDS, Elizabeth II), KM#5 (2 POUNDS, Subject «Antartic treaty» — опечатка источника). Далее British Indian Ocean Territory (p218+), British Virgin Islands (p219+)…
+- **ВАЖНО**: running-headers в дампе ненадёжны — порядок стран определяется интро-текстом/heading-block'ами, не заголовками.
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / Canada 72 / USA 12 circulating / Germany 15 gaps — document-only.
+
 
 ## Completed This Round (round 55)
 
