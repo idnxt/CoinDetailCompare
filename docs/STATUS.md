@@ -1,8 +1,39 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** 1 новая страна из SCOWC text-layer (bvi 288) → **8382/9068 (92%)**, 49 стран, integrity 0 (round 22 — последняя закоммиченная)  
-**Статус сессии:** Round 22 завершён. Следующие кандидаты: CHAD 775 / ISLE OF MAN 741 / GIBRALTAR 727 / SOUTH AFRICA 394 (KOREA-NORTH 1055 отложен — won/chon + политические темы).
+**Round:** 1 новая страна из SCOWC text-layer (solomonislands 186) → **8568/9254 (92%)**, 50 стран, integrity 0 (round 23 — последняя закоммиченная)  
+**Статус сессии:** Round 23 завершён (SOLOMON ISLANDS 186). Следующие кандидаты: CHINA PRC p352–379 (~700+ YUAN-чанков, покрытие не проверено) / CHAD ~30 (franc CFA, p350–351). Reconnoiter r23 выявил межстрановую контаминацию text-layer — BARBADOS (TAKA), ARUBA (DRAM), CHAD/CHINA-граница (чилийские PESOS), MALDIVE (RINGGIT), GIBRALTAR (CEDI), ISLE OF MAN p733 (AGOROT/NOBLE) → исключены как грязные; ISLE OF MAN/GIBRALTAR также CROWN-доминированы. KOREA-NORTH отложен.
+
+## Completed This Round (round 23)
+
+### ✅ Round 23: 1 новая страна из SCOWC 2001-Date (text-layer, НЕ OCR) → **8568/9254 (92%)**, 50 стран, integrity 0
+
+**Источник:** локальный текстовый дамп `scowc_2001_p.txt` (Standard Catalog of World Coins 2001-Date, 13th ed., Krause, 2019 — встроенный текстовый слой PDF, НЕ ocrpdf; по директиве пользователя OCR-данные не используются). **SOLOMON ISLANDS** выбрана как чистейший decimal-кандидат после reconnoiter-сканирования контаминации по всем несобранным секциям (`_probe_r23_s5.py`). Границы проверены header-зондом (`_probe_r23_s6.py`): SLOVENIA → p1265, **SOLOMON ISLANDS → p1266–1273** (печатные 1265–1272), SOMALIA → p1274+. Все 8 страниц чистый SOLOMON ISLANDS.
+
+**Reconnoiter контаминации (ключевой вывод раунда):** систематический сканнер (`_probe_r23_s5.py`, header-regex исправлен включением запятой → «CHINA, PEOPLES REPUBLIC» / «CHINA, REPUBLIC OF TAIWAN» больше не сливаются с CHAD) выявил **межстрановую контаминацию text-layer** в нескольких регионах: BARBADOS p166–167 (бангладешские TAKA ×11, «Sheikh Mujibur Rahman»), ARUBA p50–53 (армянские DRAM ×18, «Liberation of Shushi»), CHAD/CHINA-граница p351–352 (чилийские PESOS/O'Higgins под заголовком CHINA), MALDIVE (RINGGIT bleed), GIBRALTAR (CEDI/PESEWA — эфиопские единицы), ISLE OF MAN p733 (AGOROT/NOBLE). Эти секции **исключены как грязные** (консервативная директива). Также исправлено заблуждение предыдущего раунда: «CHAD 775 (p350–381)» был НЕверен — s1 header-regex не включал запятую, поэтому CHINA PRC (p352–379) слился в диапазон CHAD; истинный CHAD = p350–351 (~30 FRANC CFA чанков), CHINA PRC = отдельная огромная секция. **SOLOMON ISLANDS = 190 KM#-чанков, empty-denom=0, non-target denoms=0** — абсолютно чистая десятичная секция (доллары/центы), точь-в-точь паттерн decimal-билдера Cook/Fiji/Palau/BVI.
+
+**Контаминация/фильтры:** denom census чист: 5 DOLLARS ×58, 10 DOLLARS ×50, DOLLAR ×41, 25 DOLLARS ×33, 2 DOLLARS ×5, 50 CENTS ×3. Ноль не-целевых номиналов. **Ambiguous-дубли KM#:** KM#137a и KM#139a встречаются по 2 раза в источнике для РАЗНЫХ монет (KM#137a = 50 CENTS «Eagle» 2012 ИЛИ 25 DOLLARS «AV-8B Harrier II» 2005; KM#139a = 2 DOLLARS «Bokolo» 2012 ИЛИ 25 DOLLARS «Douglas DC-3» 2005) — конфликт ссылок в исходном каталоге, неверифицируемо (Numista исключён) → консервативно отброшены ВСЕ вхождения обоих refs (4 чанка), вместо коммита потенциально неверной привязки KM#.
+
+**`solomonislands.json`** (186 записей: **6 оборотных + 180 памятных**), секция SCOWC SOLOMON ISLANDS (стр. 1265–1272):
+- Оборотные (6): низкие номиналы base-metal регулярных выпусков — KM#29a/237 (50 CENTS, Nickel Plated Steel), KM#72 ($1 Copper-Nickel), KM#72a ($1 Nickel Plated Steel), KM#238 ($1 Aluminum-Bronze), KM#239 ($2 Aluminum-Bronze). Правило: base metal + низкий номинал (50 CENTS/DOLLAR/2 DOLLARS) + нет Subject/Series + не proof-only.
+- Памятные (180): precious-metal коллекционные (серебро .900/.925/.999, золото .585/.999) с темами — Seven Ancient/New Wonders of the World, 2014 FIFA World Cup Brazil (11 Friends), WWI (Gallipoli/Somme/Fromelles/Lone Pine), Archangels (colorized), Royal Dynasties, Ships and Explorers (HMS Beagle/Warrior/Golden Hind), Great Rulers (Peter/Catherine the Great), Maya Calendar, Smallest Gold Coins, Eldorado, Solar System, Matroyshka. High-denom ($5/$10/$25) и proof-only (KM#159/160/161 Bronze Archangels PF65) → памятные.
+- Переводы: цент/цента/центов, доллар/доллара/долларов; металлы (Nickel Plated Steel → никелированная сталь, Copper-Nickel → медно-никелевый сплав (мельхиор), Aluminum-Bronze → алюминиевая бронза, Bronze → бронза); проба в ru опускается («0.999 Silver» → «серебро», «0.585 Gold» → «золото») — консистентно с конвенцией всех стран. Темы (series) — на английском по источнику.
+
+**Фиксы парсера/качества (`_r23_build_solomonislands.py`, зонды `_probe_r23_s*.py`):**
+- **Field-bleed фикс (Shape:/Issuer:):** subject/series regex stop-list не включал `Shape:`/`Issuer:`, поэтому «Shape: 7-Sided» и «Issuer: 11» протекали в тему (KM#204 «Icarus Issuer: 11», KM#240/241/250 «… Shape: 7-Sided»). Добавлены терминаторы `Shape:|Issuer:` → темы чистые («Icarus», «Royal Train», «Queen Elizabeth II», «Queen Elizabeth II 60th Wedding Anniversary»).
+- **Опечатки text-layer (clean_mojibake):** FiFA→FIFA (KM#219), Olumpics→Olympics (KM#124), Calndar→Calendar (KM#231; KM#232 имеет корректное «Maya Calendar»), Smalles→Smallest (KM#231 series; KM#232 «Smallest Gold Coins») — каждая опечатка подтверждена корректным вхождением в той же секции. По прецеденту Bejing→Beijing (r22) / Rootball→Football (r20). Proper-noun варианты (Neferititi, Machu Pichu, Mausollos, Colossos of Rhodos) оставлены как source-варианты (консервативно).
+- **Proof-only детекция:** has_pf = наличие PF-грейда в Date-Mintage регионе → proof-only монеты (KM#159/160/161 Bronze Archangels, PF65 17.50) исключены из circulating.
+- Годы: фильтр [2001, 2018] (диапазон Solomon-данных 2001–2016). Артефакты: 0 пропущено. Mojibake: 0 À/¿.
+
+**Валидация (`_probe_r23_val.py`):** **0 структурных проблем, 0 nominal ASCII-leak, 0 metal field-label bleed, 0 series field-label bleed (Shape:/Issuer:), 0 записей без года, 0 KM# не найдены в секции, 0 mojibake; 0 непереведённых металлов** (все 11 пар en/ru полностью переведены). Circulating-сет = [29a, 237, 72, 72a, 238, 239] (6, как задумано). Spot-checks vs raw совпадают.
+
+**Покрытие:** 8382/9068 (92%, 49 стран) → **+186 записей = 8568/9254 (92%), 50 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only: ukraine 300, canada 72 и т.д. — не уменьшаются от добавления стран). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=50 entries=9254 errors=0` (en-поля: nominal=8882, series=4377, metal=8028), exit=0. Дельты согласованы: +186 entries/nominal_en/metal_en, +124 series_en (= 186 − 62 записей без темы). Новый файл скопирован в bin-копии справочников (`src/.../bin/.../win-x64/Resources/references` и `tools/xaml-smoke/bin/.../Resources/references`, gitignored) для проверки загрузки; при реальной сборке копируется автоматически (`ReferenceCatalogService` сканирует обе папки, хардкод-списка стран нет).
+
+### App-валидация / Crawler
+- `_coverage.py`: **8568/9254 = 92%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
 
 ## Completed This Round (round 22)
 
