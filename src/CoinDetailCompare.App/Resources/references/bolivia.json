@@ -1,0 +1,168 @@
+{
+  "issuer": "bolivia",
+  "issuer_ru": "Боливия",
+  "issuer_en": "Bolivia",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, стр. 211–212"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "10 центаво",
+      "nominal_en": "10 centavos",
+      "years": "2006",
+      "mints": [],
+      "metal": "нержавеющая сталь",
+      "metal_en": "Stainless Steel",
+      "catalog_numbers": "KM# 202",
+      "notes": ""
+    },
+    {
+      "nominal": "10 центаво",
+      "nominal_en": "10 centavos",
+      "years": "2001, 2006, 2008",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "metal_en": "Copper Clad Steel",
+      "catalog_numbers": "KM# 213",
+      "notes": ""
+    },
+    {
+      "nominal": "10 центаво",
+      "nominal_en": "10 centavos",
+      "years": "2010",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "metal_en": "Copper Plated Steel",
+      "catalog_numbers": "KM# 214",
+      "notes": ""
+    },
+    {
+      "nominal": "20 центаво",
+      "nominal_en": "20 centavos",
+      "years": "2001, 2006, 2008",
+      "mints": [],
+      "metal": "нержавеющая сталь",
+      "metal_en": "Stainless Steel",
+      "catalog_numbers": "KM# 203",
+      "notes": ""
+    },
+    {
+      "nominal": "20 центаво",
+      "nominal_en": "20 centavos",
+      "years": "2010",
+      "mints": [],
+      "metal": "нержавеющая сталь",
+      "metal_en": "Stainless Steel",
+      "catalog_numbers": "KM# 215",
+      "notes": ""
+    },
+    {
+      "nominal": "50 центаво",
+      "nominal_en": "50 centavos",
+      "years": "2001, 2006, 2008",
+      "mints": [],
+      "metal": "нержавеющая сталь",
+      "metal_en": "Stainless Steel",
+      "catalog_numbers": "KM# 204",
+      "notes": ""
+    },
+    {
+      "nominal": "50 центаво",
+      "nominal_en": "50 centavos",
+      "years": "2010",
+      "mints": [],
+      "metal": "нержавеющая сталь",
+      "metal_en": "Stainless Steel",
+      "catalog_numbers": "KM# 216",
+      "notes": ""
+    },
+    {
+      "nominal": "боливиано",
+      "nominal_en": "boliviano",
+      "years": "2001, 2004, 2008",
+      "mints": [],
+      "metal": "нержавеющая сталь",
+      "metal_en": "Stainless Steel",
+      "catalog_numbers": "KM# 205",
+      "notes": ""
+    },
+    {
+      "nominal": "боливиано",
+      "nominal_en": "boliviano",
+      "years": "2010",
+      "mints": [],
+      "metal": "нержавеющая сталь",
+      "metal_en": "Stainless Steel",
+      "catalog_numbers": "KM# 217",
+      "notes": ""
+    },
+    {
+      "nominal": "2 боливиано",
+      "nominal_en": "2 bolivianos",
+      "years": "2008",
+      "mints": [],
+      "metal": "нержавеющая сталь",
+      "metal_en": "Stainless Steel",
+      "catalog_numbers": "KM# 206.2",
+      "notes": ""
+    },
+    {
+      "nominal": "2 боливиано",
+      "nominal_en": "2 bolivianos",
+      "years": "2010, 2012",
+      "mints": [],
+      "metal": "нержавеющая сталь",
+      "metal_en": "Stainless Steel",
+      "catalog_numbers": "KM# 218",
+      "notes": ""
+    },
+    {
+      "nominal": "5 боливиано",
+      "nominal_en": "5 bolivianos",
+      "years": "2001, 2004",
+      "mints": [],
+      "metal": "биметалл: сталь, плакированная бронзой в центре, нержавеющая сталь в кольце",
+      "metal_en": "Bi-Metallic Bronze Plated Steel center in Stainless Steel ring",
+      "catalog_numbers": "KM# 212",
+      "notes": ""
+    },
+    {
+      "nominal": "5 боливиано",
+      "nominal_en": "5 bolivianos",
+      "years": "2010",
+      "mints": [],
+      "metal": "биметалл: сталь, плакированная бронзой в центре, нержавеющая сталь в кольце",
+      "metal_en": "Bi-Metallic Bronze Plated Steel center in Stainless Steel ring",
+      "catalog_numbers": "KM# 219",
+      "notes": ""
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "2 боливиано",
+      "nominal_en": "2 bolivianos",
+      "series": "Colorados de Bolivia",
+      "series_en": "Colorados de Bolivia",
+      "years": "2017",
+      "mints": [],
+      "metal": "нержавеющая сталь",
+      "metal_en": "Stainless Steel",
+      "catalog_numbers": "KM# 220",
+      "notes": ""
+    },
+    {
+      "nominal": "2 боливиано",
+      "nominal_en": "2 bolivianos",
+      "series": "Genoveva Rios",
+      "series_en": "Genoveva Rios",
+      "years": "2017",
+      "mints": [],
+      "metal": "нержавеющая сталь",
+      "metal_en": "Stainless Steel",
+      "catalog_numbers": "KM# 221",
+      "notes": ""
+    }
+  ],
+  "unstructured_notes": ""
+}
