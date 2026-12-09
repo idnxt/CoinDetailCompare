@@ -1,7 +1,26 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** SCOWC 1801–1900 pre-1900 fills + systematic spill audit (round 9)
+**Round:** USA/SSSR fills +47 → SSSR 100%, USA 95% (round 10)
+
+## Completed This Round (round 10)
+
+### ✅ Round 10: USA (+31) и SSSR (+16, все пробелы) → **1979/2682 (73%)**, integrity 0
+- **SSSR → 177/177 = 100%**. Все 16 пробелов закрыты из раздела RUSSIA тома SCOWC 1901–2000 (46 изд.), каждая запись сверена с raw-текстом:
+  - circulating#17 «полтинник 1924–1927» = **Y# 89.1; Y# 89.2** — ТОЧНОЕ объединение годов (1924 / 1925–27); реверс «Blacksmith at anvil» = reference «реверс — кузнец»; серебро 900; монетные дворы LMD+Лондон (ɉɅ/ɌɊ) = mints reference. Конвенция пары как у заполненного circulating#18 «Y# 90.1; Y# 90.2» (рубль 1924).
+  - commemorative#4 «50 копеек 1967, 50 лет Советской власти» = **Y# 139** (ND(1967), «50th Anniversary of Revolution», реверс — Ленин; тираж 49,789,000). Парсер не извлёк год из «ND (1967)» — сверено по raw text.
+  - commemorative#6 «1 рубль 1970, 100 лет Ленина» = **Y# 141** (ND(1970), «Centennial of Lenin's Birth», тираж 99,889,000).
+  - commemorative#17 «1 рубль 1982, 60 лет образования СССР» = **Y# 190.1; Y# 190.2** (ND(1982), «60th Anniversary of the Soviet Union», тираж 1,921,000; .2 — proof restrike 1988.N.).
+  - Кластер 1991: Навои=**Y# 260** («550th Anniversary - Birth of Alisher Navoi»), Лебедев=**Y# 261** («P. N. Lebedev»), Прокофьев=**Y# 263.1; Y# 263.2** («Sergey Prokofiev»; .2 — разновидность с ошибкой «death date 1952», Rare), Махтумкули=**Y# 283** («Turkman Poet Makhtumkuli»), Иванов=**Y# 282** (в SCOWC опечатка «K.B. Ivanov» вместо «К. В.» — идентичность подтверждена внешними источниками: чувашский поэт К. В. Иванов, 100 лет со дня рождения, тираж 3,150,000), Низами Гянджеви=**Y# 284** («850th Anniversary - Birth of Nizami Gyanzhevi» — reference «Н. Гянджеви» = Низами Гянджеви).
+  - Олимпиада-Барселона 1992 (6 proof-монет, 250,000): Бег=**Y# 302** (Runners), Прыжки в длину=**Y# 300** (Broad jumpers), Борьба=**Y# 289** (Wrestlers), Штанга=**Y# 299** (Weight lifters), Велосипед=**Y# 291** (Cyclist and charioteer), Метание копья=**Y# 290** (Javelin throwers) — все 6 реверсов однозначно сопоставлены.
+- **USA → 243/255 = 95%** (+31; commemorative 132/132 полностью). Источник NACAP, тиражи перекрёстно сверены с notes reference (OpenNumismat):
+  - Кварталы штатов: North Dakota=**KM# 385**, South Dakota=**KM# 386** (продолжение заполненной последовательности Nevada=382/Nebraska=383/Colorado=384; раунд 7 их пропустил).
+  - ATB-парки circulating: USVI=KM# 449 (41M ТОЧНО), Hot Springs=**KM# 469** (parsed subject испорчен заголовком секции → «America the Beautiful»; raw text p121 «Hot Springs, Ark.» + тиражи 35.6M/34.0M = ТОЧНО с reference), Grand Canyon=KM# 472 (34.8–35.4M ТОЧНО), Mount Hood=KM# 473 (34.4M ТОЧНО), Glacier=KM# 495, Olympic=KM# 496, El Yunque=KM# 519, Acadia=KM# 521, Denali=KM# 523, Perry's=KM# 543 (107.8–131.6M ТОЧНО), Great Basin=KM# 544, Fort McHenry=KM# 545 (120–151.4M ТОЧНО), Shenandoah=KM# 567, Arches=KM# 568, Sand Dunes=KM# 569.
+  - **Ellis Island=KM# 656** (2017P/D/S; NACAP p128 + usmint.gov: 39-й квартал ATB-программы, релиз 30.08.2017) — матчер пропустил из-за испорченного заголовка страницы («DRAPED BUST HALF DOLLAR» running header в самой книге).
+  - Commemorative (RU-серии OpenNumismat): USVI=KM# 449, Hot Springs=KM# 469, Yellowstone=KM# 470 (33.6–34.8M ТОЧНО), Yosemite=KM# 471 (34.8–35.2M ТОЧНО), Grand Canyon=KM# 472, Mount Hood=KM# 473, Hawaii Volcanoes=KM# 522 (46.2–78.6M ТОЧНО), Perry's=KM# 543, Fort McHenry=KM# 545, Shenandoah=KM# 567, Arches=KM# 568, Sand Dunes=KM# 569, Everglades=KM# 570. Для парков 2014 тиражи NACAP расходятся с OpenNumismat на ~390K (различие источников), но имя+год уникальны.
+- **_apply_manual.py**: нормализация дат кандидатов через date_years ('2006P'→'2006', ND-токены нейтральны) — ложные годовые предупреждения устранены; dry-run чистый (47/47 без предупреждений).
+- Осталось пробелов USA (12): #92 композитный стаб «National Park» 2014–2021, #94 Washington Crossing the Delaware 2021, #95–104 женские кварталы 2022–23 — нет локальных источников (NACAP заканчивается 2018; в SCOWC 2001+ USA-кварталов после 2019 нет).
+- Aудит перетеканий раунда 9 подтвердил: в разделе RUSSIA scowc_1901_2000 подозрительных записей НЕТ (аудит прошёл чисто) — все филлы раунда 10 опираются на верифицированные записи.
 
 ## Completed This Round (round 9)
 
@@ -187,5 +206,5 @@ Auto-matcher had dumped ALL same-year candidates into `catalog_numbers` for en-d
 
 ---
 
-**Current HEAD:** round 9 (см. git log): SCOWC 1801–1900 volume +8 pre-1900 fills → 1932/2682 (72%); ocrpdf dimension-clamp fix; spill audit + verified reassignments (BRUNEI/BURUNDI/BURKINA FASO/CAMEROON) + 1434 artifacts removed  
+**Current HEAD:** round 10 (см. git log): USA +31 (95%) / SSSR +16 (100%) → 1979/2682 (73%), integrity 0; NACAP ATB/Ellis Island fills, SCOWC RUSSIA Soviet fills; _apply_manual date-normalization fix  
 **Backend status:** running (health OK: cuda, vit-h-plus-16)  

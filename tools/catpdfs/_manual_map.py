@@ -492,6 +492,105 @@ MANUAL = {
     # совпадает с image reference '5_Asper_-_Abdel_Kader_-_1255_(1839)'.
     # KM#71 '5 ASPER' (AH1237-1244, регентство) — НЕ подходит (нет AH1255)
     ("algeria", "circulating", 0): "KM# 85",
+
+    # === ROUND 10: USA кварталы штатов / ATB-парки (NACAP; тиражи сверены с notes reference) ===
+    # Кварталы штатов — продолжение заполненной последовательности
+    # (Nevada=382, Nebraska=383, Colorado=384 → ND/SD):
+    # North Dakota 2006: KM#385 (NACAP p118, 2006P/D/S)
+    ("usa", "circulating", 50): "KM# 385",
+    # South Dakota 2006: KM#386
+    ("usa", "circulating", 51): "KM# 386",
+    # U.S. Virgin Islands 2009: KM#449 (тиражи 41,000,000/41,000,000 = ТОЧНО с reference)
+    ("usa", "circulating", 66): "KM# 449",
+    # Hot Springs National Park 2010: KM#469 (raw text 'Hot Springs, Ark.' p121; parsed
+    # subject испорчен заголовком секции; тиражи 35,600,000/34,000,000 = ТОЧНО с range 34.0-35.6M)
+    ("usa", "circulating", 68): "KM# 469",
+    # Grand Canyon 2010: KM#472 (34.8M/35.4M ТОЧНО); Mount Hood 2010: KM#473 (34.4M ТОЧНО;
+    # в NACAP 'National Park' — тот же парк, что reference 'National Forest')
+    ("usa", "circulating", 71): "KM# 472",
+    ("usa", "circulating", 72): "KM# 473",
+    # Glacier 2011: KM#495; Olympic 2011: KM#496
+    ("usa", "circulating", 74): "KM# 495",
+    ("usa", "circulating", 76): "KM# 496",
+    # El Yunque 2012: KM#519; Acadia 2012: KM#521; Denali 2012: KM#523
+    ("usa", "circulating", 78): "KM# 519",
+    ("usa", "circulating", 80): "KM# 521",
+    ("usa", "circulating", 82): "KM# 523",
+    # Perry's Victory 2013: KM#543 (107.8M/131.6M ТОЧНО); Great Basin 2013: KM#544;
+    # Fort McHenry 2013: KM#545 (120M/151.4M ТОЧНО)
+    ("usa", "circulating", 84): "KM# 543",
+    ("usa", "circulating", 85): "KM# 544",
+    ("usa", "circulating", 86): "KM# 545",
+    # Shenandoah 2014: KM#567; Arches 2014: KM#568; Great Sand Dunes 2014: KM#569
+    ("usa", "circulating", 89): "KM# 567",
+    ("usa", "circulating", 90): "KM# 568",
+    ("usa", "circulating", 91): "KM# 569",
+    # Ellis Island 2017: KM#656 'Ellis Island (Statue of Liberty National Monument)'
+    # (NACAP p128, 2017P/D/S; usmint.gov: 39-й квартал ATB-программы, релиз 30.08.2017)
+    ("usa", "circulating", 93): "KM# 656",
+    # НЕ заполнены: #92 ('National Park' 2014-2021 — композитный стаб), #94
+    # (Washington Crossing the Delaware 2021) и #95-104 (женские кварталы 2022-23) —
+    # нет локальных источников (NACAP заканчивается 2018; в SCOWC 2001+ USA-кварталов
+    # после 2019 нет).
+
+    # USA commemorative (диапазоны тиражей OpenNumismat = тиражи P/D NACAP):
+    ("usa", "commemorative", 74): "KM# 449",   # USVI 2009 (41M ТОЧНО)
+    ("usa", "commemorative", 79): "KM# 469",   # Hot Springs 2010 (34.0-35.6M ТОЧНО)
+    ("usa", "commemorative", 81): "KM# 470",   # Yellowstone 2010 (33.6-34.8M ТОЧНО)
+    ("usa", "commemorative", 82): "KM# 471",   # Yosemite 2010 (34.8-35.2M ТОЧНО)
+    ("usa", "commemorative", 84): "KM# 472",   # Grand Canyon 2010 (34.8-35.4M ТОЧНО)
+    ("usa", "commemorative", 85): "KM# 473",   # Mount Hood 2010 (34.4M ТОЧНО)
+    ("usa", "commemorative", 102): "KM# 522",  # Hawaii Volcanoes 2012 (46.2-78.6M ТОЧНО)
+    ("usa", "commemorative", 111): "KM# 543",  # Perry's Victory 2013 (107.8-131.6M ТОЧНО)
+    ("usa", "commemorative", 113): "KM# 545",  # Fort McHenry 2013 (120-151.4M ТОЧНО)
+    # Shenandoah/Arches/Sand Dunes 2014: тиражи NACAP расходятся с OpenNumismat на ~390K
+    # (различие источников), но имя+год уникальны и не неоднозначны:
+    ("usa", "commemorative", 121): "KM# 567",  # Shenandoah 2014
+    ("usa", "commemorative", 122): "KM# 568",  # Arches 2014
+    ("usa", "commemorative", 123): "KM# 569",  # Great Sand Dunes 2014
+    ("usa", "commemorative", 124): "KM# 570",  # Everglades 2014 (тиража в reference нет)
+
+    # === ROUND 10: SSSR (SCOWC 1901-2000, раздел RUSSIA; raw text сверен полностью) ===
+    # 50 копеек 1924-1927: Y#89.1 (1924, LMD+Лондон, 'Rev: Blacksmith at anvil' = reference
+    # «реверс — кузнец», серебро 900, тиражи 26.5M/40M) + Y#89.2 (1925-1927 LMD) — ТОЧНОЕ
+    # объединение годов; конвенция как у circulating#18 'Y# 90.1; Y# 90.2' (рубль 1924)
+    ("sssr", "circulating", 17): "Y# 89.1; Y# 89.2",
+    # 50 копеек 1967 «50 лет Советской власти»: Y#139 (ND(1967), '50th Anniversary of
+    # Revolution', реверс — Ленин с поднятой рукой; тираж 49,789,000)
+    ("sssr", "commemorative", 4): "Y# 139",
+    # 1 рубль 1970 «100 лет со дня рождения В. И. Ленина»: Y#141 (ND(1970), 'Centennial of
+    # Lenin's Birth', тираж 99,889,000)
+    ("sssr", "commemorative", 6): "Y# 141",
+    # 1 рубль 1982 «60 лет образования СССР»: Y#190.1 (ND(1982), '60th Anniversary of the
+    # Soviet Union', тираж 1,921,000) + Y#190.2 (proof restrike, гурт 1988.N.)
+    ("sssr", "commemorative", 17): "Y# 190.1; Y# 190.2",
+    # А. Навои 550 лет со дня рождения: Y#260 ('550th Anniversary - Birth of Alisher Navoi',
+    # 1991, тираж 2,150,000)
+    ("sssr", "commemorative", 58): "Y# 260",
+    # П. Н. Лебедев 125 лет со дня рождения: Y#261 ('125th Anniversary - Birth of P. N. Lebedev')
+    ("sssr", "commemorative", 59): "Y# 261",
+    # С. С. Прокофьев 100 лет со дня рождения: Y#263.1 ('100th Birthday of Sergey Prokofiev',
+    # 2,150,000) + Y#263.2 (разновидность с ошибкой «death date 1952», Rare) — конвенция .1;.2
+    ("sssr", "commemorative", 60): "Y# 263.1; Y# 263.2",
+    # Махтумкули (туркменский поэт): Y#283 ('Turkman Poet Makhtumkuli', 1991, 2,150,000)
+    ("sssr", "commemorative", 61): "Y# 283",
+    # К. В. Иванов (чувашский поэт) 100 лет со дня рождения: Y#282 ('K.B. Ivanov' — опечатка
+    # SCOWC, B вместо V; идентичность подтверждена внешними источниками: чувашский поэт
+    # К. В. Иванов, 1991, тираж 3,150,000)
+    ("sssr", "commemorative", 62): "Y# 282",
+    # Низами Гянджеви 850 лет со дня рождения: Y#284 ('850th Anniversary - Birth of Nizami
+    # Gyanzhevi - Poet', 1991, 2,200,000) — reference «Н. Гянджеви» = Низами Гянджеви
+    ("sssr", "commemorative", 63): "Y# 284",
+    # XXV Олимпиада Барселона 1992 (6 монет, proof 250,000; реверсы — виды спорта):
+    # Бег → Y#302 'Runners'; Прыжки в длину → Y#300 'Broad jumpers'; Борьба → Y#289
+    # 'Wrestlers'; Штанга → Y#299 'Weight lifters'; Велосипед → Y#291 'Cyclist and charioteer';
+    # Метание копья → Y#290 'Javelin throwers'
+    ("sssr", "commemorative", 64): "Y# 302",
+    ("sssr", "commemorative", 65): "Y# 300",
+    ("sssr", "commemorative", 66): "Y# 289",
+    ("sssr", "commemorative", 67): "Y# 299",
+    ("sssr", "commemorative", 68): "Y# 291",
+    ("sssr", "commemorative", 69): "Y# 290",
 }
 
 # === ОТЛОЖЕННАЯ ОЧИСТКА (после заполнения; загрязнённые авто-мультирефы) ===

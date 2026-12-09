@@ -55,9 +55,13 @@ for cat, items in sorted(by_cat.items()):
         for pfx, num in REF_RE.findall(cn):
             want = f"{pfx}#{num}"
             for cand in cands_by_ref.get(want, []):
-                cy = set(cand.get("dates") or [])
+                # нормализация: '2006P'/'ND (1967)' -> {'2006'} / {} (иначе ложные
+                # срабатывания на датах с суффиксом монетного двора)
+                cy = set()
+                for dt in (cand.get("dates") or []):
+                    cy |= date_years(str(dt))
                 if not cy:
-                    ok_year = None  # нет данных — нейтрально
+                    ok_year = None  # нет данных (пусто или ND) — нейтрально
                 elif entry_years and not (entry_years & cy):
                     warns.append(f"{cat} {grp}#{i}: {cn} -> годы не пересекаются "
                                  f"(запись {sorted(entry_years)[:4]} vs cand {sorted(cy)[:4]})")
