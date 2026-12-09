@@ -1,0 +1,158 @@
+{
+  "issuer": "colombia",
+  "issuer_ru": "Колумбия",
+  "issuer_en": "Colombia",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, стр. 381–382"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "20 песо",
+      "nominal_en": "20 pesos",
+      "years": "2003",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 282.2",
+      "notes": "Тираж 15 900 000 шт."
+    },
+    {
+      "nominal": "20 песо",
+      "nominal_en": "20 pesos",
+      "years": "2004—2008",
+      "mints": [],
+      "metal": "латунь",
+      "metal_en": "Brass",
+      "catalog_numbers": "KM# 294",
+      "notes": ""
+    },
+    {
+      "nominal": "50 песо",
+      "nominal_en": "50 pesos",
+      "years": "2003—2007",
+      "mints": [],
+      "metal": "медно-никель-цинковый сплав",
+      "metal_en": "Copper-Nickel-Zinc",
+      "catalog_numbers": "KM# 283.2",
+      "notes": ""
+    },
+    {
+      "nominal": "50 песо",
+      "nominal_en": "50 pesos",
+      "years": "2007—2012",
+      "mints": [],
+      "metal": "нержавеющая сталь",
+      "metal_en": "Stainless Steel",
+      "catalog_numbers": "KM# 283.2a",
+      "notes": ""
+    },
+    {
+      "nominal": "50 песо",
+      "nominal_en": "50 pesos",
+      "years": "2012—2017",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Plated Steel",
+      "catalog_numbers": "KM# 295",
+      "notes": ""
+    },
+    {
+      "nominal": "100 песо",
+      "nominal_en": "100 pesos",
+      "years": "2006—2012",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 285.2",
+      "notes": ""
+    },
+    {
+      "nominal": "100 песо",
+      "nominal_en": "100 pesos",
+      "years": "2012—2017",
+      "mints": [],
+      "metal": "латунированная сталь",
+      "metal_en": "Brass Plated Steel",
+      "catalog_numbers": "KM# 296",
+      "notes": ""
+    },
+    {
+      "nominal": "200 песо",
+      "nominal_en": "200 pesos",
+      "years": "2003—2012",
+      "mints": [],
+      "metal": "медно-никель-цинковый сплав",
+      "metal_en": "Copper-Nickel-Zinc",
+      "catalog_numbers": "KM# 287",
+      "notes": ""
+    },
+    {
+      "nominal": "200 песо",
+      "nominal_en": "200 pesos",
+      "years": "2012—2017",
+      "mints": [],
+      "metal": "медно-никель-цинковый сплав",
+      "metal_en": "Copper-Nickel-Zinc",
+      "catalog_numbers": "KM# 297",
+      "notes": ""
+    },
+    {
+      "nominal": "500 песо",
+      "nominal_en": "500 pesos",
+      "years": "2002—2012",
+      "mints": [],
+      "metal": "биметалл: алюминиевая бронза в центре, медно-цинк-никелевый сплав в кольце",
+      "metal_en": "Bi-Metallic Aluminum-Bronze center in Copper-Zinc-Nickel ring",
+      "catalog_numbers": "KM# 286",
+      "notes": ""
+    },
+    {
+      "nominal": "500 песо",
+      "nominal_en": "500 pesos",
+      "years": "2012, 2014, 2015, 2016, 2017",
+      "mints": [],
+      "metal": "биметалл: алюминиевая бронза в центре, медно-никель-цинковый сплав в кольце",
+      "metal_en": "Bi-Metallic Aluminum-Bronze center in Copper-Nickel-Zinc ring",
+      "catalog_numbers": "KM# 298",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 песо",
+      "nominal_en": "1000 pesos",
+      "years": "2012—2017",
+      "mints": [],
+      "metal": "биметалл: медно-никель-цинковый сплав в центре, алюминиевая бронза в кольце",
+      "metal_en": "Bi-Metallic Copper-Nickel-Zinc center in Aluminum-Bronze ring",
+      "catalog_numbers": "KM# 299",
+      "notes": ""
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "5000 песо",
+      "nominal_en": "5000 pesos",
+      "series": "Santa Madre Laura Montoya Upegui",
+      "series_en": "Santa Madre Laura Montoya Upegui",
+      "years": "2015",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 300",
+      "notes": "Тираж 500 000 шт."
+    },
+    {
+      "nominal": "5000 песо",
+      "nominal_en": "5000 pesos",
+      "series": "200th Anniversary of the Independence of Cundinamarca",
+      "series_en": "200th Anniversary of the Independence of Cundinamarca",
+      "years": "2017",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 301",
+      "notes": ""
+    }
+  ],
+  "unstructured_notes": "Секция COLOMBIA каталога SCOWC 2001-Date (pdf p382–383, печатная 381–382). 14 монет под номерами KM#: оборотные (base-metal) и 2 памятных серебряных/медно-никелевых (KM#300 Santa Madre Laura Montoya Upegui, KM#301 200th Anniversary of the Independence of Cundinamarca). Примечания: (1) у ряда монет тираж разбит между двумя монетными дворами (Ibague, Колумбия и Kremnica, Чехия) — в источнике это строки «Note:» внутри таблиц дат, погодовые сплиты не извлекались (mints=[]); (2) KM#298 (500 PESOS, 2012–2017) не имеет выпуска 2013 — факт источника, не артефакт экстракции; (3) KM#301 тираж «Est. 20000» — оценка, не зафиксированный точный тираж, поэтому notes пуст."
+}
