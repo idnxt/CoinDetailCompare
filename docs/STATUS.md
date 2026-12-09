@@ -1,8 +1,54 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** CAYMAN ISLANDS из SCOWC text-layer, p347–349 → **14574/15260 (95%)**, 94 стран, integrity 0 (round 68 — последняя закоммиченная; новый файл, +30 записей)
-**Статус сессии:** Round 68 завершён (**CAYMAN ISLANDS**, новый файл). cayman_islands.json НЕ существовал (проверено git ls-files/Test-Path) → чистый build без merge (урок r61). **30 записей** (circ=4, comm=26): KM#131–162, CENT/CENTS/DOLLARS, годы 2002–2015. Секция = pdf p347–349 (печатная 346–348): START = Cayman-интро «The Cayman Islands are a British Crown Colony…»; END = Central African Republic-интро «The Central African Republic, a landlocked country…». Классификация r47: circ=4 (KM#131–134 base-metal w/o Subject: Copper Plated Steel ×1, Nickel Plated Steel ×3); comm=26 (0.925 Silver ×24 + 0.9167 Gold ×2 — реальная экзотическая проба). Номиналы: bare CENT → явная «1 цент»/«1 cent» (конвенция r66, canada KM#289); ru_plural для центов/долларов. Фикс rule-check: mechanical-проверка разделена на comm (precious/Subject) и circ (base-metal w/o theme). Покрытие: 14544/15230 (95%) → **14574/15260 (95%), 94 стран**. Следующий кандидат: CENTRAL AFRICAN REPUBLIC (печатная 348+, интро L48016) — проверить существование central_african_republic.json (урок r61).
+**Round:** CENTRAL AFRICAN REPUBLIC из SCOWC text-layer, p349 → **14582/15268 (95%)**, 95 стран, integrity 0 (round 69 — последняя закоммиченная; новый файл, +8 записей)
+**Статус сессии:** Round 69 завершён (**CENTRAL AFRICAN REPUBLIC**, новый файл). central_african_republic.json НЕ существовал (проверено git ls-files/Test-Path) → чистый build без merge (урок r61). **8 записей** (circ=0, comm=8): KM#14–21, FRANCS CFA, годы 2013–2015. Секция = pdf p349 (печатная 348): START = CAR-интро «The Central African Republic, a landlocked country…»; END = Central African States-интро «The Central African States, a monetary union comprised…» — секция CAR МАЛЕНЬКАЯ (только 8 памятных монет), затем идёт отдельная секция монетарного союза «Central African States» (L48083–48213, standard coinage KM#7–24). Классификация r47: circ=0 (Silver Plated Copper ×6 WWF + 0.925 Silver ×2 Wildlife/Butterflies — все precious/Subject). Номиналы: «N FRANCS CFA» → ru «N франков CFA» / en «N francs CFA» (латиница CFA — конвенция chad/gabon 22× доминирует над КФА 12×; SCOWC verbatim). Mojibake фикс: KM#15 Subject «ButterÀ ies» → «Butterflies of the World» (\u00c0\s*→'fl'). Ложный header «CHAD 349» (L48134) — за границей END, отсекается. Покрытие: 14574/15260 (95%) → **14582/15268 (95%), 95 стран**. Следующий кандидат: CENTRAL AFRICAN STATES (L48083–48213, секция монетарного союза) — проверить существование central_african_states.json (урок r61).
+
+## Completed This Round (round 69)
+
+### ✅ Round 69: CENTRAL AFRICAN REPUBLIC из SCOWC 2001-Date (text-layer, НЕ OCR) → **14582/15268 (95%)**, 95 стран, integrity 0 — новый файл, 8 записей (0 оборотных + 8 памятных)
+
+**Выбор кандидата:** CENTRAL AFRICAN REPUBLIC (pdf p349, печатная 348) — следующий по порядку страниц после Cayman Islands.
+
+**Урок r61 применён:** central_african_republic.json проверен через `git ls-files`/Test-Path до билда — файл НЕ существует → чистый new-file build (merge не нужен).
+**Урок r64 применён:** STRICT_RE = `^[ \t]*KM#` (MULTILINE) — mid-line фантомы отсекаются.
+
+**Границы (ВАЖНО — структура секции):**
+- **START** = CAR-интро «The Central African Republic, a landlocked country in Central Africa…» (p349) + MINT MARK «(a) - Paris, privy marks only»/MONETARY SYSTEM «100 Centimes = 1 Franc»/SECOND REPUBLIC/DECIMAL COINAGE.
+- **END** = Central African States-интро «The Central African States, a monetary union comprised of Equatorial Guinea…» (p349). Секция CAR МАЛЕНЬКАЯ: только 8 памятных монет (KM#14–21), затем начинается ОТДЕЛЬНАЯ секция каталога «Central African States» (монетарный союз, L48083–48213) — она будет отдельным кандидатом следующего раунда.
+- **Ложный header «CHAD 349»** (L48134, над Central African States-контентом KM#18–24) — тот же паттерн что «CAPE VERDE 345» в r67; за границей END anyway, на CAR-экстракцию не влияет.
+- Итог: **8 чанков** (KM#14–21), годы 2013–2015, dropped=0.
+
+**Классификация (правило r47):**
+- **circ=0**: у CAR в этой секции нет оборотных монет — все 8 либо precious (0.925 Silver ×2), либо Silver Plated Copper с genuine Subject (WWF ×6).
+- **comm=8**: KM#16–21 100 FRANCS CFA Silver Plated Copper «World Wildlife Federation» (Panda/Baobob/Barrier Reef/Blue Whale/Polar Bear/Raffia Flower, 2015) + KM#14 1000 FRANCS CFA 0.925 Silver «Wildlife Protection» (2013) + KM#15 1000 FRANCS CFA 0.925 Silver «Butterflies of the World» (2014).
+
+**Ключевые решения раунда:**
+1. **Номиналы «N FRANCS CFA» → ru «N франков CFA», en «N francs CFA»** (латиница CFA). Прецеденты смешанные: КФА ×12 (benin/burkina_faso) vs CFA ×22 (chad/gabon) — выбрана доминирующая латиница + SCOWC verbatim «FRANCS CFA». ru_plural: 100/1000 → «франков».
+2. **Mojibake фикс KM#15 Subject**: «ButterÀ ies of the World» → «Butterflies of the World» через существующий `\u00c0\s*`→'fl'. Rev-поля с mojibake («angel¿ sh», «RafÀ esia», «ButterÀ y») не извлекаются (r41: NO Rev-enrichment).
+3. **DENOM_KEEP_RE = `(?:FRANCS?|CENTIMES?)`** — все 8 записей FRANCS CFA; CENTIMES ветка defensive (в секции нет центайм-монет, monetary system «100 Centimes = 1 Franc»).
+
+**Manual validation:** probe (_r69_probe_car.py): полный дамп всех 8 чанков сверен с raw-текстом (L48031–48082). EMPTY metal=0, NO years=0. U+00C0/U+00BF leaks=0. bad-empty=0. БЕЗ Rev-enrichment (r41).
+
+**`central_african_republic.json`** (8 записей: **0 оборотных + 8 памятных**). Тиражи не хранятся → notes=''; mints=[].
+
+**Валидация (`_r69_build_car.py`):** chunks=8; refs=8 unique; dropped=0 (assert); circ=0/comm=8 (MATCH с probe); rule-check разделён (comm/circ); leaks=0; bad-empty=0; JSON re-parse OK.
+
+**Покрытие:** 14574/15260 (95%, 94 стран) → **+8 записей = 14582/15268 (95%), 95 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only, const). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=95 entries=15268 errors=0` (en-поля: nominal=14896, series=8238, metal=14042), exit=0. Дельты согласованы: +8 entries/nominal_en/metal_en, **+8 series_en** (= все 8 чанков с Subject), +1 страна. Файл скопирован в bin-копии справочников (по 95 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **14582/15268 = 95%**, integrity issues: 0 (все JSON парсятся; numista отсутствует). central_african_republic 8/8 = 100% (не в списке gap-стран).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **CENTRAL AFRICAN STATES (L48083–48213)**: следующий кандидат — ОТДЕЛЬНАЯ секция каталога (монетарный союз: Equatorial Guinea/Congo/Gabon/CAR/Chad/Cameroon common coinage). Standard coinage KM#7–24 (Aluminum/Stainless Steel/Aluminum-Bronze/Nickel/Bi-Metallic/Copper-Nickel + 0.900 Silver FIFA World Cup/KM#24 Francs in Euro era). Проверить существование central_african_states.json до билда (урок r61). Затем CHAD (L48214+, chad.json СУЩЕСТВУЕТ → merge, урок r61).
+- **«экудо» vs «эскудо»** (r67): выбрано «экудо». При появлении внешнего неверифицированного источника — пересмотреть (не Numista).
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / USA 12 circulating / Germany 15 / Poland 10 («ZàOTY» mojibake) gaps — document-only.
+
 
 ## Completed This Round (round 68)
 

@@ -1,0 +1,109 @@
+{
+  "issuer": "central_african_republic",
+  "issuer_ru": "Центрально-Африканская Республика",
+  "issuer_en": "Central African Republic",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, стр. 348"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [],
+  "commemorative": [
+    {
+      "nominal": "100 франков CFA",
+      "nominal_en": "100 francs CFA",
+      "series": "World Wildlife Federation",
+      "series_en": "World Wildlife Federation",
+      "years": "2015",
+      "mints": [],
+      "metal": "медь, плакированная серебром",
+      "metal_en": "Silver Plated Copper",
+      "catalog_numbers": "KM# 16",
+      "notes": ""
+    },
+    {
+      "nominal": "100 франков CFA",
+      "nominal_en": "100 francs CFA",
+      "series": "World Wildlife Federation",
+      "series_en": "World Wildlife Federation",
+      "years": "2015",
+      "mints": [],
+      "metal": "медь, плакированная серебром",
+      "metal_en": "Silver Plated Copper",
+      "catalog_numbers": "KM# 17",
+      "notes": ""
+    },
+    {
+      "nominal": "100 франков CFA",
+      "nominal_en": "100 francs CFA",
+      "series": "World Wildlife Federation",
+      "series_en": "World Wildlife Federation",
+      "years": "2015",
+      "mints": [],
+      "metal": "медь, плакированная серебром",
+      "metal_en": "Silver Plated Copper",
+      "catalog_numbers": "KM# 18",
+      "notes": ""
+    },
+    {
+      "nominal": "100 франков CFA",
+      "nominal_en": "100 francs CFA",
+      "series": "World Wildlife Federation",
+      "series_en": "World Wildlife Federation",
+      "years": "2015",
+      "mints": [],
+      "metal": "медь, плакированная серебром",
+      "metal_en": "Silver Plated Copper",
+      "catalog_numbers": "KM# 19",
+      "notes": ""
+    },
+    {
+      "nominal": "100 франков CFA",
+      "nominal_en": "100 francs CFA",
+      "series": "World Wildlife Federation",
+      "series_en": "World Wildlife Federation",
+      "years": "2015",
+      "mints": [],
+      "metal": "медь, плакированная серебром",
+      "metal_en": "Silver Plated Copper",
+      "catalog_numbers": "KM# 20",
+      "notes": ""
+    },
+    {
+      "nominal": "100 франков CFA",
+      "nominal_en": "100 francs CFA",
+      "series": "World Wildlife Federation",
+      "series_en": "World Wildlife Federation",
+      "years": "2015",
+      "mints": [],
+      "metal": "медь, плакированная серебром",
+      "metal_en": "Silver Plated Copper",
+      "catalog_numbers": "KM# 21",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков CFA",
+      "nominal_en": "1000 francs CFA",
+      "series": "Wildlife Protection",
+      "series_en": "Wildlife Protection",
+      "years": "2013",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 14",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков CFA",
+      "nominal_en": "1000 francs CFA",
+      "series": "Butterflies of the World",
+      "series_en": "Butterflies of the World",
+      "years": "2014",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 15",
+      "notes": ""
+    }
+  ],
+  "unstructured_notes": ""
+}
