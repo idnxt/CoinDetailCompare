@@ -1,7 +1,45 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** систематический обзорный скан + верификация по raw-тексту SCOWC (`Subject:` + тиражи) + очистка загрязнения Belgium; 28 правок в 6 странах (23 филла, 2 исправления годов, 2 очистки, 1 переназначение) → **1990/2682 (74%)**, integrity 0 (round 13)
+**Round:** census 692 пробелов + карта покрытия по годам разделов SCOWC; восстановление записей, упущенных извлечением JSON (LU-центы со стр. 875), + разменные MT/LV; NL Erasmus KM#303 → **1996/2682 (74%)**, integrity 0 (round 14)
+
+## Completed This Round (round 14)
+
+### ✅ Round 14: census + восстановление упущенных извлечениями записей из raw-текста → **1996/2682 (74%)**, integrity 0
+Census всех справочников (`_probe_r14_census.py` → `r14_census.txt`): **692 пробелов** на старте раунда (ukraine 300, canada 72, belgium 30, andorra 26, greece 19, luxembourg 18, finland 18, sanmarino 16, vatican 15, germany 15, malta 13, estonia 12, france 12, slovenia 12, italy 11, slovakia 11, poland 10, lithuania 7, portugal 7, monaco 7, croatia 8, latvia 5, abkhazia 5, armenia 6, albania 4, afghanistan 3, cyprus 3, spain 8, usa 12, ireland 1, austria 1, netherlands 1, argentina 2 + микро-династии). Карта летних границ разделов SCOWC (`r14_s1.txt`): ITALY 1946..2017, FRANCE 2001..2016, FINLAND 2001..2016, GREECE 2002..2016, IRELAND 2002..2017, CYPRUS 2001..2017, BELGIUM 2001..2016, MALTA 2001..2015, NETHERLANDS 2001..2016, AUSTRIA 2001..2018, LUXEMBOURG 2002..2014, SLOVAKIA 2001..2014, PORTUGAL 1998..2017, MONACO 2001..2014, ANDORRA 1999..2016, SPAIN 1949..2015; GERMANY в scowc_2001_p.json = 0 записей. Зонды `_probe_r14_s1.py`–`_probe_r14_s11.py`, скрипты `_r14_fills.py`/`_r14_fills2.py` (выводы `r14*.txt` остаются локально по .gitignore). Покрытие: 1990 (раунд 13) → +6 филлов = **1996/2682 = 74%**, unfilled 686.
+
+**Филлы (+6):**
+- **Netherlands [2]** «500 лет издания книги „Похвала глупости“ Эразма Роттердамского» 2011 → **KM# 303**: SCOWC raw KM#303 = 2 EURO 2011, Obv «Beatrix at left, Erasmus writing at right», тираж 4,003,000; 2euros.org UNC-тираж 3,983,000 (= note рефа EXACT) + 20,000 = 4,003,000 SCOWC ✓; zwei-euro.com: выпущена 24.01.2011 «500 Years of Laus Stultitiae»; eurocoinscatalog.com: «catalogued as KM#303». En-твина у записи нет — заполнена только ru-запись. NL теперь 0 пробелов.
+- **Luxembourg [0]/[1]/[2]** разменные 1/2/5 центов → **KM# 75 / KM# 76 / KM# 77**: восстановление артефакта извлечения — JSON пропустил стр. 875 (начало секции LU); raw-текст содержит KM#75 EURO CENT / KM#76 2 EURO CENT / KM#77 5 EURO CENT, Copper Plated Steel (= metal рефа EXACT), строки дат 2002–2014 (KM#75/76) и 2002–2013+ (KM#77, обрыв на колонтитуле страницы); таблицы наборов MS8 (2002)–MS24 (2011) и PS2 (2002)–PS12 (2011) последовательно включают KM#75-77 как разменные монеты; единственные центовые типы в секции LU.
+- **Malta [4]** €0,20 → **KM# 129**: SCOWC raw «KM# 129 20 EURO CENT, 5.75 g., Brass, 22.25 mm», первый год 2008; единственный 20-центовый тип в секции MT; последовательность KM#128 (10c) → 129 → KM#130 (50c) совпадает с закоммиченными соседями.
+- **Latvia [2]** €0,05 → **KM# 152**: SCOWC raw «KM# 152 5 EURO CENT, 3.92 g., Copper Plated Steel, 21.25 mm», Obv: National shield + three stars (та же серия дизайна, что закоммиченные KM#150/151), дата 2014; единственный 5-центовый тип в секции LV; последовательность 150-151-152-153.
+
+**Разрешено/задокументировано (без изменений данных):**
+- **AT [0]** «50 лет Декларации о независимости Австрии» 2015 — фантом: единственный €2 AT 2015 в SCOWC = KM#3247 «30th Anniversary - European Union Flag» → совпадений нет.
+- **LU [28]** «50 лет восшествия на престол Жана» 2014 — монета реальна (EUR-Lex; 2euros.org; euro-coins.tv: тираж 500,000+10,000 Coincards+2,000 Proof; zwei-euro.com: LU-14, выпущена 06.11.2014), но в секции LU SCOWC нет €2 с темой Жана («Jean» = только KM#116 2011 lieutenant-représentant, тираж 707,500 ≈ note закоммиченного [9]; «Ascension» = 0 hits); 2014 = только KM#129 «175th Anniversary» (подтверждено золотой KM#132 «State of Luxembourg, 175th Anniversary, dates 1839/2014»). Claim eurocoinscatalog «KM#93» противоречит SCOWC (KM#93 = circulating-тип серии 2007+); KM#134 для LU не существует нигде в книге. Запись уже очищена в раунде 12 — остаётся пустой (document-only).
+- **Andorra**: SCOWC содержит ноль €2 памятных для AD (только KM#520-527 разменные 2014; keyword-sweep «Commemorative/Council/Anthem/Gotten/Ski/Ibero» ≈ 0 хитов). Реальные €2 AD подтверждены официально (ECB: «100 years of the anthem of Andorra» 2017 и др.) → реальны, но нет локального номера Krause → заблокировано. also andorra.json [c:8]–[c:13] с series=':' (годы 2019–2024) — кандидаты на очистку.
+- **FR** пробелы (UEFA-Euro-2016, Fête-de-la-Fédération-2015, World-AIDS-Day-2014): SCOWC FR 2014–2016 €2 = KM#2174 D-Day 2014, KM#2192 EU-flag 2015, KM#2227/2256 2015, KM#2281 Mitterrand 2016 — ни один не совпадает; UEFA EURO 2016 существует только как серебро/золото (KM#2290/2291/2330/2351); «AIDS»/«Fédération»/«225th» = 0 hits → document-only.
+- **FI** пробелы: «European Flag»/«EU flag»/«30th Anniversary» = 0 hits в секции FI; 2015 €2 = KM#230 Gallen-Kallela + KM#233 Sibelius (web: тиражи по 1,000,000 — euronumi/monnaies-euros) → флаг ЕС 2015 для FI = фантом; Лейно/фон Врайта 2016 отсутствуют в SCOWC → document-only.
+- **IT** «Тит Ливий» 2017: единственный €2 IT 2017 в SCOWC = KM#411 → фантом-кандидат (согласуется с раундами 8/12).
+- **MT [2]/[6]**: очистка раунда 12 подтверждена зондом s8 — единственный €2 MT 2015 = KM#167 «Constitution History» (тираж не указан); ни «30 лет флагу ЕС» (300,000), ни «Первый полёт из Мальты» (325,000) не совпадают → остаются пустыми.
+- **AF [0]/[1]/[2]** ('1/2/5 afghan', Commons-записи без года/металла): уникальные 1/2/5 афгани по всей книге = KM#1044/1045/1046 (SH1383/2004, SH1384/2005, республиканская десятичная чеканка); но локальное покрытие SCOWC Afghanistan частичное (всего 6 монет на стр. 16; монархическая эпоха отсутствует), а закоммиченные AF[3]/[4] (1980/1981) цитируют KM#997/KM#1002, которые не резолвятся в афганские записи нигде в книге → неоднозначность эпохи (республика 2004–05 vs монархия) → пропуск, document-only.
+- **AL** пробелы: «qindar» = 0 hits по всей книге; «10 lekë» 2009 vs SCOWC KM#93/94 10 LEKE датированы 2005 (темы «85th Anniversary Tirana as capital»/«Culture»); «20 lekë» 2012 vs KM#87 20 LEKE датирован 2002 → несовпадение годов → пропуск, document-only.
+- **AM** «5 dram» 1994/1998 + «75 dram» 2020: таких номиналов нет в секции SCOWC ARMENIA (146 записей, минимальный номинал 50 DRAM) → мусорные кандидаты для фазы очистки.
+- **AR** памятные «Sesquicentenario de la Independencia» 1966 / «Centenario de la Asunción» 1968: в секции SCOWC ARGENTINA (стр. 40–43) нет монет 1960-х (самая ранняя строка дат 1982) → фантом-кандидаты.
+- **HR** circulating 8 пробелов: вступление в евро 2023–2024; SCOWC CROATIA (стр. 452–455, печать 6/2018) содержит только kuna/lipi → заблокировано, document-only.
+- **NL en-твины** («Change of Throne» 2014 → 'KM# 351; KM# 356'; «EU flag» 2015 → 'KM# 351; KM# 357'): EUR-Lex C2014/252/03 подтверждает, что нидерландский €2 2014 = «official farewell to the former Queen Beatrix», а координированная программа флага ЕС — 2015; SCOWC KM#356 subject «30 years of European flag» 2014 тираж 5,000,000 vs numisview/Wikipedia 2015 EU-flag тираж 1,000,000 — противоречие; закоммиченные записи не изменены (консервативно), задокументировано для фазы очистки.
+- **Политика web-источников**: two-euro.com/zwei-euro.com/eurocoinscatalog подтверждают существование/тему/тираж, но НЕ дают верифицируемых номеров Krause (собственная схема «LU-14», «NL-11») → document-only для SM/VAT/SI/EE/LT/CY/IE[5]/GR 2017+ и всех пробелов за границами покрытия SCOWC (SK 2015–2022, PT 2018–2021, MC 2015–2021, ES 2017–2021, DE 2019–2026, USA 2021–2023) сохраняется.
+
+**Открытия об артефактах извлечения (важно для будущих раундов):**
+- Границы стран в JSON-извлечении ненадёжны: страницы LU [876–879] включают монеты MACAU; страницы ALBANIA {16,17} включают конец афганской секции (KM#1043–1048 не извлечены как записи — ключа страны 'AFGHANISTAN' в JSON вообще нет); страницы ARGENTINA [40–43] содержат kwanzas (Angola) и dram-записи; стр. 875 (начало секции LU) полностью пропущена из JSON, но присутствует в raw-тексте. Верификация всегда по raw-тексту с ручными границами секций.
+- Раздел SCOWC Afghanistan в локальном excerpt = 6 монет (KM#1043–1048, стр. 16) — монархическая чеканка отсутствует; KM#997/KM#1002 по всей книге принадлежат другим странам (Австралия/Канада/Египет/Великобритания/Корея/Россия).
+
+### App-валидация
+- `_coverage.py`: **1996/2682 = 74%**, integrity issues: 0 (все JSON парсятся; numista отсутствует). russia/sssr 100%, usa 95%. Unfilled 686 (было 692 на старте раунда).
+- xaml-smoke: `ReferenceWindow OK countries=39 entries=2682 errors=0` — справочник загружается в приложении чисто. Прогон завершается SMOKE-FAIL на шаге find-similar («no similar candidates» + карточка закрыта посреди теста) — проблема harness/UI-flow, не связанная с reference-данными (задокументировано в раунде 13).
+
+### Crawler / OCR
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0); второй инстанс не запускался.
 
 ## Completed This Round (round 13)
 
