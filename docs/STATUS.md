@@ -1,8 +1,38 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** CENTRAL AFRICAN STATES из SCOWC text-layer, p349–350 → **14598/15284 (95%)**, 96 стран, integrity 0 (round 70 — последняя закоммиченная; новый файл, +16 записей)
-**Статус сессии:** Round 70 завершён (**CENTRAL AFRICAN STATES**, новый файл). central_african_states.json НЕ существовал (проверено git ls-files/Test-Path) → чистый build без merge (урок r61). **16 записей** (circ=14, comm=2): KM#7–24, FRANCS (без суффикса CFA — verbatim SCOWC), годы 2002–2006. Секция = pdf p349–350 (печатная 348–349): START = CAS-интро «The Central African States, a monetary union comprised…»; END = Chad-интро «The Republic of Chad, a landlocked country…». ВАЖНО: это секция МОНЕТАРНОГО СОЮЗА (общая чеканка BEAC: Камерун/CAR/Чад/Конго/Габон/Экваториальная Гвинея), НЕ одна страна — пояснение в unstructured_notes. Классификация r47: circ=14 (base-metal w/o Subject, включая Bi-Metallic KM#15 «нержавеющая сталь в центре, латунь в кольце»); comm=2 (KM#23/24 0.900 Silver + Subject FIFA World Cup/Francs in Euro era). Ложный header «CHAD 349» (L48134) ВНУТРИ секции — отфильтрован NOISE_RE (паттерн r67). Номиналы: bare FRANC → явная «1 франк»/«1 franc»; ru_plural. Покрытие: 14582/15268 (95%) → **14598/15284 (95%), 96 стран**. Следующий кандидат: CHAD (L48214+) — chad.json СУЩЕСТВУЕТ → планировать MERGE (урок r61).
+**Round:** CHAD верификация (NO-OP) из SCOWC text-layer, p350–351 → **14598/15284 (95%)**, 96 стран, integrity 0 (round 71 — последняя закоммиченная; данные не изменены: chad.json уже полный)
+**Статус сессии:** Round 71 завершён (**CHAD**, NO-OP верификация). Секция Chad (pdf p350–351, печатная 349–350): START = Chad-интро «The Republic of Chad, a landlocked country…»; END = Chile-интро «The Republic of Chile, a ribbon-like country…» — ровно **15 монет** (KM#30/20/21/29/35/22/23/31–34/36/38/39/40, все silver commem). chad.json СУЩЕСТВОВАЛ (15 памятных записей, все filled) — построен из ТОГО ЖЕ SCOWC-источника в предыдущем раунде. Collision-analysis (_r71_verify_chad.py): 15/15 COLLIDE, **0 FRESH**, field-mismatches=0 (nominal+years совпадают с SCOWC-экстракцией). Добавлять нечего — дубликаты запрещены. Оборотные монеты Чада покрыты секцией Central African States (раунд 70). Покрытие НЕ изменилось: **14598/15284 (95%), 96 стран**, integrity 0. Следующий кандидат: CHILE (печатная 350+, интро L48326) — проверить существование chile.json (урок r61).
+
+## Completed This Round (round 71)
+
+### ✅ Round 71: CHAD верификация из SCOWC 2001-Date (text-layer, НЕ OCR) → **14598/15284 (95%)**, 96 стран, integrity 0 — NO-OP (данные не изменены)
+
+**Выбор кандидата:** CHAD (pdf p350–351, печатная 349–350) — следующая секция каталога после Central African States.
+
+**Результат: NO-OP.** chad.json уже существовал (15 памятных записей, все с catalog_numbers) и был построен из ТОГО ЖЕ SCOWC-источника (sources: «scowc_2001_p.txt, стр. 349–350») в предыдущем раунде.
+
+**Верификация (_r71_verify_chad.py, rock-solid):**
+- Границы: START = Chad-интро «The Republic of Chad, a landlocked country…» (L48214); END = Chile-интро «The Republic of Chile, a ribbon-like country…» (L48326). NOISE_RE фильтрует «350 CHAD» header (L48252) + indd.
+- Экстракция: **15 чанков** (KM#30/20/21/29/35/22/23/31–34/36/38/39/40), dropped=0, годы 2001–2016.
+- Collision-analysis: **15/15 COLLIDE** с existing filled refs; **FRESH=0**; field-mismatches=**0** (nominal + years существующих записей точно совпадают с SCOWC-экстракцией, включая «FRANCS CFA» суффикс KM#39/40 и темы African Fauna/Animals in Peril/Egyptian Relics).
+- Вывод: добавлять нечего — дубликаты запрещены (требование). chad.json остаётся без изменений.
+
+**Контекст:** оборотные монеты Чада в SCOWC покрыты секцией «Central African States» (раунд 70, common coinage BEAC) — собственная секция Chad содержит только 15 серебряных памятных монет.
+
+**Покрытие НЕ изменилось:** 14598/15284 (95%), 96 стран, integrity 0 (`_coverage.py` пересчёт не требовался — данные не менялись). unfilled 686 (document-only, const).
+
+### App-валидация / Crawler
+- chad.json: 15/15 = 100% filled (не в списке gap-стран). Integrity 0.
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **CHILE (печатная 350+, интро L48326)**: следующий кандидат. Проверить существование chile.json до билда (урок r61). Секция начинается с KM#231 PESO (Aluminum, «Narrow date»/«Wide date» varieties); header «CHINA, PEOPLES REPUBLIC 351» (L48361) — ложный/сдвинутый (контент под ним — чилийские PESO KM#232), паттерн r67/r70; граница END определять по интро следующей страны, не по header.
+- **«экудо» vs «эскудо»** (r67): выбрано «экудо». При появлении внешнего неверифицированного источника — пересмотреть (не Numista).
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / USA 12 circulating / Germany 15 / Poland 10 («ZàOTY» mojibake) gaps — document-only.
+
 
 ## Completed This Round (round 70)
 
