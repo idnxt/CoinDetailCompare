@@ -1,7 +1,35 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** 1 новая страна из SCOWC text-layer (fiji 449) → **7673/8359 (91%)**, 47 стран, integrity 0 (round 20)
+**Round:** 1 новая страна из SCOWC text-layer (palau 421) → **8094/8780 (92%)**, 48 стран, integrity 0 (round 21)
+
+## Completed This Round (round 21)
+
+### ✅ Round 21: 1 новая страна из SCOWC 2001-Date (text-layer, НЕ OCR) → **8094/8780 (92%)**, 48 стран, integrity 0
+
+**Источник:** локальный текстовый дамп `scowc_2001_p.txt` (Standard Catalog of World Coins 2001-Date, 13th ed., Krause, 2019 — встроенный текстовый слой PDF, НЕ ocrpdf; по директиве пользователя OCR-данные не используются). **PALAU** выбрана как чистейший decimal-кандидат среди крупнейших несобранных секций (`_probe_r21_s1.py`: reconnoiter PALAU 421 / SOUTH AFRICA 394 / MEXICO 371 / BVI 303 / INDIA-REPUBLIC 252). SOUTH AFRICA (RAND/CENT + KRUGERRAND/OUNCE-дроби + 88 пустых denom + POUND bleed), MEXICO (PESO/CENTAVO но тяжёлый RUPEE-bleed + мусор), INDIA-REPUBLIC (RUPEE но RUPIAH-bleed Индонезии + 102 пустых) — грязнее; BVI имеет «2 POUNDS» ×15 контaminaцию. **PALAU = чистые десятичные DOLLARS, ноль контаминации** (все 421 чанков — долларовые номиналы), проверенный decimal-билдер. Границы уточнены header-зондом: PAKISTAN → стр. 1049, **PALAU → стр. 1050–1079** (печатные 1049–1078), PANAMA → стр. 1080+. Все 30 страниц чистый PALAU.
+
+**Контаминация/фильтры:** не потребовались — все 421 KM#-чанков имеют долларовый номинал (denom census: 5 DOLLARS ×187, DOLLAR ×167, 2 DOLLARS ×31, 10 DOLLARS ×29, 500/50/20 DOLLARS). Ноль пустых/не-десятичных номиналов.
+
+**`palau.json`** (421 памятных, **0 оборотных** — коллекционный эмитент, как Cook Islands), секция SCOWC PALAU (стр. 1049–1078):
+- Оборотные (0): Палау использует доллар США; собственная чеканка — только памятные ($1–$500), регулярного оборота 2001–2015 нет. Все $1 Copper-Nickel тематизированы (Marine Life Protection, Endangered Wildlife) → памятные по правилу. Пустой whitelist ⇒ 0 circulating (подтверждено: circulating-сет = []).
+- Памятные (421): Marine Life Protection (KM#56–92), Endangered Wildlife (KM#167), золотые реплики древнеримских монет (KM#235–238 Augustus/Germanicus/Julius Caesar/Brutus aureus/denarius, KM#244–247 Claudius/Tiberius/Caligula/didrachm — «MMIX (2009)»), Teutobury Forest 2000-летие (KM#260 серебро), Ferrari 60 Years Anniversary (KM#121 Cu-Ni + KM#130–134 серебро $2, ND-2007), Madonna and child (KM#177 золото), Teddy bear/Angel/Golden Butterfly irregular-золото (KM#303/317/410), Our Lady of Fatima (KM#429), Treasure board game 680 г новелти (KM#490 «Copper and Zinc»), Four leaf clover и др. Номиналы $1–$500, серебро .900/.925/.999, золото .999/.9999, Cu-Ni, Bi-Metallic, Copper and Zinc.
+- Переводы: доллар/доллара/долларов; металлы (Copper-Nickel → медно-никелевый сплав (мельхиор), Bi-Metallic → биметалл, **Copper and Zinc → медь и цинк**). Темы (series) — на английском по источнику.
+
+**Парсинг/качество (`_r21_build_palau.py`, зонды `_probe_r21_s*.py`) — 2 фикса парсера дат:**
+- **ND-YYYY фикс:** 12 чанков изначально пропущено как артефакты (нет года + нет Subject) из-за формата дат «ND-YYYY» (No Date + год атрибуции): KM#121/130–134 (Ferrari, ND-2007), KM#177 (Madonna, ND-2009), KM#303/317 (ND-2010), KM#410 (ND-2011). ND-regex расширен до `\s*ND\b` + извлечение года → все 12 восстановлены как памятные с годом + тиражом. Ferrari 60-летие = 2007 ✓ (годы достоверны).
+- **MMIX (YYYY) фикс:** 9 записей без года — формат дат «MMIX (2009)» (римские цифры + арабский год в скобках): KM#235–238/244–247 (золотые античные реплики), KM#260 (Teutobury серебро). Добавлена ветка извлечения года в скобках `\((?:19|20)\d{2}\)` → все 9 восстановлены с годом 2009 + тиражом. **empty-years: 0.**
+- Годы: фильтр [2001, 2018] (диапазон PALAU-данных 2001–2015). Артефакты: 0 пропущено (после фиксов). Дедупликация KM#: 0 коллизий.
+- Mojibake: clean_mojibake (À→fl, ¿→fi) + Rootball→Football; **0 артефактов À/¿** в файле (¿ в raw Obv/Rev-описаниях не попадают в поля).
+- Валидация (`_probe_r21_s3.py`): **0 структурных проблем, 0 metal field-label bleed, 0 записей без года, 0 KM# не найдены в секции (page-scoped), 0 mojibake**; circulating-сет = [] (Палау коллекционный подтверждён); восстановленные ND-монеты (KM#121/130–134/177/303/317/410) все с годом+тиражом; metal-аудит **0 непереведённых**.
+
+**Покрытие:** 7673/8359 (91%, 47 стран) → **+421 записей = 8094/8780 (92%), 48 стран**, integrity 0 (`_coverage.py`). russia/sssr 100%, usa 95%. Крупнейшие остаточные пробелы: ukraine 300, canada 72, belgium 30.
+
+**xaml-smoke:** `ReferenceWindow OK countries=48 entries=8780 errors=0` (en-поля: nominal=8408, series=4080, metal=7554), exit=0. Новый файл скопирован в bin-копии справочников (`src/.../bin/.../win-x64/Resources/references` и `tools/xaml-smoke/bin/.../Resources/references`, gitignored) для проверки загрузки; при реальной сборке копируется автоматически (`ReferenceCatalogService` сканирует обе папки, хардкод-списка стран нет).
+
+### App-валидация / Crawler
+- `_coverage.py`: **8094/8780 = 92%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0); второй инстанс не запускался. OCR-данные НЕ использовались.
 
 ## Completed This Round (round 20)
 
