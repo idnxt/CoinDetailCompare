@@ -1,8 +1,61 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** BURUNDI из SCOWC text-layer, p240–241 → **12564/13250 (94%)**, 90 стран, integrity 0 (round 63 — последняя закоммиченная)
-**Статус сессии:** Round 63 завершён (**BURUNDI**, 11 записей = 9 оборотных + 2 памятных). Секция = p240–241 (печатная 239), малая: KM#19–30 (FRANC/5-10-50 FRANCS Aluminum ×7 birds series + Nickel Plated Steel ×2 + 5000 FRANCS 0.999 Silver lion/leopard ×2). START = Burundi-интро «The Republic of Burundi…»; END = Cambodia-интро «The Kingdom of Cambodia…» (обе на p240). Классификация r47: circ=9, comm=2. Номиналы: «франк/франков» (masc, НЕ КФА). Урок r61 применён: burundi.json проверен через git ls-files — новый файл. Следующий кандидат: CAMBODIA (печатная 239+, интро «The Kingdom of Cambodia…», RIELS, Angkor Wat/Buddha subjects).
+**Round:** CAMBODIA из SCOWC text-layer, p240–243 → **12621/13307 (94%)**, 91 стран, integrity 0 (round 64 — последняя закоммиченная)
+**Статус сессии:** Round 64 завершён (**CAMBODIA**, 57 записей = 0 оборотных + 57 памятных). Секция = p240–243 (печатная 239–242), крупная: KM#98–150 + A/B/C/D/E/F-префиксы (RIELS, precious silver/gold + Angkor Wat/Buddha/Pharaohs/Year of the Dog/Pig subjects). START = Cambodia-интро «The Kingdom of Cambodia…»; END = Cameroon-интро. **КЛЮЧЕВОЙ урок r64**: STRICT_RE теперь `^[ \t]*KM#` (MULTILINE) — отсекает фантомные mid-line «see image KM# 141» (Note-текст KM#142–144), которые ранее обрезали чанки и теряли годы. Bi-Metallic oz-split фикс: KM#102 «Gold center in silver ring». Классификация r47: circ=0, comm=57 (все precious ИЛИ с Subject). Номиналы: «риелей» (masc gen.pl). Следующий кандидат: CAMEROON (печатная 242+, PDF p243+, интро «The Republic of Cameroon…», FRANCS CFA).
+
+## Completed This Round (round 64)
+
+### ✅ Round 64: CAMBODIA из SCOWC 2001-Date (text-layer, НЕ OCR) → **12621/13307 (94%)**, 91 стран, integrity 0 — 57 записей (0 оборотных + 57 памятных)
+
+**Выбор кандидата:** CAMBODIA (pdf p240–243, печатная 239–242) — следующий по порядку страниц после Burundi. Крупная секция.
+
+**Урок r61 применён:** cambodia.json проверен через `git ls-files`/Test-Path перед билдом — файл НЕ существует → чистый new-file build.
+
+**⚠️ КЛЮЧЕВОЙ урок раунда — фантомные mid-line KM#-ссылки:**
+- В Note-тексте KM#142/143/144 («Four curved coins interlock… see image KM# 141») STRICT_RE ловил «KM# 141» в середине строки → фантомные чанки обрезали реальные чанки KM#142–144 и их годы (первый прогон: NO years для 142–144 + 3 dropped с пустым denom).
+- **Фикс**: STRICT_RE = `^[ \t]*KM#\s+…` с re.M — реальные записи начинаются с KM# в начале строки; mid-line-ссылки отсекаются. `[ \t]*` (НЕ `\s*`) — `\s*` поглощал переносы и ловил пустые строки между записями (промежуточный баг: 26 dropped).
+- Итог: **57 чанков** (KM#98–150 + A124/A129/A130–F130), dropped=0, годы 2001–2015, KM#141–144 = [2014] ✓.
+
+**Границы:**
+- **START** = Cambodia-интро «The Kingdom of Cambodia, formerly Democratic Kampuchea…» (p240) + RULERS (Norodom Sihanouk 1991-1993, King 1993-2012) + «KINGDOM»/«DECIMAL COINAGE».
+- **END** = Cameroon-интро «The Republic of Cameroon, located in west-central Africa…» (p243). NOISE_RE фильтрует CAMBODIA/CAMEROON running-headers (обе ориентации) + indd-строки.
+
+**Классификация (правило r47):**
+- **circ=0**: все 57 чанков precious ИЛИ с genuine Subject. Единственный не-precious — KM#98 500 RIELS Brass, но Subject «Angkor Wat» → comm.
+- **comm=57**: 43× 0.999 Silver + 2× bare Silver (KM#127/130) + 2× 0.925 Silver + 7× 0.999 Gold + 1× 0.9999 Gold + 1× Bi-Metallic (KM#102) + 1 Brass с Subject.
+
+**Ключевые решения раунда:**
+1. **Bi-Metallic oz-split фикс (KM#102)** — «0.999 Bi-Metallic 0.999 oz. Gold center in silver ring»: oz-split обрезал бы описание кольца; для биметалликов полная фраза перепривязывается из pre с удалением oz-weight → ru «биметалл: золото в центре, серебро в кольце», en «0.999 Bi-Metallic Gold center in silver ring». Баг первого прогона: rm-regex без re.I («Bi-Metallic» с заглавной не матчился) — исправлено.
+2. **Номиналы RIELS**: 500/3000/9000/10000 → ru «500/3000/9000/10000 риелей» (риель masc, gen.pl для всех кратных 500); en verbatim lowercased («riels»).
+3. **A/B/C/D/E/F-префиксы genuine** (KM#A124 Great Wall of China; A130–F130 Treasures of the Pharaohs ×6 — Nefertiti/Ankh/Horus/Isis/Uraeus/Anubis; A129 Zodiac 9000 RIELS) — прецедент r59 BVI.
+
+**Темы (36 чанков с Subject):** Angkor Wat ×3 (KM#98/99/102), Buddha, Apsara Dance, 2006 FIFA World Cup - Germany, Year of the Dog ×8, Treasures of the Pharaohs ×6, Year of the Pig ×5, Statue torso (KM#121), History of Seafaring, XIX World Soccer Championship 2010 - South Africa, Japan - Cambodian friendship, Discovery of Nature - Native Birds of Singapore ×4, Zodiac, Zheng He 600th Anniversary ×2. Опечатки verbatim в Rev (не Subject): «Mynamar», «Jayayarman VII».
+
+**Годы:** 2001–2015. U+00C0/U+00BF leaks = 0 («ProoÀ ike»/«¿ gure» — в mintage/Rev-тексте, не в извлекаемых полях). bad-empty = 0.
+
+**Manual validation: 0 skip-артефактов, 0 overrides.** Probe (_r64_probe_cambodia.py) + полный дамп всех 57 чанков сверен с raw-дампом (L33890–34252, включая A130–F130, KM#121 «Statue torso», KM#141–144 crab/star/seahorse/angelfish). БЕЗ Rev-enrichment (r41).
+
+**`cambodia.json`** (57 записей: **0 оборотных + 57 памятных**). Тиражи не хранятся → notes=''; mints=[].
+
+**Валидация (`_r64_build_cambodia.py`):** circ=0/comm=57 (MATCH с probe); chunks=57; refs=57 unique; dropped=[] assert; rule-check; ambiguous={}; leaks=0; bad-empty=0; JSON re-parse OK.
+
+**Покрытие:** 12564/13250 (94%, 90 стран) → **+57 записей = 12621/13307 (94%), 91 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only, const). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=91 entries=13307 errors=0` (en-поля: nominal=12935, series=7196, metal=12081), exit=0. Дельты согласованы: +57 entries/nominal_en/metal_en, **+36 series_en** (= 36 чанков с Subject), +1 страна. Файл скопирован в bin-копии справочников (по 91 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **12621/13307 = 94%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **CAMEROON (печатная 242+, PDF p243+)**: следующий кандидат. Интро «The Republic of Cameroon…» (Yaounde, Commonwealth); FRANCS CFA номиналы. END = Canada-секция.
+- **Урок r64 для будущих раундов**: STRICT_RE `^[ \t]*KM#` (MULTILINE) теперь стандарт — mid-line фантомные ссылки («see image KM# …») отсекаются. Применять во всех последующих зондах/билдерах.
+- **Проверка существующих файлов перед билдом** (урок r61): canada.json существует (36/108) — для Canada-секции планировать merge; Cape Verde/Cayman/Central African Republic проверить заново.
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / Canada 72 / USA 12 circulating / Germany 15 gaps — document-only.
+
 
 ## Completed This Round (round 63)
 
