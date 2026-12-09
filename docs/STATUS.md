@@ -1,7 +1,49 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** исчерпывающий аудит всех оставшихся пробелов → ноль филлов; все 703 пробелов верифицированы как заблокированные/фантомные/непроверяемые (round 11)
+**Round:** тематическая верификация KM# по raw-тексту SCOWC (`Subject:`) + очистка загрязнённых авто-филов; 21 правок в 8 странах → **1969/2682 (73%)**, integrity 0 (round 12)
+
+## Completed This Round (round 12)
+
+### ✅ Round 12: тематическая верификация по raw-тексту SCOWC + очистка загрязнений → **1969/2682 (73%)**, integrity 0
+Раунд 11 исчерпывающе подтвердил ноль филлов из локальных источников → раунд 12 = систематический аудит/очистка загрязнённых авто-филов. **Метод:** в SCOWC JSON НЕТ поля темы, поэтому соответствие KM#→тема устанавливается по описаниям `Subject:` в raw-тексте `scowc_2001_p.txt` (маркеры страниц `===== PAGE n =====`); рефы нормализуются удалением пробелов (SCOWC `KM#1043` vs reference `KM# 1043`); межстрановые коллизии рефов = норма (разные нацкаталоги) — важны только совпадения в пределах одной страны. Зонды `_probe_r12.py`–`_probe_r12f.py` + `_r12_cleanup.py` (выводы `r12_out.txt`, `r12b–f_out.txt`, `r12_coverage.txt` — остаются локально по .gitignore).
+
+**Ключевое открытие — тема «30 лет флагу ЕС» НЕ ограничена Germany/Portugal (как утверждал раунд 11):** raw-текст подтверждает реальные €2 с флагом ЕС: **France KM#2192** (2015 «30th Anniversary - European Flag»), **Latvia KM#172** (2015 «30 Years - European Unity Flag»), **Portugal KM#863** (2015), **Germany KM#339** (раунд 11). Фантомы (нет записи SCOWC для страны) = Belgium, Finland, Malta, Lithuania — ошибочная атрибуция базы OpenNumismat std_comm_ememorative_eu.db. Netherlands KM#356 (2014) имеет subject «30 years of European flag», но дизайн противоречит (две королевские головы) — см. пропуски.
+
+**Применённые правки (21 в 8 файлах; `_r12_cleanup.py --apply`; round-trip байт-идентичен для каждого файла — отступ определён авто: FR/IT/SK/LU = 2 пробела, MT/LV/LT/NL = 1 пробел; git diff = ровно 21 строка, без форматированного шума):**
+
+Переназначения на верифицированно-верный номер SCOWC (11):
+- **FR**: #16 «50 лет Франко-германскому союзу» (en) KM#2102→**KM#2094** (расхождение ru/en-пары: #7 ru = KM#2094 «French-German Friendship 50th»; KM#2102 = Coubertin → #8/#10); #21 «Europe building peace and security since 1945» дамп 'KM#2192; KM#2227; KM#2256'→**KM#2256** («70 Years of Peace in Europe», 1945+70=2015, реверс-голубь; KM#2192 = флаг ЕС → #15, KM#2227 = портрет Республики).
+- **IT**: #31 Plautus KM#393→**KM#392** (raw: KM#392 «Death of Titus Maccius Plautus», KM#393 «Donatello» → #18/#35).
+- **SK**: #16 «Day of fight for freedom and democracy» KM#103→**KM#107** (raw: KM#107 «Freedom, 17 November 1989, 20th Anniversary», реверс — звон свободы; KM#103 = EMU → #1/#18).
+- **MT**: #16 «10 лет Экономическому и валютному союзу» 'KM#132; KM#134'→**KM#134** (raw: KM#134 «E.M.U., 10th Anniversary»; KM#132 = circulating-тип); #17 «10 лет евро» 'KM#132; KM#139; KM#145'→**KM#139** (raw: KM#139 «Euro Coinage, 10th Anniversary»; KM#145 = Majority representation → #8).
+- **LV**: #2 флаг ЕС 'KM#171; KM#172; KM#173'→**KM#172** («30 Years - European Unity Flag»); #3 Black Stork →**KM#171** («Stork»); #8 сельское хозяйство 'KM#175; KM#176'→**KM#175** («Latvian Farming and Countryside»; KM#176 = Vidzeme → #11).
+- **NL**: #6 Kingdom-200 'KM#272; KM#324a; KM#332'→**KM#324a** («Kingdom, 200th Anniversary»; KM#272 = circulating-тип, KM#332 = Abdication → #9); #9 Change-of-Throne-Announcement 'KM#272; KM#324a; KM#332'→**KM#332** («Abdication of Queen Beatrix», 2013).
+
+Очистка фантомов/ошибочной атрибуции (10; цитируемые номера принадлежат другим реальным монетам, для темы нет записи SCOWC):
+- **FR**: #11 UEFA Euro 2016 (цитировал KM#2281 = Mitterrand → #22); #12 Fête de la Fédération 2015 (KM#2192 = флаг ЕС → #15); #28 World AIDS Day 2014 (KM#1414 = circulating-тип, KM#2174 = D-Day → #18).
+- **IT**: #41 Titus Livius 2017 (KM#411 = San Marco; раунд 8 уже установил «no Livius €2 in raw text»).
+- **MT**: #2 флаг ЕС 2015 (KM#167 = «Constitution History»); #6 First flight from Malta 2015 (такой монеты нет).
+- **LV**: #12 Zemgale 2018 (KM#195 = Baltic-100 → #0; монеты Zemgale в разделе нет — региональная серия Kurzeme=KM#190 / Latgale=KM#191 обе 2017).
+- **LT**: #1 флаг ЕС 2015 (цитировал KM#212 circulating + KM#213 язык; литовского €2 с флагом ЕС нет — как FI#35 в раунде 8); #4 Song and Dance celebration 2018 (KM#235 = Baltic-100 → #0).
+- **LU**: #28 «50 лет восшествия на престол Жана» 2014 (KM#129 = «175th Anniversary» независимости → #14/#21; монеты Жана в разделе нет, 2014 = только KM#129).
+
+Покрытие: 1979 → **1969/2682 = 73%** (−10 от очисток; переназначения не меняют число филлов). Integrity 0 (все JSON парсятся, numista нет); xaml-smoke `ReferenceWindow OK countries=39 entries=2682 errors=0`.
+
+**Консервативно пропущено (неоднозначно, задокументировано — НЕ изменено):**
+- **MT #7** «Independence - 1964» 'KM#132; KM#149; KM#150; KM#151': две монеты 2014 «Constitutional History» (KM#149 карта+жители, KM#150 женщина+флаг) на одну запись Independence — не разграничить.
+- **MT #13** «Proclamation of the Republic 1974» → KM#167 («Constitution History»): тематическая связь правдоподобна, но год 2015 не юбилейный и точная веха непроверяема.
+- **NL #7** флаг ЕС 2015 'KM#351; KM#357' и **#8** Change-of-Throne 2014 'KM#351; KM#356': противоречивые данные SCOWC (KM#356 2014 subject = флаг ЕС, но дизайн = две королевские головы; KM#357 2015 comm=None «people around flag»; год #8 не совпадает со сменой трона 2013).
+- **PT #28** Presidency 'KM#747; KM#771; KM#772' годы 2007,2021: чистого одиночного соответствия нет.
+- **Russia «Кон.»-кластеры + Георгий Победоносец мульти-рефы** (#184–#190 «Кон.58/9» ×7 городов 2000; #493/#494 Калуга + #505/#506 Великий Новгород «Кон.56.2/62»; #555 Ненецкий АО / #569 Чеченская Респ «Кон.56.2/73»; #577 65-летие Победы / #590 Эмблема Игр «Кон.55.01/1»; #596 Курск / #630 Талисманы «Кон.55.01/3»; #384 Белгород / #627 Эмблема Игр цвет «Кон.55.01/2»; #361/#394/#663 Георгий Победоносец '5216-0060' и др.): provenance импорт из локальной монетной БД (поля mints + DB-формат номеров), локального источника для верификации numbering «Кон.» НЕТ → только задокументировано, не изменено.
+
+**Разрешены подозрения раунда 11:**
+- **MT #4 KM#144 «несовпадение тиража» = ложная тревога**: SCOWC 375,000 + Special Unc 50,000 + PF 5,000 = 430,000 = точное значение reference. Запись верна (KM#144 «First Elected Representatives of 1849»), оставлена.
+- **LV Kurzeme/Latgale подтверждены**: raw-текст KM#190 «Kurzeme», KM#191 «Latgale» — записи #4/#5 верны, оставлены.
+
+### Crawler / OCR
+- Commons crawler: единственный инстанс продолжает работу (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0); второй инстанс не запускался.
+- OCR batch (UWC 625p + COEATUK 128p) ещё в фоне (shell `sh_25a5032b4001g1SoEPj57Ibi6O`); UWC = Unusual World Coins (фэнтези/микронации) европейские пробелы не закроет; COEATUK («43 Edition») будет разобран по уведомлению о завершении.
 
 ## Completed This Round (round 11)
 
