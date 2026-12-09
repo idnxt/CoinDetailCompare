@@ -1,7 +1,34 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** 2 новые страны из SCOWC text-layer (greatbritain 573, kazakhstan 307) → **3510/4196 (83%)**, 43 стран, integrity 0 (round 16)
+**Round:** 1 новая страна из SCOWC text-layer (australia 1695) → **5205/5891 (88%)**, 44 стран, integrity 0 (round 17)
+
+## Completed This Round (round 17)
+
+### ✅ Round 17: 1 новая страна из SCOWC 2001-Date (text-layer, НЕ OCR) → **5205/5891 (88%)**, 44 стран, integrity 0
+
+**Источник:** локальный текстовый дамп `scowc_2001_p.txt` (Standard Catalog of World Coins 2001-Date, 13th ed., Krause, 2019 — встроенный текстовый слой PDF, НЕ ocrpdf; по директиве пользователя OCR-данные не используются). **AUSTRALIA** выбрана как крупнейшая несобранная секция SCOWC (`_probe_r17_s1.py`: 167 секций, 34 собрано, 133 нет; AUSTRALIA — PDF стр. 56–147). Границы проверены (`_probe_r17_s3.py`): стр. 56–147 uniformly AUSTRALIA (54–55 = ASCENSION ISLAND, 148+ = AUSTRIA); контаминация только на краях — начало p56 (POUNDS/CROWNS из предыдущей секции) и конец p147 (GROSCHEN/SCHILLING → Austria) отсекаются строгим denom-фильтром `^([\d/\.\-]+\s+)?(CENT|CENTS|DOLLAR|DOLLARS)\b` (Австралия использует только cents/dollars). 1701 KM#-чанков после фильтра → 1695 записей.
+
+**`australia.json`** (1695: 7 оборотных + 1688 памятных), секция SCOWC AUSTRALIA (стр. 55–146):
+- Оборотные (7, ручная сверка после census `_probe_r17_s4.py`–`_probe_r17_s8.py`): KM#401 (5 центов, Echidna, Copper-Nickel, 2001—2015), KM#402 (10 центов, Lyrebird), KM#403 (20 центов, Duckbill Platypus), KM#404 (50 центов, герб с кенгуру и эму, 2004—2015), KM#694 (50 центов, Koala/Lorikeet/Wombat, 2001+2004), KM#489 ($1, Aluminum-Bronze, «Circle of 5 kangaroos», 2001—2015), KM#406 ($2, Aluminum-Bronze, Aboriginal elder, 2001—2015). **Правило классификации:** десятичный номинал (cent/dollar) + base metal + без Subject и без Series + мультигодные строки дат (≥2 лет); тиражи подтверждены (миллионы: KM#401 — 174 млн, KM#489 — 38.7 млн, KM#404 — 17.9 млн). Одиночные Aluminum-Bronze $1 (KM#1024–1027, 1168–1178, 1440–1448…) отсеяны — у них Series («Colored Oceans») или низкие тиражи/проф-знаки («P») → памятные. 1 и 2 цента (KM#767/768, Bronze 2006) — «Sets only», не оборотные.
+- Памятные (1688): характерные для Австралии **50-центовые памятные** (Federation Centennial 1901–2001 KM#491.1/491.2, Coronation Anniversary KM#799, Commonwealth Games KM#769/770/1003, Year of the Snake KM#535, Military cemetery KM#746), золото/серебро $1–$30000 (Lunar series, Australian Fauna KM#955, bullion Kangaroo Road Sign KM#1958), тематические $2/$5/$10/$50/$100. Подозрительные номиналы проверены как реальные (`_probe_r17_s7.py`): 8 DOLLARS (золото, Chinese Mythological Character), 25/55/60 CENTS (серебряные памятные: Parliament House star, Postal Service 200th, London Olympics), 150/500/3000/30000/1000000 DOLLARS (золотой бульон/памятные) — все → памятные.
+- Переводы: цент/цента/центов, доллар/доллара/долларов (плюрализация как фунт/фунта/фунтов); металлы (Aluminum-Bronze → алюминиевая бронза, Copper-Nickel → медно-никелевый сплав (мельхиор), Bi-Metallic → биметалл). Темы (series) — на английском по источнику; поле Series: использовано и для классификации, и как fallback темы.
+
+**Парсинг/качество (`_r17_build_australia.py`, зонды `_probe_r17_s*.py`):**
+- Годы: только из строк дат (после «Date Mintage»); фильтр [2001, 2018] (диапазон AU-данных 2001–2016). Пропуски годов у оборотных source-accurate (`_probe_r17_s10.py`): у KM#403 нет строки 2003 в SCOWC, у KM#489 нет 2002/2003 — не ошибка парсинга (regex variety `([A-Z]?\d+(?:\.\d+)?[a-z]?)` корректно отделяет KM#403 от KM#403a/b/c).
+- Артефакты: 6 чанков пропущено (без строк дат и без Subject): KM#552, 599, 1004, 849, 1012, 878.
+- Дедупликация KM#: 0 коллизий.
+- Mojibake: clean_mojibake (À→fl, ¿→fi); **0 артефактов À/¿** в файле.
+- Валидация (`_probe_r17_s11.py`): 0 структурных проблем (нет дублей, все catalog_numbers валидны, nominal/metal/nominal_en/metal_en непустые, series/series_en спарены); все 1695 KM# найдены в секции (page-scoped); circulating-сет = ровно {401,402,403,404,406,489,694}; spot-check сверен с raw (все 7 оборотных: Echidna 5c, Lyrebird 10c, Platypus 20c, coat-of-arms 50c, Koala 50c, 5-kangaroos $1, Aboriginal elder $2; памятные: KM#62a silver cent glider, KM#955 Australian Fauna gold, KM#853 FIFA World Cup gold).
+- Остаточные пробелы: 9 памятных записей без года (0.5% — KM#491.1/491.2a, 1003, 534.1, 600.1, 725, 1009, 1428, 623.2; таблицы дат не извлекаемы из текстового слоя; есть series+metal+KM#). Тот же приемлемый паттерн, что 5 GB в раунде 16.
+
+**Покрытие:** 3510/4196 (83%, 43 стран) → **+1695 записей = 5205/5891 (88%), 44 стран**, integrity 0 (`_coverage.py`/`_coverage_all.py`). russia/sssr 100%, usa 95%. Крупнейшие остаточные пробелы: ukraine 300, canada 72, belgium 30.
+
+**xaml-smoke:** `ReferenceWindow OK countries=44 entries=5891 errors=0` (en-поля: nominal +1695 → 5519, series +1088 → 2155, metal +1695 → 4666), exit=0. Новый файл скопирован в bin-копии справочников (`src/.../bin/.../win-x64/Resources/references` и `tools/xaml-smoke/bin/.../Resources/references`, gitignored) для проверки загрузки; при реальной сборке копируется автоматически (`ReferenceCatalogService` сканирует обе папки, хардкод-списка стран нет).
+
+### App-валидация / Crawler
+- `_coverage.py`: **5205/5891 = 88%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0); второй инстанс не запускался. OCR-данные НЕ использовались.
 
 ## Completed This Round (round 16)
 
