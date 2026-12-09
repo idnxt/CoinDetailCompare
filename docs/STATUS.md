@@ -1,8 +1,62 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** CAMEROON из SCOWC text-layer, p243–245 → **12653/13339 (94%)**, 92 стран, integrity 0 (round 65 — последняя закоммиченная)
-**Статус сессии:** Round 65 завершён (**CAMEROON**, 32 записи = 3 оборотных + 29 памятных). Секция = p243–245 (печатная 242–244): KM#24–65 (FRANCS, Zodiac ×12 silver, Soccer/Mother Teresa Silver Plated Copper, Year of the Dragon, Cross River Gorillas, Black Rhino). START = Cameroon-интро «The Republic of Cameroon…»; END = Canada-интро. **SKIP KM#59** «0.999 (No Composition)» — плейсхолдер Краузе, металл не верифицируем из text-layer (консервативно). mm-regex фикс: «Silver Plated Copper» альтернатива ДО bare Silver; ru_metal: «медь, плакированная серебром». Классификация r47: circ=3 (Copper-Nickel ×3), comm=29. Номиналы: «франков» (SCOWC Cameroon без «CFA» — verbatim). Следующий кандидат: CANADA (печатная 244+, PDF p245+) — canada.json СУЩЕСТВУЕТ (36/108) → планировать MERGE (урок r61).
+**Round:** CANADA MERGE из SCOWC text-layer, p245–346 → **14530/15216 (95%)**, 92 стран, integrity 0 (round 66 — последняя закоммиченная; крупнейший раунд: +1877 записей)
+**Статус сессии:** Round 66 завершён (**CANADA**, MERGE). canada.json СУЩЕСТВОВАЛ (108 RCM-записей, 36 с refs) → сохранён existing + добавлено **1877 свежих SCOWC-записей** (circ=196, comm=1681) → итог **1985 записей** (205 оборотных + 1780 памятных). Секция = pdf p245–346 (печатная 244–345): START = Canada-интро «Canada is located to the north…»; END = Cape Verde-интро; TRUNCATE при первой MINT/PROOF/SPECIMEN SETS-таблице. 1980 чанков → dedupe KM#1434 (идентичен ×2) → SKIP KM#1516 «(No Composition)» → 1978 unique → **101 COLLIDE** с existing → 1877 fresh. Фиксы: mm-regex «(Gilt )?Aureate[\s-]?Bronze» ДО bare Bronze (лооновые доллары); bi-metal oz-split для без-ring (KM#496a); bare-unit → явная «1»; годы — loose finditer (юбилейные диапазоны дат «1952-2002»→2002). Классификация r47: circ=196, comm=1681. Покрытие: canada 36/108 (33%) → **1913/1985 (96%)**; ИТОГО 12653/13339 (94%) → **14530/15216 (95%)**. Следующий кандидат: CAPE VERDE (печатная 345+, PDF p346+) — проверить существование cape_verde.json (урок r61).
+
+## Completed This Round (round 66)
+
+### ✅ Round 66: CANADA MERGE из SCOWC 2001-Date (text-layer, НЕ OCR) → **14530/15216 (95%)**, 92 стран, integrity 0 — +1877 записей (крупнейший раунд)
+
+**Выбор кандидата:** CANADA (pdf p245–346, печатная 244–345) — следующий по порядку страниц после Cameroon. Крупнейшая секция каталога (~100 печатных страниц).
+
+**Урок r61 применён (MERGE, НЕ перезапись):** canada.json СУЩЕСТВОВАЛ (108 RCM-записей: 9 circulating + 99 commemorative, лишь 36 с refs). Проверен через `git ls-files`/read до билда. Итог: existing сохранён + 1877 свежих SCOWC-записей добавлены → **1985 записей** (205 circ + 1780 comm).
+
+**Границы:**
+- **START** = Canada-интро «Canada is located to the north of the United States…» (p245) + RULER/MONETARY SYSTEM/CONFEDERATION/CIRCULATION COINAGE.
+- **END** = Cape Verde-интро «The Republic of Cape Verde, Africa's smallest republic…» (p346). NOISE_RE фильтрует CANADA/CAPE VERDE running-headers (обе ориентации) + indd-строки. Ложный header «CAPE VERDE 345» над Canada-контентом отсекается.
+- **TRUNCATE** при первой MINT/PROOF/SPECIMEN SETS-таблице (L47604) — set-listings инертны для STRICT_RE (`KM#444-449` без пробела, диапазоны), реальные монеты не теряются (последняя монета KM#1938 до cut).
+- Итог: **1980 чанков** (KM#289–2102 + A-префиксы), годы 2001–2016.
+
+**⚠️ Ключевые решения раунда:**
+1. **DEDUPE KM#1434** — единственная монета, встреченная ×2 в секции («5 DOLLARS», идентичные записи; каталог кросс-листует в standard + silver-bullion секциях). Сохранён первый.
+2. **SKIP KM#1516 «0.999 (No Composition)»** — плейсхолдер Краузе, металл не верифицируем из text-layer (консервативно; тот же policy что Cameroon KM#59 в r65).
+3. **101 COLLIDE с existing canada.json** — SCOWC-refs уже представлены RCM-записями (напр. KM#186, KM#270/270a-c, KM#490a, KM#1342–1345). Пропущены (без дублей). Collision-фильтр: точное совпадение после split multi-ref строк по ';'.
+4. **Итог: 1978 unique → 101 collide → 1877 FRESH новых записей** (circ=196, comm=1681).
+
+**Классификация (правило r47):** precious-metal OR genuine Subject → commemorative. circ=196 (base-metal w/o Subject: Copper Plated Steel/Zinc, Nickel Plated Steel, Copper-Nickel, Bronze Plated Nickel, Nickel, Copper); comm=1681 (silver/gold/platinum/palladium + Silver Plated Copper + bi-metallic + все с Subject/Series).
+
+**Фиксы extraction (верифицированы на записанном файле):**
+- **mm-regex «(Gilt )?Aureate[\s-]?Bronze»** ДО bare `Bronze` — ловит «Aureate-Bronze Plated Nickel» (×27, лооновые доллары KM#495 и др.), «Gilt Aureate-Bronze Plated Nickel» (KM#186a), И пробельный «Aureate Bronze gilt» (KM#1017a). `[-\s]?` покрывает дефис И пробел (первоначальный `-?` терял пробельный вариант → KM#1017a попадал в generic gilt-ветку с неверной базой).
+- **bi-metal oz-split для без-ring случаев** — KM#496a «0.925 Bi-Metallic 0.3224 oz. gold plated center» → metal_en='0.925 Bi-Metallic' (oz убрался), ru='биметалл'. r64 ring-re-bind сохранён для «center in … ring» (KM#496/1257/1263).
+- **bare-unit → явная «1»** — SCOWC пишет bare «CENT»/«DOLLAR» (=1); номинал «1 цент»/«1 доллар» (согласие с existing canada.json «1 цент»). Склонение через ru_plural: 5 центов, 2 доллара, 100000 долларов.
+- **годы — loose finditer** по Date-Mintage region: ловит юбилейные диапазоны дат «1952-2002»→2002, «1953-2003»→2003 (line-start YEAR_RE терял конечный год → 51 чанков без годов). Mintages/prices с запятыми или <1000 → ложных 4-значных годов в [2001,2018] нет (probe-validated clean 2001–2016). no_years=0.
+
+**Переводы металлов (выборка, верифицировано):** «Aureate-Bronze Plated Nickel»→«никель, плакированный позолоченной бронзой»; «Bronze Plated Nickel»→«никель, плакированный бронзой»; «Aureate Bronze gilt»→«позолоченная бронза»; «Copper Plated Silver gold plated»→«медь, плакированная серебром и позолоченная» (KM#1172); bare «Bi-Metallic»→«биметалл» (KM#1638, источник буквально так говорит); реальные пробы золота 0.4166/0.9176/0.583/0.900 — verbatim (AGW-математика сходится).
+
+**Номиналы «DOLLAR (Louis)»** ×3 (KM#652/756/834, золотые «Gold Louis»): ru «1 доллар (Луи)», en «1 dollar (louis)» — label через LABEL_RU={'louis':'Луи'}.
+
+**Manual validation:** probe (_r66_probe_canada.py) — полный распределительный анализ (denom/metals/years) + spot-check аномалий (KM#1516 No-Composition, KM#1434 дубль, DOLLAR Louis, 100000/1000000 DOLLARS = реальные 10кг/100кг золотые монеты, Aureate-Bronze family). Пост-write валидация (_r66_validate.py): dup refs=0, металлы переведены верно, годаы новых записей 2001–2016. БЕЗ Rev-enrichment (r41).
+
+**`canada.json`** (MERGE: 1985 = 108 existing RCM + 1877 SCOWC fresh). Existing поля (obverse_url/reverse_url/series/notes) сохранены; sources += SCOWC строка. Тиражи не хранятся → notes=''; mints=[].
+
+**Валидация (`_r66_build_canada.py`):** chunks=1979 (+1 dropped KM#1516); unique=1978; collide=101; fresh=1877; circ=196/comm=1681 (MATCH с probe); no_years=0; leaks=0; bad-empty=0; JSON re-parse OK.
+
+**Покрытие:** 12653/13339 (94%, 91 стран) → **+1877 записей = 14530/15216 (95%), 92 стран**, integrity 0 (`_coverage.py`). canada: 36/108 (33%) → **1913/1985 (96%)**. unfilled осталось 686 (document-only, const). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=92 entries=15216 errors=0` (en-поля: nominal=14844, series=8199, metal=13990), exit=0. Дельты согласованы: +1877 entries/nominal_en/metal_en, **+982 series_en** (= 1877 чанков с Subject/Series; остальные — precious без theme или base-metal circ), +0 стран (canada уже была). Файл скопирован в bin-копии справочников (по 92 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **14530/15216 = 95%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **CAPE VERDE (печатная 345+, PDF p346+)**: следующий кандидат. Проверить существование cape_verde.json до билда (урок r61 — merge если существует).
+- **«(No Composition)» бэклог**: L40997 (Canada KM#1516 — SKIPнут), L69891, L88390 — внешние tiebreaker-проверки при обработке соответствующих стран (не Numista).
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / USA 12 circulating / Germany 15 / Poland 10 («ZàOTY» mojibake) gaps — document-only. Canada gaps закрыты этим раундом (72 → 0 новых; existing RCM ref-less записи remain).
+
 
 ## Completed This Round (round 65)
 
