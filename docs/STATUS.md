@@ -1,9 +1,27 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** Krause catalog_numbers fill + full-country Commons crawl (round 6)
+**Round:** NACAP North-America source + OCR tooling for scanned catalogs (round 7)
 
-## Completed This Round
+## Completed This Round (round 7)
+
+### ✅ Round 7: NACAP 2019 (North American Coins & Prices) — USA catalog_numbers fill
+- **Source**: `NACAP_28.pdf` (802 pp, HAS text layer) — Krause-based KM# numbering for USA/Canada/Mexico, identical to SCOWC. Parsed with `_parse_nacap.py` → `nacap_2019.json` (5320 entries: USA 1116, Canada 2504, Mexico 1457+242 revolutionary).
+- **Parser** (`_parse_nacap.py`): country/series from page header «COUNTRY • SERIES pageno»; denom from standalone CAPS section (CENT/25 CENTS/…) or series name (plural-normalised QUARTERS→QUARTER); dates from date-table rows; `commemorative` only via reliable markers («Subject:» or COMMEMORATIVE series — CAPS type-name is NOT a trigger, prevents circulating coins with type names being mis-flagged); **subject captured from the name-line printed BEFORE the KM#** (state quarters «Delaware», America-the-Beautiful parks) — this line often appears while the previous entry is still open, so it is intercepted unconditionally.
+- **Matcher** (`_match_krause.py`): NACAP added to VOLUMES; **dedup candidates by `ref`** (one KM#/Y# = one Krause record regardless of SCOWC/NACAP volume — merges dates instead of creating false ties); **subject disambiguation** (when a reference entry has a series and >1 candidate, narrow to those whose subject matches the series; conservative — only if ≥1 subject match found). USA EXACT 15→151, AMBIG 229→81.
+- **Apply** (`_apply_krause.py`): `--catalog` filter; **dup_ref per-group** (the same coin listed in both circulating AND commemorative — e.g. a state quarter — is two valid entries for one KM#, not dropped).
+- **Validation**: 137 USA assignments — 136 strong (subject↔series token overlap) + 1 weak verified against raw NACAP text (Indian Head nickel → KM#134, Fraser bison reverse). State quarters sequential (Delaware→KM#293 … Hawaii→KM#425), America-the-Beautiful parks spot-checked (Gettysburg 494, Glacier 495, Olympic 496, Vicksburg 497, Chickasaw 498). Canada's 2 candidate matches were broad multi-year/multi-metal type entries → **skipped** (conservative, single KM# incomplete).
+- **Result**: usa catalog_numbers 75/255 (30%) → **212/255 (83%)**; total 1614→**1751/2682 (65%)**. Integrity clean (no numista, all JSON parse). xaml-smoke `ReferenceWindow OK countries=39 entries=2682 errors=0`.
+
+### ✅ Round 7: OCR tooling for 7 scanned PDFs (`tools/ocrpdf/`)
+- 7 coin-catalog PDFs have NO text layer (pure scans): SCOWC_UWC_05E (625p), RedBook_63 (436p), COEATUK_43 (128p), Konros_MRU (80p), DengiRU (50p), SKMRU_1 (545p), SKMRU_2 (520p) — ~2384 pages total.
+- **C# OCR tool** (`tools/ocrpdf/`): renders pages via `Windows.Data.Pdf` (RenderToStreamAsync → InMemoryRandomAccessStream) and recognises text via built-in `Windows.Media.Ocr` (en-US + ru both available on this machine). Built against `Microsoft.Windows.SDK.NET.Ref` from nuget.org (TFM net8.0-windows10.0.19041.0); direct winmd references blocked by NETSDK1130, PowerShell WinRT interop abandoned (overload-resolution failures). Verified clean Cyrillic + English output on test pages.
+- Batch runner `_run_all.py` processes all 7 sequentially (no CPU contention with the running crawler). OCR was running at commit time; parsed reference data from these scans is future work.
+
+### ✅ Round 7: Commons crawl (continuing)
+- Single-instance gentle crawler (PID 24396 parent / 20932 child) still running over all country categories; not restarted, no second instance.
+
+## Completed This Round (round 6)
 
 ### ✅ Round 6: multilingual reference catalogs (ru default + en, Numista-free)
 - **Schema**: entry-level `_en` sibling fields (`nominal_en`, `series_en`, `mints_en`, `metal_en`, `notes_en`) in all reference JSONs. C# `ReferenceEntry` got paired properties + ru-fallback selectors (`NominalText(en)`, `SeriesText(en)`, `MetalText(en)`, `NotesText(en)`, `MintsText(en)`); `ReferenceCatalogService` parses the new keys; `ReferenceWindow` displays and searches in both languages (query matches ru AND en fields); `BindReference`/`PickFromReference` create coin cards in the current UI language. Missing en → ru fallback everywhere.
@@ -113,5 +131,5 @@
 
 ---
 
-**Current HEAD:** c1140d6 (round 6: multilingual reference catalogs ru+en, Numista-free)  
+**Current HEAD:** ab013d1 (round 7: NACAP USA fill +137 → usa 83%, total 65%; OCR tooling for 7 scanned PDFs)  
 **Backend status:** running (health OK: cuda, vit-h-plus-16)  
