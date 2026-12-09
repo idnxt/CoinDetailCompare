@@ -1,8 +1,59 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** BRITISH INDIAN OCEAN TERRITORY из SCOWC text-layer, p219–220 → **12132/12818 (94%)**, 86 стран, integrity 0 (round 58 — последняя закоммиченная)
-**Статус сессии:** Round 58 завершён (**BRITISH INDIAN OCEAN TERRITORY**, 17 записей = 1 оборотная + 16 памятных). Секция = p219–220 (печатная 218–219). БЕЗ интро — границы по heading-block'ам: START «TERRITORY»/«DECIMAL COINAGE» (p219, после BAT KM#3 20 POUNDS — r57 tail); END = BVI-интро «The Colony of the Virgin Islands…» (mid-p220). **Классификация по правилу r47**: circ=1 (KM#1 Cu-Ni w/o Subject); comm=16 (silver 0.925 ×9 ИЛИ genuine Subject — Engagement/Royal Wedding/Prince Philip/Life of QE II/Coronation; 15 тем). Ключевое: KM#8 Subject «¿ rst anniversary» → ligature-repair → «first anniversary». **ВАЖНО**: KM# refs BIOT (1/1a/2–9a) коллидируют с BAT по номеру — разные issuer-файлы, коллизий нет. Следующий кандидат: BRITISH VIRGIN ISLANDS (p220+, интро «The Colony of the Virgin Islands…» + «BRITISH COLONY»/«STANDARD COINAGE» + KM#180+ DOLLAR series).
+**Round:** BRITISH VIRGIN ISLANDS из SCOWC text-layer, p220–234 → **12420/13106 (94%)**, 87 стран, integrity 0 (round 59 — последняя закоммиченная)
+**Статус сессии:** Round 59 завершён (**BRITISH VIRGIN ISLANDS**, 288 записей = 47 оборотных + 241 памятных). Секция = p220–234 (печатная 219–232), самый крупный раунд с r47. START = интро «The Colony of the Virgin Islands…» + «BRITISH COLONY»/«STANDARD COINAGE» (mid-p220); END = Brunei-интро «Negara Brunei Darussalam…» (p234). **Классификация по правилу r47**: circ=47 (Cu-Ni ×37 incl. KM#A475, Nickel KM#449, Bronze ×2, Titanium ×4, Cu-Ni gilt); comm=241 (precious ИЛИ genuine Subject — 64 тем). Ключевые решения: bi/tri-metallic титановые сплавы → constituents_ru в source-order + «триметалл»; дробные номиналы 1.50/2.50 DOLLAR → ru «1,50 доллара» (запятая + gen.sg); A-префикс refs (KM#A474/A475) — genuine SCOWC convention; fake-марки KM#341/341a из MINT/PROOF SETS отброшены DENOM_KEEP_RE. Следующий кандидат: BRUNEI (печатная 233, PDF p234+, интро «Negara Brunei Darussalam…» + «SULTANATE»/«DECIMAL COINAGE», SEN/DOLLARS, Sultan Hassanal Bolkiah).
+
+## Completed This Round (round 59)
+
+### ✅ Round 59: BRITISH VIRGIN ISLANDS из SCOWC 2001-Date (text-layer, НЕ OCR) → **12420/13106 (94%)**, 87 стран, integrity 0 — 288 записей (47 оборотных + 241 памятных)
+
+**Выбор кандидата:** BRITISH VIRGIN ISLANDS (pdf p220–234, печатная 219–232) — следующий по порядку страниц после BIOT; самый крупный раунд с r47 (Brazil, 83).
+
+**Границы:**
+- **START** = интро «The Colony of the Virgin Islands, a British colony situated in the Caribbean Sea…» + heading-block «BRITISH COLONY»/«STANDARD COINAGE» (mid-p220). Running-header «BRITISH VIRGIN ISLANDS 219» — NOISE_RE фильтрует.
+- **END** = Brunei-интро «Negara Brunei Darussalam (Brunei, Adobe of Peace)…» (p234). NOISE_RE дополнен BRUNEI-альтернативой («BRUNEI 233»).
+- **MINT/PROOF SETS блок BVI** (KM# 341–344 / 341a–344a, MS12/PS20) — артефакт экстракции: физически после BRUNEI-хедера, но ссылки на BVI-номера. Fake-марки STRICT_RE отбрасываются DENOM_KEEP_RE (denom='- 344 65.00…' без DOLLAR); **real KM#341–344a захвачены** как отдельные чанки (Diamond Wedding Anniversary, p226). assert dropped == {'341','341a'} ✓.
+- Итог: **288 BVI-чанков**, denom-dropped=2 (fake), ambiguous=0.
+
+**Классификация (правило r47 — precious ИЛИ genuine Subject):**
+- **circ=47**: Cu-Ni ×37 (вкл. KM#A475 — A-префикс), Nickel ×1 (KM#449, Eiffel Tower 80.6×37.4 mm), Bronze ×2 (KM#278/380), Titanium ×4 (KM#284/447/454/475 — титан НЕ precious по regex), Cu-Ni gilt ×1 (KM#405 → «медно-никелевый сплав, позолоченный», конвенция r50), Cu-Ni 10 DOLLARS ×2 (KM#424/425). EXPECTED_CIRC — точное множество из 47 refs (manual validation против probe-дампа).
+- **comm=241**: precious silver/gold/bimetallic ИЛИ genuine Subject. Rule-check assert: каждый non-circ чанк precious ИЛИ имеет Subject/Series ✓.
+
+**КЛЮЧЕВЫЕ решения раунда:**
+1. **bi/tri-metallic титановые сплавы (5 chunks)** — ru_metal переработан: `constituents_ru` извлекает компоненты в SOURCE order (+ titanium в словаре); bm-regex терпит проба-префикс (`^(?:\d[\d.]*\s+)?bi-?metallic…`). Результаты: KM#340 «0.9999 Bi-Metallic Silver center in Gold ring» → «биметалл: серебро в центре, золото в кольце»; KM#285 «Bi-Metallic .990 Titanium 2g center in .9999 Gold 9g ring» → «биметалл: титан в центре, золото в кольце»; KM#399 «Bi-Metallic Gold and Titanium» → «биметалл: золото и титан»; KM#388/389 «Bi-Metallic Titanium and gold» → «биметалл: титан и золото»; KM#400 «Tri-Metallic Silver, Gold and Titanium» → «триметалл: серебро, золото и титан».
+2. **Дробные номиналы** (KM#429 «1.50 DOLLAR», KM#269.1/269.2 «2.50 DOLLARS») — ru_denom: русская запятая + gen.singular → «1,50 доллара»/«2,50 доллара»; en verbatim («1.50 dollar», «2.50 dollars»).
+3. **A-префикс refs** (KM#A474 5 DOLLARS silver, KM#A475 DOLLAR Cu-Ni Pink Flamingo) — genuine convention SCOWC; STRICT_RE `[A-Z]?\d+` захватывает ✓.
+4. **Доллар — masc-склонение regular**: доллар/доллара/долларов («2 доллара», «5 долларов», «100 долларов»); bare «DOLLAR» → «доллар». en = verbatim lowercased.
+
+**Темы (64 unique):** Sir Francis Drake/Raleigh, Queen's Golden Jubilee ×12, Teddy Bear Centennial, Princess Diana, September 11 2001 ×8, Queen Mother Series ×9, Kennedy Assassination, Olympics/Bejing Olympics/XXVII-XXVIII Olympic Games, Powered Flight Centennial, Concorde ×2 варианта, RMS Titanic Remembered ×3, Jamestown 400th ×7, Columbus 500th, John F. Kennedy ×4, Abraham Lincoln, Mozart, Birth of Prince George ×4, Peanuts ×4, Royal Wedding, Longest Reigning Monarch, H.R.H Princess Charlotte, WWI ×6, Nelson/Trafalgar ×3 варианта, Caesar Augustus, Elgin Marbles, Birth of Venus, Orient Express, Husdon locomotive, Panama Canal, Romanov Dynasty ×3, Valentine's day, Year of the Dragon, tree frog, color photography, Naval Aviation, Act of Union, Diana 10th anniversary ×2 варианта… Без Subject (precious): 68 записей → series_en delta +173.
+
+**Опечатки/варианты источника verbatim:** «Bejing Olympics» (×6), «Royal Husdon Steam Locomotive», «Hans Christian Anderson's» vs «Andersen's» (оба варианта — разные монеты), «Nelson's Victory» vs «Nelson's victory». Ligature-repair: «¿ rst book» → «first book» (KM#399/400 Subject) ✓. Notes='' (convention), mints=[] (PM не извлекается).
+
+**Металлы (ru/en):** Cu-Ni «медно-никелевый сплав (мельхиор)» ×~150, silver «серебро» ×~95 (0.925/0.999/0.9167/bare), gold «золото» ×~77 (0.500/0.750/0.925/0.999/0.9999/bare), titanium «титан» ×9, bronze «бронза» ×4 (incl. patina-варианты verbatim en), nickel «никель» ×1, copper «медь» ×1 (KM#429), gilt ×2, bi/tri ×5. en = source verbatim («0.925 Silver», «0.9999 Gold», «Bronze with antique patina», «Copper-Nickel gilt»).
+
+**Годы:** 2002–2015; KM#371 диапазон «2009—2010» (format_years). U+00C0/U+00BF leaks = 0. bad-empty = 0.
+
+**Manual validation: 0 skip-артефактов, 0 overrides.** Probe (_r59_probe_bvi.py) + verify2 (_r59_verify2.py): все edge-cases подтверждены по raw-дампу (KM#449 Nickel, KM#429 Copper, KM#380 Bronze-with-patina без grams, KM#381 bare Silver, KM#470 diamonds+gemstones, Ti-сплавы). БЕЗ Rev-enrichment (r41).
+
+**`british_virgin_islands.json`** (288 записей: **47 оборотных + 241 памятных**). Тиражи не хранятся → notes='' у всех; series/series_en = 64 тем.
+
+**Валидация (`_r59_build_bvi.py`):** BVI circ=47/comm=241 (MATCH с probe); EXPECTED_CIRC — 47 refs точное множество; chunks=288; dropped={'341','341a'} assert; rule-check (non-circ ⇒ precious ИЛИ Subject); ambiguous={}; leaks=0; bad-empty=0; JSON re-parse OK.
+
+**Покрытие:** 12132/12818 (94%, 86 стран) → **+288 записей = 12420/13106 (94%), 87 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only, const). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=87 entries=13106 errors=0` (en-поля: nominal=12734, series=7081, metal=11880), exit=0. Дельты согласованы: +288 entries/nominal_en/metal_en, **+173 series_en** (= 241 comm − 68 precious без Subject), +1 страна. Файл скопирован в bin-копии справочников (по 87 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **12420/13106 = 94%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **BRUNEI (печатная 233, PDF p234+)**: следующий кандидат. Интро «Negara Brunei Darussalam…» + «TITLES»/«RULERS» (Sultan Hassanal Bolkiah, 1967-) + «SULTANATE»/«DECIMAL COINAGE» (100 Sen = 1 Dollar Ringgit). KM#34+ SEN/DOLLARS; Cu Clad Steel/Brass/Cu-Ni circulated + silver/gold commem (Sultan themes: Independence, 60th Birthday, Zodiac…). END = Bulgaria-интро (печатная 234).
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / Canada 72 / USA 12 circulating / Germany 15 gaps — document-only.
+
 
 ## Completed This Round (round 58)
 
