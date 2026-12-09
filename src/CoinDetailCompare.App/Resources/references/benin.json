@@ -1,0 +1,351 @@
+{
+  "issuer": "benin",
+  "issuer_ru": "Бенин",
+  "issuer_en": "Benin",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, стр. 203–205"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [],
+  "commemorative": [
+    {
+      "nominal": "100 франков КФА",
+      "nominal_en": "100 cfa francs",
+      "years": "2010",
+      "mints": [],
+      "metal": "медно-никелевый сплав, плакированный серебром",
+      "metal_en": "Copper-Nickel Silver plated",
+      "catalog_numbers": "KM# 53",
+      "notes": ""
+    },
+    {
+      "nominal": "100 франков КФА",
+      "nominal_en": "100 cfa francs",
+      "years": "2010",
+      "mints": [],
+      "metal": "медно-никелевый сплав, позолоченный",
+      "metal_en": "Copper-Nickel gilt",
+      "catalog_numbers": "KM# 53a",
+      "notes": ""
+    },
+    {
+      "nominal": "100 франков",
+      "nominal_en": "100 francs",
+      "years": "2010",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 71",
+      "notes": ""
+    },
+    {
+      "nominal": "100 франков",
+      "nominal_en": "100 francs",
+      "series": "Man in space",
+      "series_en": "Man in space",
+      "years": "2011",
+      "mints": [],
+      "metal": "основной металл, плакированный серебром",
+      "metal_en": "Silver Plated Base Metal",
+      "catalog_numbers": "KM# 74",
+      "notes": ""
+    },
+    {
+      "nominal": "100 франков",
+      "nominal_en": "100 francs",
+      "years": "2011",
+      "mints": [],
+      "metal": "основной металл, плакированный серебром",
+      "metal_en": "Silver Plated Base Metal",
+      "catalog_numbers": "KM# 75",
+      "notes": ""
+    },
+    {
+      "nominal": "100 франков",
+      "nominal_en": "100 francs",
+      "years": "2011",
+      "mints": [],
+      "metal": "основной металл, плакированный серебром",
+      "metal_en": "Silver Plated Base Metal",
+      "catalog_numbers": "KM# 76",
+      "notes": ""
+    },
+    {
+      "nominal": "500 франков",
+      "nominal_en": "500 francs",
+      "years": "2002",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "Silver",
+      "catalog_numbers": "KM# 63",
+      "notes": ""
+    },
+    {
+      "nominal": "500 франков",
+      "nominal_en": "500 francs",
+      "series": "W.A. Mozart",
+      "series_en": "W.A. Mozart",
+      "years": "2005",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "Silver",
+      "catalog_numbers": "KM# 72",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2001",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "Silver",
+      "catalog_numbers": "KM# 64",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2001",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "Silver",
+      "catalog_numbers": "KM# 65",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2001",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "Silver",
+      "catalog_numbers": "KM# 66",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2002",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 54",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2002",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 55",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2002",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "Silver",
+      "catalog_numbers": "KM# 62",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2003",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 56",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2003",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 57",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "series": "Sir Francis Drake and the Golden Hind",
+      "series_en": "Sir Francis Drake and the Golden Hind",
+      "years": "2003",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "Silver",
+      "catalog_numbers": "KM# 60",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2004",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 58",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2004",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 59",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2005",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 67",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2005",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 68",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2006",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 86",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2007",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 81",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2007",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 87",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "series": "Cannabis",
+      "series_en": "Cannabis",
+      "years": "2011",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "Silver",
+      "catalog_numbers": "KM# 73",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2011",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 79",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2012",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 77",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2012",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 78",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2014",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 80",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2015",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 82",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2015",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 83",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2015",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 85",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2016",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 84",
+      "notes": ""
+    }
+  ],
+  "unstructured_notes": ""
+}

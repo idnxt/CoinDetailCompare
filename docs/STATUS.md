@@ -1,8 +1,56 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** BELIZE из SCOWC text-layer, p203–204 → **11751/12437 (94%)**, 77 стран, integrity 0 (round 49 — последняя закоммиченная)
-**Статус сессии:** Round 49 завершён (**BELIZE**, 11 записей = 6 оборотных + 5 памятных). Секция = p203–204 (печатная 202–203), мульти-страничный диапазон. Recon открыл НОВУЮ секцию: между Belgium-хвостом и Benin-интро лежит **BELIZE** («Belize, formerly British Honduras…» mid-p203; хвост KM#138/137 Maya Heartland на p204 ПОСЛЕ running-header «BENIN 203» — NOISE_RE фильтрует). END = Benin-интро «The Republic of Benin (formerly the Republic of Dahomey)» (p204). Правило r47 (precious ИЛИ genuine Subject) сработало: 5 памятных = KM#134 silver «Mayan King» + KM#138 silver/KM#137 gold «Maya Heartland» + **KM#136/139 базовый металл НО с настоящими юбилейными темами** («Central Bank, 30th Anniversary», «30th Anniversary of Indepedence» [опечатка источника — сохранена verbatim, не правим без rock-solid верификации]) => comm (отличие от Bahrain generic «Kingdom»). Металлы все уже в таблице переводов (Aluminum/Nickel-Brass/Copper-Nickel). ru: цент declines, доллар «2 доллара»/«10 долларов»/«250 долларов». Лигатуры («À ight»/«À ag»/«À anked») только в Obv/Rev — не извлекаются. Belgium SCOWC-секция (p196–203) отложена: belgium.json = Commons-схема (ru-wiki + OpenNumismat), спилл-оверфлоу отложен по политике Armenia/Latvia (ожидает решения схемы). Следующий кандидат: BENIN (p204+).
+**Round:** BENIN из SCOWC text-layer, p204–206 → **11784/12470 (94%)**, 78 стран, integrity 0 (round 50 — последняя закоммиченная)
+**Статус сессии:** Round 50 завершён (**BENIN**, 33 записи = 0 оборотных + 33 памятных). Секция = p204–206 (печатная 203–205), мульти-страничный диапазон. Recon: p204 сверху = «BENIN 203» header + BELIZE-хвост (KM#138/137 — r49); Benin-интро mid-p204 «The Republic of Benin (formerly the Republic of Dahomey)»; КРИТИЧНО: p205 top = «204 BENIN» и p206 top = «BERMUDA 205» — оба running-headers ВНУТРИ сегмента (p206: между KM#82 и KM#83); END = Bermuda-интро «The Parliamentary British Colony of Bermuda…» (p206). Хвост Benin KM#83/85/84 на p206. **Вся секция = коллекционные выпуски** (PF-грейды, numeric mintages у части) → circ=0 / comm=33 (как belarus.json). **КЛЮЧЕВОЕ решение раунда: plated/gilt-металлы** — KM#53a «Copper-Nickel gilt» НЕ ловится is_precious (нет слова gold/silver) → добавлен сигнал 'gilt' в is_commemorative; KM#53/74/75/76 «silver plated» ловятся is_precious, но ru-перевод исправлен: «медно-никелевый сплав, плакированный серебром» / «основной металл, плакированный серебром» (НЕ «серебро»); mm-regex расширен «Silver\s+Plated\s+Base\s+Metal» ПЕРЕД bare «Silver» (иначе KM#74/75/76 обрезались бы до «Silver»). 4 темы: Man in space / W.A. Mozart / Sir Francis Drake and the Golden Hind / Cannabis. ru: франк declines (франк/франка/франков), «100 CFA FRANCS» → «100 франков КФА». Следующий кандидат: BERMUDA (p206+, KM#107 CENT Copper Plated Zinc с numeric mintages — правило r47).
+
+## Completed This Round (round 50)
+
+### ✅ Round 50: BENIN из SCOWC 2001-Date (text-layer, НЕ OCR) → **11784/12470 (94%)**, 78 стран, integrity 0 — 33 записи (0 оборотных + 33 памятных)
+
+**Выбор кандидата:** BENIN (pdf p204–206, печатная 203–205) — следующий по порядку страниц после BELIZE.
+
+**Границы (мульти-страничный диапазон p204–206):**
+- p204 сверху = «BENIN 203» header + **BELIZE tail** (KM#138/137 Maya Heartland — сделан в r49). Benin-интро mid-p204 «The Republic of Benin (formerly the Republic of Dahomey), located on the south side of the African bulge…» + PEOPLES REPUBLIC / STANDARD COINAGE.
+- **КРИТИЧНО**: p205 top = «204 BENIN» header и p206 top = «BERMUDA 205» header — оба ВНУТРИ сегмента (p206: между KM#82 и KM#83) — NOISE_RE фильтрует. Хвост Benin KM#83/85/84 (1000 FRANCS silver, «ProoÀ ike», 2015–2016) на p206.
+- **END** = Bermuda-интро «The Parliamentary British Colony of Bermuda, situated in the western Atlantic Ocean…» (p206). Печатные страницы 203–205 (PDF − 1).
+- Итог: **33 Benin-чанков**, denom-dropped=0, ambiguous=none.
+
+**Классификация:** ВСЯ секция = коллекционные выпуски (PF63/PF65-грейды, numeric mintages у части: KM#53/53a=2 500, KM#75=2 500, KM#80/82/83/84/85=5 000) → **circ=0 / comm=33** (прецедент belarus.json circ=0).
+
+**КЛЮЧЕВОЕ решение раунда (plated/gilt-металлы):**
+- **KM#53a «Copper-Nickel gilt»** — НЕ ловится is_precious (нет слов gold/silver; «gilt» ≠ «gold») → без сигнала 'gilt' ложно ушла бы в circulating. Добавлено: `is_commemorative = precious ИЛИ 'gilt' ИЛИ Subject`.
+- **KM#53 «Copper-Nickel Silver plated»** и **KM#74/75/76 «Silver Plated Base Metal»** — ловятся is_precious (слово 'silver'), но ru_metal без доработки вернул бы «серебро» (ложь: это не сплошное серебро). Добавлены ветки: 'silver plated' + 'base metal' → «основной металл, плакированный серебром»; 'silver plated' (без base metal) → «медно-никелевый сплав, плакированный серебром»; 'gilt' → «медно-никелевый сплав, позолоченный».
+- **mm-regex расширен**: альтернатива `Silver\s+Plated\s+Base\s+Metal` добавлена ПЕРЕД bare `Silver` — иначе KM#74/75/76 metal обрезался бы до «Silver» (потеря plating-информации). Теперь полный capture «Silver Plated Base Metal».
+
+**Темы (4 Subject):** KM#74 «Man in space» (Gagarin), KM#72 «W.A. Mozart», KM#60 «Sir Francis Drake and the Golden Hind», KM#73 «Cannabis». Остальные 29 без Subject → series отсутствует (+4 series_en).
+
+**Металлы (ru/en):** серебро ×28 (0.999/0.925/Silver — fineness в metal_en, ru без него); «медно-никелевый сплав, плакированный серебром» ×1 (KM#53); «медно-никелевый сплав, позолоченный» ×1 (KM#53a); «основной металл, плакированный серебром» ×3 (KM#74/75/76). en = source verbatim («0.999 Silver», «Copper-Nickel Silver plated», «Copper-Nickel gilt», «Silver Plated Base Metal»).
+
+**ru-номиналы:** **франк** declines (франк/франка/франков): 100/500/1000 → «франков». **«100 CFA FRANCS» → «100 франков КФА»** (КФА инвариантно). en = verbatim lowercased («100 cfa francs», «100 francs», «500 francs», «1000 francs»).
+
+**Годы:** plain Gregorian в начале строки (без AH). Диапазон 2001–2016. «ProoÀ ike» (=«Proof-like») в date-строках KM#74/80/82/83/84/85 — À-лигатура НЕ извлекается (только год). KM#83/85=2015, KM#84=2016.
+
+**Manual validation: 0 skip-артефактов, 0 overrides.** БЕЗ Rev-enrichment (r41). Опечатки источника «Naitonal arms» (KM#68/81 Obv) — не извлекаются. U+00C0/U+00BF leaks = 0.
+
+**`benin.json`** (33 записи: **0 оборотных + 33 памятных**). Тиражи не хранятся → notes='' у всех; mints=[] (convention раундов). series/series_en = 4 темы.
+
+**Валидация (`_r50_build_benin.py`):** benin circ=0/comm=33 (MATCH с raw-дамп); ambiguous={}; bad-empty=0; hard-assertions OK (EXPECTED_CIRC=∅, EXPECTED_COMM — точное множество из 33 refs); U+00C0/U+00BF leaks = 0; JSON re-parse OK. Denom-census: франков КФА ×2, франков ×31 (=33). Metal-census: серебро ×28, плакированные серебром мельхиор/основной металл ×4, позолоченный ×1 (=33).
+
+**Покрытие:** 11751/12437 (94%, 77 стран) → **+33 записи = 11784/12470 (94%), 78 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=78 entries=12470 errors=0` (en-поля: nominal=12098, series=6657, metal=11244), exit=0. Дельты согласованы: +33 entries/nominal_en/metal_en, **+4 series_en** (= 4 темы), +1 страна. Файл скопирован в bin-копии справочников (по 78 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **11784/12470 = 94%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **BERMUDA (p206+)**: следующий кандидат. Интро «The Parliamentary British Colony of Bermuda…» mid-p206; KM#107 CENT Copper Plated Zinc с NUMERIC mintages (1 600 000 и т.д.) → правило r47 (precious ИЛИ Subject), НЕ mintage (как в Bangladesh). Хедеры «BERMUDA 205/206/207» — фильтровать.
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / Canada 72 / USA 12 circulating / Germany 15 gaps — document-only.
+
 
 ## Completed This Round (round 49)
 
