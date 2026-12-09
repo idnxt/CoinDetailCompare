@@ -1,8 +1,57 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** BRITISH VIRGIN ISLANDS из SCOWC text-layer, p220–234 → **12420/13106 (94%)**, 87 стран, integrity 0 (round 59 — последняя закоммиченная)
-**Статус сессии:** Round 59 завершён (**BRITISH VIRGIN ISLANDS**, 288 записей = 47 оборотных + 241 памятных). Секция = p220–234 (печатная 219–232), самый крупный раунд с r47. START = интро «The Colony of the Virgin Islands…» + «BRITISH COLONY»/«STANDARD COINAGE» (mid-p220); END = Brunei-интро «Negara Brunei Darussalam…» (p234). **Классификация по правилу r47**: circ=47 (Cu-Ni ×37 incl. KM#A475, Nickel KM#449, Bronze ×2, Titanium ×4, Cu-Ni gilt); comm=241 (precious ИЛИ genuine Subject — 64 тем). Ключевые решения: bi/tri-metallic титановые сплавы → constituents_ru в source-order + «триметалл»; дробные номиналы 1.50/2.50 DOLLAR → ru «1,50 доллара» (запятая + gen.sg); A-префикс refs (KM#A474/A475) — genuine SCOWC convention; fake-марки KM#341/341a из MINT/PROOF SETS отброшены DENOM_KEEP_RE. Следующий кандидат: BRUNEI (печатная 233, PDF p234+, интро «Negara Brunei Darussalam…» + «SULTANATE»/«DECIMAL COINAGE», SEN/DOLLARS, Sultan Hassanal Bolkiah).
+**Round:** BRUNEI из SCOWC text-layer, p234–235 → **12444/13130 (94%)**, 88 стран, integrity 0 (round 60 — последняя закоммиченная)
+**Статус сессии:** Round 60 завершён (**BRUNEI**, 24 записи = 7 оборотных + 17 памятных). Секция = p234–235 (печатная 233–234). START = Brunei-интро «Negara Brunei Darussalam…» + «SULTANATE»/«DECIMAL COINAGE» (100 Sen = 1 Dollar Ringgit); END = Bulgaria-интро «The Republic of Bulgaria…». **Классификация по правилу r47**: circ=7 (Copper Clad Steel KM#34, Brass KM#34b, Cu-Ni ×5 incl. KM#77 w/o Subject); comm=17 (precious ИЛИ genuine Subject — 6 тем). Ключевые решения: «2 1/2 DOLLAR» → ru «2 1/2 доллара» (дробь verbatim + gen.sg, прецедент libya/greatbritain); SEN несклоняемо («5 сен»). PROOF SETS-таблица инертна («KM#77-78» без пробела после #). Следующий кандидат: BULGARIA (печатная 234, PDF p235+, интро «The Republic of Bulgaria…», lev/stotinka).
+
+## Completed This Round (round 60)
+
+### ✅ Round 60: BRUNEI из SCOWC 2001-Date (text-layer, НЕ OCR) → **12444/13130 (94%)**, 88 стран, integrity 0 — 24 записи (7 оборотных + 17 памятных)
+
+**Выбор кандидата:** BRUNEI (pdf p234–235, печатная 233–234) — следующий по порядку страниц после BVI.
+
+**Границы:**
+- **START** = Brunei-интро «Negara Brunei Darussalam (Brunei, Adobe of Peace)…» + heading-block «SULTANATE»/«DECIMAL COINAGE» (100 Sen = 1 Dollar Ringgit). Running-header «234 BRUNEI» — NOISE_RE фильтрует (обе альтернативы).
+- **END** = Bulgaria-интро «The Republic of Bulgaria, formerly the Peoples Republic…» (p235).
+- **PROOF SETS-таблица Brunei инертна**: «KM#77-78», «KM80-82» — нет пробела после # → STRICT_RE `KM#\s+` не срабатывает; dropped=0 ✓.
+- Итог: **24 Brunei-чанков** (KM#34–A88), years 2001–2013, ambiguous=0.
+
+**Классификация (правило r47 — precious ИЛИ genuine Subject):**
+- **circ=7**: Copper Clad Steel ×1 (KM#34 SEN → «сталь, плакированная медью», прецедент andorra), Brass ×1 (KM#34b → «латунь»), Cu-Ni ×5 (KM#35/36/37/38 SEN + KM#77 3 DOLLARS w/o Subject). EXPECTED_CIRC — точное множество из 7 refs.
+- **comm=17**: precious silver/gold ИЛИ genuine Subject. Rule-check assert: каждый non-circ чанк precious ИЛИ имеет Subject/Series ✓.
+
+**КЛЮЧЕВЫЕ решения раунда:**
+1. **«2 1/2 DOLLAR» (KM#93, 0.999 Silver)** — ru_denom: дробь verbatim + gen.singular → «2 1/2 доллара»; en «2 1/2 dollar». Прецедент libya/greatbritain («1/2 динара», «1/2 соверена») — консервативно, без символа ½.
+2. **SEN несклоняемо** («5 SEN» → «5 сен», bare «SEN» → «сен») — консервативная конвенция для неопределённых иностранных единиц (cf. центаво/боливиано); прецедента «сен» в закоммиченных данных нет (mexico = «сентаво»).
+3. **Доллар masc-склонение regular**: доллар/доллара/долларов («2 доллара», «10 долларов», «1000 долларов»); bare «DOLLAR» → «доллар». en = verbatim lowercased.
+4. **A-префикс KM#A88** (1000 DOLLARS, 0.9999 Gold, Sultan 60th Birthday) — genuine SCOWC convention; STRICT_RE `[A-Z]?\d+` захватывает ✓.
+
+**Темы (6 unique):** Sultan Hassanal Bolkiah — 60th Birthday ×4 (KM#86/87/88/A88), 25 Years of Independence ×3 (KM#92/93/94), 20th Anniversary of Independence ×3 (KM#80/81/82), Royal Wedding ×3 (KM#83/84/85), ASEAN 2013 Presidency ×3 (KM#89/90/91), Commonwealth Finance Ministers' Meeting ×1 (KM#78). Все 17 comm имеют темы → series_en delta +17.
+
+**Металлы (ru/en):** Cu-Ni «медно-никелевый сплав (мельхиор)» ×12, silver «серебро» ×6 (0.999), gold «золото» ×5 (0.999/0.9999), Copper Clad Steel ×1 («сталь, плакированная медью»), Brass ×1 («латунь»). en = source verbatim («0.999 Silver», «0.9999 Gold», «Copper Clad Steel», «Brass»).
+
+**Годы:** 2001–2013; оборотные с неразрывными списками (KM#34: '2001, 2002, 2004, 2005, 2006' — format_years comma-list). U+00C0/U+00BF leaks = 0. bad-empty = 0.
+
+**Manual validation: 0 skip-артефактов, 0 overrides.** Probe (_r60_probe_brunei.py): denom/metal-распределения сходятся точно; spot-check raw-дампа KM#77/78/83/91/93/A88 подтверждён. БЕЗ Rev-enrichment (r41).
+
+**`brunei.json`** (24 записи: **7 оборотных + 17 памятных**). Тиражи не хранятся → notes='' у всех; mints=[]; series/series_en = 6 тем.
+
+**Валидация (`_r60_build_brunei.py`):** BRUNEI circ=7/comm=17 (MATCH с probe); EXPECTED_CIRC — 7 refs точное множество; chunks=24; dropped=[] assert; rule-check (non-circ ⇒ precious ИЛИ Subject); ambiguous={}; leaks=0; bad-empty=0; JSON re-parse OK.
+
+**Покрытие:** 12420/13106 (94%, 87 стран) → **+24 записи = 12444/13130 (94%), 88 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only, const). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=88 entries=13130 errors=0` (en-поля: nominal=12758, series=7098, metal=11904), exit=0. Дельты согласованы: +24 entries/nominal_en/metal_en, **+17 series_en** (= все 17 comm с темами), +1 страна. Файл скопирован в bin-копии справочников (по 88 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **12444/13130 = 94%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **BULGARIA (печатная 234, PDF p235+)**: следующий кандидат. Интро «The Republic of Bulgaria…»; lev/stotinka; Sofia Mint. В секции уже видны Subject-темы (Bulgaria in the EU, Bulgarian Artists — Pencho Slaveikov/Elin Pelin, Birth - Apostol Karamitev, Bulgarian Crafts). END = Burkina Faso-интро.
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / Canada 72 / USA 12 circulating / Germany 15 gaps — document-only.
+
 
 ## Completed This Round (round 59)
 
