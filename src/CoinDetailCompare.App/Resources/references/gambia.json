@@ -1,0 +1,46 @@
+{
+  "issuer": "gambia",
+  "issuer_ru": "Гамбия",
+  "issuer_en": "Gambia",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, стр. 583"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "50 бутутов",
+      "nominal_en": "50 bututs",
+      "years": "2008, 2011",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Plated Steel",
+      "catalog_numbers": "KM# 58a",
+      "notes": ""
+    },
+    {
+      "nominal": "даласи",
+      "nominal_en": "dalasi",
+      "years": "2008, 2011",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Plated Steel",
+      "catalog_numbers": "KM# 59a",
+      "notes": ""
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "даласи",
+      "nominal_en": "dalasi",
+      "series": "7th Conference of the African Union in Banjul",
+      "series_en": "7th Conference of the African Union in Banjul",
+      "years": "2006",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "Gold",
+      "catalog_numbers": "KM# 72",
+      "notes": ""
+    }
+  ],
+  "unstructured_notes": ""
+}

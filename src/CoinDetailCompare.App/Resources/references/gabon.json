@@ -1,0 +1,273 @@
+{
+  "issuer": "gabon",
+  "issuer_ru": "Габон",
+  "issuer_en": "Gabon",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, стр. 583"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [],
+  "commemorative": [
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2012",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 18",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2012",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 19",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2012",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 20",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2012",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 21",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "years": "2012",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 22",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков CFA",
+      "nominal_en": "1000 francs CFA",
+      "series": "65th Anniversary - Springbock on South African Coinage",
+      "series_en": "65th Anniversary - Springbock on South African Coinage",
+      "years": "2012",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 15.1",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков CFA",
+      "nominal_en": "1000 francs CFA",
+      "series": "65th Anniversary - Springbock on South African Coinage",
+      "series_en": "65th Anniversary - Springbock on South African Coinage",
+      "years": "2012",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 15.2",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков CFA",
+      "nominal_en": "1000 francs CFA",
+      "series": "65th Anniversary - Springbock on South African Coinage",
+      "series_en": "65th Anniversary - Springbock on South African Coinage",
+      "years": "2012",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 15.3",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков CFA",
+      "nominal_en": "1000 francs CFA",
+      "series": "65th Anniversary - Springbock on South African Coinage",
+      "series_en": "65th Anniversary - Springbock on South African Coinage",
+      "years": "2012",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 15.4",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков CFA",
+      "nominal_en": "1000 francs CFA",
+      "series": "65th Anniversary - Springbock on South African Coinage",
+      "series_en": "65th Anniversary - Springbock on South African Coinage",
+      "years": "2012",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 15.5",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков CFA",
+      "nominal_en": "1000 francs CFA",
+      "years": "2013",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 26.1",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков CFA",
+      "nominal_en": "1000 francs CFA",
+      "years": "2013",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 26.2",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков CFA",
+      "nominal_en": "1000 francs CFA",
+      "years": "2013",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 30",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков CFA",
+      "nominal_en": "1000 francs CFA",
+      "years": "2015",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 34.1",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков CFA",
+      "nominal_en": "1000 francs CFA",
+      "years": "2015",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 34.2",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков CFA",
+      "nominal_en": "1000 francs CFA",
+      "years": "2016",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 38.1",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков CFA",
+      "nominal_en": "1000 francs CFA",
+      "years": "2016",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 38.2",
+      "notes": ""
+    },
+    {
+      "nominal": "2000 франков CFA",
+      "nominal_en": "2000 francs CFA",
+      "years": "2012",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# A21",
+      "notes": ""
+    },
+    {
+      "nominal": "2000 франков CFA",
+      "nominal_en": "2000 francs CFA",
+      "years": "2012",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 23",
+      "notes": ""
+    },
+    {
+      "nominal": "2000 франков CFA",
+      "nominal_en": "2000 francs CFA",
+      "years": "2013",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 27",
+      "notes": ""
+    },
+    {
+      "nominal": "2000 франков CFA",
+      "nominal_en": "2000 francs CFA",
+      "years": "2013",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 31.1",
+      "notes": ""
+    },
+    {
+      "nominal": "2000 франков CFA",
+      "nominal_en": "2000 francs CFA",
+      "years": "2013",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 31.2",
+      "notes": ""
+    },
+    {
+      "nominal": "5000 франков CFA",
+      "nominal_en": "5000 francs CFA",
+      "years": "2012",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 24",
+      "notes": ""
+    },
+    {
+      "nominal": "5000 франков CFA",
+      "nominal_en": "5000 francs CFA",
+      "years": "2013",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 32",
+      "notes": ""
+    },
+    {
+      "nominal": "10000 франков CFA",
+      "nominal_en": "10000 francs CFA",
+      "years": "2012",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 25",
+      "notes": ""
+    }
+  ],
+  "unstructured_notes": ""
+}
