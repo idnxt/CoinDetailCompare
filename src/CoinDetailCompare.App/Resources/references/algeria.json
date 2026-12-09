@@ -1,0 +1,18 @@
+{
+ "issuer": "Algeria",
+ "issuer_ru": "Алжир",
+ "issuer_en": "Algeria",
+ "sources": [
+  "https://commons.wikimedia.org/wiki/Category%3ACoins_of_Algeria"
+ ],
+ "notes": "Автоматически из Wikimedia Commons: номиналы/годы из названий категорий и файлов; ссылки аверс/реверс — только при явных маркерах сторон.",
+ "circulating": [
+  {
+   "nominal": "5 asper",
+   "years": "1839",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_Asper_-_Abdel_Kader_-_1255_%281839%29_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_Asper_-_Abdel_Kader_-_1255_%281839%29_reverse.jpg"
+  }
+ ],
+ "wikidata": "Q262"
+}

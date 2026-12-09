@@ -1,0 +1,33 @@
+{
+ "issuer": "Argentina",
+ "issuer_ru": "Аргентина",
+ "issuer_en": "Argentina",
+ "sources": [
+  "https://commons.wikimedia.org/wiki/Category%3ACoins_of_Argentina"
+ ],
+ "notes": "Автоматически из Wikimedia Commons: номиналы/годы из названий категорий и файлов; ссылки аверс/реверс — только при явных маркерах сторон.",
+ "circulating": [
+  {
+   "nominal": "2 centavos",
+   "years": "1890",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Obverse_of_2_centavos_1890%2C_Argentina.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reverse_of_2_centavos_1890%2C_Argentina.jpg",
+   "catalog_numbers": "KM# 33"
+  }
+ ],
+ "wikidata": "Q414",
+ "commemorative": [
+  {
+   "nominal": "",
+   "years": "1966",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1956-1969_M_0000010-00-A_1966_Sesquicentenario_de_la_Independencia_23mm_Acero_revestido_en_N%C3%ADquel.jpg",
+   "series": "Sesquicentenario de la Independencia"
+  },
+  {
+   "nominal": "",
+   "years": "1968",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1956-1969_M_0000025-00-A_1968_Centenario_de_la_asunci%C3%B3n_presidencial_Domingo_Faustino_Sarmiento_26mm_Acero_revestido_en_N%C3%ADquel.jpg",
+   "series": "Centenario de la Asunción"
+  }
+ ]
+}

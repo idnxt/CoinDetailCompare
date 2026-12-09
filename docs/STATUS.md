@@ -1,9 +1,22 @@
 # CoinDetailCompare — Status Report
 
-**Date:** 2026-12-08  
-**Round:** Wikimedia Commons obverse/reverse image links + RU circulating roots (round 5)
+**Date:** 2026-12-09  
+**Round:** Krause catalog_numbers fill + full-country Commons crawl (round 6)
 
 ## Completed This Round
+
+### ✅ Round 6: Krause catalog numbers (`tools/catpdfs/`)
+- **Sources**: three SCOWC volumes (Standard Catalog of World Coins) extracted to page-by-page text — `scowc_1801_1900`, `scowc_1901_2000`, `scowc_2001_p` (~84k entries, 530 countries). CWC volume parsed but EXCLUDED from matching (unreliable date tables — era-predecessor years for euro denominations).
+- **Parser** (`_parse_scowc.py`): multi-prefix refs preserved as-is (KM# Krause, C# Craig pre-reform Russian, Y# Yakushkin Russian Empire); country attribution via repeated-header detection; denomination from standalone CAPS section headers (USA CENT/DIME/QUARTER/HALF DOLLAR/DOLLAR); `commemorative` flag from literal "Subject:"/"Series:" token (Krause marks thematic series); design-description denoms (ObvDesc:/Reverse:) rejected.
+- **Matcher** (`_match_krause.py`): group-aware (circulating entries search only non-Subject catalog records; commemoratives search all), per-(volume,ref) dedup (same KM#/Y# across volumes = different coins, dates not merged), strict USA denom-section cent-value matching, exact unit-lookup priority, bare-unit denom=1.0, commemorative broad-span guard (bullion/type coins like Silver Eagle excluded from specific-issue matching).
+- **Apply** (`_apply_krause.py`): only EXACT matches (unique candidate with year overlap); multi-nominal garbage and duplicate-ref collisions dropped (need manual design review). Format: `catalog_numbers` string appended, source prefix preserved ("KM# 997", "Y# 303", "C# 151.3").
+- **Result**: 279 catalog numbers applied across 34 catalogs (euro circulating series + Russia/SSSR/Ukraine Y#/KM# refs verified with year overlap). Manual spot-validation via raw PDF text probes (russia Y#833 copper-nickel circ vs Y#760 silver commem; sssr 50 копеек→50 KOPEKS not KOPEK; usa 10 центов→DIME not CENT; Presidential $1 mismatch excluded). dup_ref collisions deferred (russia Y#834 ×7, ukraine KM#789 ×25, etc.).
+- **Tests**: Release build clean (0 errors); xaml-smoke `ReferenceWindow OK countries=39 entries=2896 errors=0`; all 39 reference JSONs pass integrity check.
+
+### ✅ Round 6: full-country Commons crawl (in progress)
+- Single-instance crawler (`tools/refcrawl/commons_images.py`, gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0) processing all ~308 country categories under `Category:Coins by country of origin`; incremental per-country validation; cache `_commons_cache.json` reusable.
+
+## Completed This Round (round 5)
 
 ### ✅ Round 5: obverse/reverse image links from Wikimedia Commons (`tools/refcrawl/commons_images.py`)
 - **C# plumbing**: `ReferenceEntry.ObverseUrl`/`ReverseUrl` parsed from `obverse_url`/`reverse_url` keys in reference JSONs (single parse path in `ReferenceCatalogService`). Display functionality NOT implemented yet — links are stored only, per task requirement.
@@ -89,5 +102,5 @@
 
 ---
 
-**Current HEAD:** 1870571 (round 5: Commons obverse/reverse image links)  
+**Current HEAD:** (round 6: Krause catalog_numbers fill + full-country Commons crawl)  
 **Backend status:** running (health OK: cuda, vit-h-plus-16)  

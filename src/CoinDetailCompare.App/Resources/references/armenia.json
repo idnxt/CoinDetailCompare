@@ -1,0 +1,128 @@
+{
+ "issuer": "Armenia",
+ "issuer_ru": "Армения",
+ "issuer_en": "Armenia",
+ "sources": [
+  "https://commons.wikimedia.org/wiki/Category%3ACoins_of_Armenia"
+ ],
+ "notes": "Ручная валидация раунда 6 (Commons): музейные номера/марки/диапазоны дат удалены; юбилейные монеты вынесены в commemorative; авто-дозаполнение отключено.",
+ "circulating": [
+  {
+   "nominal": "5 dram",
+   "years": "1998",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_5_dram_Ag_1998_Valuta_a.png",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_5_dram_Ag_1998_Valuta_b.png"
+  },
+  {
+   "nominal": "10 dram",
+   "years": "1998",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_10_dram_Ag_1998_Spitak_a.png",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_10_dram_Ag_1998_Spitak_b.png"
+  },
+  {
+   "nominal": "25 dram",
+   "years": "1994",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_25_dram_Ag_1994_Apricot_a.png",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_25_dram_Ag_1994_Artsakh_b.png",
+   "catalog_numbers": "KM# 59"
+  },
+  {
+   "nominal": "50 dram",
+   "years": "2012",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM-2012-50dram-Yerevan.png"
+  },
+  {
+   "nominal": "75 dram",
+   "years": "2020",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_75_dram_Ag_2020_Victory_75_a.png",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_75_dram_Ag_2020_Victory_75_b.png"
+  },
+  {
+   "nominal": "100 dram",
+   "years": "1996, 1997, 1998, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2017, 2019, 2020, 2023",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_100_dram_Ag_1996_Chess_a.png",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_100_dram_Ag_2001_Council_b.png"
+  },
+  {
+   "nominal": "200 dram",
+   "years": "1999",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_200_dram_Ag_1999_Pushkin_a.png",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_200_dram_Ag_1999_Pushkin_b.png",
+   "catalog_numbers": "KM# 100"
+  },
+  {
+   "nominal": "500 dram",
+   "years": "1995, 2001, 2011",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_500_dram_Ag_1995_all_a.png",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_500_dram_Ag_1995_Cilicia_b.png",
+   "catalog_numbers": "KM# 210"
+  },
+  {
+   "nominal": "1000 dram",
+   "years": "1994, 1998, 2003, 2006, 2008, 2009, 2010, 2011, 2012, 2017, 2019, 2020, 2021, 2022, 2023",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_1000_dram_Ag_1994_Banknote_a.png",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_1000_dram_Ag_2017_Army_25_b.png"
+  },
+  {
+   "nominal": "5 dram",
+   "years": "1994",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_dram_1994%2C_Armenia_%28obverse%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_dram_1994%2C_Armenia_%28reverse%29.jpg"
+  },
+  {
+   "nominal": "100 dram",
+   "years": "2003",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_2003_100_dram_a.png",
+   "catalog_numbers": "KM# 95"
+  },
+  {
+   "nominal": "5000 dram",
+   "years": "1999, 2005, 2006, 2007, 2008, 2016, 2017, 2018, 2021",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_5000_dram_Ag_1999_all_a.png",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_5000_dram_Ag_2008_Valuta_b.PNG"
+  },
+  {
+   "nominal": "10000 dram",
+   "years": "1998, 2002, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2017, 2019, 2020, 2022",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_10000_dram_Au_2007_Shushi_a.png",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_10000_dram_Au_2017_Army_25_b.png"
+  },
+  {
+   "nominal": "25000 dram",
+   "years": "1997",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_25000_dram_Au_1997_Anahit_a.png",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_25000_dram_Au_1997_Anahit_b.png"
+  },
+  {
+   "nominal": "100000 dram",
+   "years": "1999",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_100000_dram_Au_1999_Noy_a.png",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_100000_dram_Au_1999_Noy_b.png",
+   "catalog_numbers": "KM# 102"
+  }
+ ],
+ "wikidata": "Q399",
+ "commemorative": [
+  {
+   "nominal": "100 dram",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D0%BE%D0%BD%D0%B5%D1%82%D0%B0_%D0%BF%D0%BE%D1%81%D0%B2%D1%8F%D1%89%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_100-%D0%BB%D0%B5%D1%82%D0%B8%D1%8E_%D1%81%D0%BE_%D0%B4%D0%BD%D1%8F_%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F_%D0%90%D1%80%D0%B0%D0%BC%D0%B0_%D0%A5%D0%B0%D1%87%D0%B0%D1%82%D1%83%D1%80%D1%8F%D0%BD%D0%B0_100_%D0%B4%D1%80%D0%B0%D0%BC%D0%BE%D0%B2_front.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D0%BE%D0%BD%D0%B5%D1%82%D0%B0_%D0%BF%D0%BE%D1%81%D0%B2%D1%8F%D1%89%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_100-%D0%BB%D0%B5%D1%82%D0%B8%D1%8E_%D1%81%D0%BE_%D0%B4%D0%BD%D1%8F_%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F_%D0%90%D1%80%D0%B0%D0%BC%D0%B0_%D0%A5%D0%B0%D1%87%D0%B0%D1%82%D1%83%D1%80%D1%8F%D0%BD%D0%B0_100_%D0%B4%D1%80%D0%B0%D0%BC%D0%BE%D0%B2_back.jpg",
+   "years": "",
+   "series": "100-летие со дня рождения А. Хачатуряна"
+  },
+  {
+   "nominal": "1000 dram",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D0%BE%D0%BD%D0%B5%D1%82%D0%B0_%C2%AB%D0%A1%D0%B2%D1%8F%D1%82%D0%BE%D0%B5_%D0%BA%D0%BE%D0%BF%D1%8C%D1%91%C2%BB%2C_%D1%81%D0%B5%D1%80%D0%B8%D1%8F_%C2%AB%D0%A0%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8_%D0%AD%D1%87%D0%BC%D0%B8%D0%B0%D0%B4%D0%B7%D0%B8%D0%BD%D0%B0%C2%BB%2C_1000_%D0%B4%D1%80%D0%B0%D0%BC%D0%BE%D0%B2._%D0%9B%D0%B8%D1%86%D0%B5%D0%B2%D0%B0%D1%8F_%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D0%B0--moneymuseum-by.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D0%BE%D0%BD%D0%B5%D1%82%D0%B0_%C2%AB%D0%A1%D0%B2%D1%8F%D1%82%D0%BE%D0%B5_%D0%BA%D0%BE%D0%BF%D1%8C%D1%91%C2%BB%2C_%D1%81%D0%B5%D1%80%D0%B8%D1%8F_%C2%AB%D0%A0%D0%B5%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B8_%D0%AD%D1%87%D0%BC%D0%B8%D0%B0%D0%B4%D0%B7%D0%B8%D0%BD%D0%B0%C2%BB%2C_1000_%D0%B4%D1%80%D0%B0%D0%BC%D0%BE%D0%B2._%D0%9E%D0%B1%D0%BE%D1%80%D0%BE%D1%82%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D0%B0--moneymuseum-by.jpg",
+   "years": "",
+   "series": "Святое копьё (серия «Реликвии Эчмиадзина»)"
+  },
+  {
+   "nominal": "30100 dram",
+   "years": "2020",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_30100_dram_Ag_2020_Mother_Cathedral_a.png",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM_30100_dram_Ag_2020_Mother_Cathedral_b.png",
+   "series": "Материнский собор Святого Эчмиадзина"
+  }
+ ]
+}

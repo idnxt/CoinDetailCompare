@@ -1,0 +1,17 @@
+{
+ "issuer": "Abbasid Caliphate",
+ "issuer_ru": "",
+ "issuer_en": "Abbasid Caliphate",
+ "sources": [
+  "https://commons.wikimedia.org/wiki/Category%3AAbbasid_coins"
+ ],
+ "notes": "Автоматически из Wikimedia Commons: номиналы/годы из названий категорий и файлов; ссылки аверс/реверс — только при явных маркерах сторон.",
+ "circulating": [
+  {
+   "nominal": "",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abbasid_silver_dirham_in_the_name_of_abu_Muslim_struck_at_Marv_in_AH_132_%28749-50%29%2C_The_David_Collection%2C_Copenhagen_%2836241672762%29.jpg",
+   "series": "Dirham"
+  }
+ ],
+ "wikidata": "Q12536"
+}

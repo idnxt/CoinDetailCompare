@@ -61,7 +61,7 @@
     "НБУ"
    ],
    "metal": "нейзильбер; серебро",
-   "catalog_numbers": "",
+   "catalog_numbers": "KM# 124",
    "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.5"
   },
   {
@@ -83,7 +83,7 @@
     "НБУ"
    ],
    "metal": "Золото; нейзильбер; серебро",
-   "catalog_numbers": "",
+   "catalog_numbers": "KM# 125",
    "notes": "Исполнения: серебро, золото, нейзильбер; КМ: КМ.5.7"
   },
   {
@@ -391,7 +391,7 @@
     "НБУ"
    ],
    "metal": "нейзильбер; серебро",
-   "catalog_numbers": "",
+   "catalog_numbers": "KM# 527",
    "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.67"
   },
   {
@@ -589,7 +589,7 @@
     "НБУ"
    ],
    "metal": "Золото; нейзильбер; серебро",
-   "catalog_numbers": "",
+   "catalog_numbers": "KM# 706",
    "notes": "Исполнения: серебро, золото, нейзильбер"
   },
   {
@@ -1194,7 +1194,7 @@
     "НБУ"
    ],
    "metal": "Золото",
-   "catalog_numbers": "",
+   "catalog_numbers": "KM# 597",
    "notes": "Исполнения: золото"
   },
   {
@@ -1293,7 +1293,7 @@
     "НБУ"
    ],
    "metal": "серебро",
-   "catalog_numbers": "",
+   "catalog_numbers": "KM# 34",
    "notes": "Исполнения: серебро"
   },
   {
@@ -3559,7 +3559,7 @@
     "НБУ"
    ],
    "metal": "нейзильбер; серебро",
-   "catalog_numbers": "",
+   "catalog_numbers": "KM# 412",
    "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.49"
   },
   {
@@ -3570,7 +3570,7 @@
     "НБУ"
    ],
    "metal": "нейзильбер; серебро",
-   "catalog_numbers": "",
+   "catalog_numbers": "KM# 414",
    "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.50"
   },
   {
@@ -4538,7 +4538,7 @@
     "НБУ"
    ],
    "metal": "Золото; серебро",
-   "catalog_numbers": "",
+   "catalog_numbers": "KM# 199",
    "notes": "Исполнения: серебро, золото"
   },
   {
@@ -4560,7 +4560,7 @@
     "НБУ"
    ],
    "metal": "Золото",
-   "catalog_numbers": "",
+   "catalog_numbers": "KM# 426",
    "notes": "Исполнения: золото"
   },
   {
@@ -4571,7 +4571,7 @@
     "НБУ"
    ],
    "metal": "Золото",
-   "catalog_numbers": "",
+   "catalog_numbers": "KM# 471",
    "notes": "Исполнения: золото"
   },
   {
@@ -4637,7 +4637,7 @@
     "НБУ"
    ],
    "metal": "нейзильбер; серебро",
-   "catalog_numbers": "",
+   "catalog_numbers": "KM# 734",
    "notes": "Исполнения: серебро, нейзильбер"
   },
   {
@@ -6089,7 +6089,7 @@
     "НБУ"
    ],
    "metal": "Золото",
-   "catalog_numbers": "",
+   "catalog_numbers": "KM# 345",
    "notes": "Исполнения: золото"
   },
   {
@@ -6456,39 +6456,6 @@
    "notes": "Исполнения: биметалл из драгоценных металлов"
   },
   {
-   "nominal": "540 гривень",
-   "series": "Прочие монеты",
-   "years": "2017",
-   "mints": [
-    "НБУ"
-   ],
-   "metal": "Інший (банкнота)",
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "1080 гривень",
-   "series": "Прочие монеты",
-   "years": "2017",
-   "mints": [
-    "НБУ"
-   ],
-   "metal": "Інший (банкнота)",
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "180 гривень",
-   "series": "Прочие монеты",
-   "years": "2017",
-   "mints": [
-    "НБУ"
-   ],
-   "metal": "Інший (банкнота)",
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
    "nominal": "500 гривень",
    "series": "Прочие монеты",
    "years": "2017",
@@ -6551,28 +6518,6 @@
     "НБУ"
    ],
    "metal": "нейзильбер",
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Прочие монеты",
-   "years": "2017",
-   "mints": [
-    "НБУ"
-   ],
-   "metal": "Інший (банкнота)",
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Прочие монеты",
-   "years": "2017",
-   "mints": [
-    "НБУ"
-   ],
-   "metal": "Інший (банкнота)",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -6616,28 +6561,6 @@
    "mints": [
     "НБУ"
    ],
-   "metal": "Інший (банкнота)",
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Прочие монеты",
-   "years": "2018",
-   "mints": [
-    "НБУ"
-   ],
-   "metal": "Не вказується (набір)",
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Прочие монеты",
-   "years": "2018",
-   "mints": [
-    "НБУ"
-   ],
    "metal": "серебро",
    "catalog_numbers": "",
    "notes": ""
@@ -6650,28 +6573,6 @@
     "НБУ"
    ],
    "metal": "серебро",
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "20 гривень",
-   "series": "Прочие монеты",
-   "years": "2018",
-   "mints": [
-    "НБУ"
-   ],
-   "metal": "Інший (банкнота)",
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "20 гривень",
-   "series": "Прочие монеты",
-   "years": "2018",
-   "mints": [
-    "НБУ"
-   ],
-   "metal": "Інший (банкнота)",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -6694,17 +6595,6 @@
     "НБУ"
    ],
    "metal": "нейзильбер",
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Прочие монеты",
-   "years": "2019",
-   "mints": [
-    "НБУ"
-   ],
-   "metal": "Не вказується (набір)",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -6720,28 +6610,6 @@
    "notes": ""
   },
   {
-   "nominal": "",
-   "series": "Прочие монеты",
-   "years": "2020",
-   "mints": [
-    "НБУ"
-   ],
-   "metal": "Інший (банкнота)",
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "18,6 гривны",
-   "series": "Прочие монеты",
-   "years": "2020",
-   "mints": [
-    "НБУ"
-   ],
-   "metal": "Не вказується (набір)",
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
    "nominal": "200 гривень",
    "series": "Прочие монеты",
    "years": "2021",
@@ -6753,28 +6621,6 @@
    "notes": ""
   },
   {
-   "nominal": "500 гривень",
-   "series": "Прочие монеты",
-   "years": "2021",
-   "mints": [
-    "НБУ"
-   ],
-   "metal": "Інший (банкнота)",
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "100 гривень",
-   "series": "Прочие монеты",
-   "years": "2021",
-   "mints": [
-    "НБУ"
-   ],
-   "metal": "Інший (банкнота)",
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
    "nominal": "",
    "series": "Прочие монеты",
    "years": "2021",
@@ -6782,17 +6628,6 @@
     "НБУ"
    ],
    "metal": "нейзильбер",
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "18,6 гривны",
-   "series": "Прочие монеты",
-   "years": "2021",
-   "mints": [
-    "НБУ"
-   ],
-   "metal": "Не вказується (набір)",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -6819,28 +6654,6 @@
    "notes": ""
   },
   {
-   "nominal": "20 гривень",
-   "series": "Прочие монеты",
-   "years": "2021",
-   "mints": [
-    "НБУ"
-   ],
-   "metal": "Інший (банкнота)",
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "200 гривень",
-   "series": "Прочие монеты",
-   "years": "2021",
-   "mints": [
-    "НБУ"
-   ],
-   "metal": "Інший (банкнота)",
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
    "nominal": "",
    "series": "Прочие монеты",
    "years": "2021",
@@ -6848,94 +6661,6 @@
     "НБУ"
    ],
    "metal": "нейзильбер",
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "50 гривень",
-   "series": "Прочие монеты",
-   "years": "2021",
-   "mints": [
-    "НБУ"
-   ],
-   "metal": "Інший (банкнота)",
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "1000 гривень",
-   "series": "Прочие монеты",
-   "years": "2021",
-   "mints": [
-    "НБУ"
-   ],
-   "metal": "Інший (банкнота)",
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Прочие монеты",
-   "years": "2022",
-   "mints": [
-    "НБУ"
-   ],
-   "metal": "нейзильбер",
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "1870 гривень",
-   "series": "Прочие монеты",
-   "years": "2022",
-   "mints": [
-    "НБУ"
-   ],
-   "metal": "Інший (банкнота)",
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "1870 гривень",
-   "series": "Прочие монеты",
-   "years": "2022",
-   "mints": [
-    "НБУ"
-   ],
-   "metal": "Інший (банкнота)",
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "90 гривень",
-   "series": "Прочие монеты",
-   "years": "2022",
-   "mints": [
-    "НБУ"
-   ],
-   "metal": "Не вказується (набір)",
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "",
-   "series": "Прочие монеты",
-   "years": "2022",
-   "mints": [
-    "НБУ"
-   ],
-   "metal": "нейзильбер",
-   "catalog_numbers": "",
-   "notes": ""
-  },
-  {
-   "nominal": "400 гривень",
-   "series": "Прочие монеты",
-   "years": "2022",
-   "mints": [
-    "НБУ"
-   ],
-   "metal": "Не вказується (набір)",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -6995,13 +6720,24 @@
    "notes": ""
   },
   {
-   "nominal": "500 гривень",
+   "nominal": "",
    "series": "Прочие монеты",
    "years": "2022",
    "mints": [
     "НБУ"
    ],
-   "metal": "Інший (банкнота)",
+   "metal": "нейзильбер",
+   "catalog_numbers": "",
+   "notes": ""
+  },
+  {
+   "nominal": "",
+   "series": "Прочие монеты",
+   "years": "2022",
+   "mints": [
+    "НБУ"
+   ],
+   "metal": "нейзильбер",
    "catalog_numbers": "",
    "notes": ""
   },
@@ -8179,7 +7915,7 @@
     "НБУ"
    ],
    "metal": "серебро",
-   "catalog_numbers": "",
+   "catalog_numbers": "KM# 524",
    "notes": "Исполнения: серебро"
   },
   {
@@ -8212,7 +7948,7 @@
     "НБУ"
    ],
    "metal": "серебро",
-   "catalog_numbers": "",
+   "catalog_numbers": "KM# 564",
    "notes": "Исполнения: серебро"
   },
   {

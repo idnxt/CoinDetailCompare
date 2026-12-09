@@ -1,0 +1,40 @@
+{
+ "issuer": "Afghanistan",
+ "issuer_ru": "Афганистан",
+ "issuer_en": "Afghanistan",
+ "sources": [
+  "https://commons.wikimedia.org/wiki/Category%3ACoins_of_Afghanistan"
+ ],
+ "notes": "Ручная валидация раунда 6 (Commons): мусорные номиналы-даты/музейные номера удалены вручную; авто-дозаполнение отключено.",
+ "circulating": [
+  {
+   "nominal": "1 afghan",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_Afghan_Afghanis_Obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_Afghan_Afghanis_Reverse.jpg"
+  },
+  {
+   "nominal": "2 afghan",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/2_Afghan_Afghanis_Obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/2_Afghan_Afghanis_Reverse.jpg"
+  },
+  {
+   "nominal": "5 afghan",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_Afghan_Afghanis_Obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_Afghan_Afghanis_Reverse.jpg"
+  },
+  {
+   "nominal": "50 pul",
+   "years": "1980",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/50_Pul_%281980%29_Obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/50_Pul_%281980%29_Reverse.jpg",
+   "catalog_numbers": "KM# 997"
+  },
+  {
+   "nominal": "500 afghanis",
+   "years": "1981",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Afghanistan_500_Afghanis_1981_front.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Afghanistan_500_Afghanis_1981_back.jpg"
+  }
+ ],
+ "wikidata": "Q889"
+}
