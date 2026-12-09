@@ -1,7 +1,36 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** 1 новая страна из SCOWC text-layer (niue 1079) → **6284/6970 (90%)**, 45 стран, integrity 0 (round 18)
+**Round:** 1 новая страна из SCOWC text-layer (cookislands 940) → **7224/7910 (91%)**, 46 стран, integrity 0 (round 19)
+
+## Completed This Round (round 19)
+
+### ✅ Round 19: 1 новая страна из SCOWC 2001-Date (text-layer, НЕ OCR) → **7224/7910 (91%)**, 46 стран, integrity 0
+
+**Источник:** локальный текстовый дамп `scowc_2001_p.txt` (Standard Catalog of World Coins 2001-Date, 13th ed., Krause, 2019 — встроенный текстовый слой PDF, НЕ ocrpdf; по директиве пользователя OCR-данные не используются). **COOK ISLANDS** выбрана как 2-я крупнейшая несобранная секция (`_probe_r19_s1.py`: полная карта секций; KOREA-NORTH 1055 отложена — won/chon + политические темы = выше риск; Cook Islands десятичные/NZ-доллары → проверенный decimal-подход). Границы уточнены (`_probe_r19_s3.py`): CONGO REPUBLIC → стр. 394–395, **COOK ISLANDS → стр. 396–449** (печатные 395–448, заголовок «COOK ISLANDS 395»), CREEK NATION POARCH CREEK INDIANS → стр. 450–451, CROATIA → стр. 452+. **Важно:** s1-карта секций ошибочно отнесла COOK ISLANDS к 396–450 (не распознала p450 как начало CREEK из-за заголовка «CREEK NATION 449POARCH CREEK INDIANS»); header-зонд исправил диапазон на **396–449**.
+
+**Контаминация и фильтры:** p396 начало — bleed CONGO REPUBLIC (1000/1500 FRANCS ×9), p449 конец — bleed PENNY/PENCE/COLONES, p450 CREEK NATION — COLONES-токены; все не-десятичные → отсекаются decimal-фильтром `^([\d/\.\-]+\s+)?(CENT|CENTS|DOLLAR|DOLLARS)\b`. **Критично:** p450 (CREEK NATION) имеет 2 чанка с десятичным номиналом «DOLLAR» — исключены диапазоном 396–449 (не 396–451); это убрали ровно 2 CREEK-чанка (944→942 против диапазона до 451). Итог: **942 KM#-чанков** после decimal+year-фильтра.
+
+**`cookislands.json`** (940 памятных, **0 оборотных** — belarus-style), секция SCOWC COOK ISLANDS (стр. 395–448):
+- **Оборотные (0):** Cook Islands — коллекционный эмитент, использующий новозеландскую валюту; регулярного оборота 2001–2016 нет. Кандидаты проверены вручную (`_probe_r19_s5.py`): KM#416 ($1 Copper-Nickel, фигура Tangaroa, **Scalloped**-форма, только 2003/2010, тираж «—») и KM#417 ($2, **Triangle**-форма, ступка/pestle Atiu, 2003/2010) — спец-формы = коллекционные; KM#470 ($1 Bronze-silver-plated, «Statue of Liberty and Twin Towers» / «WE WILL NEVER FORGET» = 9/11, только PF65) — памятная; центы KM#419–423 (Aluminum, 2003) и KM#756–761 (2010, баз-металлы) — однодовые сеты. Все → памятные. Пустой whitelist ⇒ 0 circulating.
+- Памятные (940): themes — Capt. James Cook центы (KM#419–423, **проверено как подлинные Cook Islands, не Congo bleed**: «Bust of Capt. James Cook», fauna), British monarchs (KM#1633 gold), Boris Pasternak (KM#1626), Ukraine Landmarks (KM#655), Hollywood Stars Marlene Dietrich (KM#1437), Five Continents / Biggest Silver Ounces of the World (KM#1506). Номиналы $1–$1000, серебро .999/.925, золото .999/.9999, палладий.
+- Переводы: цент/цента/центов, доллар/доллара/долларов; металлы (Copper-Nickel → медно-никелевый сплав (мельхиор), Aluminum → алюминий, Brass → латунь, Nickel Plated Steel → никелированная сталь, **Palladium → палладий (проба)**, Bronze silver plated → бронза, покрытый серебром). Темы (series) — на английском по источнику.
+
+**Парсинг/качество (`_r19_build_cookislands.py`, зонды `_probe_r19_s*.py`):**
+- Годы: фильтр [2001, 2018] (диапазон Cook Islands 2001–2016); stray «1961» (bleed/юбилейная ссылка) отсекается фильтром.
+- Артефакты: 2 чанка пропущено (KM#729/730 — interlocking «Martin Luther King» / «Barack Obama» серебро $5, «Note: Fits together with», **без таблицы дат** = cross-ref фрагмент).
+- Дедупликация KM#: 0 коллизий.
+- Mojibake: clean_mojibake (À→fl, ¿→fi); **0 артефактов À/¿** в файле.
+- Валидация (`_probe_r19_s6.py`): 0 структурных проблем; **0 записей без года** (чище, чем NIUE); все 940 KM# найдены в секции (page-scoped); circulating-сет пуст; spot-check сверен с raw (Capt. Cook цент, British monarchs золото, Pasternak, Ukraine Landmarks, Marlene Dietrich, Five Continents).
+- Остаточные пробелы: 2 артефакта пропущено (KM#729/730). Записей без года нет.
+
+**Покрытие:** 6284/6970 (90%, 45 стран) → **+940 записей = 7224/7910 (91%), 46 стран**, integrity 0 (`_coverage.py`). russia/sssr 100%, usa 95%. Крупнейшие остаточные пробелы: ukraine 300, canada 72, belgium 30.
+
+**xaml-smoke:** `ReferenceWindow OK countries=46 entries=7910 errors=0` (en-поля: nominal +940 → 7538, series +673 → 3651, metal +940 → 6685), exit=0. Новый файл скопирован в bin-копии справочников (`src/.../bin/.../win-x64/Resources/references` и `tools/xaml-smoke/bin/.../Resources/references`, gitignored) для проверки загрузки; при реальной сборке копируется автоматически (`ReferenceCatalogService` сканирует обе папки, хардкод-списка стран нет).
+
+### App-валидация / Crawler
+- `_coverage.py`: **7224/7910 = 91%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0); второй инстанс не запускался. OCR-данные НЕ использовались.
 
 ## Completed This Round (round 18)
 
