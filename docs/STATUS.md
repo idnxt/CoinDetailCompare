@@ -102,5 +102,5 @@
 
 ---
 
-**Current HEAD:** b6bc21f (round 6: Krause catalog_numbers fill + full-country Commons crawl)  
+**Current HEAD:** 7202e2a (round 6: Krause catalog_numbers fill + Commons crawler enhancements)  
 **Backend status:** running (health OK: cuda, vit-h-plus-16)  
