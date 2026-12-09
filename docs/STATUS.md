@@ -1,8 +1,60 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** CHILE из SCOWC text-layer, p351–352 → **14605/15291 (95%)**, 97 стран, integrity 0 (round 72 — последняя закоммиченная; новый файл, +7 записей)
-**Статус сессии:** Round 72 завершён (**CHILE**, новый файл). chile.json НЕ существовал (проверено git ls-files/Test-Path) → чистый build без merge (урок r61). **7 записей** (circ=5, comm=2): KM#231/232/228.2/219.2/219.3/236/235, PESOS, годы 2001–2015. Секция = pdf p351–352 (печатная 350–351): START = Chile-интро «The Republic of Chile, a ribbon-like country…»; END = China-интро «The Peoples Republic of China, located in eastern Asia…». Ложный header «CHINA, PEOPLES REPUBLIC 351» (L48361) ВНУТРИ секции над чилийским контентом — отфильтрован NOISE_RE (паттерн r67/r70). Классификация r47: circ=5 (base-metal w/o Subject: Aluminum ×1, Aluminum-Bronze ×4); comm=2 (KM#236/235 Bi-Metallic с Subject: Native people/Cardinal Raul Silva Henriquez). **ФИКС r72:** дефисные переносы в би-металлах («Aluminum-\nBronze» → «Aluminum- Bronze») склеиваются `-\s+`→'-' (KM#236/235) — иначе ru-перевод терял компонент («бронза» вместо «алюминиевая бронза»). Номиналы: bare PESO → явная «1 песо»; песо несклоняемое («5 песо», «100 песо»); en «1 peso»/«N pesos». Покрытие: 14598/15284 (95%) → **14605/15291 (95%), 97 стран**. Следующий кандидат: CHINA, PEOPLES REPUBLIC (печатная 351+, интро L48471) — china.json СУЩЕСТВУЕТ → планировать MERGE (урок r61).
+**Round:** CHINA, PEOPLES REPUBLIC merge из SCOWC text-layer, p352–380 → **14620/15306 (95%)**, 97 стран, integrity 0 (round 73 — последняя закоммиченная; merge существующего china.json, +15 памятных записей)
+**Статус сессии:** Round 73 завершён (**CHINA MERGE**). china.json СУЩЕСТВОВАЛ (717 записей: circ=16, comm=701, все filled) — построен из ТОГО ЖЕ SCOWC-источника (sources: «стр. 351–378»), но пропустил последнюю страницу секции. Верификация (_r73_verify_china.py): секция Китая = pdf p352–380 (печатная 351–379): START = China-интро «The Peoples Republic of China, located in eastern Asia…» (L48471); END = TAIWAN-заголовок «TAIWAN» (L52788; 31 Y# монет — отдельная секция TAIWAN, отложена). 732 чанка = 717 COLLIDE (field-mismatches=0 с range-aware парсингом годов) + **15 FRESH** — все на pdf p380 (печатная 379, L52700–52787). Merge (_r73_merge_china.py): +15 памятных записей (9 золотых зодиакальных 10000/100000 YUAN 2007–2012, 2 палладиевых Panda, 4 платиновых Panda), manual validation вшита в EXPECTED-asserts (subject/metal/mintage/years). Итог china.json: circ=16, comm=716, total=732; sources → «стр. 351–379»; existing 717 сохранены байт-в-байт (git diff: 169 insertions, 1 deletion). Покрытие: 14605/15291 → **14620/15306 (95%), 97 стран**, integrity 0, unfilled 686 const. Следующий кандидат: TAIWAN (Y# refs, L52788–53057) — отдельное расследование; затем COLOMBIA (интро L53058).
+
+## Completed This Round (round 73)
+
+### ✅ Round 73: CHINA, PEOPLES REPUBLIC merge из SCOWC 2001-Date (text-layer, НЕ OCR) → **14620/15306 (95%)**, 97 стран, integrity 0 — merge существующего china.json, +15 памятных записей
+
+**Выбор кандидата:** CHINA, PEOPLES REPUBLIC (pdf p352–380, печатная 351–379) — следующая секция каталога после Chile (раунд 72).
+
+**Урок r61 применён:** china.json СУЩЕСТВОВАЛ (717 записей: circ=16, comm=701, все filled) → MERGE-политика: сохранить existing + добавить только fresh без коллизий. Поле sources подтвердило происхождение: «Standard Catalog of World Coins 2001-Date… scowc_2001_p.txt, стр. 351–378» — ТОТ ЖЕ источник, но покрыты только печатные страницы 351–378.
+
+**Границы:**
+- **START** = China-интро «The Peoples Republic of China, located in eastern Asia…» (L48471).
+- **END** = TAIWAN-заголовок «TAIWAN» (L52788) — 31 Y# монет (Yeoman refs) принадлежат секции TAIWAN, НЕ Китаю; ОТЛОЖЕНЫ до отдельного раунда.
+- Ложный/сдвинутый running-header «CHINA, REPUBLIC OF TAIWAN 379» (L52699, pdf p380) — над китайским контентом KM#1961; паттерн r67/r70/r72. Отфильтрован NOISE_RE (добавлен шаблон «CHINA, REPUBLIC OF TAIWAN», обе ориентации).
+- Итог: **732 чанков** (все KM#, unique refs), dropped=0 — ровно 717 existing + 15 fresh.
+
+**Верификация (_r73_verify_china.py, rock-solid):**
+- COLLIDE=**717**, FRESH=**15**.
+- Field-mismatches=**0** с range-aware парсингом годов: первичные 4 «mismatches» (KM#1/1210/1210b/1411) — артефакты endpoint-only парсинга против range-нотации существующего файла («2005—2011» = полный диапазон); raw-текст подтвердил полное совпадение (KM#1: строки дат 2005–2011; KM#1210: 2001/2002/2003; KM#1210b: 2005–2015; KM#1411: 2002–2013).
+- Все 15 FRESH на pdf p380 (печатная 379, L52700–52787): china.json пропустил последнюю страницу секции.
+
+**Manual validation 15 fresh (вшита в EXPECTED-asserts билдера):**
+- **9 золотых зодиакальных** (0.999 Gold): KM#1961 (10000 YUAN, Year of the Rabbit, 2011, тираж 118), KM#2010 (10000 YUAN, Dragon, 2012), KM#1728 (100000 YUAN, Pig, 2007, 18), KM#1842 (100000 YUAN, без Subject, 2008, 18), KM#1886 (100000 YUAN, Ox, 2009, 118), KM#1887 (100000 YUAN, Ox, 2009), KM#1911 (100000 YUAN, Tiger, 2010, 18), KM#1960 (100000 YUAN, Rabbit, 2011, 18), KM#2009 (100000 YUAN, Dragon, 2012).
+- **2 палладиевых Panda** (0.999 Palladium): KM#A1531 (100 YUAN, 2004, тираж 8000), KM#1590 (100 YUAN, 2005, 8000).
+- **4 платиновых Panda**: KM#1470 (50 YUAN, 0.9995 Platinum, 2003, 50000), KM#1532 (50 YUAN, 0.9995 Platinum, 2004, 50000), KM#1415 (100 YUAN, 0.9995 Platinum, «Panda Coinage 20th Anniversary», 2002, 20000), KM#1591 (100 YUAN, 0.999 Platinum, 2005, 30000).
+- Все precious → **comm** по правилу r47. Тиражи извлечены из Date Mintage region → notes «Тираж N шт.» (формат существующего файла: пробелы-разрядники 0x20, проверено на 557 существующих записях).
+
+**Конвенции merge (совпадение с existing china.json проверено):**
+- metal_en сохраняет чистоту («0.999 Gold»/«0.9995 Platinum»/«0.999 Palladium» — как 659 существующих записей); ru metal без чистоты («золото»/«платина»/«палладий»).
+- nominal «N юань» (юань несклоняемо) / en «N yuan» (lowercase).
+- series/series_en = Subject дословно; ключ отсутствует если Subject нет (как KM#1534/1573 в existing).
+- Key order идентичен существующим записям; indent=2.
+
+**Merge-валидация (_r73_merge_china.py):** chunks=732 (assert); fresh=15 (assert); EXPECTED subject/metal/mintage/years для всех 15 (asserts); existing 717 сохранены (circ == orig_circ, comm[:701] == orig_comm asserts); refs=732 unique (no-dupes assert); leaks=0; bad-empty=0; JSON re-parse OK. **git diff: 169 insertions(+), 1 deletion(-)** — только строка sources («стр. 351–378» → «стр. 351–379», exact dash char сохранён через regex-capture) + 15 новых записей в конце comm-списка (после KM#1912). Никакого переформатирования.
+
+**Итог china.json:** circ=16, comm=716, **total=732** (+15). Все filled.
+
+**Покрытие:** 14605/15291 (95%, 97 стран) → **+15 записей = 14620/15306 (95%), 97 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only, const). russia/sssr 100%, usa 95%, canada 96%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=97 entries=15306 errors=0` (en-поля: nominal=14934 +15, series=8251 **+9**, metal=14080 +15), exit=0. Дельты согласованы: +9 series_en = 8 зодиакальных золотых с Subject + KM#1415 «Panda Coinage 20th Anniversary»; countries не изменился (merge, не новый файл). china.json скопирован в bin-копии справочников (по 97 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **14620/15306 = 95%**, integrity issues: 0 (все JSON парсятся; numista отсутствует). china 732/732 = 100% filled (не в списке gap-стран).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **TAIWAN (L52788–53057, pdf p380–382, печатная 379–381)**: следующий кандидат — 31 Y# монет (Yeoman refs): ROC/Taiwan issues (Chiang Kai-shek/Sun Yat-sen, Y#550–553 и др.) + **Y#586/593** (2000 YUAN gold, Subject «Inauguration/Election of the President… People's Republic of China» — ПРК-тематика под Y# refs, физически в хвосте секции после PAGE 382) + MINT/PROOF SETS tables (L53039–53057, инертные). Требует отдельного расследования: схема Y# vs KM#, политические соображения, возможный спилл Y#586/593 в china.json.
+- **COLOMBIA** (интро L53058, печатная 381+): кандидат после TAIWAN. Проверить существование colombia.json до билда (урок r61).
+- **«экудо» vs «эскудо»** (r67): выбрано «экудо». При появлении внешнего неверифицированного источника — пересмотреть (не Numista).
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / USA 12 circulating / Germany 15 / Poland 10 («ZàOTY» mojibake) gaps — document-only.
+
 
 ## Completed This Round (round 72)
 

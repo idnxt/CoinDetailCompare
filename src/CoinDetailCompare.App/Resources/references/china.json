@@ -3,7 +3,7 @@
   "issuer_ru": "Китайская Народная Республика",
   "issuer_en": "China",
   "sources": [
-    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, стр. 351–378"
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, стр. 351–379"
   ],
   "catalog_number_structure": "",
   "circulating": [
@@ -8184,6 +8184,174 @@
       "metal_en": "0.999 Gold",
       "catalog_numbers": "KM# 1912",
       "notes": "Тираж 118 шт."
+    },
+    {
+      "nominal": "10000 юань",
+      "nominal_en": "10000 yuan",
+      "series": "Year of the Rabbit",
+      "series_en": "Year of the Rabbit",
+      "years": "2011",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 1961",
+      "notes": "Тираж 118 шт."
+    },
+    {
+      "nominal": "10000 юань",
+      "nominal_en": "10000 yuan",
+      "series": "Year of the Dragon",
+      "series_en": "Year of the Dragon",
+      "years": "2012",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 2010",
+      "notes": ""
+    },
+    {
+      "nominal": "100000 юань",
+      "nominal_en": "100000 yuan",
+      "series": "Year of the Pig",
+      "series_en": "Year of the Pig",
+      "years": "2007",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 1728",
+      "notes": "Тираж 18 шт."
+    },
+    {
+      "nominal": "100000 юань",
+      "nominal_en": "100000 yuan",
+      "years": "2008",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 1842",
+      "notes": "Тираж 18 шт."
+    },
+    {
+      "nominal": "100000 юань",
+      "nominal_en": "100000 yuan",
+      "series": "Year of the Ox",
+      "series_en": "Year of the Ox",
+      "years": "2009",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 1886",
+      "notes": "Тираж 118 шт."
+    },
+    {
+      "nominal": "100000 юань",
+      "nominal_en": "100000 yuan",
+      "series": "Year of the Ox",
+      "series_en": "Year of the Ox",
+      "years": "2009",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 1887",
+      "notes": ""
+    },
+    {
+      "nominal": "100000 юань",
+      "nominal_en": "100000 yuan",
+      "series": "Year of the Tiger",
+      "series_en": "Year of the Tiger",
+      "years": "2010",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 1911",
+      "notes": "Тираж 18 шт."
+    },
+    {
+      "nominal": "100000 юань",
+      "nominal_en": "100000 yuan",
+      "series": "Year of the Rabbit",
+      "series_en": "Year of the Rabbit",
+      "years": "2011",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 1960",
+      "notes": "Тираж 18 шт."
+    },
+    {
+      "nominal": "100000 юань",
+      "nominal_en": "100000 yuan",
+      "series": "Year of the Dragon",
+      "series_en": "Year of the Dragon",
+      "years": "2012",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 2009",
+      "notes": ""
+    },
+    {
+      "nominal": "100 юань",
+      "nominal_en": "100 yuan",
+      "years": "2004",
+      "mints": [],
+      "metal": "палладий",
+      "metal_en": "0.999 Palladium",
+      "catalog_numbers": "KM# A1531",
+      "notes": "Тираж 8 000 шт."
+    },
+    {
+      "nominal": "100 юань",
+      "nominal_en": "100 yuan",
+      "years": "2005",
+      "mints": [],
+      "metal": "палладий",
+      "metal_en": "0.999 Palladium",
+      "catalog_numbers": "KM# 1590",
+      "notes": "Тираж 8 000 шт."
+    },
+    {
+      "nominal": "50 юань",
+      "nominal_en": "50 yuan",
+      "years": "2003",
+      "mints": [],
+      "metal": "платина",
+      "metal_en": "0.9995 Platinum",
+      "catalog_numbers": "KM# 1470",
+      "notes": "Тираж 50 000 шт."
+    },
+    {
+      "nominal": "50 юань",
+      "nominal_en": "50 yuan",
+      "years": "2004",
+      "mints": [],
+      "metal": "платина",
+      "metal_en": "0.9995 Platinum",
+      "catalog_numbers": "KM# 1532",
+      "notes": "Тираж 50 000 шт."
+    },
+    {
+      "nominal": "100 юань",
+      "nominal_en": "100 yuan",
+      "series": "Panda Coinage 20th Anniversary",
+      "series_en": "Panda Coinage 20th Anniversary",
+      "years": "2002",
+      "mints": [],
+      "metal": "платина",
+      "metal_en": "0.9995 Platinum",
+      "catalog_numbers": "KM# 1415",
+      "notes": "Тираж 20 000 шт."
+    },
+    {
+      "nominal": "100 юань",
+      "nominal_en": "100 yuan",
+      "years": "2005",
+      "mints": [],
+      "metal": "платина",
+      "metal_en": "0.999 Platinum",
+      "catalog_numbers": "KM# 1591",
+      "notes": "Тираж 30 000 шт."
     }
   ],
   "unstructured_notes": ""
