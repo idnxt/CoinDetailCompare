@@ -1,8 +1,57 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** BOLIVIA из SCOWC text-layer, p212–213 → **11984/12670 (94%)**, 81 стран, integrity 0 (round 53 — последняя закоммиченная)
-**Статус сессии:** Round 53 завершён (**BOLIVIA**, 15 записей = 13 оборотных + 2 памятных). Секция = p212–213 (печатная 211–212), двухстраничный диапазон. Recon: p212 сверху = «BOLIVIA 211» header + BHUTAN-хвост (KM#218/221/… NGULTRUM — r52); Bolivia-интро mid-p212 «The Plurinational State of Bolivia, a landlocked country in west central South America…»; END = Bosnia-интро «The Republic of Bosnia and Herzegovina borders Croatia…» (mid-p213). ВАЖНО: порядок каталога = Bolivia → Bosnia and Herzegovina (НЕ Botswana; running-headers ненадёжны в дампе — «BOTSWANA 213» на p214 top не соответствует содержимому). **Классификация по правилу r47** (precious ИЛИ genuine Subject): ВСЕ металлы Bolivia базовые (Stainless/Copper Clad/Copper Plated Steel, Bi-Metallic Bronze Plated Steel) — precious НЕТ; circ=13, comm=2 (KM#220 «Colorados de Bolivia», KM#221 «Genoveva Rios» — genuine Subject, прецедент Belize/Bermuda). Ключевое решение раунда: translate_metal_ru дополнен «copper clad steel» → «сталь, плакированная медью» (KM#213) и «bronze plated steel» → «сталь, плакированная бронзой» (KM#212/219 центр, bm-ветка «center in ring»). ru: центаво/боливиано — несклоняемые заимствования на -о («10 центаво», «2 боливиано»). Следующий кандидат: BOSNIA AND HERZEGOVINA (p213+, интро «The Republic of Bosnia and Herzegovina…»; FENINGA/KONVERTIBLE MARKA).
+**Round:** BOSNIA AND HERZEGOVINA из SCOWC text-layer, p213–214 → **11991/12677 (94%)**, 82 стран, integrity 0 (round 54 — последняя закоммиченная)
+**Статус сессии:** Round 54 завершён (**BOSNIA AND HERZEGOVINA**, 7 записей = 7 оборотных + 0 памятных). Секция = p213–214 (печатная 212–213), двухстраничный диапазон. Recon: p213 сверху = «212 BOLIVIA» header + BOLIVIA-хвост (KM#202–219 — r53); Bosnia-интро mid-p213 «The Republic of Bosnia and Herzegovina borders Croatia…»; КРИТИЧНО: p214 top = «BOTSWANA 213» header, но его содержимое = Bosnia (FENINGA/KONVERTIBLE MARKA), НЕ Botswana — заголовок ВНУТРИ сегмента, NOISE_RE фильтрует. END = Botswana-интро «The Republic of Botswana (formerly Bechuanaland)…» (p214). **Классификация по правилу r47** (precious ИЛИ genuine Subject): ВСЕ металлы Bosnia базовые (Nickel/Copper Plated Steel, Bi-Metallic Cu-Ni/Ni-Brass) — precious НЕТ, Subject НЕТ; numeric mintages у FENINGA (20M/10M/…) — НЕ сигнал → **circ=7 / comm=0** (полностью оборотная секция). Ключевое решение раунда: ru «конвертибельная марка» с согласованием прилагательного (марка/марки/марок + конвертибельная/конвертибельные/конвертибельных); FENINGA несклоняемо («фенинга»). Следующий кандидат: BOTSWANA (p214+, интро «The Republic of Botswana (formerly Bechuanaland)…»; THEBE/PULA).
+
+## Completed This Round (round 54)
+
+### ✅ Round 54: BOSNIA AND HERZEGOVINA из SCOWC 2001-Date (text-layer, НЕ OCR) → **11991/12677 (94%)**, 82 стран, integrity 0 — 7 записей (7 оборотных + 0 памятных)
+
+**Выбор кандидата:** BOSNIA AND HERZEGOVINA (pdf p213–214, печатная 212–213) — следующий по порядку страниц после BOLIVIA.
+
+**Границы (двухстраничный диапазон p213–214):**
+- p213 сверху = «212 BOLIVIA» header + **BOLIVIA tail** (KM#202–219 — сделан в r53). Bosnia-интро mid-p213 «The Republic of Bosnia and Herzegovina borders Croatia to the north and west, Serbia to the east…».
+- **КРИТИЧНО**: p214 top = «BOTSWANA 213» header, но его содержимое — Bosnia (KM#117/118/119/120 FENINGA/KONVERTIBLE MARKA), НЕ Botswana — заголовок ВНУТРИ сегмента; NOISE_RE фильтрует. Running-headers ненадёжны: порядок определяется интро-текстом.
+- **END** = Botswana-интро «The Republic of Botswana (formerly Bechuanaland)…» (p214). Печатные страницы 212–213 (PDF − 1).
+- Итог: **7 Bosnia-чанков**, denom-dropped=0, ambiguous=none.
+
+**Классификация (правило r47 — precious ИЛИ genuine Subject):**
+- **ВСЕ металлы Bosnia базовые** (Nickel Plated Steel, Copper Plated Steel, Bi-Metallic Cu-Ni/Ni-Brass) — precious НЕТ (нет gold/silver/platinum/palladium), Subject НЕТ.
+- **circ=7 / comm=0** — полностью оборотная секция (KM#121/115/116/117 FENINGA, KM#118/119/120 KONVERTIBLE MARKA).
+- **Numeric mintages у FENINGA** (20 000 000 / 10 000 000 / 5 000 000 и т.д.) — НЕ сигнал классификации (r47: precious ИЛИ Subject, НЕ mintage).
+
+**КЛЮЧЕВОЕ решение раунда (ru-номиналы):**
+- **KONVERTIBLE MARKA → «конвертибельная марка»** с согласованием прилагательного и существительного: 1 → «конвертибельная марка», 2 → «2 конвертибельные марки», 5 → «5 конвертибельных марок» (марка fem: марки/марок через ru_plural).
+- **FENINGA → «фенинга» несклоняемо** (форма инвариантна): «5/10/20/50 фенинга». en = verbatim lowercased («5 feninga», «konvertible marka», «2 konvertible marka»).
+
+**Металлы (ru/en):** «никелированная сталь» ×2 (KM#121/118), «сталь, плакированная медью» ×3 (KM#115/116/117 Copper Plated Steel), «биметалл: медно-никелевый сплав (мельхиор) в центре, никелевая латунь в кольце» ×1 (KM#119), «биметалл: никелевая латунь в центре, медно-никелевый сплав (мельхиор) в кольце» ×1 (KM#120). bm-ветка «center in ring» — существующая. en = source verbatim.
+
+**Темы:** нет (comm=0, все без Subject) → series_en delta +0.
+
+**Годы:** plain Gregorian в начале строки. Диапазон 2002–2013. U+00C0/U+00BF leaks = 0 (лигатура «À ight»=«flight» в KM#120 Rev — не извлекается).
+
+**Manual validation: 0 skip-артефактов, 0 overrides.** БЕЗ Rev-enrichment (r41). Note источника («Requires con¿ rmation» KM#118) — не извлекается в notes (convention раундов: notes='').
+
+**`bosnia_herzegovina.json`** (7 записей: **7 оборотных + 0 памятных**). Тиражи не хранятся → notes='' у всех; mints=[] (convention раундов). series/series_en отсутствуют.
+
+**Валидация (`_r54_build_bosnia.py`):** bosnia circ=7/comm=0 (MATCH с raw-дамп); ambiguous={}; bad-empty=0; hard-assertions OK (EXPECTED_CIRC — точное множество из 7 refs, EXPECTED_COMM=∅); U+00C0/U+00BF leaks = 0; JSON re-parse OK.
+
+**Покрытие:** 11984/12670 (94%, 81 стран) → **+7 записей = 11991/12677 (94%), 82 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=82 entries=12677 errors=0` (en-поля: nominal=12305, series=6806, metal=11451), exit=0. Дельты согласованы: +7 entries/nominal_en/metal_en, **+0 series_en** (нет тем), +1 страна. Файл скопирован в bin-копии справочников (по 82 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **11991/12677 = 94%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **BOTSWANA (p214+)**: следующий кандидат. Интро «The Republic of Botswana (formerly Bechuanaland)…» mid-p214; THEBE (5/10/25/50) + PULA (1/2/5); хедеры «BOTSWANA 213» (p214 top — уже отфильтрован в r54), «214 BOTSWANA» (p215 top). KM#25a «2 PULA» имеет Subject «Wildlife» → comm (правило r47).
+- **ВАЖНО**: running-headers в дампе ненадёжны — порядок стран определяется интро-текстом, не заголовками.
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / Canada 72 / USA 12 circulating / Germany 15 gaps — document-only.
+
 
 ## Completed This Round (round 53)
 
