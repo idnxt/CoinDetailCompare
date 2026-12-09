@@ -1,8 +1,51 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** BULGARIA из SCOWC text-layer, p235–239 → **12543/13229 (94%)**, 88 стран, integrity 0 (round 61 — последняя закоммиченная)
-**Статус сессии:** Round 61 завершён (**BULGARIA**, +99 новых записей; merge с существующим OpenNumismat-файлом). Секция = p235–239 (печатная 234–238). START = Bulgaria-интро «The Republic of Bulgaria…»; END = Burkina Faso heading-block «DECIMAL COINAGE» (у Burkina НЕТ интро в порядке экстракции). **Классификация по правилу r47**: circ=15 (stotinki Al-Bronze/Brass Plated Steel/Cu-Ni-Zinc, Bi-Metallic KM#254, Cu-Ni ×2); comm=84 (precious ИЛИ genuine Subject — 60 тем). **КЛЮЧЕВОЕ: merge** — bulgaria.json уже существовал (r2/r6/r9, OpenNumismat: 14 исторических записей KM#1–48, 1881–1943); билдер первоначально перезаписал его (обнаружено по git status M) → старая версия восстановлена из HEAD и слита: 113 записей (circ=29 = 14 old + 15 new, comm=84), коллизий нет. Следующий кандидат: BURKINA FASO (печатная 238, PDF p239+, heading-block «REPUBLIC»/«DECIMAL COINAGE», FRANCS CFA).
+**Round:** BURKINA FASO из SCOWC text-layer, p239–240 → **12553/13239 (94%)**, 89 стран, integrity 0 (round 62 — последняя закоммиченная)
+**Статус сессии:** Round 62 завершён (**BURKINA FASO**, 10 записей = 0 оборотных + 10 памятных). Секция = p239–240 (печатная 238), малая: Sabre-tooth tiger series KM#6–15 (1000/5000 FRANCS CFA, 0.999 Silver, 2013, Antique patina). START = heading-block «REPUBLIC»/«DECIMAL COINAGE» (у Burkina НЕТ интро); END = Burundi-интро «The Republic of Burundi…». Классификация r47: circ=0, comm=10 (все precious). Номиналы: «1000/5000 франков КФА» (прецедент benin), en verbatim. Урок r61 применён: burkina_faso.json проверен через git ls-files — новый файл, merge не нужен. Следующий кандидат: BURUNDI (печатная 239, PDF p240+, интро «The Republic of Burundi…», centimes/franc, PM mint mark).
+
+## Completed This Round (round 62)
+
+### ✅ Round 62: BURKINA FASO из SCOWC 2001-Date (text-layer, НЕ OCR) → **12553/13239 (94%)**, 89 стран, integrity 0 — 10 записей (0 оборотных + 10 памятных)
+
+**Выбор кандидата:** BURKINA FASO (pdf p239–240, печатная 238) — следующий по порядку страниц после Bulgaria. Малая секция (Sabre-tooth tiger silver series).
+
+**Урок r61 применён:** burkina_faso.json проверен через `git ls-files`/Test-Path перед билдом — файл НЕ существует → чистый new-file build, merge не нужен.
+
+**Границы:**
+- **START** = Burkina heading-block «REPUBLIC»/«DECIMAL COINAGE» (p239). У Burkina **НЕТ интро** в порядке экстракции (heading-block-паттерн как BAT/BIOT/Burkina).
+- **END** = Burundi-интро «The Republic of Burundi, a landlocked country in central Africa…» (p240). Running-header «CAMBODIA 239» на p240 — ложный (контент = Burundi); NOISE_RE фильтрует CAMBODIA/BURKINA FASO-альтернативы.
+- Итог: **10 чанков** (KM#6–15), dropped=0, ambiguous=0.
+
+**Классификация (правило r47):**
+- **circ=0**: нет не-precious чанков без Subject.
+- **comm=10**: все 0.999 Silver (Sabre-tooth tiger series: mother and cubs / cub staring / snarling variants; KM#14 = 1000.00 g килограммовая монета, 32.1186 oz ASW, 100 mm). EXPECTED_CIRC = ∅ assert ✓.
+
+**Ключевые решения раунда:**
+1. **Номиналы CFA**: «1000/5000 FRANCS CFA» → ru «1000/5000 франков КФА» (франк masc-склонение + суффикс КФА, прецедент benin.json «100 франков КФА»); en verbatim lowercased («1000 francs cfa»).
+2. **Antique patina** в mintage-колонке — не извлекается (years=[2013] у всех); тиражи не хранятся → notes=''.
+
+**Manual validation: 0 skip-артефактов, 0 overrides.** Probe (_r62_probe_burkina.py): полный дамп всех 10 чанков сверен с raw-дампом (KM#6–15, sabre-tooth tiger Rev-описания). БЕЗ Rev-enrichment (r41).
+
+**`burkina_faso.json`** (10 записей: **0 оборотных + 10 памятных**). series/series_en пустые (нет Subject) → series_en delta +0.
+
+**Валидация (`_r62_build_burkina.py`):** circ=0/comm=10 (MATCH с probe); chunks=10; dropped=[] assert; rule-check (все precious); ambiguous={}; leaks=0; bad-empty=0; JSON re-parse OK.
+
+**Покрытие:** 12543/13229 (94%, 88 стран) → **+10 записей = 12553/13239 (94%), 89 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only, const). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=89 entries=13239 errors=0` (en-поля: nominal=12867, series=7160, metal=12013), exit=0. Дельты согласованы: +10 entries/nominal_en/metal_en, **+0 series_en** (нет Subject), +1 страна. Файл скопирован в bin-копии справочников (по 89 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **12553/13239 = 94%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **BURUNDI (печатная 239, PDF p240+)**: следующий кандидат. Интро «The Republic of Burundi…» (Bujumbura, Mwami); MINT MARKS PM=Pobjoy Mint, (b)=Privy Marks Brussels; 100 Centimes = 1 Franc; STANDARD COINAGE KM#19 FRANC Aluminum + KM#25–27 5 FRANCS Aluminum (birds series). END = Cambodia-интро.
+- **Проверка существующих файлов перед билдом** (урок r61): burkina_faso проверен — новый. Для Burundi/Cambodia/Cameroon проверить заново; canada.json существует (36/108) — для Canada-секции планировать merge.
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / Canada 72 / USA 12 circulating / Germany 15 gaps — document-only.
+
 
 ## Completed This Round (round 61)
 
