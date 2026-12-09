@@ -1,8 +1,50 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** 1 новая страна из SCOWC text-layer (sierraleone 194) → **11482/12168 (94%)**, 63 стран, integrity 0 (round 36 — последняя закоммиченная)
-**Статус сессии:** Round 36 завершён (SIERRA LEONE 194: **2 оборотных + 192 памятных**). Sierra Leone секция стартует p1236 L101 «The Republic of Sierra Leone» MID-PAGE; перед ней — хвост SEYCHELLES (p1234) и SHAWNEE TRIBAL NATION (p1235, племенные золото — пропуск как не-страна); intro + MONETARY SYSTEM («Beginning 1964, 100 Cents = 1 Leone») + STANDARD COINAGE (леоны KM#295/302/296/346) + DOLLAR DENOMINATED COINAGE (доллары KM#198–383); MINT/PROOF SETS appendix p1245 инертен («KM# 334-337» range-формат); Singapore intro p1245 L33 → END truncation. Двойная truncation = ровно 194 чанка (4 леоне + 190 долларов), denom-dropped=0, дублей/no-year/unknown-metal нет. **Классификация через ru-wiki «Леоне (денежная единица)»** (не Numista): circulating-монеты = только леоне; точные физические матчи KM#295 (3.92 g Cu-Ni 21.7 mm шимпанзе 2003) и KM#296 (7.20 g биметалл латунь/сталь 24 mm 2004) → circ={295,296}; все dollar-чеканки → comm (foreign-unit collector series: KM#364–369 зеркалят серебряные KM#370–374 приматы; KM#297/300 зеркалят KM#298/301 Mandela/Reagan; KM#322/323 папы). Enrichment 37 чанков из Rev-текста (11 precious + 26 base-dollars), опечатки verbatim («Chipanzee», «Agile Gibon», «Mountain Gorillia», «Battle of Britian», «80th Bithday»). Metal-leak fix KM#315–320 (split по Subject:/Series:). WWII-серия KM#315–320 Cu-Ni + KM#339–344 silver (Series+Subject → theme=битва). KM#330–333 «Crown Jewels» (ссылки PS7). KM#337a «0.9167 Silver» verbatim. Даты «ND (2004)»/«ND-2004» → 2004; годы 2001–2012. ru-номиналы: леоне несклоняемое («20/100/500 леоне»), доллар склоняется (→ «долларов»), «DOLLAR (100 Cents)» → «доллар (100 центов)» — баг untranslated×12 пойман первой сборкой и исправлен (.upper()-сравнение). Печатные страницы 1235–1244. Следующие кандидаты: section-map gaps p1216–1217 (RWANDA→SAINT HELENA) и p1388–1389 (TURKMENISTAN→TUVALU) — dedicated probes; ISLE OF MAN 693 / GIBRALTAR 718 / KOREA-NORTH 1046 deferred as hard.
+**Round:** 1 новая страна из SCOWC text-layer (rwanda 21) → **11503/12189 (94%)**, 64 стран, integrity 0 (round 37 — последняя закоммиченная)
+**Статус сессии:** Round 37 завершён (RWANDA 21: **10 оборотных + 11 памятных**). Rwanda секция стартует p1214 MID-PAGE «The Republic of Rwanda» (перед ней — хвост RUSSIA p1213–1214, Y# 25000 ROUBLES золото — инертен, не KM#); END-граница = **SAHARAWI ARAB DEMOCRATIC REPUBLIC** intro mid-p1215 («The Saharawi Arab Democratic Republic», песеты KM#54) — секция Сахарави НЕ имеет running-header (mid-page), поэтому section-map её пропустил; двойная truncation изолирует ровно **21 чанк** (франки KM#22–45), denom-dropped=0, ambiguous=none, no-year=0. **Классификация через ru-wiki «Франк Руанды»** (не Numista): circulating-монеты = 1/5/10/20/50/100 франков; точные физические матчи KM#22 (Al 16mm 2003), KM#23/33 (латунированная сталь 20mm 2003/2009), KM#24/34, KM#25/35 (никелированная сталь 20mm), KM#26/36 (24mm), KM#32 (биметалл Cu-центр/Cu-Ni-кольцо 2007) → circ={22,23,33,24,34,25,35,26,36,32}; все silver/gold чанки (200/500/1000 франков + серебряная серия 50ф животные/карта Африки) → comm. Enrichment 6 чанков из Rev-текста (KM#39/37/38/43 карта Африки+животные, KM#30 бананы, KM#29 семья слонов); REV_RE-терминатор расширен «Rev. Legend:» (обрезал легенду KM#29). Metal-fix: KM#29 «0.999 Silver and Gold» → mm-regex альтернатива + ru «серебро и золото»; KM#35/KM#32 metal без префикса «X g.,» (mm-path обрабатывает); «Brass Plated Steel» → «латунированная сталь». Даты 2002–2014; KM#27 Olympic-2008 датирован 2006 (date-line). ru-номиналы: франк — склоняемый (1 франк / 5+ франков); bare FRANC → «франк». Печатные страницы 1213–1214. Следующие кандидаты: SAHARAWI (mid-p1215, песеты) + section-map gaps; TUVALU p1390–1401 / TURKS & CAICOS p1388–1389 уже разведаны; ISLE OF MAN 702 / GIBRALTAR 604 / KOREA-NORTH 798 deferred as hard.
+
+## Completed This Round (round 37)
+
+### ✅ Round 37: 1 новая страна из SCOWC 2001-Date (text-layer, НЕ OCR) → **11503/12189 (94%)**, 64 стран, integrity 0 — Rwanda: классификация через ru-wiki «Франк Руанды», обнаружена пропущенная секция SAHARAWI (mid-page, без running-header)
+
+**Выбор кандидата:** RWANDA. Recon в зондах: `_probe_r37_sectionmap.py` — **полная карта 167 секций SCOWC через running-headers** (revealed ~100 недостающих стран/территорий → систематический бэклог); `_probe_r37_gaps.py` (gap-диапазоны p1214–1219 / p1386–1391); `_probe_r37_rwanda.py` + `rwanda2.py` (boundary-форензика p1213–1216 + дамп всех чанков). RWANDA — первый по page-priority из разведанных gap-кандидатов.
+
+**Границы (ключевой находка раунда):**
+- **p1213–1214**: хвост RUSSIA (Y# 1117/1165/1350 = 25000 ROUBLES золото) — префикс Y# (не KM#), инертен для STRICT_RE, отсекается START-truncation.
+- **p1214 MID-PAGE**: «The Republic of Rwanda» intro + STANDARD COINAGE (франки KM#22–45) → первый чанк. Секция стартует не с начала страницы (intro на L39).
+- **END-граница = SAHARAWI ARAB DEMOCRATIC REPUBLIC** (mid-p1215): «The Saharawi Arab Democratic Republic, located in northwest Africa… Formerly known as Spanish Sahara» + песеты KM#54 1000 PESETAS. **Критично: секция Сахарави НЕ имеет собственного running-header** (mid-page внутри страницы с header «RWANDA»), поэтому автоматическая section-map её ПРОПУСТИЛА — END-truncation по intro-строке надёжнее карты headers.
+- Итог: **ровно 21 чанк** (KM#22–45, франки), denom-dropped=0, ambiguous refs=none, no-year=0. Печатные страницы 1213–1214 (PDF − 1).
+
+**Классификация через ru-wiki «Франк Руанды»** (не Numista): таблица circulating-монет = 1/5/10/20/50/100 франков. Точные физические матчи: KM#22 (Al 16mm 2003 ↔ wiki «1 франк алюминий 16мм 2003»), KM#23/33 (латунированная сталь 20mm 2003/2009), KM#24/34 (2003/2009), KM#25/35 (никелированная сталь 20mm рубчатый гурт), KM#26/36 (24mm 2003/2009/2011), KM#32 (биметалл Cu-центр/Cu-Ni-кольцо 2007) → **circ={KM#22,23,33,24,34,25,35,26,36,32}** (10). Все silver/gold чанки → памятные: KM#28 200ф золото Dian Fossey; KM#30/31/27/44 500ф серебро (бананы/Euro Parity/Olympic-2008/Snake); KM#29 1000ф серебро+золото слоны; KM#45 1000ф серебро Horse; KM#39/37/38/43 50ф серебро карта Африки + животные (Zebra/Two Rhinos/Two cheetahs/two impala).
+
+**Enrichment 6 чанков из Rev-текста** (manual validation): KM#39 «Map of Africa, Zebra», KM#37 «Map of Africa, Two Rhinos at lower left», KM#38 «Map of Africa, Two cheetahs at lower left», KM#43 «Map of Africa, two impala at left», KM#30 «Stalk of bananas on leaves», KM#29 «Gilt elephant family of four with diamonds inset in eyes». **REV_RE-терминатор расширен «Rev. Legend:»** — обрезал хвост легенды у KM#29 («…eyes Rev. Legend: AFRICAN ELEPHANT» → тема чистая без легенды).
+
+**Metal-fix (ключевые находки):**
+- **KM#29 «0.999 Silver and Gold»**: mm-regex расширен альтернативой `Silver\s+and\s+Gold` → metal_en «0.999 Silver and Gold», ru **«серебро и золото»** (ru_metal: combined silver+gold case до отдельных проверок).
+- **KM#35/KM#32 metal без префикса «X g.,»** (строка начинается прямо с металла: «Nickel Plated Steel, 20 mm.» / «Bi-Metallic Copper center in Copper-Nickel ring, 27 mm.») — mm-path с опциональной grams-группой обрабатывает корректно.
+- **«Brass Plated Steel»** → translate_metal_ru: добавлен ключ ПЕРЕД generic «brass» → ru **«латунированная сталь»** (parallel с «никелированная сталь»).
+
+**Даты**: KM#27 Subject «Olympic Games 2008 - Peking, marathon races», но date-line = **2006** (year-scan только после «Date Mintage», не захватывает «2008» из subject-текста). Годы 2002–2014.
+
+**ru-номиналы (верифицировано через ru-wiki «Франк Руанды», не Numista):** франк — склоняемый (1 франк / 2–4 франка / 5+ франков); все наши числители (5/10/20/50/100/200/500/1000) → «франков»; bare FRANC (KM#22) → «франк» (конвенция r36: bare DOLLAR → «доллар»). en — source spelling verbatim lowercased («franc», «5 francs», …).
+
+**Металлы (ru):** серебро ×9 (пробы 0.900/0.925/0.999 verbatim в en) / латунированная сталь ×4 / никелированная сталь ×4 / золото ×1 / серебро и золото ×1 / алюминий ×1 / биметалл: медь в центре, медно-никелевый сплав (мельхиор) в кольце ×1. Precious-пробы в en verbatim; ru — без пробы (конвенция раундов).
+
+**Manual validation: 0 skip-артефактов, 0 overrides** — все 21 чанк валидны; 6 enrichment верифицированы raw-дампами; circ-группа подтверждена точными физическими матчами с ru-wiki. Source-аномалия задокументирована: KM#22 SCOWC «0.07 g.» vs ru-wiki «0,7 г» (10× расхождение — источник; диаметр 16mm + год 2003 + материал Al совпадают точно).
+
+**`rwanda.json`** (21 запись: **10 оборотных + 11 памятных**):
+- Оборотные (10): KM#22 1 франк Al 2003; KM#23/33 5ф лат.сталь; KM#24/34 10ф; KM#25/35 20ф ник.сталь; KM#26/36 50ф; KM#32 100ф биметалл 2007. Памятные (11): золото Dian Fossey KM#28; серебро 500ф KM#30/31/27/44; серебро+золото слоны KM#29; серебро 1000ф Horse KM#45; серебро 50ф animal/map KM#39/37/38/43. Темы: 11/11 памятных заполнены. Тиражи не хранятся → notes='' у всех.
+
+**Валидация (`_r37_build_rwanda.py` + `_r37_check.py`):** circulating=10 / commemorative=11 (MATCH с прогнозом); skipped=0; ambiguous={}; bad-empty=0; comm-no-series=0; literals check OK (nominal/metal — чистый кириллический, nominal_en/series_en — без кириллицы); spot-checks KM#22/32/29/45/27/30 корректны (KM#29 metal='серебро и золото'); year-range 2002–2014; JSON re-parse OK.
+
+**Покрытие:** 11482/12168 (94%, 63 стран) → **+21 запись = 11503/12189 (94%), 64 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=64 entries=12189 errors=0` (en-поля: nominal=11817, series=6545, metal=10963), exit=0. Дельты согласованы: +21 entries/nominal_en/metal_en, **+11 series_en** (= только 11 памятных с темами; 10 circ без тем). Новый файл скопирован в bin-копии справочников (по 64 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **11503/12189 = 94%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
 
 ## Completed This Round (round 36)
 

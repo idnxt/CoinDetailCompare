@@ -1,0 +1,246 @@
+{
+  "issuer": "rwanda",
+  "issuer_ru": "Руанда",
+  "issuer_en": "Rwanda",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, стр. 1213–1214"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "франк",
+      "nominal_en": "franc",
+      "years": "2003",
+      "mints": [],
+      "metal": "алюминий",
+      "metal_en": "Aluminum",
+      "catalog_numbers": "KM# 22",
+      "notes": ""
+    },
+    {
+      "nominal": "5 франков",
+      "nominal_en": "5 francs",
+      "years": "2003",
+      "mints": [],
+      "metal": "латунированная сталь",
+      "metal_en": "Brass Plated Steel",
+      "catalog_numbers": "KM# 23",
+      "notes": ""
+    },
+    {
+      "nominal": "5 франков",
+      "nominal_en": "5 francs",
+      "years": "2009",
+      "mints": [],
+      "metal": "латунированная сталь",
+      "metal_en": "Brass Plated Steel",
+      "catalog_numbers": "KM# 33",
+      "notes": ""
+    },
+    {
+      "nominal": "10 франков",
+      "nominal_en": "10 francs",
+      "years": "2003, 2009",
+      "mints": [],
+      "metal": "латунированная сталь",
+      "metal_en": "Brass Plated Steel",
+      "catalog_numbers": "KM# 24",
+      "notes": ""
+    },
+    {
+      "nominal": "10 франков",
+      "nominal_en": "10 francs",
+      "years": "2009",
+      "mints": [],
+      "metal": "латунированная сталь",
+      "metal_en": "Brass Plated Steel",
+      "catalog_numbers": "KM# 34",
+      "notes": ""
+    },
+    {
+      "nominal": "20 франков",
+      "nominal_en": "20 francs",
+      "years": "2003, 2009",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Plated Steel",
+      "catalog_numbers": "KM# 25",
+      "notes": ""
+    },
+    {
+      "nominal": "20 франков",
+      "nominal_en": "20 francs",
+      "years": "2009",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Plated Steel",
+      "catalog_numbers": "KM# 35",
+      "notes": ""
+    },
+    {
+      "nominal": "50 франков",
+      "nominal_en": "50 francs",
+      "years": "2003",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Plated Steel",
+      "catalog_numbers": "KM# 26",
+      "notes": ""
+    },
+    {
+      "nominal": "50 франков",
+      "nominal_en": "50 francs",
+      "years": "2009, 2011",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Plated Steel",
+      "catalog_numbers": "KM# 36",
+      "notes": ""
+    },
+    {
+      "nominal": "100 франков",
+      "nominal_en": "100 francs",
+      "years": "2007",
+      "mints": [],
+      "metal": "биметалл: медь в центре, медно-никелевый сплав (мельхиор) в кольце",
+      "metal_en": "Bi-Metallic Copper center in Copper-Nickel ring",
+      "catalog_numbers": "KM# 32",
+      "notes": ""
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "50 франков",
+      "nominal_en": "50 francs",
+      "series": "Map of Africa, Zebra",
+      "series_en": "Map of Africa, Zebra",
+      "years": "2011",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 39",
+      "notes": ""
+    },
+    {
+      "nominal": "50 франков",
+      "nominal_en": "50 francs",
+      "series": "Map of Africa, Two Rhinos at lower left",
+      "series_en": "Map of Africa, Two Rhinos at lower left",
+      "years": "2012",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 37",
+      "notes": ""
+    },
+    {
+      "nominal": "50 франков",
+      "nominal_en": "50 francs",
+      "series": "Map of Africa, Two cheetahs at lower left",
+      "series_en": "Map of Africa, Two cheetahs at lower left",
+      "years": "2013",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 38",
+      "notes": ""
+    },
+    {
+      "nominal": "50 франков",
+      "nominal_en": "50 francs",
+      "series": "Map of Africa, two impala at left",
+      "series_en": "Map of Africa, two impala at left",
+      "years": "2014",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 43",
+      "notes": ""
+    },
+    {
+      "nominal": "200 франков",
+      "nominal_en": "200 francs",
+      "series": "75th Birthday Dian Fossey",
+      "series_en": "75th Birthday Dian Fossey",
+      "years": "2007",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 28",
+      "notes": ""
+    },
+    {
+      "nominal": "500 франков",
+      "nominal_en": "500 francs",
+      "series": "Stalk of bananas on leaves",
+      "series_en": "Stalk of bananas on leaves",
+      "years": "2002",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.900 Silver",
+      "catalog_numbers": "KM# 30",
+      "notes": ""
+    },
+    {
+      "nominal": "500 франков",
+      "nominal_en": "500 francs",
+      "series": "Euro Parity",
+      "series_en": "Euro Parity",
+      "years": "2002",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.900 Silver",
+      "catalog_numbers": "KM# 31",
+      "notes": ""
+    },
+    {
+      "nominal": "500 франков",
+      "nominal_en": "500 francs",
+      "series": "Olympic Games 2008 - Peking, marathon races",
+      "series_en": "Olympic Games 2008 - Peking, marathon races",
+      "years": "2006",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 27",
+      "notes": ""
+    },
+    {
+      "nominal": "500 франков",
+      "nominal_en": "500 francs",
+      "series": "Year of the Snake",
+      "series_en": "Year of the Snake",
+      "years": "2013",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 44",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "series": "Gilt elephant family of four with diamonds inset in eyes",
+      "series_en": "Gilt elephant family of four with diamonds inset in eyes",
+      "years": "2007",
+      "mints": [],
+      "metal": "серебро и золото",
+      "metal_en": "0.999 Silver and Gold",
+      "catalog_numbers": "KM# 29",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francs",
+      "series": "Year of the Horse",
+      "series_en": "Year of the Horse",
+      "years": "2014",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 45",
+      "notes": ""
+    }
+  ],
+  "unstructured_notes": ""
+}
