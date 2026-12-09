@@ -1,8 +1,48 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** ARUBA из SCOWC text-layer, p50–53 → **11666/12352 (94%)**, 72 стран, integrity 0 (round 44 — последняя закоммиченная)
-**Статус сессии:** Round 44 завершён (**ARUBA**, 45 записей = 11 оборотных + 34 памятных — самая крупная страна-раунд после Russia). Секция = p50–53 (печатная 49–52), мульти-страничный диапазон. КРИТИЧНО: p50 сверху = **хвост ARMENIA** (DRAM KM#248/280/252/118 + Noah's-Ark SILVER/GOLD BULLION KM#196–291 — НЕ Aruba; armenia.json это Commons-файл другой схемы, bullion-дыра задокументирована отдельно). Aruba-интро mid-p50 L352 «The second largest island of the former Netherlands Antilles»; END = Ascension-интро «An island of volcanic origin» (p53); между KM#23 и Ascension — PATTERNS/MINT SETS (инартные STRICT_RE). **Классификация: commemorative = precious ИЛИ есть Subject** (не просто «базовый металл»): KM#52 «Abdication of Beatrix» (Al-Bronze, тираж 11 000) + KM#59 «First year of King Willem-Alexander» (Al-Bronze, тираж 27 500) — базово-металлические ПАМЯТНЫЕ с низкими тиражами (ср. KM#58 regular m.825 000) → comm; circulating = базовый металл без Subject (KM#1–4 cents, KM#5/56 florin, KM#6/57 2-1/2, KM#12 5-florin NiBS, KM#38/58 5-florin Al-Bronze) = 11. Итог circ=11 / comm=34 (первая версия «базовый металл→circ» дала 13/32 — исправлено). ru-номиналы: цент склоняется (5/10/25/50 → «центов», m10=0/5); флорин склоняется как мужской род (1 флорин / 5 флоринов); bare «FLORIN» → «флорин»; «2-1/2 FLORIN» → «2½ флорина» (½=U+00BD, special-case). en = вербатим нижним регистром («5 florin», «5 cents», «florin», «2-1/2 florin»). Металлы: Nickel Bonded Steel → «никелированная сталь» ×9, Aluminum-Bronze → «алюминиевая бронза» ×4, серебро 0.925 ×24, золото (0.900 ×4 / 0.999 ×3 / bare ×1) ×8. БЕЗ Rev-enrichment (решение r41): 27 чанков с Subject получают темы (series_en +27), precious без Subject (KM#46/47/27/28/29/30/31) → series=''. Лигатурные артефакты («¿ ght», «À ag», «fi rst») только в Obv/Rev/Edge (не извлекаются) → U+00C0/U+00BF leaks = 0. Даты 2001–2016. Печатные страницы 49–52. Следующие кандидаты: section-map бэклог (~85 секций); AZERBAIJAN/BAHRAIN/BARBADOS (следующие по порядку страниц).
+**Round:** AZERBAIJAN из SCOWC text-layer, p162–163 → **11685/12371 (94%)**, 73 стран, integrity 0 (round 45 — последняя закоммиченная)
+**Статус сессии:** Round 45 завершён (**AZERBAIJAN**, 19 записей = 6 оборотных + 13 памятных). Секция = p162–163 (печатная 161–162), мульти-страничный диапазон. КРИТИЧНО: p162 сверху = **хвост AUSTRIA** (евро Vienna Philharmonic KM#3093–3123 — НЕ Азербайджан). Azerbaijan-интро mid-p162 «The Republic of Azerbaijan (formerly Azerbaijan S.S.R.)»; END = Bahamas-интро «The Commonwealth of the Bahamas» (p163); между KM#47 и Bahamas — PATTERNS/MINT SETS (инартные STRICT_RE). **Классификация: commemorative = precious ИЛИ есть Subject**; circulating = базовый металл без Subject (KM#39–44 qapik) = 6. Итог circ=6 / comm=13. ru-номиналы: гяпик склоняется как мужской род (1 гяпик / 3 гяпика / 5+ гяпиков); манат склоняется как мужской род (1 манат / 5 манатов). en = вербатим нижним регистром («qapik», «manat»). Металлы: Copper Plated Steel → «сталь, плакированная медью» ×3, Brass Plated Steel → «латунированная сталь» ×2 + биметалл (KM#44), серебро 0.925/0.9999 ×5, золото 0.9167/0.9999 ×7, платина 0.999 ×1. БЕЗ Rev-enrichment (решение r41): 13 чанков с Subject получают темы (series_en +13), circulating без тем → series=. Лигатурный артефакт «¿ rst» в KM#55 Subject → исправлен на «first» (U+00BF→fi, collapse space) → U+00C0/U+00BF leaks = 0. Даты 2004–2012. Печатные страницы 161–162. Следующие кандидаты: section-map бэклог; BAHRAIN p164, BARBADOS p166 (следующие по порядку страниц).
+
+## Completed This Round (round 45)
+
+### ✅ Round 45: AZERBAIJAN из SCOWC 2001-Date (text-layer, НЕ OCR) → **11685/12371 (94%)**, 73 стран, integrity 0 — 19 записей (6 оборотных + 13 памятных)
+
+**Выбор кандидата:** AZERBAIJAN (pdf p162–163, печатная 161–162) — первая непокрытая секция по порядку страниц из section-map бэклога после ARUBA. Recon: `_probe_r45_batch.py` → `r45_batch.txt` (intro-scan p161–168 + chunk-census p162–167), `_probe_r45_seg2.py` → `r45_seg2.txt` (точная сегментация по hardcoded intro-строкам), `_probe_r45_azbz.py` → `r45_azbz.txt` (chunk details AZERBAIJAN+BAHAMAS).
+
+**Границы (мульти-страничный диапазон p162–163):**
+- **КРИТИЧНО**: p162 сверху = **хвост AUSTRIA** (евро Vienna Philharmonic KM#3093–3123, Mint: Vienna — НЕ Азербайджан). 6 чанков до Azerbaijan-интро отброшены.
+- **Azerbaijan START** = интро mid-p162 «The Republic of Azerbaijan (formerly Azerbaijan S.S.R.)» + MONETARY SYSTEM / DECIMAL COINAGE / RULER.
+- **END** = Bahamas-интро «The Commonwealth of the Bahamas is an archipelago of…» (p163). Между KM#47 и Bahamas — PATTERNS/MINT SETS: **инартные STRICT_RE** («KM#38.» без пробела после #; строки начинаются с Pn/MS, не с года).
+- NOISE_RE фильтрует running headers «AZERBAIJAN 161 / 162 AZERBAIJAN» + indd. Печатные страницы 161–162 (PDF − 1).
+- Итог: **19 Azerbaijan-чанков** (census p162–163 минус 6 Austrian euro на p162 top), denom-dropped=0, ambiguous=none.
+
+**Классификация:** `commemorative = precious-metal ИЛИ есть Subject-поле`; `circulating = базовый металл без Subject`. **circ=6 / comm=13** (MATCH с прогнозом).
+- **Circulating (6)**: KM#39–44 qapik (Copper/Brass Plated Steel + Bi-Metallic, 2006/2010, без Subject).
+- **Commemorative (13)**: 5 манатов silver ×3 (KM#53/55/57) + 50 манатов silver ×2 (KM#37/48) + 100 манатов gold ×6 (KM#46/49–52/54/56) + 500 манатов platinum ×1 (KM#47). Все с Subject-темами. Даты 2004–2012.
+
+**ru-номиналы (решения раунда):** **гяпик склоняется** как мужской род (1 гяпик / 3 гяпика / 5+ гяпиков; ru_plural с формами гяпик/гяпика/гяпиков); bare «QAPIK» (=1) → «гяпик». **манат склоняется** как мужской род (1 манат / 5 манатов / 50 манатов / 100 манатов / 500 манатов; ru_plural с формами манат/маната/манатов); bare «MANAT» (=1) → «манат». en = source verbatim lowercased («qapik», «3 qapik», «manat», «5 manat», «50 manat», «100 manat», «500 manat»). Прецедента гяпика в корпусе не было → ru-wiki «Азербайджанский манат» верифицировано этот раунд («5 гяпиков 2006 года»).
+
+**Металлы (ru/en):** Copper Plated Steel → «сталь, плакированная медью» / «Copper Plated Steel» ×3 (KM#39–41); Brass Plated Steel → «латунированная сталь» / «Brass Plated Steel» ×2 (KM#42–43); Bi-Metallic (KM#44) → «биметалл: латунированная сталь в центре, нержавеющая сталь в кольце» / «Bi-Metallic Brass plated Steel center in Stainless Steel ring»; серебро 0.925/0.9999 → «серебро» ×5; золото 0.9167/0.9999 → «золото» ×7; платина 0.999 → «платина» / «0.999 Platinum» ×1. Fineness в metal_en, ru без него.
+
+**Manual validation: 0 skip-артефактов, 0 overrides.** БЕЗ Rev-enrichment (решение r41): 13 чанков с Subject получают темы (series/series_en); circulating без Subject → series= (schema-optional). **Лигатурный артефакт «¿ rst» в KM#55 Subject** («135 Anniversary of the publication of the ¿ rst newspaper in Azerbaijan») → исправлен на «first» через replace(\u00bf, fi) + collapse-space regex → U+00C0/U+00BF leaks = 0.
+
+**`azerbaijan.json`** (19 записей: **6 оборотных + 13 памятных**). Тиражи не хранятся → notes= у всех; mints=[] (convention раундов).
+
+**Валидация (`_r45_build_azerbaijan.py`):** azerbaijan circ=6/comm=13 (MATCH с прогнозом); ambiguous={}; bad-empty=0; literals check OK (nominal/metal — кириллица, nominal_en/series — без кириллицы); hard-assertions OK (KM#39 «гяпик» 2006 Copper Plated Steel; KM#40 «3 гяпика»; KM#41 «5 гяпиков»; KM#44 биметалл; KM#53 «5 манатов» серебро Nakhchivan-тема; KM#55 «first newspaper» (ligature-repaired); KM#47 «500 манатов» платина Heydar Aliyev); circ/comm membership OK (KM#39–44 в circ, KM#53/55/57/37/48/46/49–52/54/56/47 в comm); U+00C0/U+00BF leaks = 0; JSON re-parse OK. Denom-census: гяпик ×1, гяпика ×1, гяпиков ×4, манатов ×13 (=19). Metal-census: сталь плакированная медью ×3, латунированная сталь ×2, биметалл ×1, серебро ×5, золото ×7, платина ×1 (=19).
+
+**Покрытие:** 11666/12352 (94%, 72 стран) → **+19 записей = 11685/12371 (94%), 73 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=73 entries=12371 errors=0` (en-поля: nominal=11999, series=6630, metal=11145), exit=0. Дельты согласованы: +19 entries/nominal_en/metal_en, **+13 series_en** (= 13 Azerbaijan-чанков с Subject-темами; circulating без тем), +1 страна. Файл скопирован в bin-копии справочников (по 73 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **11685/12371 = 94%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0; процессы от 06.12 живы). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark silver/gold series KM#196–291 не в armenia.json (Commons-схема). Отдельный кандидат — требует решения по схеме.
+- section-map бэклог: ~84 непокрытых секций (BAHRAIN p164, BARBADOS p166, BENIN, BERMUDA, BHUTAN, BOLIVIA, BOTSWANA, BRAZIL, BRUNEI, CAMBODIA, …). Продолжаю по порядку страниц.
+
 
 ## Completed This Round (round 44)
 
