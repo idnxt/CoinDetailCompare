@@ -1,8 +1,70 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** CHINA, PEOPLES REPUBLIC merge из SCOWC text-layer, p352–380 → **14620/15306 (95%)**, 97 стран, integrity 0 (round 73 — последняя закоммиченная; merge существующего china.json, +15 памятных записей)
-**Статус сессии:** Round 73 завершён (**CHINA MERGE**). china.json СУЩЕСТВОВАЛ (717 записей: circ=16, comm=701, все filled) — построен из ТОГО ЖЕ SCOWC-источника (sources: «стр. 351–378»), но пропустил последнюю страницу секции. Верификация (_r73_verify_china.py): секция Китая = pdf p352–380 (печатная 351–379): START = China-интро «The Peoples Republic of China, located in eastern Asia…» (L48471); END = TAIWAN-заголовок «TAIWAN» (L52788; 31 Y# монет — отдельная секция TAIWAN, отложена). 732 чанка = 717 COLLIDE (field-mismatches=0 с range-aware парсингом годов) + **15 FRESH** — все на pdf p380 (печатная 379, L52700–52787). Merge (_r73_merge_china.py): +15 памятных записей (9 золотых зодиакальных 10000/100000 YUAN 2007–2012, 2 палладиевых Panda, 4 платиновых Panda), manual validation вшита в EXPECTED-asserts (subject/metal/mintage/years). Итог china.json: circ=16, comm=716, total=732; sources → «стр. 351–379»; existing 717 сохранены байт-в-байт (git diff: 169 insertions, 1 deletion). Покрытие: 14605/15291 → **14620/15306 (95%), 97 стран**, integrity 0, unfilled 686 const. Следующий кандидат: TAIWAN (Y# refs, L52788–53057) — отдельное расследование; затем COLOMBIA (интро L53058).
+**Round:** TAIWAN из SCOWC text-layer, p380–382 → **14651/15337 (95%)**, 98 стран, integrity 0 (round 74 — последняя закоммиченная; новый файл taiwan.json, +31 запись)
+**Статус сессии:** Round 74 завершён (**TAIWAN**, новый файл). Секция TAIWAN = pdf p380–382 (печатная 379–381): START = «TAIWAN»-заголовок (L52788); END = «MINT SETS»-заголовок (L53039) — отрезает инертные MINT/PROOF SETS таблицы и чинит загрязнение годов Y#593 (его строка дат 2012; хвостовые таблицы ссылаются на 2001/2003). **31 Y# монет** (схема Yeoman, НЕ KM#) → новый файл taiwan.json (issuer «Тайвань»/«Taiwan», нейтрально по заголовку секции SCOWC). circ=6 (base-metal w/o Subject), comm=25 (precious или Subject). **6 ПРК-тематических монет** в хвосте секции (Y#576/585/592 серебро 200 YUAN + Y#577/586/593 золото 2000 YUAN — инаугурации/выборы президентов КНР) физически размещены SCOWC в конце секции TAIWAN без подзаголовка (Y#591→Y#576 напрямую); сохранены достоверно в taiwan.json с пояснительной заметкой. В china.json их НЕТ (проверено) → дубликатов нет. **Фикс тиражей:** ROC-формат дат «NN(YYYY)»/«NN (YYYY)»/«NN-YYYY» (напр. «90(2001)», «94 (2005)», «90-2001») — regex тиражей исправлен с line-start-anchored на универсальный (AD-год bare/в скобках + токен); 4 монеты получили тиражи: Y#567 «30 000 000», Y#569 «230 000», Y#570 «130 000», Y#571 «20 000». Покрытие: 14620/15306 → **14651/15337 (95%), 98 стран**, integrity 0, unfilled 686 const. Следующий кандидат: COLOMBIA (интро L53058) — проверить существование colombia.json (урок r61).
+
+## Completed This Round (round 74)
+
+### ✅ Round 74: TAIWAN из SCOWC 2001-Date (text-layer, НЕ OCR) → **14651/15337 (95%)**, 98 стран, integrity 0 — новый файл taiwan.json, 31 запись (6 оборотных + 25 памятных)
+
+**Выбор кандидата:** TAIWAN (pdf p380–382, печатная 379–381) — следующая секция каталога после China (раунд 73).
+
+**Новый файл (урок r61):** taiwan.json НЕ существовал (проверено git ls-files/status: untracked, без истории; в каталоге секций был china/colombia, но не taiwan) → чистый new-file build.
+
+**Границы:**
+- **START** = «TAIWAN»-заголовок (L52788, единственный bare-TAIWAN в диапазоне).
+- **END** = «MINT SETS»-заголовок (L53039) — отрезает инертные MINT/PROOF SETS таблицы (сводки наборов MS9/PS10/PS12, не монеты) И чинит загрязнение годов Y#593: его собственная строка дат «2012 —», а хвостовые таблицы ссылаются на 2001/2003 (давали бы ложный диапазон). Итог Y#593 years={2012} ✓.
+- Ложный running-header «COLOMBIA 381» (L53027) ВНУТРИ секции над Y#586 — безвреден (3 цифры, не совпадает ни с year-, ни с Y#-паттерном; паттерн r67/r70/r72/l72).
+- Итог: **31 Y# чанков** (все unique refs), годы 2001–2013.
+
+**Схема ссылок:** монеты каталогизированы под номерами **Yeoman (Y#)**, а не KM# — отдельная схема для этой секции. catalog_numbers = «Y# N».
+
+**Классификация (правило r47):**
+- **circ=6**: Y#550 (1/2 YUAN, Bronze), Y#551 (YUAN, Aluminum-Bronze), Y#552 (5 YUAN, Copper-Nickel), Y#553 (10 YUAN, Copper-Nickel), Y#574 (10 YUAN, Copper-Nickel), Y#568 (50 YUAN, Aluminum-Bronze) — base-metal без Subject.
+- **comm=25**: precious (серебро/золото) или с Subject — зодиакальные Lunar Year серии, Taipei stamp exhibitions, Taiwan High Speed Rail, 90th/100th Anniversary of the Republic, Mona Rudao/Chiang Ching-kuo/Chiang Wei-shui портреты.
+
+**⚠️ Ключевая особенность — 6 ПРК-тематических монет в хвосте секции:**
+- Y#576/585 (200 YUAN silver) + Y#592 (200 YUAN 0.925 silver) + Y#577/586/593 (2000 YUAN 0.9999 gold): Subject «Inauguration/Election of the President … People's Republic of China» — тематически принадлежат КНР (президентские инаугурации/выборы).
+- SCOWC физически размещает их в конце секции TAIWAN **без подзаголовка** (Y#591 → Y#576 напрямую, после PAGE 382 под ложным «COLOMBIA 381»).
+- **Решение:** сохранены достоверно в taiwan.json по разметке каталога (faithful extraction), с пояснительной заметкой в unstructured_notes. В china.json их НЕТ (проверено: нет ПРК-президентских тем) → дубликатов нет (требование). Additive + reversible.
+- issuer naming: «taiwan»/«Тайвань»/«Taiwan» — нейтрально, точно по заголовку секции SCOWC «TAIWAN»; unstructured_notes поясняет, что это монета Китайской Республики (ROC), + ПРК-хвост.
+
+**⚠️ Ключевой фикс раунда — ROC-формат дат и тиражи:**
+- Таблицы дат ROC-монет используют формат «NN(YYYY)» (год Республики Китай + год по НЭ в скобках): «90(2001)», «94 (2005)», а также «NN-YYYY» через дефис: «90-2001», «93-2004». Серебряно-золотые монеты (Y#578+) используют стандартный «YYYY mintage».
+- **Годы** извлечены верно сразу: YEAR_RE находит AD-год в скобках/после дефиса (ROC-года 2–3 цифры никогда не путаются с 4-значными AD).
+- **Тиражи** — первичный regex (line-start-anchored на AD-год) пропускал ROC-формат (ndates=0 для Y#550–571). **Фикс:** универсальный regex (AD-год bare или в скобках + следующий токен тираж/dash) покрывает все 3 формата. Верифицировано по raw-тексту всех 31 монет.
+- 4 монеты получили корректные тиражи (ранее пропущены): Y#567 «Тираж 30 000 000 шт.» (raw «90 (2001) 30,000,000»), Y#569 «230 000» («90(2001) 230,000»), Y#570 «130 000» («90(2001) 130,000»), Y#571 «20 000» («93-2004 20,000»).
+- Правило notes (конвенция china.json): единственная строка дат с числовым тиражом → «Тираж N шт.»; multi-line/dash → ''. Проверено по raw-тексту всех 31.
+
+**Номиналы/металлы (конвенции как в china.json):**
+- bare YUAN → «1 юань»/«1 yuan» (Y#551); «1/2 YUAN» → «0,5 юань»/«0.5 yuan» (Y#550, дробный); «N YUAN» → «N юань»/«N yuan».
+- metal_en сохраняет чистоту («0.999 Silver», «0.925 Silver», «0.9999 Gold»); ru metal без чистоты («серебро»/«золото»). Copper-Nickel → «медно-никелевый сплав (мельхиор)»; Aluminum-Bronze → «алюминиевая бронза»; Bronze → «бронза».
+- Y#565 Bi-Metallic → «биметалл: медно-никелевый сплав (мельхиор) в центре, алюминиевая бронза в кольце».
+
+**Manual validation:** зонд (_r74_probe_taiwan.py) — полный дамп всех 31 чанков сверен с raw-текстом. Структурные asserts билдера: denom/metal Counters совпадают с зондом; Y#593 years={2012}; no empty metal/years; 6 ПРК refs содержат «People» в subject; circ=6/comm=25 rule-check. Tиражи верифицированы отдельным скриптом (_r74_mintagecheck.py) по raw date lines всех 31. U+00C0/U+00BF leaks=0; bad-empty=0; JSON re-parse OK.
+
+**Замечание:** Y#584 subject «2008 Asian International Stamp Exposition, Taipai» — опечатка источника (SCOWC «Taipai» вместо «Taipei»), сохранена достоверно (не editorial fix).
+
+**`taiwan.json`** (31 запись: **6 оборотных + 25 памятных**). Тиражи в notes («Тираж N шт.»); mints=[].
+
+**Покрытие:** 14620/15306 (95%, 97 стран) → **+31 запись = 14651/15337 (95%), 98 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only, const). russia/sssr 100%, usa 95%, canada 96%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=98 entries=15337 errors=0` (en-поля: nominal=14965 +31, series=8276 **+25**, metal=14111 +31), exit=0. Дельты согласованы: +25 series_en = все 25 comm с Subject; +1 страна (новый файл). taiwan.json скопирован в bin-копии справочников (по 98 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **14651/15337 = 95%**, integrity issues: 0 (все JSON парсятся; numista отсутствует). taiwan 31/31 = 100% filled (не в списке gap-стран).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **COLOMBIA** (интро L53058, печатная 381+): следующий кандидат. Проверить существование colombia.json до билда (урок r61). Секция начинается после MINT/PROOF SETS tables Китая/Тайваня.
+- **ПРК-хвост в taiwan.json** (Y#576/585/592/577/586/593): решение задокументировано (faithful to SCOWC layout + explanatory note); reversible при возражении пользователя. Альтернатива (перенос в china.json) отклонена: ломает схему Y#/KM# в одном файле + отклонение от разметки каталога.
+- **Y#584 «Taipai»** — опечатка источника, сохранена.
+- **«экудо» vs «эскудо»** (r67): выбрано «экудо». При появлении внешнего неверифицированного источника — пересмотреть (не Numista).
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / USA 12 circulating / Germany 15 / Poland 10 («ZàOTY» mojibake) gaps — document-only.
+
 
 ## Completed This Round (round 73)
 
