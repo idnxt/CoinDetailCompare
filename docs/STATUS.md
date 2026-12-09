@@ -1,8 +1,53 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** BENIN из SCOWC text-layer, p204–206 → **11784/12470 (94%)**, 78 стран, integrity 0 (round 50 — последняя закоммиченная)
-**Статус сессии:** Round 50 завершён (**BENIN**, 33 записи = 0 оборотных + 33 памятных). Секция = p204–206 (печатная 203–205), мульти-страничный диапазон. Recon: p204 сверху = «BENIN 203» header + BELIZE-хвост (KM#138/137 — r49); Benin-интро mid-p204 «The Republic of Benin (formerly the Republic of Dahomey)»; КРИТИЧНО: p205 top = «204 BENIN» и p206 top = «BERMUDA 205» — оба running-headers ВНУТРИ сегмента (p206: между KM#82 и KM#83); END = Bermuda-интро «The Parliamentary British Colony of Bermuda…» (p206). Хвост Benin KM#83/85/84 на p206. **Вся секция = коллекционные выпуски** (PF-грейды, numeric mintages у части) → circ=0 / comm=33 (как belarus.json). **КЛЮЧЕВОЕ решение раунда: plated/gilt-металлы** — KM#53a «Copper-Nickel gilt» НЕ ловится is_precious (нет слова gold/silver) → добавлен сигнал 'gilt' в is_commemorative; KM#53/74/75/76 «silver plated» ловятся is_precious, но ru-перевод исправлен: «медно-никелевый сплав, плакированный серебром» / «основной металл, плакированный серебром» (НЕ «серебро»); mm-regex расширен «Silver\s+Plated\s+Base\s+Metal» ПЕРЕД bare «Silver» (иначе KM#74/75/76 обрезались бы до «Silver»). 4 темы: Man in space / W.A. Mozart / Sir Francis Drake and the Golden Hind / Cannabis. ru: франк declines (франк/франка/франков), «100 CFA FRANCS» → «100 франков КФА». Следующий кандидат: BERMUDA (p206+, KM#107 CENT Copper Plated Zinc с numeric mintages — правило r47).
+**Round:** BERMUDA из SCOWC text-layer, p206–210 → **11894/12580 (94%)**, 79 стран, integrity 0 (round 51 — последняя закоммиченная)
+**Статус сессии:** Round 51 завершён (**BERMUDA**, 110 записей = 13 оборотных + 97 памятных). Секция = p206–210 (печатная 205–209), мульти-страничный диапазон. Recon: p206 сверху = «BERMUDA 205» header + BENIN-хвост (KM#83/85/84 — r50); Bermuda-интро mid-p206 «The Parliamentary British Colony of Bermuda…»; КРИТИЧНО: p210 top = «BHUTAN 209» header, но его содержимое = драгметаллы BERMUDA (KM#172 Quincentennial, F157/F158/F159 Shipwrecks) — заголовок ВНУТРИ сегмента, NOISE_RE фильтрует. END = Bhutan-интро «The Kingdom of Bhutan…» (p210). Между KM#155 и интро — PIEDFORT + MINT SETS блоки (инартные STRICT_RE: «KM#107-111» без пробела после #). **Классификация по правилу r47** (precious ИЛИ genuine Subject, НЕ mintage): circ=13 (базовые металлы без Subject: KM#107/107a CENT Copper Plated Zinc/Steel, 108/109/110/189/192/195/200/203/206 Copper-Nickel, 111 Nickel-Brass, 139 Copper-Nickel), comm=97 (все precious + KM#124 Copper-Nickel с «Queen's Golden Jubilee» — прецедент Belize). Platinum 0.9995/0.999 → is_precious. 80 тем: 74 Subject + 6 Series-only (KM#164–169 Shipwreck Series) → series_en delta +80. ru цент declines (цент/цента/центов), доллар declines (доллар/доллара/долларов). Следующий кандидат: BHUTAN (p210+, интро «The Kingdom of Bhutan, a landlocked Himalayan country…»).
+
+## Completed This Round (round 51)
+
+### ✅ Round 51: BERMUDA из SCOWC 2001-Date (text-layer, НЕ OCR) → **11894/12580 (94%)**, 79 стран, integrity 0 — 110 записей (13 оборотных + 97 памятных)
+
+**Выбор кандидата:** BERMUDA (pdf p206–210, печатная 205–209) — следующий по порядку страниц после BENIN.
+
+**Границы (мульти-страничный диапазон p206–210):**
+- p206 сверху = «BERMUDA 205» header + **BENIN tail** (KM#83/85/84 — сделан в r50). Bermuda-интро mid-p206 «The Parliamentary British Colony of Bermuda, situated in the western Atlantic Ocean…».
+- **КРИТИЧНО**: p210 top = «BHUTAN 209» header, но его содержимое — драгметаллы BERMUDA (KM#172 «Bermuda Quincentennial», F157/F158/F159 Shipwrecks Series gold) — заголовок ВНУТРИ сегмента; NOISE_RE фильтрует. Хедеры «206 BERMUDA»/«BERMUDA 207»/«208 BERMUDA» тоже внутри.
+- **END** = Bhutan-интро «The Kingdom of Bhutan, a landlocked Himalayan country…» (p210). Между KM#155 и интро — PIEDFORT + MINT SETS блоки (инартные STRICT_RE: «KM#107-111» без пробела после #). Печатные страницы 205–209 (PDF − 1).
+- Итог: **110 Bermuda-чанков**, denom-dropped=0, ambiguous=none.
+
+**Классификация (правило r47 — precious ИЛИ genuine Subject, НЕ mintage):**
+- **circ=13**: базовые металлы без Subject — KM#107 CENT Copper Plated Zinc, 107a CENT Copper Plated Steel, 108/109 5/10 центов Copper-Nickel, 110/189/192/195/200/203/206 25 центов Copper-Nickel, 111 доллар Nickel-Brass, 139 доллар Copper-Nickel.
+- **comm=97**: все precious (silver 0.925/0.999, gold 0.916/0.918/0.9999, platinum 0.9995/0.999) + KM#124 Copper-Nickel с «Queen's Golden Jubilee» (прецедент Belize KM#136/139). Numeric mintages у части — НЕ сигнал классификации.
+
+**Темы (80):** 74 Subject («Shipwreck Series», имена кораблей Sea Venture/Mary Celestia/The Constellation/The North Carolina/Pollockshields/Hunter Galley, «Bermuda Quincentennial», «Queen's Golden Jubilee», Cahow и т.д.) + 6 Series-only (KM#164–169). Остальные 30 без тем → series_en delta +80.
+
+**Металлы (ru/en):** золото/серебро/платина (fineness в metal_en, ru без него); «цинк, плакированный медью» ×1, «сталь, плакированная медью» ×1 (r48 таблица), «медно-никелевый сплав (мельхиор)», nickel-brass. en = source verbatim.
+
+**ru-номиналы:** **цент** declines (цент/цента/центов): 5/10/25 → «центов»; bare CENT → «цент». **доллар** declines (доллар/доллара/долларов): 2/3/4 → «доллара», 5+ → «долларов»; bare DOLLAR → «доллар». en = verbatim lowercased.
+
+**Годы:** plain Gregorian в начале строки. Диапазон 2001–2016. Лигатуры «¿ sh»/«À …» только в Rev-описаниях — не извлекаются; leaks assert = 0.
+
+**Manual validation: 0 skip-артефактов, 0 overrides.** БЕЗ Rev-enrichment (r41). Опечатки источника «Bermunda»/«Chistobal» в темах — verbatim (лигатурный ремонт исправляет только кодировочные артефакты, не контентные опечатки).
+
+**`bermuda.json`** (110 записей: **13 оборотных + 97 памятных**). Тиражи не хранятся → notes='' у всех; mints=[] (convention раундов). series/series_en = 80 тем.
+
+**Валидация (`_r51_build_bermuda.py`):** bermuda circ=13/comm=97 (MATCH с raw-дамп); ambiguous={}; bad-empty=0; hard-assertions OK (EXPECTED_CIRC — точное множество из 13 refs, EXPECTED_COMM — точное множество из 97 refs); U+00C0/U+00BF leaks = 0; JSON re-parse OK.
+
+**Покрытие:** 11784/12470 (94%, 78 стран) → **+110 записей = 11894/12580 (94%), 79 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=79 entries=12580 errors=0` (en-поля: nominal=12208, series=6737, metal=11354), exit=0. Дельты согласованы: +110 entries/nominal_en/metal_en, **+80 series_en** (= 80 тем), +1 страна. Файл скопирован в bin-копии справочников (по 79 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **11894/12580 = 94%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **BHUTAN (p210+)**: следующий кандидат. Интро «The Kingdom of Bhutan, a landlocked Himalayan country…» mid-p210; хедеры «BHUTAN 209» (p210 top — уже отфильтрован в r51), «210 BHUTAN» (p211 top).
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / Canada 72 / USA 12 circulating / Germany 15 gaps — document-only.
+
 
 ## Completed This Round (round 50)
 
