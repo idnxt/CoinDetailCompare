@@ -1,8 +1,68 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** COLOMBIA из SCOWC text-layer, p382–383 → **14665/15351 (95%)**, 99 стран, integrity 0 (round 75 — последняя закоммиченная; новый файл colombia.json, +14 запись)
-**Статус сессии:** Round 75 завершён (**COLOMBIA**, новый файл). Секция COLOMBIA = pdf p382–383 (печатная 381–382): START = интро «The Republic of Colombia» (L53058); END = интро Коморос «The Federal Islamic Republic of the Comoros» (L53258). ВАЖНО: caps-блок «FEDERAL ISLAMIC REPUBLIC» (L53288) — это заголовок КОМОРОС (имя разбито на строки), НЕ Колумбия. **14 KM# монет** (дробные ref сохранены: 282.2, 283.2, 283.2a) → новый файл colombia.json (issuer «Колумбия»/«Colombia»). circ=12 (base-metal w/o Subject), comm=2 (KM#300 Santa Madre Laura Montoya Upegui, KM#301 200th Anniversary of the Independence of Cundinamarca). Ложный running-header «382 COLOMBIA» (L53248) + удвоенная indd-строка (L53246) отфильтрованы. **Конвенции сверены с chile.json** (тот же источник SCOWC, идентичные биметаллические структуры): «N песо» ru-инвариант / «1 peso»+«N pesos» en; биметалл «биметалл: X в центре, Y в кольце»; Copper-Nickel-Zinc → «медно-никель-цинковый сплав»; Nickel Plated Steel → «никелированная сталь» (bosnia/barbados); Brass Plated Steel → «латунированная сталь» (azerbaijan). KM#286 кольцо «Copper-Zinc-Nickel» (иной порядок слов, чем у KM#298/299) → «медно-цинк-никелевый сплав» — достоверно по источнику. **Факты источника:** KM#298 не имеет выпуска 2013 (L53205→53206, не артефакт); KM#301 тираж «Est. 20000» — оценка (notes пуст); сплиты тиражей Ibague/Kremnica — строки «Note:» в таблицах дат, погодовые сплиты не извлекались (mints=[]). Покрытие: 14651/15337 → **14665/15351 (95%), 99 стран**, integrity 0, unfilled 686 const. Следующий кандидат: COMOROS (интро L53258) — проверить существование comoros.json (урок r61).
+**Round:** COMOROS из SCOWC text-layer, p383 → **14672/15358 (95%)**, 100 стран, integrity 0 (round 76 — последняя закоммиченная; новый файл comoros.json, +7 запись)
+**Статус сессии:** Round 76 завершён (**COMOROS**, новый файл). Секция COMOROS = pdf p383 (печатная 382): START = интро «The Federal Islamic Republic of the Comoros» (L53258); END = DRC-интро «The Democratic Republic of the Congo» (L53337). Вся секция на одной странице pdf p383, 0 noise-строк отфильтровано. **7 KM# монет** → новый файл comoros.json (issuer «Коморос»/«Comoros»). circ=5 (base-metal w/o Subject: KM#19/14a/16/16a/18a), comm=2 (KM#20 серебро 0.900 «Mosque of the Sultans» тираж 500; KM#21 биметалл «Central Bank, 30th Anniversary»). **Конвенция франка** сверена с benin.json (КФА-франк, та же семья): ru «N франков» / en «N francs». Plated-steel ветки из r75: Nickel Plated Steel → «никелированная сталь» (KM#14a/16a). **Решение по series:** KM#14a имеет «Series: F.A.O.» (не Subject) — конвенция 75 раундов series=Subject только → поле series не заполняется, серия задокументирована в unstructured_notes (консистентность важнее; 1 монета из 7). MINT MARKS-блок источника ((a)=Paris privy marks, A=Paris) — mints=[]. Покрытие: 14665/15351 → **14672/15358 (95%), 100 стран**, integrity 0, unfilled 686 const. Следующий кандидат: CONGO (DR) (интро L53337) — проверить существование dr_congo.json/congo.json (урок r61).
+
+## Completed This Round (round 76)
+
+### ✅ Round 76: COMOROS из SCOWC 2001-Date (text-layer, НЕ OCR) → **14672/15358 (95%)**, 100 стран, integrity 0 — новый файл comoros.json, 7 запись (5 оборотных + 2 памятных)
+
+**Выбор кандидата:** COMOROS (pdf p383, печатная 382) — следующая секция каталога после COLOMBIA (раунд 75).
+
+**Новый файл (урок r61):** comoros.json НЕ существовал (проверено git ls-files + Test-Path + log: отсутствует и в git, и на FS, без истории) → чистый new-file build.
+
+**Границы:**
+- **START** = интро «The Federal Islamic Republic of the Comoros» (L53258, уникальный startswith).
+- **END** = DRC-интро «The Democratic Republic of the Congo» (L53337, уникальный startswith).
+- Вся секция на одной странице pdf p383 (печатная 382); 79 raw-строк, **0 noise-строк** отфильтровано (короткая секция, без running-header/indd внутри).
+- Итог: **7 KM# чанков** (все unique refs), годы 2001–2013.
+
+**Схема ссылок:** KM# (стандартная схема SCOWC); ref с суффиксом сохранён: KM# 14a, KM# 16a, KM# 18a (STRICT_RE `[A-Z]?\d+(?:\.\d+)?[a-z]?`).
+
+**Классификация (правило r47):**
+- **circ=5**: KM#19 (10 FRANCS, Steel), KM#14a (25 FRANCS, Nickel Plated Steel), KM#16 (50 FRANCS, Nickel), KM#16a (50 FRANCS, Nickel Plated Steel), KM#18a (100 FRANCS, Copper-Nickel) — base-metal без Subject.
+- **comm=2**: KM#20 (1000 FRANCS, 0.900 Silver, «Mosque of the Sultans», 2002, тираж 500), KM#21 (250 FRANCS, Bi-Metallic, Subject «Central Bank, 30th Anniversary», 2013).
+
+**Конвенции — сверены с прецедентами:**
+- Номиналы (FRANCS): ru «N франков» / en «N francs» — конвенция benin.json (КФА-франк, та же семья; «100/500/1000 франков»). Singular «1 франк»/«1 franc» в коде на будущее (в секции нет 1-франковых монет).
+- Plated-steel ветки из r75: Nickel Plated Steel → «никелированная сталь» (KM#14a/16a); metal_en сохраняет источник («Nickel Plated Steel»).
+- KM#20 silver: ru metal без чистоты («серебро»), metal_en с чистотой («0.900 Silver») — конвенция china.json.
+- KM#21 «Bi-Metallic» (без center/ring-деталей в источнике) → ru «биметалл» (constituents не указаны), en «Bi-Metallic».
+- Годы: сингл → «YYYY»; пробел → comma-list (KM#14a/16a «2001, 2013», KM#18a «2003, 2013»).
+- Тиражи: единственная строка дат с числовым тиражом → «Тираж N шт.» (только KM#20 «500»); dash/нет → ''.
+
+**⚠️ Решение по series (KM#14a «F.A.O.»):**
+- KM#14a (25 франков) в источнике помечен «Series: F.A.O.» (продовольственная организация ООН), а НЕ «Subject:».
+- Конвенция 75 раундов (china/chile/taiwan/colombia): series = Subject verbatim, ключ отсутствует без Subject. → поле series для KM#14a НЕ заполняется.
+- Серия «F.A.O.» задокументирована в unstructured_notes (информация не потеряна). Консистентность важнее обогащения 1 монеты из 7; при желании — отдельное schema-решение (как Armenia/Belgium spillover).
+
+**⚠️ Факты источника (проверены по raw-тексту L53258–53336):**
+- **MINT MARKS-блок** (L53283–53285): «(a)» = Paris privy marks only, «A» = Paris. Метки монетных дворов в строках дат («2001 (a) …») — погодовые метки не извлекались (mints=[]); конвенция всех раундов.
+- **KM#19/16**: строка дат «2001  (a) …» — маркер «(a)» после года блокирует mintage-regex (требует — или digits сразу после года) → date_lines=[] → notes='' корректно (тираж и так dash).
+- **KM#20**: «2002  500    PF63 100    PF65 120» → тираж 500 (единственный точный в секции) → «Тираж 500 шт.».
+- **KM#18a**: «Rev: Boat and ¿ sh Edge:» — лигатура-артефакт ¿ (U+00BF) в описании Rev, НЕ извлекается в поля; leaks-check подтверждает отсутствие U+00BF/U+00C0 в записанных данных.
+
+**Manual validation:** зонд (_r76_probe_comoros.py) — полный дамп всех 7 чанков сверен с raw-текстом L53258–53344 (прочитан при определении границ Колумбии). Структурные asserts билдера: denom/metal Counters совпадают с зондом; manual-якоря (KM#19/16 years+date_lines, KM#14a/16a/18a years, KM#20 years+mintage+silver, KM#21 subject+years); no empty metal/years; circ=5/comm=2 rule-check; mintage-note + metal spot-checks (KM#19/14a/16/20/21). U+00C0/U+00BF leaks=0; bad-empty=0; JSON re-parse OK.
+
+**`comoros.json`** (7 запись: **5 оборотных + 2 памятных**). Тираж в notes («Тираж 500 шт.» у KM#20); mints=[].
+
+**Покрытие:** 14665/15351 (95%, 99 стран) → **+7 запись = 14672/15358 (95%), 100 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only, const). russia/sssr 100%, usa 95%, canada 96%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=100 entries=15358 errors=0` (en-поля: nominal=14986 +7, series=8279 **+1** = KM#21 с Subject, metal=14132 +7), exit=0. Дельты согласованы: +1 series_en = KM#21 (единственная comm с Subject); +1 страна (новый файл). comoros.json скопирован в bin-копии справочников (по 100 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **14672/15358 = 95%**, integrity issues: 0 (все JSON парсятся; numista отсутствует). comoros 7/7 = 100% filled (не в списке gap-стран).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **CONGO (DR)** (интро L53337, печатная 382+): следующий кандидат. Проверить существование файла до билда (урок r61) — возможное имя dr_congo.json или congo.json; сверить с существующими файлами (в refs-dir нет cong* файлов).
+- **KM#14a «F.A.O.» series**: задокументировано в unstructured_notes (конвенция series=Subject). При желании — отдельное schema-решение по захвату Series-полей.
+- **«экудо» vs «эскудо»** (r67): выбрано «экудо». При появлении внешнего неверифицированного источника — пересмотреть.
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / USA 12 circulating / Germany 15 / Poland 10 («ZàOTY» mojibake) gaps — document-only.
+
 
 ## Completed This Round (round 75)
 
