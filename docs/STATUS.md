@@ -1,7 +1,34 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** 1 новая страна из SCOWC text-layer (australia 1695) → **5205/5891 (88%)**, 44 стран, integrity 0 (round 17)
+**Round:** 1 новая страна из SCOWC text-layer (niue 1079) → **6284/6970 (90%)**, 45 стран, integrity 0 (round 18)
+
+## Completed This Round (round 18)
+
+### ✅ Round 18: 1 новая страна из SCOWC 2001-Date (text-layer, НЕ OCR) → **6284/6970 (90%)**, 45 стран, integrity 0
+
+**Источник:** локальный текстовый дамп `scowc_2001_p.txt` (Standard Catalog of World Coins 2001-Date, 13th ed., Krause, 2019 — встроенный текстовый слой PDF, НЕ ocrpdf; по директиве пользователя OCR-данные не используются). **NIUE** выбрана как крупнейшая несобранная секция после Australia (`_probe_r18_s1.py`). Границы проверены (`_probe_r18_s3.py`): NEW ZEALAND → стр. 977, NICARAGUA → стр. 978–979, **NIUE → стр. 980–1041** (печатные 979–1040, заголовок «NIUE 979»), NORWAY → стр. 1042+; 62 страниц без разрывов. Контаминация только на начале p980 — bleed предыдущей секции NIGERIA (KOBO/NAIRA/1000 FRANCS CFA) отсекается строгим denom-фильтром `^([\d/\.\-]+\s+)?(CENT|CENTS|DOLLAR|DOLLARS)\b` (Нигерия использует kobo/naira/francs, не cents/dollars); year-bleed артефакты «2012 CENTS» ×2 отсекаются year-prefix фильтром; пустые номиналы ×3 — фильтром. 1079 KM#-чанков после фильтра (80 дробных N/M DOLLAR + 999 обычных).
+
+**`niue.json`** (1079: 4 оборотных + 1075 памятных), секция SCOWC NIUE (стр. 979–1040):
+- Оборотные (4, ручная сверка после census `_probe_r18_s3.py`–`_probe_r18_s4.py`): KM#193 (5 центов, «Two whales», Copper Plated Bronze, 2009—2010), KM#194 (10 центов, «Coconut crab», Copper Plated Bronze), KM#195 (20 центов, «scuba divers and coral», Nickel Plated Bronze), KM#196 (50 центов, «Outrigger canoe», Nickel Plated Bronze). Ниуэ — преимущественно коллекционные выпуски; эти 4 базально-металлических десятичных цента с каталожными ценами circulation-grade (VF20–MS65, $0.50–3.00), незаявленными тиражами («—») и мультигодными строками дат = оборотные. **Правило классификации:** десятичный номинал (cent/dollar) + base metal + без Subject и без Series + мультигодные строки дат (≥2 лет).
+- Памятные (1075): характерные для Ниуэ серебряные/золотые/дробные памятные — Olympics (KM#309–320 «ND Est. 2008», KM#606), Pokémon (KM#148–168, 2002), Hello Kitty (KM#379), Snoopy/Peanuts (KM#125/255), Bears (KM#380), Zodiac Kagaya Art (KM#594 Capricorn), Endangered Species (Siberian tiger KM#1270, Macaw KM#1291), Amber Route (KM#689 gold), Good Luck stork (KM#1272), William Shakespeare (KM#1282), Russian municipalities (KM#788 Belgorod), Year of the Rooster/Dog/Dragon (KM#268/297/742). Номиналы $1–$250, дробные 1/33–1/9 доллара (серебро .999: Sistine Chapel KM#462/463, DaVinci KM#526/527), золото 0.917/0.9999. **Дробные номиналы проверены как реальные** (`_probe_r18_s2.py`): 1/33 DOLLAR ×33 (Sistine Chapel), 1/24 ×24 (DaVinci), 1/14 ×14, 1/9 ×9 — подлинные ниуйские серебряные памятные, не артефакты.
+- Переводы: цент/цента/центов, доллар/доллара/долларов; дробные «1/33 доллара», «1/24 доллара»; металлы (Copper Plated Bronze → бронза с медным покрытием, Nickel Plated Bronze → бронза с никелевым покрытием, Aluminum-Brass → алюминиевая латунь). Темы (series) — на английском по источнику.
+
+**Парсинг/качество (`_r18_build_niue.py`, зонды `_probe_r18_s*.py`):**
+- Годы: только из строк дат (после «Date Mintage»); фильтр [2001, 2018] (диапазон NIUE-данных 2001–2016).
+- Артефакты: 0 чанков пропущено (после denom/year-фильтра нет чанков без строк дат И без Subject).
+- Дедупликация KM#: 0 коллизий.
+- Mojibake: clean_mojibake (À→fl, ¿→fi); **0 артефактов À/¿** в файле.
+- Валидация (`_probe_r18_s5.py`): 0 структурных проблем (нет дублей, все catalog_numbers валидны, nominal/metal/nominal_en/metal_en непустые, series/series_en спарены); все 1079 KM# найдены в секции (page-scoped); circulating-сет = ровно {193,194,195,196}; spot-check сверен с raw (все 4 оборотных: whales 5c, crab 10c, divers 20c, canoe 50c; памятные: KM#606 Olympics 50c silver, KM#197 Aluminum-Brass $1, KM#855 egg silver, KM#1270 Siberian tiger, KM#594 Capricorn, KM#689 Amber Route gold).
+- Остаточные пробелы: 16 памятных записей без года (1.5%): 12 Olympics «ND Est. 2008» (источник — No Date, год не заявлен на монете), KM#379/380 (Hello Kitty/Bears золото — таблица дат разделена многоколоночной вёрсткой на стр. 1037, год 2010 не извлекаем без рискованного column-merge), KM#1272/1291 (без даты). Все имеют series+metal+KM#. Тот же приемлемый паттерн, что 9 AU в раунде 17 / 5 GB в раунде 16.
+
+**Покрытие:** 5205/5891 (88%, 44 стран) → **+1079 записей = 6284/6970 (90%), 45 стран**, integrity 0 (`_coverage.py`/`_coverage_all.py`). russia/sssr 100%, usa 95%. Крупнейшие остаточные пробелы: ukraine 300, canada 72, belgium 30.
+
+**xaml-smoke:** `ReferenceWindow OK countries=45 entries=6970 errors=0` (en-поля: nominal +1079 → 6598, series +823 → 2978, metal +1079 → 5745), exit=0. Новый файл скопирован в bin-копии справочников (`src/.../bin/.../win-x64/Resources/references` и `tools/xaml-smoke/bin/.../Resources/references`, gitignored) для проверки загрузки; при реальной сборке копируется автоматически (`ReferenceCatalogService` сканирует обе папки, хардкод-списка стран нет).
+
+### App-валидация / Crawler
+- `_coverage.py`: **6284/6970 = 90%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0); второй инстанс не запускался. OCR-данные НЕ использовались.
 
 ## Completed This Round (round 17)
 
