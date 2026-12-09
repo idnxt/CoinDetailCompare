@@ -17,7 +17,8 @@
    ],
    "metal": "сталь, плак. латунью",
    "catalog_numbers": "Y# 311; Y# 320; Y# 321",
-   "notes": "Монеты образца 1992—1993 гг. Изъяты из обращения 1 января 1999 г., обмен до 31 декабря 2002 г. Аверс: двуглавый орёл и надпись «Банк России»; реверс: номинал, знак монетного двора и дата. Каталожные номера на странице не приведены."
+   "notes": "Монеты образца 1992—1993 гг. Изъяты из обращения 1 января 1999 г., обмен до 31 декабря 2002 г. Аверс: двуглавый орёл и надпись «Банк России»; реверс: номинал, знак монетного двора и дата. Каталожные номера на странице не приведены.",
+   "nominal_en": "1 ruble"
   },
   {
    "nominal": "5 рублей",
@@ -28,7 +29,8 @@
    ],
    "metal": "сталь, плак. латунью",
    "catalog_numbers": "Y# 312; Y# 322",
-   "notes": "Монеты образца 1992—1993 гг. (чеканились в 1992 г.)."
+   "notes": "Монеты образца 1992—1993 гг. (чеканились в 1992 г.).",
+   "nominal_en": "5 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -39,7 +41,8 @@
    ],
    "metal": "1992: медно-никелевый сплав (мельхиор); 1993: сталь, плак. мельхиором",
    "catalog_numbers": "Y# 313; Y# 313a",
-   "notes": "Маркированы надписями ММД или ЛМД."
+   "notes": "Маркированы надписями ММД или ЛМД.",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "20 рублей",
@@ -50,7 +53,8 @@
    ],
    "metal": "1992: медно-никелевый сплав (мельхиор); 1993: сталь, плак. мельхиором",
    "catalog_numbers": "Y# 314",
-   "notes": "Маркированы надписями ММД или ЛМД."
+   "notes": "Маркированы надписями ММД или ЛМД.",
+   "nominal_en": "20 rubles"
   },
   {
    "nominal": "50 рублей",
@@ -61,7 +65,8 @@
    ],
    "metal": "1992: биметалл (центр — алюминиевая бронза, кольцо — медно-никелевый сплав); 1993: алюминиевая бронза; 1995: сталь, плак. латунью (магнитная)",
    "catalog_numbers": "Y# 315",
-   "notes": "Маркированы надписями ММД или ЛМД."
+   "notes": "Маркированы надписями ММД или ЛМД.",
+   "nominal_en": "50 rubles"
   },
   {
    "nominal": "100 рублей",
@@ -72,7 +77,8 @@
    ],
    "metal": "1992: биметалл (центр — медно-никелевый сплав, кольцо — алюминиевая бронза); 1993: медно-никелевый сплав",
    "catalog_numbers": "Y# 316; Y# 338; Y# 357; Y# 375; Y# 454",
-   "notes": "Маркированы надписями ММД или ЛМД."
+   "notes": "Маркированы надписями ММД или ЛМД.",
+   "nominal_en": "100 rubles"
   },
   {
    "nominal": "1 копейка",
@@ -83,7 +89,8 @@
    ],
    "metal": "сталь, плак. мельхиором",
    "catalog_numbers": "Y# 600",
-   "notes": "Монеты образца 1997 года. Копеечные номиналы маркируются буквами М или С-П. Ежегодная чеканка завершилась в 2009 г.; последний выпуск — 2014 г. (возобновлена в связи с вхождением Крыма в состав РФ, по примечанию). В 2018 г. Центробанк перестал чеканить монеты номиналом ниже рубля."
+   "notes": "Монеты образца 1997 года. Копеечные номиналы маркируются буквами М или С-П. Ежегодная чеканка завершилась в 2009 г.; последний выпуск — 2014 г. (возобновлена в связи с вхождением Крыма в состав РФ, по примечанию). В 2018 г. Центробанк перестал чеканить монеты номиналом ниже рубля.",
+   "nominal_en": "1 kopek"
   },
   {
    "nominal": "5 копеек",
@@ -96,7 +103,8 @@
    "catalog_numbers": "Y# 601",
    "notes": "Монеты образца 1997 года. Копеечные номиналы маркируются буквами М или С-П; последний выпуск — 2014 г.",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_%D0%BA%D0%BE%D0%BF%D0%B5%D0%B5%D0%BA_2008_%D0%B3._%D0%A1.%D0%9F.._%D0%90%D0%B2%D0%B5%D1%80%D1%81.jpg",
-   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_%D0%BA%D0%BE%D0%BF%D0%B5%D0%B5%D0%BA_2008_%D0%B3._%D0%A1.%D0%9F.._%D0%A0%D0%B5%D0%B2%D0%B5%D1%80%D1%81.jpg"
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_%D0%BA%D0%BE%D0%BF%D0%B5%D0%B5%D0%BA_2008_%D0%B3._%D0%A1.%D0%9F.._%D0%A0%D0%B5%D0%B2%D0%B5%D1%80%D1%81.jpg",
+   "nominal_en": "5 kopeks"
   },
   {
    "nominal": "10 копеек",
@@ -109,7 +117,8 @@
    "catalog_numbers": "Y# 602a",
    "notes": "Монеты образца 1997 года. Копеечные номиналы маркируются буквами М или С-П.",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/10_%D0%BA%D0%BE%D0%BF%D0%B5%D0%B5%D0%BA_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8%2C_2003%2C_%D0%B0%D0%B2%D0%B5%D1%80%D1%81.jpg",
-   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/10_%D0%BA%D0%BE%D0%BF%D0%B5%D0%B5%D0%BA_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8%2C_2003%2C_%D1%80%D0%B5%D0%B2%D0%B5%D1%80%D1%81.jpg"
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/10_%D0%BA%D0%BE%D0%BF%D0%B5%D0%B5%D0%BA_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8%2C_2003%2C_%D1%80%D0%B5%D0%B2%D0%B5%D1%80%D1%81.jpg",
+   "nominal_en": "10 kopeks"
   },
   {
    "nominal": "50 копеек",
@@ -120,7 +129,8 @@
    ],
    "metal": "1997—2006: латунь; 2006—2014: сталь, плак. томпаком; 2014—2015: сталь с латунным гальваническим покрытием",
    "catalog_numbers": "Y# 603a",
-   "notes": "Монеты образца 1997 года. Копеечные номиналы маркируются буквами М или С-П."
+   "notes": "Монеты образца 1997 года. Копеечные номиналы маркируются буквами М или С-П.",
+   "nominal_en": "50 kopeks"
   },
   {
    "nominal": "1 рубль",
@@ -133,7 +143,8 @@
    "catalog_numbers": "Y# 833",
    "notes": "Монеты образца 1997 года. Рублёвые номиналы маркируются ММД или СПМД. В 2002 г. изменена лицевая сторона (номинал слова́ми и «Банк России» меняются местами); с 2016 г. аверс снова изменён (герб РФ, надпись «Российская Федерация»). По monety-info.ru: чеканились в 1997—2024 гг. дворами ММД и СПМД (позиция СПМД 2016 г. помечена как «R» — раритет), в 2017—2024 гг. — только ММД.",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_Russian_Ruble_Obverse_2016.png",
-   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_Russian_Ruble_Reverse_2014.png"
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_Russian_Ruble_Reverse_2014.png",
+   "nominal_en": "1 ruble"
   },
   {
    "nominal": "2 рубля",
@@ -146,7 +157,8 @@
    "catalog_numbers": "Y# 834; Y# 605; Y# 834a; Y# 558; Y# 840; Y# 841",
    "notes": "Монеты образца 1997 года; маркировка ММД или СПМД; изменения аверса в 2002 и с 2016 гг. По monety-info.ru: 1997—2024, ММД и СПМД (СПМД 2016 — «R»), 2017—2024 — только ММД.",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/2_Russian_Rubles_Obverse_2016.png",
-   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/2_Russian_Rubles_Reverse_2016.png"
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/2_Russian_Rubles_Reverse_2016.png",
+   "nominal_en": "2 rubles"
   },
   {
    "nominal": "5 рублей",
@@ -159,7 +171,8 @@
    "catalog_numbers": "Y# 799",
    "notes": "Монеты образца 1997 года; маркировка ММД или СПМД; изменения аверса в 2002 и с 2016 гг. По monety-info.ru: 1997—2024, ММД и СПМД (СПМД 2016 — «R»), 2017—2024 — только ММД.",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_Russian_Rubles_Obverse_2016.png",
-   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_Russian_Rubles_Reverse_2016.png"
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_Russian_Rubles_Reverse_2016.png",
+   "nominal_en": "5 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -172,7 +185,8 @@
    "catalog_numbers": "Y# 998",
    "notes": "Выпуск в обращение начат в 2009 г. (монеты образца 1997 г.); с 2016 г. аверс изменён (герб РФ, «Российская Федерация»). По monety-info.ru: 2016 — ММД и СПМД (СПМД — «R»), 2017—2024 — только ММД.",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AVERS_NEW_RUSSIAN_10_RUBLES_2009.png",
-   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/REVERS_NEW_RUSSIAN_10_RUBLES_2009.gif"
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/REVERS_NEW_RUSSIAN_10_RUBLES_2009.gif",
+   "nominal_en": "10 rubles"
   }
  ],
  "commemorative": [
@@ -185,7 +199,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5011-0001",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "3 рубля",
@@ -196,7 +212,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5011-0002",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "3 рубля",
@@ -207,7 +225,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5011-0003",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "1 рубль",
@@ -218,7 +238,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5009-0001",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "1 рубль",
@@ -229,7 +251,10 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5009-0002",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "series_en": "190th Anniversary - Birth of",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "1 рубль",
@@ -240,7 +265,10 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5009-0003",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "series_en": "110th Anniversary - Birth of",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "10 рублей",
@@ -253,7 +281,8 @@
    ],
    "metal": "Золото; Серебро; медь,цинк/медь, никель",
    "catalog_numbers": "5109-0001, 5111-0046, 5115-0012, 5117-0008, 5216-0019, 5217-0017, 5219-0004, 5221-0001, 5514-0001",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -264,7 +293,8 @@
    ],
    "metal": "Серебро; медь,цинк/медь, никель",
    "catalog_numbers": "5109-0004, 5514-0002",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -275,7 +305,8 @@
    ],
    "metal": "Серебро; медь,цинк/медь, никель",
    "catalog_numbers": "5109-0005, 5514-0003",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -286,7 +317,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5011-0004",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "1 рубль",
@@ -297,7 +330,10 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5009-0004",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "series_en": "110th Anniversary - Birth of",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "3 рубля",
@@ -308,7 +344,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0001",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -319,7 +357,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0002",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "50 рублей",
@@ -330,7 +370,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5216-0001",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "100 рублей",
@@ -341,7 +383,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5217-0001",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "100 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "150 рублей",
@@ -352,7 +396,9 @@
    ],
    "metal": "Платина",
    "catalog_numbers": "5318-0001; Y# 358",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "150 rubles",
+   "metal_en": "platinum"
   },
   {
    "nominal": "25 рублей",
@@ -363,7 +409,9 @@
    ],
    "metal": "Палладий",
    "catalog_numbers": "5415-0001; Y# 353",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "palladium"
   },
   {
    "nominal": "1 рубль",
@@ -374,7 +422,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5009-0005",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "5 рублей",
@@ -385,7 +435,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5012-0001",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "5 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "50 рублей",
@@ -397,7 +449,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5216-0002, 5217-0002",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "3 рубля",
@@ -408,7 +462,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0003",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "50 рублей",
@@ -419,7 +475,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5216-0003",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "50 рублей",
@@ -430,7 +488,9 @@
    ],
    "metal": "Платина",
    "catalog_numbers": "5316-0001",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles",
+   "metal_en": "platinum"
   },
   {
    "nominal": "10 рублей",
@@ -441,7 +501,9 @@
    ],
    "metal": "Палладий",
    "catalog_numbers": "5414-0001",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles",
+   "metal_en": "palladium"
   },
   {
    "nominal": "3 рубля",
@@ -452,7 +514,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5011-0005",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "1 рубль",
@@ -463,7 +527,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5009-0006",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "5 рублей",
@@ -474,7 +540,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5012-0002",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "5 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "3 рубля",
@@ -486,7 +554,9 @@
    ],
    "metal": "Золото; Палладий; Платина; Серебро",
    "catalog_numbers": "5111-0004, 5111-0005, 5111-0014, 5115-0001, 5115-0002, 5214-0001, 5214-0002, 5214-0003, 5215-0001, 5215-0002, 5215-0004, 5216-0004, 5216-0005, 5216-0008, 5217-0003, 5217-0004, 5217-0007, 5315-0001, 5315-0002, 5316-0002, 5316-0003, 5318-0002, 5318-0005, 5412-0001, 5412-0002, 5412-0003, 5412-0004, 5414-0002, 5414-0003, 5414-0004, 5414-0005, 5415-0002, 5415-0003, 5415-0007, 5415-0008",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; palladium; platinum; silver"
   },
   {
    "nominal": "3 рубля",
@@ -497,7 +567,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0006",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -508,7 +580,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0007",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "150 рублей",
@@ -519,7 +593,9 @@
    ],
    "metal": "Платина",
    "catalog_numbers": "5318-0003",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "150 rubles",
+   "metal_en": "platinum"
   },
   {
    "nominal": "25 рублей",
@@ -530,7 +606,9 @@
    ],
    "metal": "Палладий",
    "catalog_numbers": "5415-0004",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "palladium"
   },
   {
    "nominal": "25 рублей",
@@ -541,7 +619,9 @@
    ],
    "metal": "Палладий",
    "catalog_numbers": "5415-0005",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "palladium"
   },
   {
    "nominal": "3 рубля",
@@ -552,7 +632,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0008",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -563,7 +645,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5011-0006",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "1 рубль",
@@ -574,7 +658,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5009-0007",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "1 рубль",
@@ -585,7 +671,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5009-0008",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "1 рубль",
@@ -596,7 +684,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5009-0009",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "1 рубль",
@@ -607,7 +697,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0002",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -618,7 +710,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0003",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "50 рублей",
@@ -629,7 +723,9 @@
    ],
    "metal": "Серебро; медь,никель",
    "catalog_numbers": "5109-0006, 5516-0001",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles",
+   "metal_en": "silver; copper, nickel"
   },
   {
    "nominal": "50 рублей",
@@ -640,7 +736,9 @@
    ],
    "metal": "Серебро; медь,никель",
    "catalog_numbers": "5109-0007, 5516-0002",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles",
+   "metal_en": "silver; copper, nickel"
   },
   {
    "nominal": "50 рублей",
@@ -652,7 +750,9 @@
    ],
    "metal": "Серебро; медь,никель",
    "catalog_numbers": "5109-0008, 5516-0003",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles",
+   "metal_en": "silver; copper, nickel"
   },
   {
    "nominal": "50 рублей",
@@ -664,7 +764,9 @@
    ],
    "metal": "Серебро; медь,никель",
    "catalog_numbers": "5109-0010, 5516-0004",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles",
+   "metal_en": "silver; copper, nickel"
   },
   {
    "nominal": "50 рублей",
@@ -675,7 +777,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5516-0005",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "5 рублей",
@@ -686,7 +790,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5012-0003",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "5 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "3 рубля",
@@ -697,7 +803,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5011-0007",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "1 рубль",
@@ -708,7 +816,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5009-0010",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "1 рубль",
@@ -719,7 +829,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5009-0011",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "3 рубля",
@@ -731,7 +843,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0009, 5115-0016, 5117-0001, 5215-0003, 5216-0006, 5217-0005, 5219-0001",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -742,7 +856,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0010",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -753,7 +869,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0011",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "50 рублей",
@@ -764,7 +882,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5216-0007",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "100 рублей",
@@ -775,7 +895,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5217-0006",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "100 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "150 рублей",
@@ -786,7 +908,9 @@
    ],
    "metal": "Платина",
    "catalog_numbers": "5318-0004",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "150 rubles",
+   "metal_en": "platinum"
   },
   {
    "nominal": "25 рублей",
@@ -797,7 +921,9 @@
    ],
    "metal": "Палладий",
    "catalog_numbers": "5415-0006",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "palladium"
   },
   {
    "nominal": "3 рубля",
@@ -808,7 +934,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0012",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -819,7 +947,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0001",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -830,7 +960,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5011-0008",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "2 рубля",
@@ -841,7 +973,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0002",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -852,7 +986,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0013",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -863,7 +999,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5011-0009",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "2 рубля",
@@ -874,7 +1012,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0003",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -885,7 +1025,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5011-0010",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "3 рубля",
@@ -896,7 +1038,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5011-0011",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "3 рубля",
@@ -907,7 +1051,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0015",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -918,7 +1064,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0016",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -929,7 +1077,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0017",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -940,7 +1090,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0004",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -951,7 +1103,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0005",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -962,7 +1116,9 @@
    ],
    "metal": "Палладий; Платина; Серебро",
    "catalog_numbers": "5111-0018, 5318-0006, 5415-0009, 5415-0010",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "palladium; platinum; silver"
   },
   {
    "nominal": "3 рубля",
@@ -973,7 +1129,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5011-0012",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "3 рубля",
@@ -985,7 +1143,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0019, 5111-0033, 5115-0017, 5117-0005, 5215-0005, 5216-0009, 5217-0008, 5219-0002",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "50 рублей",
@@ -997,7 +1157,8 @@
    ],
    "metal": "Серебро; медь,цинк/медь,никель",
    "catalog_numbers": "5109-0028, 5516-0006",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles"
   },
   {
    "nominal": "50 рублей",
@@ -1009,7 +1170,8 @@
    ],
    "metal": "Серебро; медь,цинк/медь,никель",
    "catalog_numbers": "5109-0029, 5516-0007",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles"
   },
   {
    "nominal": "50 рублей",
@@ -1021,7 +1183,8 @@
    ],
    "metal": "Серебро; медь,цинк/медь,никель",
    "catalog_numbers": "5109-0011, 5516-0008",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles"
   },
   {
    "nominal": "50 рублей",
@@ -1033,7 +1196,8 @@
    ],
    "metal": "Серебро; медь,цинк/медь,никель",
    "catalog_numbers": "5109-0012, 5516-0009",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles"
   },
   {
    "nominal": "50 рублей",
@@ -1045,7 +1209,8 @@
    ],
    "metal": "Серебро; медь,цинк/медь,никель",
    "catalog_numbers": "5109-0027, 5516-0010",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -1056,7 +1221,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0020",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -1067,7 +1234,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0021",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "50 рублей",
@@ -1078,7 +1247,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5216-0010",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "100 рублей",
@@ -1089,7 +1260,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5217-0009",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "100 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "150 рублей",
@@ -1100,7 +1273,9 @@
    ],
    "metal": "Платина",
    "catalog_numbers": "5318-0007",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "150 rubles",
+   "metal_en": "platinum"
   },
   {
    "nominal": "25 рублей",
@@ -1111,7 +1286,9 @@
    ],
    "metal": "Палладий",
    "catalog_numbers": "5415-0011",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "palladium"
   },
   {
    "nominal": "3 рубля",
@@ -1122,7 +1299,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0022, 5115-0003, 5215-0006",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "2 рубля",
@@ -1133,7 +1312,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0006",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -1144,7 +1325,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5011-0013",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "3 рубля",
@@ -1155,7 +1338,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5011-0014",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "50 рублей",
@@ -1168,7 +1353,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0032, 5115-0005, 5117-0004, 5216-0014, 5217-0012, 5219-0003",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -1179,7 +1366,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0023",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -1190,7 +1379,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5011-0015",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "3 рубля",
@@ -1201,7 +1392,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5011-0016",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "3 рубля",
@@ -1212,7 +1405,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5011-0017",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "3 рубля",
@@ -1223,7 +1418,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5011-0018",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "3 рубля",
@@ -1234,7 +1431,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5011-0019",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "3 рубля",
@@ -1245,7 +1444,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5011-0020",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "3 рубля",
@@ -1256,7 +1457,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5011-0021",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "3 рубля",
@@ -1267,7 +1470,9 @@
    ],
    "metal": "медь,никель",
    "catalog_numbers": "5011-0022",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "copper, nickel"
   },
   {
    "nominal": "2 рубля",
@@ -1278,7 +1483,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0007",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -1289,7 +1496,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0008",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -1300,7 +1509,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0009",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "100 рублей",
@@ -1311,7 +1522,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5117-0002",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "100 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -1322,7 +1535,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0024",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -1334,7 +1549,9 @@
    ],
    "metal": "Золото; Палладий; Платина; Серебро",
    "catalog_numbers": "5111-0025, 5117-0003, 5214-0004, 5215-0007, 5216-0011, 5217-0010, 5315-0003, 5316-0004, 5318-0008, 5412-0005, 5414-0006, 5415-0012",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; palladium; platinum; silver"
   },
   {
    "nominal": "3 рубля",
@@ -1345,7 +1562,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0026, 5216-0012",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -1356,7 +1575,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0027",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -1367,7 +1588,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0028",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -1378,7 +1601,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0010",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -1389,7 +1614,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0029",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -1400,7 +1627,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0011",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -1411,7 +1640,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0012",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -1422,7 +1653,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0009",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -1433,7 +1666,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0030",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -1444,7 +1679,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0031",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -1455,7 +1692,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0004",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "50 рублей",
@@ -1466,7 +1705,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5216-0013",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "100 рублей",
@@ -1477,7 +1718,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5217-0011",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "100 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "3 рубля",
@@ -1489,7 +1732,9 @@
    ],
    "metal": "Золото; Палладий; Платина; Серебро",
    "catalog_numbers": "5111-0034, 5111-0035, 5216-0015, 5217-0013, 5318-0009, 5415-0013",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; palladium; platinum; silver"
   },
   {
    "nominal": "3 рубля",
@@ -1500,7 +1745,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0036",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -1512,7 +1759,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0037, 5111-0038, 5115-0006, 5216-0016, 5217-0014",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -1523,7 +1772,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0039",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -1535,7 +1786,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0040, 5111-0041, 5115-0007, 5117-0006, 5214-0005, 5215-0008, 5216-0017, 5217-0015",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -1546,7 +1799,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0042",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -1557,7 +1812,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0043",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 рублей",
@@ -1569,7 +1826,10 @@
    ],
    "metal": "Золото; Латунь; Серебро; медь,никель",
    "catalog_numbers": "5014-0002, 5017-0002, 5022-0002, 5111-0044, 5111-0045, 5115-0008, 5115-0009, 5115-0010, 5115-0011, 5117-0007, 5216-0018, 5217-0016, 5509-0002, 5512-0002, 5516-0012",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles",
+   "series_en": "300th Anniversary",
+   "metal_en": "gold; brass; silver; copper, nickel"
   },
   {
    "nominal": "2 рубля",
@@ -1580,7 +1840,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0013",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -1591,7 +1853,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0014",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -1602,7 +1866,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0015",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -1613,7 +1879,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0016",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -1624,7 +1892,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0017",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -1635,7 +1905,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0047",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -1647,7 +1919,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5109-0013, 5109-0014, 5109-0015, 5109-0016, 5109-0017, 5109-0018, 5111-0048, 5111-0049, 5115-0013, 5117-0009, 5216-0020, 5217-0018",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "2 рубля",
@@ -1659,7 +1933,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0018, 5110-0019",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -1671,7 +1947,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0051, 5111-0052, 5115-0014, 5117-0010, 5214-0006, 5215-0009, 5216-0021, 5217-0019",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -1682,7 +1960,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0053, 5217-0020",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "2 рубля",
@@ -1693,7 +1973,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0020",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -1704,7 +1986,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0019, 5109-0020, 5109-0021, 5109-0022, 5109-0023",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "100 рублей",
@@ -1716,7 +2000,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5117-0011, 5220-0001",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "100 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -1727,7 +2013,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0055",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -1738,7 +2026,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0024",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -1749,7 +2039,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0025",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -1760,7 +2052,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0026",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -1772,7 +2066,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0057, 5115-0015, 5117-0012, 5216-0022, 5217-0021, 5219-0005, 5221-0002",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "2 рубля",
@@ -1783,7 +2079,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0021, 5110-0022",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -1794,7 +2092,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0023, 5110-0024",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -1805,7 +2105,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0025, 5110-0026",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -1816,7 +2118,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0030, 5109-0031, 5109-0032, 5109-0033, 5109-0034, 5109-0035",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -1827,7 +2131,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0058, 5111-0059, 5111-0060, 5111-0061",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -1838,7 +2144,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0062",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -1849,7 +2157,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0036",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -1860,7 +2170,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0037",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -1871,7 +2183,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0038",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -1882,7 +2196,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0063",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -1893,7 +2209,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0064",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -1904,7 +2222,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0065",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -1915,7 +2235,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0066, 5111-0067, 5115-0018, 5216-0023, 5217-0022",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -1926,7 +2248,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0068, 5111-0069, 5115-0019, 5117-0013, 5216-0024, 5217-0023",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -1937,7 +2261,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0070",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -1948,7 +2274,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0071",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -1959,7 +2287,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0072",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -1970,7 +2300,8 @@
    ],
    "metal": "нейзильбер (мельхиор)",
    "catalog_numbers": "Кон. 55.4/77",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble"
   },
   {
    "nominal": "1 рубль",
@@ -1981,7 +2312,8 @@
    ],
    "metal": "нейзильбер (мельхиор)",
    "catalog_numbers": "Кон. 55.4/78",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble"
   },
   {
    "nominal": "3 рубля",
@@ -1992,7 +2324,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0073",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -2003,7 +2337,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0074",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -2014,7 +2350,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0039",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -2025,7 +2363,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0040",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -2036,7 +2376,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0041",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -2047,7 +2389,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0075, 5111-0076, 5115-0020, 5214-0007, 5216-0025",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "100 рублей",
@@ -2058,7 +2402,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5117-0014, 5215-0010, 5217-0024",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "100 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "2 рубля",
@@ -2069,7 +2415,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0027, 5110-0028",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -2080,7 +2428,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0077, 5216-0026",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "2 рубля",
@@ -2091,7 +2441,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0029, 5110-0030",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -2102,7 +2454,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0031",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "200 рублей",
@@ -2113,7 +2467,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5119-0001; Y# 656",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "200 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -2124,7 +2480,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0032, 5110-0033",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -2135,7 +2493,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0034",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -2146,7 +2506,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0078",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -2157,7 +2519,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0035",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -2168,7 +2532,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0036",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -2179,7 +2545,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0079",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -2190,7 +2558,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0080, 5216-0027",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -2201,7 +2571,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0081, 5117-0015",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 рублей",
@@ -2212,7 +2584,9 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/2",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles",
+   "series_en": "WWII 55th Anniversary - Victorious"
   },
   {
    "nominal": "10 рублей",
@@ -2223,7 +2597,9 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/3",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles",
+   "series_en": "WWII 55th Anniversary - Victorious"
   },
   {
    "nominal": "2 рубля",
@@ -2234,7 +2610,9 @@
    ],
    "metal": "Медно-никелевый сплав",
    "catalog_numbers": "Кон. 58/9",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "2 рубля",
@@ -2245,7 +2623,9 @@
    ],
    "metal": "Медно-никелевый сплав; Серебро",
    "catalog_numbers": "5111-0175, Кон. 58/9",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "cupronickel; silver"
   },
   {
    "nominal": "2 рубля",
@@ -2256,7 +2636,9 @@
    ],
    "metal": "Медно-никелевый сплав",
    "catalog_numbers": "Кон. 58/9",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "2 рубля",
@@ -2267,7 +2649,9 @@
    ],
    "metal": "Медно-никелевый сплав",
    "catalog_numbers": "Кон. 58/9",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "2 рубля",
@@ -2278,7 +2662,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь); Медно-никелевый сплав",
    "catalog_numbers": "Кон. 56.2/52, Кон. 58/9",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -2289,7 +2674,9 @@
    ],
    "metal": "Медно-никелевый сплав",
    "catalog_numbers": "Кон. 58/9",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "2 рубля",
@@ -2300,7 +2687,9 @@
    ],
    "metal": "Медно-никелевый сплав",
    "catalog_numbers": "Кон. 58/9",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "3 рубля",
@@ -2311,7 +2700,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0082",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -2322,7 +2713,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0083, 5115-0021, 5216-0028",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -2333,7 +2726,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0084, 5115-0022",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -2344,7 +2739,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0085",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -2355,7 +2752,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0086",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -2366,7 +2765,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0087",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -2377,7 +2778,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0088",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -2388,7 +2791,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0023",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "100 рублей",
@@ -2399,7 +2804,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5117-0016",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "100 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "50 рублей",
@@ -2410,7 +2817,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5216-0029",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "100 рублей",
@@ -2421,7 +2830,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5217-0025",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "100 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "1 рубль",
@@ -2432,7 +2843,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0042",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -2443,7 +2856,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0043",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -2454,7 +2869,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0044",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -2465,7 +2882,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0037",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -2476,7 +2895,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0089, 5115-0024, 5216-0030, 5221-0003",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "100 рублей",
@@ -2487,7 +2908,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5117-0017, 5217-0026, 5219-0006",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "100 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -2498,7 +2921,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0090",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "100 рублей",
@@ -2509,7 +2934,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5117-0018, 5220-0002",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "100 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -2520,7 +2947,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0091, 5115-0025, 5117-0020, 5214-0008, 5215-0011, 5216-0031, 5217-0028",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -2531,7 +2960,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0092, 5117-0019",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -2542,7 +2973,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь); Медно-никелевый сплав",
    "catalog_numbers": "Кон. 55.3/1, Кон. 56.2/5",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -2553,7 +2985,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь); Медно-никелевый сплав",
    "catalog_numbers": "Кон. 55.3/2, Кон. 56.2/4",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -2564,7 +2997,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0093, 5115-0026, 5216-0032, 5217-0027",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "1 рубль",
@@ -2575,7 +3010,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0045",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -2586,7 +3023,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0046",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -2597,7 +3036,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0047",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -2608,7 +3049,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0094, 5111-0095, 5115-0027",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -2619,7 +3062,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0096",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -2630,7 +3075,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0038",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -2641,7 +3088,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0097",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -2652,7 +3101,9 @@
    ],
    "metal": "Медно-никелевый сплав",
    "catalog_numbers": "Кон. 55.4/79",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "3 рубля",
@@ -2663,7 +3114,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0098, 5216-0033",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "2 рубля",
@@ -2674,7 +3127,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0039",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -2685,7 +3140,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0099, 5115-0028, 5117-0021",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "100 рублей",
@@ -2696,7 +3153,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5217-0029",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "100 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "3 рубля",
@@ -2707,7 +3166,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0100, 5216-0034",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "100 рублей",
@@ -2718,7 +3179,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5117-0022",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "100 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 рублей",
@@ -2729,7 +3192,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/6",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -2740,7 +3204,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/7",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -2751,7 +3216,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/8",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -2762,7 +3228,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0101, 5115-0029, 5216-0035",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -2773,7 +3241,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0102",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -2784,7 +3254,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5110-0040, 5111-0112, 5215-0012, 5216-0039",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "2 рубля",
@@ -2795,7 +3267,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5110-0041, 5111-0115, 5215-0013, 5216-0040",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -2806,7 +3280,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0103, 5117-0023",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "50 рублей",
@@ -2817,7 +3293,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5216-0036, 5221-0004",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "3 рубля",
@@ -2828,7 +3306,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0104",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -2839,7 +3319,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0048, 5109-0049, 5109-0050, 5109-0051, 5109-0052, 5109-0053, 5109-0054, 5115-0030",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 рублей",
@@ -2850,7 +3332,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/10",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -2861,7 +3344,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/11",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -2872,7 +3356,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/12",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -2883,7 +3368,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/13",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -2894,7 +3380,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/14",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -2905,7 +3392,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/15",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -2916,7 +3404,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/9",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -2927,7 +3416,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5110-0042, 5111-0116, 5215-0014, 5216-0041",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -2938,7 +3429,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0105",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -2949,7 +3442,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0106",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -2960,7 +3455,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5110-0043, 5110-0067, 5111-0118, 5215-0015, 5215-0031, 5216-0042",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "1 рубль",
@@ -2971,7 +3468,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0055",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -2982,7 +3481,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0056",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -2993,7 +3494,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0057",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -3004,7 +3507,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5110-0044, 5110-0068, 5111-0119, 5215-0016, 5215-0032, 5216-0043",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "2 рубля",
@@ -3015,7 +3520,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5110-0045, 5110-0069, 5111-0120, 5215-0017, 5215-0033, 5216-0044",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -3026,7 +3533,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0107",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -3037,7 +3546,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0046",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -3048,7 +3559,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5110-0047, 5110-0071, 5111-0122, 5215-0018, 5215-0035, 5216-0045",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "1 рубль",
@@ -3059,7 +3572,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0058",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -3070,7 +3585,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0059",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -3081,7 +3598,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0060",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -3092,7 +3611,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0061",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -3103,7 +3624,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0062",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -3114,7 +3637,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0063",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -3125,7 +3650,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь); Серебро",
    "catalog_numbers": "5111-0108, Кон. 56.2/63",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles"
   },
   {
    "nominal": "25 рублей",
@@ -3136,7 +3662,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0031",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "100 рублей",
@@ -3147,7 +3675,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5117-0024",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "100 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "200 рублей",
@@ -3158,7 +3688,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5119-0002; Y# 877",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "200 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "50 рублей",
@@ -3169,7 +3701,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5216-0037",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "100 рублей",
@@ -3180,7 +3714,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5217-0030",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "100 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "1000 рублей",
@@ -3191,7 +3727,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5220-0003; Y# 878",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1000 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "10000 рублей",
@@ -3202,7 +3740,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5221-0005; Y# 879",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10000 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "2 рубля",
@@ -3213,7 +3753,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5110-0048, 5110-0070, 5111-0124, 5215-0019, 5215-0034, 5216-0046",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -3224,7 +3766,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0109",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -3235,7 +3779,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0110",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 рублей",
@@ -3246,7 +3792,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/16",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -3257,7 +3804,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0111, 5216-0038",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "2 рубля",
@@ -3268,7 +3817,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5110-0049, 5110-0058, 5111-0126, 5215-0020, 5215-0024, 5216-0047",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "2 рубля",
@@ -3279,7 +3830,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5110-0050, 5111-0128, 5215-0021, 5216-0049",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "2 рубля",
@@ -3290,7 +3843,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5110-0051, 5111-0130, 5215-0022, 5216-0051",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -3301,7 +3856,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0113",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -3312,7 +3869,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0114",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -3323,7 +3882,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0032",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "100 рублей",
@@ -3334,7 +3895,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5217-0031",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "100 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "2 рубля",
@@ -3345,7 +3908,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5110-0052, 5111-0131, 5215-0023, 5216-0052",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -3356,7 +3921,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0117",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -3367,7 +3934,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0064",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -3378,7 +3947,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0065",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -3389,7 +3960,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0066",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 рублей",
@@ -3400,7 +3973,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/17",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -3411,7 +3985,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/18",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -3422,7 +3997,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/19",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -3433,7 +4009,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0053",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -3444,7 +4022,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0054",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -3455,7 +4035,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0121",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -3466,7 +4048,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0123",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -3477,7 +4061,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0055",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -3488,7 +4074,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0125",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -3499,7 +4087,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0033",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -3510,7 +4100,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0034",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -3521,7 +4113,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0127, 5216-0048",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -3532,7 +4126,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0129, 5216-0050",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "2 рубля",
@@ -3543,7 +4139,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0056",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -3554,7 +4152,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0132",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -3565,7 +4165,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0133, 5216-0053, 5221-0006",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "100 рублей",
@@ -3576,7 +4178,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5117-0025",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "100 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -3587,7 +4191,8 @@
    ],
    "metal": "Золото-серебро",
    "catalog_numbers": "5611-0001, 5615-0001",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -3599,7 +4204,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь); Сталь с латунным гальванопокрытием",
    "catalog_numbers": "5714-0020, Кон. 56.2/20",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -3610,7 +4216,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/21",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -3621,7 +4228,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/22",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -3633,7 +4241,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0134, 5115-0035, 5117-0026, 5217-0032",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "50 рублей",
@@ -3644,7 +4254,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5216-0054, 5219-0007, 5221-0007",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "2 рубля",
@@ -3655,7 +4267,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0057",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -3666,7 +4280,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0067",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -3677,7 +4293,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0068",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -3688,7 +4306,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0069",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -3699,7 +4319,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0135, 5115-0036, 5217-0033",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -3710,7 +4332,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0136",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 рублей",
@@ -3721,7 +4345,8 @@
    ],
    "metal": "Серебро/золото",
    "catalog_numbers": "5612-0001, 5617-0001",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "5 rubles"
   },
   {
    "nominal": "5 рублей",
@@ -3732,7 +4357,8 @@
    ],
    "metal": "Серебро/золото",
    "catalog_numbers": "5612-0002, 5617-0002",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "5 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -3743,7 +4369,9 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/23",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles",
+   "series_en": "Great Victory, 60th Anniversary"
   },
   {
    "nominal": "10 рублей",
@@ -3754,7 +4382,9 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/24",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles",
+   "series_en": "Great Victory, 60th Anniversary"
   },
   {
    "nominal": "3 рубля",
@@ -3765,7 +4395,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0137",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -3776,7 +4408,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0138",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -3787,7 +4421,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5110-0059, 5215-0025",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -3798,7 +4434,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0139",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -3809,7 +4447,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0140, 5117-0027, 5216-0055, 5221-0008",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "2 рубля",
@@ -3820,7 +4460,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5110-0060, 5215-0026",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "2 рубля",
@@ -3831,7 +4473,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5110-0061, 5215-0027",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "2 рубля",
@@ -3842,7 +4486,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0062",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -3853,7 +4499,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5110-0063, 5215-0028",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -3864,7 +4512,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0141",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -3875,7 +4525,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0142",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -3886,7 +4538,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0143, 5216-0056",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "10 рублей",
@@ -3897,7 +4551,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/27",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -3908,7 +4563,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/28",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -3919,7 +4575,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0064",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -3930,7 +4588,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5110-0065, 5215-0029",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -3941,7 +4601,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0144",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -3952,7 +4614,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0145, 5117-0028, 5216-0057",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "10 рублей",
@@ -3963,7 +4627,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5221-0009",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "1 рубль",
@@ -3974,7 +4640,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0070, 5109-0071, 5109-0072",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -3985,7 +4653,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5110-0066, 5215-0030",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -3996,7 +4666,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0146, 5115-0037, 5117-0029",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -4007,7 +4679,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0073",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -4018,7 +4692,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0074",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -4029,7 +4705,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0075",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 рублей",
@@ -4040,7 +4718,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/25",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -4051,7 +4730,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/26",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -4062,7 +4742,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0147",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 рублей",
@@ -4073,7 +4755,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/29",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -4084,7 +4767,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/30",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -4095,7 +4779,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/31",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -4106,7 +4791,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/32",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -4117,7 +4803,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/33",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -4128,7 +4815,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/34",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -4139,7 +4827,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0148",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -4150,7 +4840,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0149, 5216-0058",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -4161,7 +4853,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0150, 5216-0059",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "2 рубля",
@@ -4172,7 +4866,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0072",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "50 рублей",
@@ -4183,7 +4879,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5216-0060",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "1 рубль",
@@ -4194,7 +4892,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0076, 5109-0077, 5109-0078",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -4205,7 +4905,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0073",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -4216,7 +4918,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0151, 5219-0008, 5221-0010",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "25 рублей",
@@ -4227,7 +4931,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0038",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -4238,7 +4944,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0074",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -4249,7 +4957,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0039",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -4260,7 +4970,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0075",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -4271,7 +4983,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0152",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -4282,7 +4996,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0153, 5117-0030, 5216-0061, 5221-0011",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "25 рублей",
@@ -4293,7 +5009,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0040",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "100 рублей",
@@ -4304,7 +5022,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5117-0031, 5220-0004",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "100 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "200 рублей",
@@ -4315,7 +5035,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5119-0003",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "200 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 рублей",
@@ -4326,7 +5048,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/38",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -4337,7 +5060,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/39",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -4348,7 +5072,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/40",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -4359,7 +5084,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/41",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -4370,7 +5096,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/42",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "1 рубль",
@@ -4381,7 +5108,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0079",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -4392,7 +5121,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0080",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -4403,7 +5134,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0081",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -4414,7 +5147,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0076",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -4425,7 +5160,8 @@
    ],
    "metal": "Серебро-золото",
    "catalog_numbers": "5611-0002, 5615-0002",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -4437,7 +5173,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь); Сталь с латунным гальванопокрытием",
    "catalog_numbers": "Кон. 55.01/2, Кон. 56.2/35",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -4448,7 +5185,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/36",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -4459,7 +5197,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/37",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -4470,7 +5209,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0154",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 рублей",
@@ -4481,7 +5222,8 @@
    ],
    "metal": "Золото/серебро",
    "catalog_numbers": "5612-0003, 5617-0003",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "5 rubles"
   },
   {
    "nominal": "5 рублей",
@@ -4492,7 +5234,8 @@
    ],
    "metal": "Золото/серебро",
    "catalog_numbers": "5612-0004, 5617-0004",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "5 rubles"
   },
   {
    "nominal": "1 рубль",
@@ -4503,7 +5246,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0082, 5109-0083, 5109-0084",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -4514,7 +5259,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0077",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -4525,7 +5272,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0155",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -4536,7 +5285,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0156, 5117-0032",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "50 рублей",
@@ -4547,7 +5298,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0178, 5216-0060; Y# 1049",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "1000 рублей",
@@ -4558,7 +5311,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5220-0005; Y# 1082",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1000 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "2 рубля",
@@ -4569,7 +5324,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0078",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -4580,7 +5337,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0157",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -4591,7 +5350,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0041",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -4602,7 +5363,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0079",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -4613,7 +5376,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0080",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -4624,7 +5389,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0158, 5117-0033, 5216-0062, 5221-0012",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "10 рублей",
@@ -4635,7 +5402,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/46",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -4646,7 +5414,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/47",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -4657,7 +5426,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/50",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "25 рублей",
@@ -4668,7 +5438,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0042",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -4679,7 +5451,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0159, 5117-0034, 5216-0063",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "10000 рублей",
@@ -4690,7 +5464,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5221-0013",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10000 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "25 рублей",
@@ -4701,7 +5477,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0043",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -4712,7 +5490,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0044",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "100 рублей",
@@ -4723,7 +5503,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5117-0035",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "100 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -4734,7 +5516,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0085, 5109-0086, 5109-0087",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -4745,7 +5529,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0160",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 рублей",
@@ -4756,7 +5542,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/48",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -4767,7 +5554,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/49",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -4778,7 +5566,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/51",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "100 рублей",
@@ -4789,7 +5578,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5117-0036, 5216-0064, 5221-0014",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "100 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "1 рубль",
@@ -4800,7 +5591,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0088",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -4811,7 +5604,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0089",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -4822,7 +5617,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0090",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -4833,7 +5630,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0081",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -4844,7 +5643,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0082",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -4855,7 +5656,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0161",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -4866,7 +5669,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0045",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -4877,7 +5682,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0162",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 рублей",
@@ -4888,7 +5695,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/43",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -4899,7 +5707,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/43",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -4910,7 +5719,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/44",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -4921,7 +5731,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/44",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -4932,7 +5743,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/45",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -4943,7 +5755,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/45",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -4954,7 +5767,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0163",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -4965,7 +5780,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0083",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -4976,7 +5793,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0164, 5216-0065",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -4987,7 +5806,8 @@
    ],
    "metal": "Серебро-золото",
    "catalog_numbers": "5611-0003",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -4998,7 +5818,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0165",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -5009,7 +5831,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0166, 5117-0037, 5216-0066, 5221-0015",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "10 рублей",
@@ -5020,7 +5844,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/53",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -5031,7 +5856,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/53",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -5042,7 +5868,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/58",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -5053,7 +5880,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/58",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -5064,7 +5892,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0167",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -5075,7 +5905,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0046",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 рублей",
@@ -5086,7 +5918,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/56",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -5097,7 +5930,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/56",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -5108,7 +5942,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0168",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 рублей",
@@ -5119,7 +5955,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/57",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -5130,7 +5967,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/57",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -5141,7 +5979,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0169",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -5152,7 +5992,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0170",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -5163,7 +6005,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0171, 5115-0047, 5117-0038, 5217-0034, 5217-0035",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "50 рублей",
@@ -5174,7 +6018,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5216-0067, 5219-0009, 5221-0016",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "3 рубля",
@@ -5185,7 +6031,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0172",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -5196,7 +6044,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0173, 5117-0039, 5220-0006",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "10 рублей",
@@ -5207,7 +6057,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/54",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -5218,7 +6069,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/54",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -5229,7 +6081,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/60",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -5240,7 +6093,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/60",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "25000 рублей",
@@ -5251,7 +6105,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5225-0001",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25000 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "25 рублей",
@@ -5262,7 +6118,8 @@
    ],
    "metal": "Серебро-золото",
    "catalog_numbers": "5615-0003",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -5273,7 +6130,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0084",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -5284,7 +6143,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0085",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -5295,7 +6156,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0086",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -5306,7 +6169,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0087",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -5317,7 +6182,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0088",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -5328,7 +6195,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0174",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -5339,7 +6208,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0089",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 рублей",
@@ -5350,7 +6221,8 @@
    ],
    "metal": "Серебро/золото",
    "catalog_numbers": "5612-0005, 5617-0005",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "5 rubles"
   },
   {
    "nominal": "5 рублей",
@@ -5361,7 +6233,8 @@
    ],
    "metal": "Серебро/золото",
    "catalog_numbers": "5612-0006, 5617-0006",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "5 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -5372,7 +6245,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0090",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -5383,7 +6258,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0176",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 рублей",
@@ -5394,7 +6271,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/52",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -5405,7 +6283,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/55",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -5416,7 +6295,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/55",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -5427,7 +6307,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0091",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -5438,7 +6320,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0092",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -5449,7 +6333,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0177",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -5460,7 +6346,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0093",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -5471,7 +6359,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0179",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -5482,7 +6372,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0180",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -5493,7 +6385,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0181",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -5504,7 +6398,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0182, 5117-0040, 5216-0068",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -5515,7 +6411,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0183, 5117-0041, 5216-0069, 5219-0010",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "10 рублей",
@@ -5526,7 +6424,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/63",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -5537,7 +6436,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/65",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -5548,7 +6448,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/65",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -5559,7 +6460,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0184, 5115-0048, 5216-0070, 5221-0017",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "200 рублей",
@@ -5570,7 +6473,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5119-0004",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "200 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -5581,7 +6486,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0091, 5109-0092, 5109-0093",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -5592,7 +6499,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0049",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -5603,7 +6512,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0185, 5115-0050, 5117-0042",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 рублей",
@@ -5614,7 +6525,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/61",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -5625,7 +6537,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/61",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -5636,7 +6549,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/62",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -5647,7 +6561,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/62",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -5658,7 +6573,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/68",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -5669,7 +6585,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/68",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -5680,7 +6597,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0186",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "200 рублей",
@@ -5691,7 +6610,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5219-0011",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "200 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "10 рублей",
@@ -5702,7 +6623,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/64",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -5713,7 +6635,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/64",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -5724,7 +6647,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0187",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -5735,7 +6660,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0188",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -5746,7 +6673,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0051",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "200 рублей",
@@ -5757,7 +6686,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5219-0012",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "200 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "10 рублей",
@@ -5768,7 +6699,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/62",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -5779,7 +6711,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/62",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -5790,7 +6723,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0094",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -5801,7 +6736,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0095",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -5812,7 +6749,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0052",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "200 рублей",
@@ -5823,7 +6762,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5219-0013",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "200 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "3 рубля",
@@ -5834,7 +6775,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0189, 5117-0043, 5220-0007",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "100 рублей",
@@ -5845,7 +6788,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5217-0036, 5225-0002",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "100 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "200 рублей",
@@ -5856,7 +6801,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0212, 5219-0014",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "200 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "10 рублей",
@@ -5867,7 +6814,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/66",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -5878,7 +6826,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0096",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -5889,7 +6839,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0097",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -5900,7 +6852,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0098",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -5911,7 +6865,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0190",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "200 рублей",
@@ -5922,7 +6878,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0214, 5219-0015",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "200 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "10 рублей",
@@ -5933,7 +6891,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/67",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -5944,7 +6903,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0099",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -5955,7 +6916,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0053",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -5966,7 +6929,8 @@
    ],
    "metal": "Серебро-золото",
    "catalog_numbers": "5611-0004",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -5977,7 +6941,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0100",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -5988,7 +6954,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0101",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -5999,7 +6967,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0102",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -6010,7 +6980,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0191, 5117-0044, 5216-0071, 5219-0016",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "200 рублей",
@@ -6021,7 +6993,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5219-0017",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "200 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "3 рубля",
@@ -6032,7 +7006,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0192, 5115-0055, 5216-0072, 5226-0001",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "25 рублей",
@@ -6043,7 +7019,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0054",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "200 рублей",
@@ -6054,7 +7032,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5219-0018",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "200 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "3 рубля",
@@ -6065,7 +7045,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0193",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -6076,7 +7058,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0194",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -6087,7 +7071,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0195",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -6098,7 +7084,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0196",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -6109,7 +7097,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0056",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "200 рублей",
@@ -6120,7 +7110,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5219-0019",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "200 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "10 рублей",
@@ -6131,7 +7123,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/70",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -6142,7 +7135,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/71",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "1 рубль",
@@ -6153,7 +7147,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0094",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -6164,7 +7160,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0095",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -6175,7 +7173,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0197",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -6186,7 +7186,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0057",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -6197,7 +7199,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0058, 5119-0005",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "50 рублей",
@@ -6208,7 +7212,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5216-0073, 5221-0018",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "200 рублей",
@@ -6219,7 +7225,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5219-0020",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "200 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "200 рублей",
@@ -6230,7 +7238,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5219-0021",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "200 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "3 рубля",
@@ -6241,7 +7251,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0198",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "200 рублей",
@@ -6252,7 +7264,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5219-0022",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "200 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "2 рубля",
@@ -6263,7 +7277,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0103",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -6274,7 +7290,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0199",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -6285,7 +7303,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0059",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "200 рублей",
@@ -6296,7 +7316,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5219-0023",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "200 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "10 рублей",
@@ -6307,7 +7329,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/72",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -6318,7 +7341,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/73",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "1 рубль",
@@ -6329,7 +7353,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0096, 5109-0097, 5109-0098",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -6340,7 +7366,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0200",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -6351,7 +7379,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0201",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "200 рублей",
@@ -6362,7 +7392,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5219-0024",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "200 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "10 рублей",
@@ -6373,7 +7405,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/75",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -6384,7 +7417,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0104",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -6395,7 +7430,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0105",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -6406,7 +7443,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0106",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "200 рублей",
@@ -6417,7 +7456,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5219-0025",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "200 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "2 рубля",
@@ -6428,7 +7469,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0107",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -6439,7 +7482,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0202",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -6450,7 +7495,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0203",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "200 рублей",
@@ -6461,7 +7508,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5219-0026",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "200 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "10 рублей",
@@ -6472,7 +7521,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/73",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -6483,7 +7533,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/76",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -6494,7 +7545,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0204",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -6505,7 +7558,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0205",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "1000 рублей",
@@ -6516,7 +7571,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5220-0008; Y# 1227",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1000 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "3 рубля",
@@ -6527,7 +7584,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0206",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -6538,7 +7597,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0207",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -6549,7 +7610,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0060",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 рублей",
@@ -6560,7 +7623,8 @@
    ],
    "metal": "Сталь с латунным гальванопокрытием",
    "catalog_numbers": "Кон. 55.01/1",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "1000 рублей",
@@ -6571,7 +7635,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5220-0009",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1000 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "3 рубля",
@@ -6582,7 +7648,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0208",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 рублей",
@@ -6593,7 +7661,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь); Сталь с латунным гальванопокрытием",
    "catalog_numbers": "Кон. 55.01/9, Кон. 56.2/77",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -6604,7 +7673,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/78",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -6615,7 +7685,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0209, 5216-0074",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -6626,7 +7698,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0210",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -6637,7 +7711,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0211, 5117-0045, 5216-0075",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "1000 рублей",
@@ -6648,7 +7724,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5220-0010",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1000 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "10 рублей",
@@ -6659,7 +7737,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/79",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -6670,7 +7749,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0213",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -6681,7 +7762,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0215",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "1000 рублей",
@@ -6692,7 +7775,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5220-0011",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1000 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "25 рублей",
@@ -6703,7 +7788,9 @@
    ],
    "metal": "Медно-никелевый сплав",
    "catalog_numbers": "Кон. 55.01/1",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "1 рубль",
@@ -6714,7 +7801,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0099",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -6725,7 +7814,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0100",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -6736,7 +7827,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0061",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -6747,7 +7840,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0062",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -6758,7 +7853,8 @@
    ],
    "metal": "Серебро; Серебро-золото",
    "catalog_numbers": "5110-0108, 5615-0004",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -6769,7 +7865,8 @@
    ],
    "metal": "Сталь с латунным гальванопокрытием",
    "catalog_numbers": "Кон. 55.01/3",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -6780,7 +7877,8 @@
    ],
    "metal": "Сталь с латунным гальванопокрытием",
    "catalog_numbers": "Кон. 55.01/4",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "1 рубль",
@@ -6791,7 +7889,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0101, 5109-0102, 5109-0103",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 рублей",
@@ -6802,7 +7902,8 @@
    ],
    "metal": "Сталь с латунным гальванопокрытием",
    "catalog_numbers": "Кон. 55.01/5",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -6813,7 +7914,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/80",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -6824,7 +7926,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0216",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -6835,7 +7939,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0217",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -6846,7 +7952,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0063",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 рублей",
@@ -6857,7 +7965,8 @@
    ],
    "metal": "Сталь с латунным гальванопокрытием",
    "catalog_numbers": "Кон. 55.01/6",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -6868,7 +7977,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0109",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -6879,7 +7990,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0110",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -6890,7 +8003,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0064",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "100 рублей",
@@ -6901,7 +8016,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5117-0046",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "100 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "50 рублей",
@@ -6912,7 +8029,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5216-0076",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "50 рублей",
@@ -6923,7 +8042,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5216-0077",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "10 рублей",
@@ -6934,7 +8055,8 @@
    ],
    "metal": "Сталь с латунным гальванопокрытием",
    "catalog_numbers": "Кон. 55.01/7",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -6945,7 +8067,8 @@
    ],
    "metal": "Сталь с латунным гальванопокрытием",
    "catalog_numbers": "Кон. 55.01/8",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -6956,7 +8079,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0218, 5117-0047, 5216-0078, 5221-0021",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "2 рубля",
@@ -6967,7 +8092,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0111",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -6978,7 +8105,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0219",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -6989,7 +8118,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0220",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -7000,7 +8131,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0221, 5115-0065, 5117-0048, 5216-0079, 5217-0037, 5219-0027, 5221-0019",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -7011,7 +8144,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0222",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -7022,7 +8157,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0066",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -7033,7 +8170,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0067",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -7044,7 +8183,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0223",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 рублей",
@@ -7055,7 +8196,8 @@
    ],
    "metal": "Сталь с латунным гальванопокрытием",
    "catalog_numbers": "Кон. 55.01/10",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -7066,7 +8208,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0224, 5117-0049",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -7077,7 +8221,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0225",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "50 рублей",
@@ -7088,7 +8234,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5216-0080",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "100 рублей",
@@ -7099,7 +8247,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5217-0038",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "100 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "25 рублей",
@@ -7110,7 +8260,9 @@
    ],
    "metal": "Медно-никелевый сплав",
    "catalog_numbers": "Кон. 55.01/2",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "25 рублей",
@@ -7121,7 +8273,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0068",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -7132,7 +8286,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0226, 5115-0069, 5117-0050",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -7143,7 +8299,9 @@
    ],
    "metal": "Медно-никелевый сплав",
    "catalog_numbers": "Кон. 55.01/3",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "1 рубль",
@@ -7154,7 +8312,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0104",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -7165,7 +8325,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0105",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -7176,7 +8338,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0112",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -7187,7 +8351,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0070",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -7198,7 +8364,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0231, 5216-0083",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -7209,7 +8377,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0232, 5117-0052, 5216-0084, 5221-0020",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "10 рублей",
@@ -7220,7 +8390,8 @@
    ],
    "metal": "Сталь с латунным гальванопокрытием",
    "catalog_numbers": "Кон. 55.01/11",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -7231,7 +8402,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0113",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -7242,7 +8415,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0114",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -7253,7 +8428,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0115",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 рублей",
@@ -7264,7 +8441,8 @@
    ],
    "metal": "Сталь с латунным гальванопокрытием",
    "catalog_numbers": "Кон. 55.01/12",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "25 рублей",
@@ -7275,7 +8453,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0071",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -7286,7 +8466,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0233, 5117-0053, 5216-0085",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "10 рублей",
@@ -7297,7 +8479,8 @@
    ],
    "metal": "Сталь с латунным гальванопокрытием",
    "catalog_numbers": "Кон. 55.01/13",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -7308,7 +8491,9 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.3/4",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "series_en": "War of 1812"
   },
   {
    "nominal": "3 рубля",
@@ -7319,7 +8504,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0234, 5115-0072",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 рублей",
@@ -7330,7 +8517,8 @@
    ],
    "metal": "Сталь с латунным гальванопокрытием",
    "catalog_numbers": "Кон. 55.01/14",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -7341,7 +8529,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0235",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 рублей",
@@ -7352,7 +8542,8 @@
    ],
    "metal": "Биметалл (диск - мельхиор, кольцо - латунь)",
    "catalog_numbers": "Кон. 56.2/81",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -7363,7 +8554,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0116",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 рублей",
@@ -7374,7 +8567,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.1/17",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "5 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -7385,7 +8579,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0117",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -7396,7 +8592,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0236",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -7407,7 +8605,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0237",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 рублей",
@@ -7418,7 +8618,8 @@
    ],
    "metal": "Сталь с латунным гальванопокрытием",
    "catalog_numbers": "Кон. 55.01/15",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "5 рублей",
@@ -7429,7 +8630,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.1/18",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "5 rubles"
   },
   {
    "nominal": "5 рублей",
@@ -7440,7 +8642,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.1/19",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "5 rubles"
   },
   {
    "nominal": "5 рублей",
@@ -7451,7 +8654,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.1/20",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "5 rubles"
   },
   {
    "nominal": "5 рублей",
@@ -7462,7 +8666,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.1/21",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "5 rubles"
   },
   {
    "nominal": "5 рублей",
@@ -7473,7 +8678,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.1/22",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "5 rubles"
   },
   {
    "nominal": "5 рублей",
@@ -7484,7 +8690,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.1/23",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "5 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -7495,7 +8702,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0238",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "50 рублей",
@@ -7507,7 +8716,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5216-0060, 5216-0086, 5217-0039",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "10 рублей",
@@ -7518,7 +8729,8 @@
    ],
    "metal": "Сталь с латунным гальванопокрытием",
    "catalog_numbers": "Кон. 55.01/16",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -7529,7 +8741,9 @@
    ],
    "metal": "Сталь с латунным гальванопокрытием",
    "catalog_numbers": "Кон. 55.01/17",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles",
+   "series_en": "War of 1812"
   },
   {
    "nominal": "5 рублей",
@@ -7540,7 +8754,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.1/24",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "5 rubles"
   },
   {
    "nominal": "5 рублей",
@@ -7551,7 +8766,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.1/25",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "5 rubles"
   },
   {
    "nominal": "5 рублей",
@@ -7562,7 +8778,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.1/26",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "5 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -7573,7 +8790,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.3/10",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -7584,7 +8802,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.3/11",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -7595,7 +8814,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.3/12",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -7606,7 +8826,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.3/13",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -7617,7 +8838,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.3/14",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -7628,7 +8850,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.3/15",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -7639,7 +8862,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.3/16",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -7650,7 +8874,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.3/17",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -7661,7 +8886,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.3/18",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -7672,7 +8898,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.3/19",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -7683,7 +8910,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.3/20",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -7694,7 +8922,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.3/5",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -7705,7 +8934,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.3/6",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -7716,7 +8946,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.3/7",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -7727,7 +8958,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.3/8",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -7738,7 +8970,8 @@
    ],
    "metal": "Сталь с никелевым гальваническим покрытием",
    "catalog_numbers": "Кон. 55.3/9",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles"
   },
   {
    "nominal": "3 рубля",
@@ -7749,7 +8982,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0239",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -7760,7 +8995,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0240",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -7771,7 +9008,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0241",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -7782,7 +9021,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0242, 5115-0075, 5115-0076, 5123-0001, 5216-0087, 5225-0003",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "25 рублей",
@@ -7793,7 +9034,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0073",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -7804,7 +9047,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0074",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 рублей",
@@ -7815,7 +9060,8 @@
    ],
    "metal": "Сталь с латунным гальванопокрытием",
    "catalog_numbers": "5714-0018",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "1 рубль",
@@ -7826,7 +9072,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5109-0106, 5216-0088",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "3 рубля",
@@ -7837,7 +9085,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0243, 5111-0244",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -7848,7 +9098,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0245",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -7859,7 +9111,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0246",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -7870,7 +9124,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0077",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "1000 рублей",
@@ -7881,7 +9137,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "5220-0013; Y# 1418",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1000 rubles",
+   "metal_en": "gold"
   },
   {
    "nominal": "10 рублей",
@@ -7892,7 +9150,8 @@
    ],
    "metal": "Сталь с латунным гальванопокрытием",
    "catalog_numbers": "5714-0019",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -7903,7 +9162,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0118",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -7914,7 +9175,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0119",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -7925,7 +9188,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0078",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -7936,7 +9201,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5111-0250",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "25 рублей",
@@ -7947,7 +9214,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5115-0081",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "25 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -7958,7 +9227,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0249, 5115-0080, 5216-0090, 5221-0022",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "10 рублей",
@@ -7969,7 +9240,8 @@
    ],
    "metal": "Сталь с латунным гальванопокрытием",
    "catalog_numbers": "5714-0021",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "10 рублей",
@@ -7980,7 +9252,8 @@
    ],
    "metal": "Сталь С Латунным Гальваническим Покрытием",
    "catalog_numbers": "5714-0022",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "2 рубля",
@@ -7991,7 +9264,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0123",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -8002,7 +9277,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0124",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -8013,7 +9290,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0125",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 рубля",
@@ -8024,7 +9303,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5110-0126",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 rubles",
+   "metal_en": "silver"
   },
   {
    "nominal": "3 рубля",
@@ -8035,7 +9316,9 @@
    ],
    "metal": "Золото; Серебро",
    "catalog_numbers": "5111-0260, 5115-0082, 5216-0096",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "3 rubles",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "10 рублей",
@@ -8046,7 +9329,8 @@
    ],
    "metal": "Сталь С Латунным Гальваническим Покрытием",
    "catalog_numbers": "5714-0023",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 rubles"
   },
   {
    "nominal": "1 рубль",
@@ -8057,7 +9341,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0107",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 рубль",
@@ -8068,7 +9354,9 @@
    ],
    "metal": "Серебро",
    "catalog_numbers": "5109-0108",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 ruble",
+   "metal_en": "silver"
   }
  ],
  "unstructured_notes": "Памятные монеты: 715 серий из каталога OpenNumismat (1992—2020-е). Оборотные — из ру-вики и monety-info.ru.",

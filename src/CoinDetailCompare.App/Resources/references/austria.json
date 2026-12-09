@@ -15,7 +15,9 @@
    "mints": [],
    "metal": "сталь, плакированная медью",
    "catalog_numbers": "KM# 3082",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 euro cent",
+   "metal_en": "copper-plated steel"
   },
   {
    "nominal": "€0,02",
@@ -23,7 +25,9 @@
    "mints": [],
    "metal": "сталь, плакированная медью",
    "catalog_numbers": "KM# 3083",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 euro cents",
+   "metal_en": "copper-plated steel"
   },
   {
    "nominal": "€0,05",
@@ -31,7 +35,9 @@
    "mints": [],
    "metal": "сталь, плакированная медью",
    "catalog_numbers": "KM# 3084",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "5 euro cents",
+   "metal_en": "copper-plated steel"
   },
   {
    "nominal": "€0,10",
@@ -39,7 +45,8 @@
    "mints": [],
    "metal": "скандинавское золото (медный сплав)",
    "catalog_numbers": "KM# 3085; KM# 3139",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 euro cents"
   },
   {
    "nominal": "€0,20",
@@ -47,7 +54,8 @@
    "mints": [],
    "metal": "скандинавское золото (медный сплав)",
    "catalog_numbers": "KM# 3086; KM# 3140",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "20 euro cents"
   },
   {
    "nominal": "€0,50",
@@ -55,7 +63,8 @@
    "mints": [],
    "metal": "скандинавское золото (медный сплав)",
    "catalog_numbers": "KM# 3141",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 euro cents"
   },
   {
    "nominal": "€1,00",
@@ -63,7 +72,8 @@
    "mints": [],
    "metal": "биметалл: внешнее кольцо — никелевая латунь, внутренний диск — трёхслойный",
    "catalog_numbers": "KM# 3088; KM# 3142",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 euro"
   },
   {
    "nominal": "€2,00",
@@ -71,7 +81,8 @@
    "mints": [],
    "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
    "catalog_numbers": "KM# 3143",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 euros"
   }
  ],
  "commemorative": [
@@ -141,7 +152,9 @@
    "mints": [],
    "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
    "catalog_numbers": "KM# 3275",
-   "notes": "Тираж 12 600 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+   "notes": "Тираж 12 600 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+   "nominal_en": "2 euro",
+   "series_en": "100th Anniversary - Founding of Austrian"
   },
   {
    "nominal": "2 EUR",
@@ -150,7 +163,9 @@
    "mints": [],
    "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
    "catalog_numbers": "KM# 3248",
-   "notes": "Тираж 16 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+   "notes": "Тираж 16 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+   "nominal_en": "2 euro",
+   "series_en": "200th Anniversary - National Bank of"
   },
   {
    "nominal": "2 EUR",
@@ -159,7 +174,9 @@
    "mints": [],
    "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
    "catalog_numbers": "KM# 3247",
-   "notes": "Тираж 2 500 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+   "notes": "Тираж 2 500 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+   "nominal_en": "2 euro",
+   "series_en": "30th Anniversary - European Union Flag"
   },
   {
    "nominal": "2 EUR",
@@ -168,7 +185,9 @@
    "mints": [],
    "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
    "catalog_numbers": "KM# 3124",
-   "notes": "Тираж 7 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+   "notes": "Тираж 7 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+   "nominal_en": "2 euro",
+   "series_en": "50th Anniversary of the State Treaty"
   }
  ],
  "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Австрии»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."

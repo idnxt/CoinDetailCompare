@@ -49,6 +49,35 @@ DATE_TOK_RE = re.compile(
     r"|^\d{4}[PDSW]?$"
 )
 
+# Артефакт извлечения PDF (подтверждённый случай, SCOWC 2001-p): хвост монет
+# Вануату попадает на страницу с running-заголовком «VATICAN CITY» (развороты
+# VANUATU/VATICAN CITY соседние; при линейзации заголовок следующей секции
+# оказывается перед монетами предыдущей). Ватикан — еврозонный микроштат и
+# выпускает ТОЛЬКО евро, поэтому запись VATICAN CITY с валютой VATU — это
+# Вануату. Исправление по паре (страна, валюта номинала); единственный
+# подтверждённый случай такого переполнения. Общая автодетекция по «валюта
+# доминирует в другой стране» неприменима: исторические валюты были общими для
+# целых регионов (TOMAN у Афганистана/Ирана, SOL у Перу/Алжира и т.п.).
+SPILLOVER_FIX = {("VATICAN CITY", "VATU"): "VANUATU"}
+
+
+def _currency_unit(denom: str) -> str:
+    """Валютный юнит из номинала: последний алфавитный токен ("50 VATU"->VATU)."""
+    m = re.search(r"([A-Za-z]+)\s*$", (denom or "").strip())
+    return m.group(1).upper() if m else ""
+
+
+def _fix_spillover(entries):
+    """Перепривязывает записи к стране по валюте номинала (артефакты вёрстки)."""
+    n = 0
+    for e in entries:
+        key = (e.get("country"), _currency_unit(e.get("denom", "")))
+        if key in SPILLOVER_FIX:
+            e["country"] = SPILLOVER_FIX[key]
+            n += 1
+    if n:
+        print(f"spillover-fix: {n} записей перепривязано по валюте")
+
 
 def parse(text: str):
     """Возвращает (entries, countries) — список записей и имена стран."""
@@ -142,6 +171,7 @@ def parse(text: str):
             _finalize(cur_entry)
             entries.append(cur_entry)
             cur_entry = None
+    _fix_spillover(entries)
     return entries, sorted(real)
 
 

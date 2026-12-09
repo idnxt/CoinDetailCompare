@@ -13,7 +13,8 @@
    "mints": [],
    "metal": "",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 euro cent"
   },
   {
    "nominal": "€0,02",
@@ -21,7 +22,8 @@
    "mints": [],
    "metal": "",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 euro cents"
   },
   {
    "nominal": "€0,05",
@@ -29,7 +31,8 @@
    "mints": [],
    "metal": "",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "5 euro cents"
   },
   {
    "nominal": "€0,10",
@@ -37,7 +40,8 @@
    "mints": [],
    "metal": "",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 euro cents"
   },
   {
    "nominal": "€0,20",
@@ -45,7 +49,8 @@
    "mints": [],
    "metal": "",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "20 euro cents"
   },
   {
    "nominal": "€0,50",
@@ -53,7 +58,8 @@
    "mints": [],
    "metal": "",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 euro cents"
   },
   {
    "nominal": "€1,00",
@@ -61,7 +67,8 @@
    "mints": [],
    "metal": "",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 euro"
   },
   {
    "nominal": "€2,00",
@@ -69,7 +76,8 @@
    "mints": [],
    "metal": "",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 euros"
   }
  ],
  "commemorative": [],

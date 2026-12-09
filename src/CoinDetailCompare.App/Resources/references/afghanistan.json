@@ -10,31 +10,36 @@
   {
    "nominal": "1 afghan",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_Afghan_Afghanis_Obverse.jpg",
-   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_Afghan_Afghanis_Reverse.jpg"
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_Afghan_Afghanis_Reverse.jpg",
+   "nominal_en": "1 afghani"
   },
   {
    "nominal": "2 afghan",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/2_Afghan_Afghanis_Obverse.jpg",
-   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/2_Afghan_Afghanis_Reverse.jpg"
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/2_Afghan_Afghanis_Reverse.jpg",
+   "nominal_en": "2 afghani"
   },
   {
    "nominal": "5 afghan",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_Afghan_Afghanis_Obverse.jpg",
-   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_Afghan_Afghanis_Reverse.jpg"
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_Afghan_Afghanis_Reverse.jpg",
+   "nominal_en": "5 afghani"
   },
   {
    "nominal": "50 pul",
    "years": "1980",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/50_Pul_%281980%29_Obverse.jpg",
    "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/50_Pul_%281980%29_Reverse.jpg",
-   "catalog_numbers": "KM# 997"
+   "catalog_numbers": "KM# 997",
+   "nominal_en": "50 pul"
   },
   {
    "nominal": "500 afghanis",
    "years": "1981",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Afghanistan_500_Afghanis_1981_front.jpg",
    "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Afghanistan_500_Afghanis_1981_back.jpg",
-   "catalog_numbers": "KM# 1002"
+   "catalog_numbers": "KM# 1002",
+   "nominal_en": "500 afghani"
   }
  ],
  "wikidata": "Q889"

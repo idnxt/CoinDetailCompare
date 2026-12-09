@@ -12,57 +12,66 @@
    "years": "2008",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_lek_of_Albania_in_2008_Obverse.png",
    "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_lek_of_Albania_in_2008_Reverse.png",
-   "catalog_numbers": "KM# 75"
+   "catalog_numbers": "KM# 75",
+   "nominal_en": "1 lek"
   },
   {
    "nominal": "2 franga",
    "years": "1926",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/2_Franga_viti_1926_%28A%29.jpg",
    "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/2_Franga_viti_1926_%28B%29.jpg",
-   "catalog_numbers": "KM# 7"
+   "catalog_numbers": "KM# 7",
+   "nominal_en": "2 franc"
   },
   {
    "nominal": "5 lekë",
    "years": "2011",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_lek%C3%AB_of_Albania_in_2011_Obverse.png",
    "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_lek%C3%AB_of_Albania_in_2011_Reverse.png",
-   "catalog_numbers": "KM# 76"
+   "catalog_numbers": "KM# 76",
+   "nominal_en": "5 lek"
   },
   {
    "nominal": "5 qindar",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_Qindar_Leku_-_First_Lek_%28Obverse%29.png",
-   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_Qindar_Leku_-_First_Lek_%28Reverse%29.png"
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_Qindar_Leku_-_First_Lek_%28Reverse%29.png",
+   "nominal_en": "5 qindar"
   },
   {
    "nominal": "10 lekë",
    "years": "2009",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/10_lek%C3%AB_of_Albania_in_2009_Obverse.png",
-   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/10_lek%C3%AB_of_Albania_in_2009_Reverse.png"
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/10_lek%C3%AB_of_Albania_in_2009_Reverse.png",
+   "nominal_en": "10 lek"
   },
   {
    "nominal": "10 qindar",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/10_Qindar_Leku_-_First_Lek_%28Obverse%29.png",
-   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/10_Qindar_Leku_-_First_Lek_%28Reverse%29.png"
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/10_Qindar_Leku_-_First_Lek_%28Reverse%29.png",
+   "nominal_en": "10 qindar"
   },
   {
    "nominal": "20 lekë",
    "years": "2012",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/20_lek%C3%AB_of_Albania_in_2012_Obverse.png",
-   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/20_lek%C3%AB_of_Albania_in_2012_Reverse.png"
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/20_lek%C3%AB_of_Albania_in_2012_Reverse.png",
+   "nominal_en": "20 lek"
   },
   {
    "nominal": "50 leke",
    "years": "2003",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/50_Leke_2003_Obverse.jpg",
    "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/50_Leke_2003_Reverse.jpg",
-   "catalog_numbers": "KM# 86"
+   "catalog_numbers": "KM# 86",
+   "nominal_en": "50 lek"
   },
   {
    "nominal": "50 lekë",
    "years": "2000",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/50_lek%C3%AB_of_Albania_in_2000_Obverse.png",
    "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/50_lek%C3%AB_of_Albania_in_2000_Reverse.png",
-   "catalog_numbers": "KM# 79"
+   "catalog_numbers": "KM# 79",
+   "nominal_en": "50 lek"
   }
  ],
  "wikidata": "Q222"

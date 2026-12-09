@@ -94,13 +94,17 @@ public partial class ReferenceWindow : Window
         foreach (var c in _catalog.Countries)
         foreach (var e in c.Entries)
         {
-            var title = string.IsNullOrWhiteSpace(e.Nominal) ? e.Series
-                : string.IsNullOrWhiteSpace(e.Series) ? e.Nominal
-                : $"{e.Nominal} — {e.Series}";
+            var nominal = e.NominalText(_en);
+            var series = e.SeriesText(_en);
+            var title = string.IsNullOrWhiteSpace(nominal) ? series
+                : string.IsNullOrWhiteSpace(series) ? nominal
+                : $"{nominal} — {series}";
             var subParts = new List<string>();
             if (!string.IsNullOrWhiteSpace(e.Years)) subParts.Add(e.Years);
-            if (e.Mints.Count > 0) subParts.Add(string.Join(" / ", e.Mints));
-            if (!string.IsNullOrWhiteSpace(e.Metal)) subParts.Add(e.Metal);
+            var mints = e.MintsText(_en);
+            if (mints.Count > 0) subParts.Add(string.Join(" / ", mints));
+            var metal = e.MetalText(_en);
+            if (!string.IsNullOrWhiteSpace(metal)) subParts.Add(metal);
             _allItems.Add(new RefItem
             {
                 Entry = e,
@@ -143,10 +147,16 @@ public partial class ReferenceWindow : Window
     private static bool Matches(RefItem item, string query)
     {
         var e = item.Entry;
-        return Contains(e.Nominal, query) || Contains(e.Series, query)
-            || Contains(e.Years, query) || Contains(e.Metal, query)
-            || Contains(e.CatalogNumbers, query) || Contains(e.Notes, query)
-            || e.Mints.Any(m => Contains(m, query));
+        // поиск по обоим языкам (ru и en), чтобы запись находилась в любой
+        // раскладке/языке запроса
+        return Contains(e.Nominal, query) || Contains(e.NominalEn, query)
+            || Contains(e.Series, query) || Contains(e.SeriesEn, query)
+            || Contains(e.Years, query)
+            || Contains(e.Metal, query) || Contains(e.MetalEn, query)
+            || Contains(e.CatalogNumbers, query)
+            || Contains(e.Notes, query) || Contains(e.NotesEn, query)
+            || e.Mints.Any(m => Contains(m, query))
+            || e.MintsEn.Any(m => Contains(m, query));
 
         static bool Contains(string s, string q) =>
             s.Contains(q, StringComparison.OrdinalIgnoreCase);
@@ -188,10 +198,12 @@ public partial class ReferenceWindow : Window
             : years.Count > 0 ? years[0].ToString() : "";
 
         MintCombo.Items.Clear();
-        foreach (var m in entry.Mints) MintCombo.Items.Add(m);
-        MintCombo.Text = !string.IsNullOrWhiteSpace(_hintMint) && entry.Mints.Contains(_hintMint.Trim())
-            ? _hintMint.Trim()
-            : entry.Mints.Count > 0 ? entry.Mints[0] : "";
+        var mints = entry.MintsText(_en);
+        foreach (var m in mints) MintCombo.Items.Add(m);
+        var hint = _hintMint?.Trim() ?? "";
+        MintCombo.Text = !string.IsNullOrWhiteSpace(hint) && mints.Contains(hint)
+            ? hint
+            : mints.Count > 0 ? mints[0] : "";
     }
 
     private void ClearPickCombos()
@@ -245,17 +257,20 @@ public partial class ReferenceWindow : Window
         var e = item.Entry;
         DetailsPanel.Children.Clear();
 
-        var header = string.IsNullOrWhiteSpace(e.Nominal) ? e.Series
-            : string.IsNullOrWhiteSpace(e.Series) ? e.Nominal
-            : $"{e.Nominal} — {e.Series}";
+        var nominal = e.NominalText(_en);
+        var series = e.SeriesText(_en);
+        var header = string.IsNullOrWhiteSpace(nominal) ? series
+            : string.IsNullOrWhiteSpace(series) ? nominal
+            : $"{nominal} — {series}";
         DetailsPanel.Children.Add(MakeText(header, "#FFF0F0F0", 15, true));
 
         AddRow(_strings["reference.years"], e.Years);
-        if (e.Mints.Count > 0)
-            AddRow(_strings["reference.mints"], string.Join(", ", e.Mints));
-        AddRow(_strings["reference.metal"], e.Metal);
+        var mints = e.MintsText(_en);
+        if (mints.Count > 0)
+            AddRow(_strings["reference.mints"], string.Join(", ", mints));
+        AddRow(_strings["reference.metal"], e.MetalText(_en));
         AddRow(_strings["reference.catalog_numbers"], e.CatalogNumbers);
-        AddRow(_strings["reference.notes"], e.Notes);
+        AddRow(_strings["reference.notes"], e.NotesText(_en));
     }
 
     private void AddRow(string label, string value)

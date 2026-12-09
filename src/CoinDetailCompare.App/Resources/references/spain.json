@@ -15,7 +15,9 @@
    "mints": [],
    "metal": "сталь, плакированная медью",
    "catalog_numbers": "KM# 1040",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 euro cent",
+   "metal_en": "copper-plated steel"
   },
   {
    "nominal": "€0,02",
@@ -23,7 +25,9 @@
    "mints": [],
    "metal": "сталь, плакированная медью",
    "catalog_numbers": "KM# 1041",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 euro cents",
+   "metal_en": "copper-plated steel"
   },
   {
    "nominal": "€0,05",
@@ -31,7 +35,9 @@
    "mints": [],
    "metal": "сталь, плакированная медью",
    "catalog_numbers": "KM# 1042",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "5 euro cents",
+   "metal_en": "copper-plated steel"
   },
   {
    "nominal": "€0,10",
@@ -39,7 +45,8 @@
    "mints": [],
    "metal": "скандинавское золото (медный сплав)",
    "catalog_numbers": "KM# 1043",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 euro cents"
   },
   {
    "nominal": "€0,20",
@@ -47,7 +54,8 @@
    "mints": [],
    "metal": "скандинавское золото (медный сплав)",
    "catalog_numbers": "KM# 1044",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "20 euro cents"
   },
   {
    "nominal": "€0,50",
@@ -55,7 +63,8 @@
    "mints": [],
    "metal": "скандинавское золото (медный сплав)",
    "catalog_numbers": "KM# 1045",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 euro cents"
   },
   {
    "nominal": "€1,00",
@@ -63,7 +72,8 @@
    "mints": [],
    "metal": "биметалл: внешнее кольцо — никелевая латунь, внутренний диск — трёхслойный",
    "catalog_numbers": "KM# 1046",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 euro"
   },
   {
    "nominal": "€2,00",
@@ -71,7 +81,8 @@
    "mints": [],
    "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
    "catalog_numbers": "KM# 1047",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 euros"
   }
  ],
  "commemorative": [
@@ -247,7 +258,9 @@
    "mints": [],
    "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
    "catalog_numbers": "KM# 1338",
-   "notes": "Тираж 430 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+   "notes": "Тираж 430 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+   "nominal_en": "2 euro",
+   "series_en": "30th Anniversary"
   },
   {
    "nominal": "2 EUR",
@@ -256,7 +269,8 @@
    "mints": [],
    "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
    "catalog_numbers": "",
-   "notes": "Тираж 400 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+   "notes": "Тираж 400 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+   "nominal_en": "2 euro"
   },
   {
    "nominal": "2 EUR",
@@ -265,7 +279,9 @@
    "mints": [],
    "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
    "catalog_numbers": "KM# 1254",
-   "notes": "Тираж 7 920 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+   "notes": "Тираж 7 920 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+   "nominal_en": "2 euro",
+   "series_en": "Burgos Cathedral"
   },
   {
    "nominal": "2 EUR",
@@ -274,7 +290,8 @@
    "mints": [],
    "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
    "catalog_numbers": "KM# 1328; KM# 1337; KM# 1338; KM# 1375",
-   "notes": "Тираж 8 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+   "notes": "Тираж 8 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+   "nominal_en": "2 euro"
   },
   {
    "nominal": "2 EUR",
@@ -283,7 +300,8 @@
    "mints": [],
    "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
    "catalog_numbers": "KM# 1151; KM# 1306; KM# 1325",
-   "notes": "Тираж 12 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+   "notes": "Тираж 12 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+   "nominal_en": "2 euro"
   },
   {
    "nominal": "2 EUR",
@@ -292,7 +310,8 @@
    "mints": [],
    "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
    "catalog_numbers": "KM# 1151; KM# 1306; KM# 1325",
-   "notes": "Тираж 3 911 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+   "notes": "Тираж 3 911 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+   "nominal_en": "2 euro"
   },
   {
    "nominal": "2 EUR",
@@ -301,7 +320,8 @@
    "mints": [],
    "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
    "catalog_numbers": "",
-   "notes": "Тираж 300 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+   "notes": "Тираж 300 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+   "nominal_en": "2 euro"
   },
   {
    "nominal": "2 EUR",
@@ -310,7 +330,8 @@
    "mints": [],
    "metal": "биметалл: внешнее кольцо — мельхиор, внутренний диск — трёхслойный",
    "catalog_numbers": "KM# 1151; KM# 1252; KM# 1254",
-   "notes": "Тираж 8 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db."
+   "notes": "Тираж 8 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
+   "nominal_en": "2 euro"
   }
  ],
  "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Испании»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."

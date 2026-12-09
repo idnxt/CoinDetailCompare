@@ -37,15 +37,49 @@ public class ReferenceEntry
     public const string GroupCirculating = "circulating";
     public const string GroupCommemorative = "commemorative";
 
+    /// <summary>Номинал, русский (основной язык).</summary>
     public string Nominal { get; set; } = "";
     public string Group { get; set; } = GroupCirculating;
+    /// <summary>Серия/тема, русская.</summary>
     public string Series { get; set; } = "";
-    /// <summary>Годы, нормализованные в строку ("1957—1991", "1997, 2014").</summary>
+    /// <summary>Годы, нормализованные в строку ("1957—1991", "1997, 2014").
+    /// Языконезависимы.</summary>
     public string Years { get; set; } = "";
+    /// <summary>Монетные дворы, русские.</summary>
     public List<string> Mints { get; set; } = new();
+    /// <summary>Металл, русский.</summary>
     public string Metal { get; set; } = "";
+    /// <summary>Каталожные номера (KM#/Y# и т.п.) — языконезависимы.</summary>
     public string CatalogNumbers { get; set; } = "";
+    /// <summary>Примечания, русские (саммаризация источников).</summary>
     public string Notes { get; set; } = "";
+
+    // ---- английские варианты (заполняются из Krause / перевода); при
+    //      отсутствии английского отображается русский (откат) ----
+    /// <summary>Номинал, английский.</summary>
+    public string NominalEn { get; set; } = "";
+    /// <summary>Серия/тема, английская.</summary>
+    public string SeriesEn { get; set; } = "";
+    /// <summary>Монетные дворы, английские.</summary>
+    public List<string> MintsEn { get; set; } = new();
+    /// <summary>Металл, английский.</summary>
+    public string MetalEn { get; set; } = "";
+    /// <summary>Примечания, английские.</summary>
+    public string NotesEn { get; set; } = "";
+
+    // ---- языкозависимый доступ с откатом на русский ----
+    public string NominalText(bool en) => Pick(en, NominalEn, Nominal);
+    public string SeriesText(bool en) => Pick(en, SeriesEn, Series);
+    public string MetalText(bool en) => Pick(en, MetalEn, Metal);
+    public string NotesText(bool en) => Pick(en, NotesEn, Notes);
+    public List<string> MintsText(bool en) =>
+        en && MintsEn.Count > 0 ? MintsEn : Mints;
+
+    private static string Pick(bool en, string alt, string primary) =>
+        en && !string.IsNullOrWhiteSpace(alt) ? alt : primary;
+
+    /// <summary>Numista не используется как источник; каталожный номер N#
+    /// (если был) хранится в CatalogNumbers, URL — нет.</summary>
     public string NumistaUrl { get; set; } = "";
     /// <summary>Ссылка на изображение аверса (Wikimedia Commons), если есть.</summary>
     public string ObverseUrl { get; set; } = "";

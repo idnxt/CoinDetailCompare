@@ -443,15 +443,17 @@ public class MainViewModel : ObservableObject
         var groupLabel = e.Group == ReferenceEntry.GroupCommemorative
             ? (en ? "Commemorative" : "Памятная")
             : (en ? "Regular issues" : "Регулярный чекан");
-        var name = string.IsNullOrWhiteSpace(e.Nominal) ? e.Series
-            : string.IsNullOrWhiteSpace(e.Series) ? e.Nominal
-            : $"{e.Nominal} — {e.Series}";
+        var nominal = e.NominalText(en);
+        var series = e.SeriesText(en);
+        var name = string.IsNullOrWhiteSpace(nominal) ? series
+            : string.IsNullOrWhiteSpace(series) ? nominal
+            : $"{nominal} — {series}";
         var t = new CoinType
         {
             Name = name,
             Issuer = e.Country?.DisplayName(en),
             Years = e.Years,
-            Composition = e.Metal,
+            Composition = e.MetalText(en),
             Type = groupLabel,
             NumistaUrl = string.IsNullOrWhiteSpace(e.NumistaUrl) ? null : e.NumistaUrl,
         };

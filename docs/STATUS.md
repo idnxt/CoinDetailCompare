@@ -5,6 +5,17 @@
 
 ## Completed This Round
 
+### ✅ Round 6: multilingual reference catalogs (ru default + en, Numista-free)
+- **Schema**: entry-level `_en` sibling fields (`nominal_en`, `series_en`, `mints_en`, `metal_en`, `notes_en`) in all reference JSONs. C# `ReferenceEntry` got paired properties + ru-fallback selectors (`NominalText(en)`, `SeriesText(en)`, `MetalText(en)`, `NotesText(en)`, `MintsText(en)`); `ReferenceCatalogService` parses the new keys; `ReferenceWindow` displays and searches in both languages (query matches ru AND en fields); `BindReference`/`PickFromReference` create coin cards in the current UI language. Missing en → ru fallback everywhere.
+- **Data population** (`tools/catpdfs/_fill_en.py`; English sourced from Krause SCOWC + dictionary translation, Numista NOT used):
+  - `nominal_en` — 2310/2682: ru nominal translated WITH number preserved (unit dictionary with singular/plural selection by value; euro forms «€0,05»→«5 euro cents»; fractions «½ cent»→singular; multi_nominal listing artifacts skipped → ru fallback).
+  - `metal_en` — 1457/2682: ru→en dictionary (simple terms + compound types like cupronickel/copper-plated steel); `;`/`,` lists translated per-part only when ALL parts known; complex bimetallic/plating/fineness descriptions fall back to ru.
+  - `series_en` — 48: Krause English subjects with a strict validation gate (manual spot-check of all 48 passed): numeric anniversary overlap between ru series and cleaned en subject, or exact normalized-string equality; subjects cleaned from `Subject:`/`Obv:`/`Rev:` tails; parser fragments («50th», «Year of», «The») rejected. Unverifiable matches discarded (ru fallback) — e.g. Ukraine «Духовні скарби» vs Krause «Ancient» rejected, russia Sputnik-50 vs Academy-250 mismatch rejected.
+  - Coverage: 2374/2682 entries (88%) have ≥1 en field; rest display ru.
+- **Parser spillover fix** (`_parse_scowc.py`): VATICAN CITY + VATU denoms were Vanuatu page-spillover → reassigned to VANUATU via targeted `SPILLOVER_FIX` map (general currency-dominance heuristic rejected: hundreds of false positives from shared historical currencies); `scowc_2001_p` re-parsed.
+- **Numista**: confirmed no Numista data anywhere — reference JSONs have zero `numista_url`/ucoin links, DB numista columns empty; nothing to clean. The app's live Numista lookup feature is untouched but Numista is not a data source.
+- **Tests**: Release build clean (0 errors); xaml-smoke `ReferenceWindow OK countries=39 entries=2682 errors=0`; integrity check — no Cyrillic in any `_en` field, no numista_url introduced, all 39 JSONs parse.
+
 ### ✅ Round 6: Krause catalog numbers (`tools/catpdfs/`)
 - **Sources**: three SCOWC volumes (Standard Catalog of World Coins) extracted to page-by-page text — `scowc_1801_1900`, `scowc_1901_2000`, `scowc_2001_p` (~84k entries, 530 countries). CWC volume parsed but EXCLUDED from matching (unreliable date tables — era-predecessor years for euro denominations).
 - **Parser** (`_parse_scowc.py`): multi-prefix refs preserved as-is (KM# Krause, C# Craig pre-reform Russian, Y# Yakushkin Russian Empire); country attribution via repeated-header detection; denomination from standalone CAPS section headers (USA CENT/DIME/QUARTER/HALF DOLLAR/DOLLAR); `commemorative` flag from literal "Subject:"/"Series:" token (Krause marks thematic series); design-description denoms (ObvDesc:/Reverse:) rejected.
@@ -96,7 +107,7 @@
 - Text-only catalog search (round 4): see «Round 4» section above — Canada added; euro-coins/Coin-Catalog are image indexes without tabular data; Numista API paid; numismatics.org ancient-only. OpenNumismat leftovers exhausted or redundant.
 
 ## Technical Notes
-- Reference JSON schema per `ReferenceCatalogService.Parse`: top-level `issuer`, `issuer_ru`, `issuer_en`, `sources[]`, `catalog_number_structure`, `unstructured_notes`, `circulating[]`, `commemorative[]`; entry keys `nominal`, `series`, `years`, `mints[]`, `metal`, `catalog_numbers`, `notes`, `numista_url`.
+- Reference JSON schema per `ReferenceCatalogService.Parse`: top-level `issuer`, `issuer_ru`, `issuer_en`, `sources[]`, `catalog_number_structure`, `unstructured_notes`, `circulating[]`, `commemorative[]`; entry keys `nominal`, `series`, `years`, `mints[]`, `metal`, `catalog_numbers`, `notes`, `numista_url` + optional `_en` siblings (`nominal_en`, `series_en`, `mints_en`, `metal_en`, `notes_en`; absent → ru fallback).
 - Runtime scan picks up user-droppable files in `references\` next to exe.
 - Extraction scripts live in `tools/refcrawl/`; DBs in `tools/opennumismat_catalogs/`.
 

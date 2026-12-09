@@ -16,7 +16,8 @@
    ],
    "metal": "Brąz (CuSn)",
    "catalog_numbers": "Y# 8a",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 grosz"
   },
   {
    "nominal": "1 Złoty",
@@ -26,7 +27,8 @@
    ],
    "metal": "Nikiel (Ni)",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1 zloty"
   },
   {
    "nominal": "10 Grosz",
@@ -37,7 +39,9 @@
    ],
    "metal": "Miedzionikiel (CuNi)",
    "catalog_numbers": "Y# AA47",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 grosz",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "10 Złoty",
@@ -47,7 +51,9 @@
    ],
    "metal": "Miedzionikiel (CuNi)",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 zloty",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "100 Złoty",
@@ -57,7 +63,9 @@
    ],
    "metal": "Miedzionikiel (CuNi)",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "100 zloty",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "10000 Złoty",
@@ -67,7 +75,9 @@
    ],
    "metal": "Miedzionikiel (CuNi)",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10000 zloty",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "2 Grosz",
@@ -77,7 +87,8 @@
    ],
    "metal": "Mosiądz (CuZn)",
    "catalog_numbers": "Y# 9",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 grosz"
   },
   {
    "nominal": "2 Złoty",
@@ -87,7 +98,8 @@
    ],
    "metal": "Aluminium (Al)",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "2 zloty"
   },
   {
    "nominal": "20 Grosz",
@@ -98,7 +110,8 @@
    ],
    "metal": "Nikiel (Ni)",
    "catalog_numbers": "Y# A47",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "20 grosz"
   },
   {
    "nominal": "20 Złoty",
@@ -109,7 +122,9 @@
    ],
    "metal": "Miedzionikiel (CuNi)",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "20 zloty",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "200 Złoty",
@@ -119,7 +134,8 @@
    ],
    "metal": "Srebro (Ag.625)",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "200 zloty"
   },
   {
    "nominal": "5 Grosz",
@@ -130,7 +146,8 @@
    ],
    "metal": "Aluminium (Al)",
    "catalog_numbers": "Y# A46",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "5 grosz"
   },
   {
    "nominal": "5 Złoty",
@@ -140,7 +157,8 @@
    ],
    "metal": "Aluminium (Al)",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "5 zloty"
   },
   {
    "nominal": "50 Grosz",
@@ -152,7 +170,8 @@
    ],
    "metal": "Nikiel (Ni)",
    "catalog_numbers": "Y# 48.1",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 grosz"
   },
   {
    "nominal": "50 Złoty",
@@ -162,7 +181,9 @@
    ],
    "metal": "Miedzionikiel (CuNi)",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "50 zloty",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "500 Złoty",
@@ -172,7 +193,9 @@
    ],
    "metal": "Miedzionikiel (CuNi)",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "500 zloty",
+   "metal_en": "cupronickel"
   }
  ],
  "commemorative": [],

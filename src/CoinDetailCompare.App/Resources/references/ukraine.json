@@ -18,7 +18,8 @@
    "catalog_numbers": "",
    "notes": "Оборотные монеты образца 2018 года. Аверс: герб Украины, номинал, декоративный орнамент; гурт рубчатый.",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_hryvnia_coin_of_Ukraine%2C_2018_%28averse%29.jpg",
-   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_hryvnia_coin_of_Ukraine%2C_2018_%28reverse%29.jpg"
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_hryvnia_coin_of_Ukraine%2C_2018_%28reverse%29.jpg",
+   "nominal_en": "1 hryvnia"
   },
   {
    "nominal": "2 гривны",
@@ -29,7 +30,8 @@
    "catalog_numbers": "",
    "notes": "Оборотные монеты образца 2018 года. Реверс: Ярослав Мудрый.",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/2_hryvnia_coin_of_Ukraine%2C_2018_%28averse%29.jpg",
-   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/2_hryvnia_coin_of_Ukraine%2C_2018_%28reverse%29.jpg"
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/2_hryvnia_coin_of_Ukraine%2C_2018_%28reverse%29.jpg",
+   "nominal_en": "2 hryvnias"
   },
   {
    "nominal": "5 гривен",
@@ -40,7 +42,8 @@
    "catalog_numbers": "",
    "notes": "Оборотные монеты образца 2018 года. Реверс: Богдан Хмельницкий; гурт рубчатый с гладкими областями.",
    "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_hryvnia_coin_of_Ukraine%2C_2018_%28averse%29.jpg",
-   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_hryvnia_coin_of_Ukraine%2C_2018_%28reverse%29.jpg"
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_hryvnia_coin_of_Ukraine%2C_2018_%28reverse%29.jpg",
+   "nominal_en": "5 hryvnias"
   },
   {
    "nominal": "10 гривен",
@@ -49,7 +52,8 @@
    "mints": [],
    "metal": "",
    "catalog_numbers": "",
-   "notes": "Оборотная монета образца 2018 года, выпущена 3 июня 2020. Реверс: Иван Мазепа; гурт рубчатый."
+   "notes": "Оборотная монета образца 2018 года, выпущена 3 июня 2020. Реверс: Иван Мазепа; гурт рубчатый.",
+   "nominal_en": "10 hryvnias"
   }
  ],
  "commemorative": [
@@ -62,7 +66,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 124",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.5"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.5",
+   "nominal_en": "50 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -73,7 +79,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "KM# 116; KM# 117; KM# 118; KM# 77; KM# 85; KM# 86; KM# 87; KM# 88; KM# 89; KM# 90",
-   "notes": "Исполнения: золото"
+   "notes": "Исполнения: золото",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "gold"
   },
   {
    "nominal": "50 гривень",
@@ -84,7 +92,9 @@
    ],
    "metal": "Золото; нейзильбер; серебро",
    "catalog_numbers": "KM# 125",
-   "notes": "Исполнения: серебро, золото, нейзильбер; КМ: КМ.5.7"
+   "notes": "Исполнения: серебро, золото, нейзильбер; КМ: КМ.5.7",
+   "nominal_en": "50 hryvnias",
+   "metal_en": "gold; neusilber; silver"
   },
   {
    "nominal": "2000000 карбованцев",
@@ -95,7 +105,9 @@
    ],
    "metal": "мельхиор; серебро",
    "catalog_numbers": "KM# 19; KM# 22; KM# 25; KM# 26; KM# 33",
-   "notes": "Исполнения: серебро, мельхиор; КМ: КМ.1.7"
+   "notes": "Исполнения: серебро, мельхиор; КМ: КМ.1.7",
+   "nominal_en": "2000000 karbovanets",
+   "metal_en": "nickel silver; silver"
   },
   {
    "nominal": "2000000 карбованцев",
@@ -106,7 +118,9 @@
    ],
    "metal": "мельхиор; серебро",
    "catalog_numbers": "KM# 19; KM# 22; KM# 25; KM# 26; KM# 33",
-   "notes": "Исполнения: серебро, мельхиор; КМ: КМ.1.9"
+   "notes": "Исполнения: серебро, мельхиор; КМ: КМ.1.9",
+   "nominal_en": "2000000 karbovanets",
+   "metal_en": "nickel silver; silver"
   },
   {
    "nominal": "2 гривны",
@@ -117,7 +131,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "KM# 28; KM# 29",
-   "notes": "Исполнения: мельхиор; КМ: КМ.2.1"
+   "notes": "Исполнения: мельхиор; КМ: КМ.2.1",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "20 гривень",
@@ -128,7 +144,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 36; KM# 46; KM# 54; KM# 57",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 гривны",
@@ -139,7 +157,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 43; KM# 47; KM# 48; KM# 49; KM# 51; KM# 72",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -150,7 +170,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 66; KM# 69",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.13"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.13",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -161,7 +183,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 108; KM# 109; KM# 119; KM# 120; KM# 121; KM# 122; KM# 123",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.8"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.8",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -172,7 +196,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 106; KM# 111; KM# 133; KM# 134; KM# 136; KM# 137; KM# 138; KM# 139; KM# 147; KM# 149",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.35"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.35",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -183,7 +209,8 @@
    ],
    "metal": "Біметалеві із недорогоцінних металів",
    "catalog_numbers": "KM# 151; KM# 152; KM# 157; KM# 158; KM# 159",
-   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.22"
+   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.22",
+   "nominal_en": "5 hryvnias"
   },
   {
    "nominal": "5 гривень",
@@ -194,7 +221,8 @@
    ],
    "metal": "Біметалеві із недорогоцінних металів",
    "catalog_numbers": "KM# 172; KM# 173; KM# 185; KM# 186; KM# 187; KM# 200",
-   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.27"
+   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.27",
+   "nominal_en": "5 hryvnias"
   },
   {
    "nominal": "5 гривень",
@@ -205,7 +233,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 204; KM# 205; KM# 218; KM# 219; KM# 220; KM# 221; KM# 222; KM# 333; KM# 334; KM# 335; KM# 336; KM# 337",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.31"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.31",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -216,7 +246,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 204; KM# 205; KM# 218; KM# 219; KM# 220; KM# 221; KM# 222; KM# 333; KM# 334; KM# 335; KM# 336; KM# 337",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -227,7 +259,8 @@
    ],
    "metal": "Біметалеві із недорогоцінних металів",
    "catalog_numbers": "KM# 206; KM# 207; KM# 223; KM# 224; KM# 225; KM# 339; KM# 342; KM# 343",
-   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.33"
+   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.33",
+   "nominal_en": "10 hryvnias"
   },
   {
    "nominal": "5 гривень",
@@ -238,7 +271,8 @@
    ],
    "metal": "Біметалеві із недорогоцінних металів",
    "catalog_numbers": "KM# 204; KM# 205; KM# 218; KM# 219; KM# 220; KM# 221; KM# 222; KM# 333; KM# 334; KM# 335; KM# 336; KM# 337",
-   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.34"
+   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.34",
+   "nominal_en": "5 hryvnias"
   },
   {
    "nominal": "2 гривны",
@@ -249,7 +283,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.72"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.72",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -260,7 +296,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.80"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.80",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -271,7 +309,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 358; KM# 367; KM# 370; KM# 371; KM# 372; KM# 373; KM# 381; KM# 382",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 гривны",
@@ -282,7 +322,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.83"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.83",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -293,7 +335,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.47"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.47",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -304,7 +348,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 392; KM# 410; KM# 421; KM# 423; KM# 424; KM# 425; KM# 427",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -315,7 +361,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.57"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.57",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "20 гривень",
@@ -326,7 +374,8 @@
    ],
    "metal": "Біметалеві із дорогоцінних металів; Біметалеві із недорогоцінних металів",
    "catalog_numbers": "KM# 468; KM# 469; KM# 470",
-   "notes": "Исполнения: биметалл из недорогоценных металлов, биметалл из драгоценных металлов; КМ: КМ.5.56"
+   "notes": "Исполнения: биметалл из недорогоценных металлов, биметалл из драгоценных металлов; КМ: КМ.5.56",
+   "nominal_en": "20 hryvnias"
   },
   {
    "nominal": "5 гривень",
@@ -337,7 +386,8 @@
    ],
    "metal": "Біметалеві із недорогоцінних металів",
    "catalog_numbers": "",
-   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.58"
+   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.58",
+   "nominal_en": "5 hryvnias"
   },
   {
    "nominal": "5 гривень",
@@ -348,7 +398,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.62"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.62",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -359,7 +411,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.63"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.63",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "100 гривень",
@@ -370,7 +424,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 527",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.67"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.67",
+   "nominal_en": "100 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -381,7 +437,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 515; KM# 516; KM# 517; KM# 518; KM# 519; KM# 520; KM# 521; KM# 522; KM# 523; KM# 532",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "50 гривень",
@@ -392,7 +450,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 525; KM# 526",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "50 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -403,7 +463,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.73"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.73",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "100 гривень",
@@ -414,7 +476,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 558; KM# 565",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.78"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.78",
+   "nominal_en": "100 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -425,7 +489,8 @@
    ],
    "metal": "Біметалеві із недорогоцінних металів",
    "catalog_numbers": "",
-   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.76"
+   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.76",
+   "nominal_en": "5 hryvnias"
   },
   {
    "nominal": "5 гривень",
@@ -436,7 +501,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -447,7 +514,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 556; KM# 559; KM# 560; KM# 561; KM# 562; KM# 563; KM# 574",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -458,7 +527,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "20 гривень",
@@ -469,7 +540,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 591; KM# 596; KM# 602",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 гривны",
@@ -480,7 +553,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 572; KM# 576; KM# 580; KM# 581; KM# 583; KM# 585; KM# 593; KM# 603; KM# 608",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -491,7 +566,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 612; KM# 624; KM# 636",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "20 гривень",
@@ -502,7 +579,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 614; KM# 617; KM# 637; KM# 640; KM# 652",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -513,7 +592,8 @@
    ],
    "metal": "Біметалеві із недорогоцінних металів; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, биметалл из недорогоценных металлов; КМ: КМ.5."
+   "notes": "Исполнения: серебро, биметалл из недорогоценных металлов; КМ: КМ.5.",
+   "nominal_en": "5 hryvnias"
   },
   {
    "nominal": "5 гривень",
@@ -524,7 +604,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -535,7 +617,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -546,7 +630,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 653; KM# 696; KM# 700; KM# 701; KM# 702; KM# 705",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "100 гривень",
@@ -557,7 +643,9 @@
    ],
    "metal": "Золото; нейзильбер; серебро",
    "catalog_numbers": "KM# 706",
-   "notes": "Исполнения: серебро, золото, нейзильбер"
+   "notes": "Исполнения: серебро, золото, нейзильбер",
+   "nominal_en": "100 hryvnias",
+   "metal_en": "gold; neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -568,7 +656,8 @@
    ],
    "metal": "Біметалеві із недорогоцінних металів",
    "catalog_numbers": "KM# 653; KM# 696; KM# 700; KM# 701; KM# 702; KM# 705",
-   "notes": "Исполнения: биметалл из недорогоценных металлов"
+   "notes": "Исполнения: биметалл из недорогоценных металлов",
+   "nominal_en": "5 hryvnias"
   },
   {
    "nominal": "5 гривень",
@@ -579,7 +668,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 653; KM# 696; KM# 700; KM# 701; KM# 702; KM# 705",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -590,7 +681,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 698; KM# 703; KM# 707",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -601,7 +694,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -612,7 +707,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -623,7 +720,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -634,7 +733,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 708; KM# 759; KM# 785; KM# 786; KM# 790",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -645,7 +746,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -656,7 +759,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 789",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -667,7 +772,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -678,7 +785,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "1 гривна",
@@ -689,7 +798,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "1 hryvnia",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -700,7 +811,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -711,7 +824,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "20 гривень",
@@ -722,7 +837,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -733,7 +850,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -744,7 +863,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -755,7 +876,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -766,7 +889,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -777,7 +902,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "1 гривна",
@@ -788,7 +915,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "",
-   "notes": "Исполнения: золото"
+   "notes": "Исполнения: золото",
+   "nominal_en": "1 hryvnia",
+   "metal_en": "gold"
   },
   {
    "nominal": "10 гривень",
@@ -799,7 +928,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -810,7 +941,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -821,7 +954,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -832,7 +967,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "100 гривень",
@@ -843,7 +980,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "KM# 558; KM# 565",
-   "notes": "Исполнения: золото"
+   "notes": "Исполнения: золото",
+   "nominal_en": "100 hryvnias",
+   "metal_en": "gold"
   },
   {
    "nominal": "100 гривень",
@@ -854,7 +993,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "KM# 597",
-   "notes": "Исполнения: золото"
+   "notes": "Исполнения: золото",
+   "nominal_en": "100 hryvnias",
+   "metal_en": "gold"
   },
   {
    "nominal": "10 гривень",
@@ -865,7 +1006,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -876,7 +1019,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "200000 карбованцев",
@@ -887,7 +1032,9 @@
    ],
    "metal": "мельхиор; серебро",
    "catalog_numbers": "KM# 17; KM# 21; KM# 23; KM# 24; KM# 27",
-   "notes": "Исполнения: серебро, мельхиор; КМ: КМ.1.2"
+   "notes": "Исполнения: серебро, мельхиор; КМ: КМ.1.2",
+   "nominal_en": "200000 karbovanets",
+   "metal_en": "nickel silver; silver"
   },
   {
    "nominal": "200000 карбованцев",
@@ -898,7 +1045,9 @@
    ],
    "metal": "мельхиор; серебро",
    "catalog_numbers": "KM# 17; KM# 21; KM# 23; KM# 24; KM# 27",
-   "notes": "Исполнения: серебро, мельхиор; КМ: КМ.1.8"
+   "notes": "Исполнения: серебро, мельхиор; КМ: КМ.1.8",
+   "nominal_en": "200000 karbovanets",
+   "metal_en": "nickel silver; silver"
   },
   {
    "nominal": "1000000 карбованцев",
@@ -909,7 +1058,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 16; KM# 18; KM# 20; KM# 32",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "1000000 karbovanets",
+   "metal_en": "silver"
   },
   {
    "nominal": "1000000 карбованцев",
@@ -920,7 +1071,9 @@
    ],
    "metal": "мельхиор; нейзильбер; серебро",
    "catalog_numbers": "KM# 16; KM# 18; KM# 20; KM# 32",
-   "notes": "Исполнения: серебро, мельхиор, нейзильбер; КМ: КМ.1.12, КМ.2.99"
+   "notes": "Исполнения: серебро, мельхиор, нейзильбер; КМ: КМ.1.12, КМ.2.99",
+   "nominal_en": "1000000 karbovanets",
+   "metal_en": "nickel silver; neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -931,7 +1084,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 34",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "200 гривень",
@@ -942,7 +1097,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "",
-   "notes": "Исполнения: золото"
+   "notes": "Исполнения: золото",
+   "nominal_en": "200 hryvnias",
+   "metal_en": "gold"
   },
   {
    "nominal": "2 гривны",
@@ -953,7 +1110,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "KM# 30; KM# 39; KM# 40; KM# 41",
-   "notes": "Исполнения: мельхиор; КМ: КМ.2.4"
+   "notes": "Исполнения: мельхиор; КМ: КМ.2.4",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "2 гривны",
@@ -964,7 +1123,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "KM# 30; KM# 39; KM# 40; KM# 41",
-   "notes": "Исполнения: мельхиор; КМ: КМ.2.5"
+   "notes": "Исполнения: мельхиор; КМ: КМ.2.5",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "2 гривны",
@@ -975,7 +1136,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 43; KM# 47; KM# 48; KM# 49; KM# 51; KM# 72",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.7.а"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.7.а",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -986,7 +1149,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 73; KM# 75; KM# 76; KM# 78; KM# 79; KM# 81; KM# 82; KM# 83",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.16"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.16",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -997,7 +1162,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 73; KM# 75; KM# 76; KM# 78; KM# 79; KM# 81; KM# 82; KM# 83",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1008,7 +1175,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 100; KM# 101; KM# 110; KM# 91; KM# 92; KM# 93; KM# 94; KM# 96; KM# 97; KM# 98; KM# 99",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.22"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.22",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1019,7 +1188,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 100; KM# 101; KM# 110; KM# 91; KM# 92; KM# 93; KM# 94; KM# 96; KM# 97; KM# 98; KM# 99",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.23"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.23",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1030,7 +1201,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 100; KM# 101; KM# 110; KM# 91; KM# 92; KM# 93; KM# 94; KM# 96; KM# 97; KM# 98; KM# 99",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.29"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.29",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1041,7 +1214,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 100; KM# 101; KM# 110; KM# 91; KM# 92; KM# 93; KM# 94; KM# 96; KM# 97; KM# 98; KM# 99",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.32"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.32",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "20 гривень",
@@ -1052,7 +1227,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 144; KM# 174; KM# 175",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.38"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.38",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1063,7 +1240,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 106; KM# 111; KM# 133; KM# 134; KM# 136; KM# 137; KM# 138; KM# 139; KM# 147; KM# 149",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.40"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.40",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1074,7 +1253,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 106; KM# 111; KM# 133; KM# 134; KM# 136; KM# 137; KM# 138; KM# 139; KM# 147; KM# 149",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.41"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.41",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1085,7 +1266,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 150; KM# 154; KM# 155; KM# 156; KM# 166",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.44"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.44",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1096,7 +1279,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 150; KM# 154; KM# 155; KM# 156; KM# 166",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.47"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.47",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -1107,7 +1292,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 189; KM# 190; KM# 191; KM# 192; KM# 193; KM# 194; KM# 195; KM# 196; KM# 197; KM# 198",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1118,7 +1305,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 167; KM# 168; KM# 169; KM# 170; KM# 171; KM# 178; KM# 179; KM# 180; KM# 181; KM# 182; KM# 183; KM# 184",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.50"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.50",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1129,7 +1318,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 167; KM# 168; KM# 169; KM# 170; KM# 171; KM# 178; KM# 179; KM# 180; KM# 181; KM# 182; KM# 183; KM# 184",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.52"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.52",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1140,7 +1331,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 167; KM# 168; KM# 169; KM# 170; KM# 171; KM# 178; KM# 179; KM# 180; KM# 181; KM# 182; KM# 183; KM# 184",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.53"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.53",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1151,7 +1344,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 167; KM# 168; KM# 169; KM# 170; KM# 171; KM# 178; KM# 179; KM# 180; KM# 181; KM# 182; KM# 183; KM# 184",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.56"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.56",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1162,7 +1357,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 167; KM# 168; KM# 169; KM# 170; KM# 171; KM# 178; KM# 179; KM# 180; KM# 181; KM# 182; KM# 183; KM# 184",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.57"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.57",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1173,7 +1370,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 167; KM# 168; KM# 169; KM# 170; KM# 171; KM# 178; KM# 179; KM# 180; KM# 181; KM# 182; KM# 183; KM# 184",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.58"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.58",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1184,7 +1383,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.59"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.59",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1195,7 +1396,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.62"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.62",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1206,7 +1409,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.63"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.63",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1217,7 +1422,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.64"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.64",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1228,7 +1435,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.65"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.65",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1239,7 +1448,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.66"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.66",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1250,7 +1461,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.67"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.67",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1261,7 +1474,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.71"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.71",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1272,7 +1487,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.73"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.73",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1283,7 +1500,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.74"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.74",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1294,7 +1513,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.75"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.75",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1305,7 +1526,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.77"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.77",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1316,7 +1539,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.76"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.76",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1327,7 +1552,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1338,7 +1565,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.79"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.79",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1349,7 +1578,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.84"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.84",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1360,7 +1591,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.85"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.85",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1371,7 +1604,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.86"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.86",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1382,7 +1617,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.87"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.87",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1393,7 +1630,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.88"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.88",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1404,7 +1643,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.89"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.89",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1415,7 +1656,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.90"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.90",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1426,7 +1669,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.91"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.91",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1437,7 +1682,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1448,7 +1695,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.94"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.94",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1459,7 +1708,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.96"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.96",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1470,7 +1721,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.97"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.97",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -1481,7 +1734,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.98"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.98",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -1492,7 +1747,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.100"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.100",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -1503,7 +1760,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.101"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.101",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1514,7 +1773,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.102"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.102",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1525,7 +1786,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.104"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.104",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1536,7 +1799,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.105"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.105",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1547,7 +1812,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.106"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.106",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1558,7 +1825,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.107"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.107",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1569,7 +1838,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.109"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.109",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1580,7 +1851,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.110"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.110",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1591,7 +1864,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.112"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.112",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1602,7 +1877,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.113"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.113",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1613,7 +1890,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.115"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.115",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1624,7 +1903,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.116"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.116",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1635,7 +1916,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.117"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.117",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1646,7 +1929,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.120"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.120",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -1657,7 +1942,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 гривны",
@@ -1668,7 +1955,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.121"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.121",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1679,7 +1968,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.122"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.122",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1690,7 +1981,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.124"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.124",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1701,7 +1994,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.125"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.125",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1712,7 +2007,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.126"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.126",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -1723,7 +2020,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 гривны",
@@ -1734,7 +2033,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.128"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.128",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1745,7 +2046,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.129"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.129",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1756,7 +2059,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.130"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.130",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1767,7 +2072,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.131"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.131",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1778,7 +2085,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.132"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.132",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1789,7 +2098,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.133"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.133",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1800,7 +2111,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.134"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.134",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1811,7 +2124,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.135"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.135",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -1822,7 +2137,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 гривны",
@@ -1833,7 +2150,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 572; KM# 576; KM# 580; KM# 581; KM# 583; KM# 585; KM# 593; KM# 603; KM# 608",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -1844,7 +2163,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -1855,7 +2176,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 гривны",
@@ -1866,7 +2189,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 656; KM# 658; KM# 661; KM# 675; KM# 682; KM# 688; KM# 707",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -1877,7 +2202,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 653; KM# 696; KM# 700; KM# 701; KM# 702; KM# 705",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 гривны",
@@ -1888,7 +2215,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 698; KM# 703; KM# 707",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1899,7 +2228,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1910,7 +2241,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1921,7 +2254,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1932,7 +2267,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1943,7 +2280,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -1954,7 +2293,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -1965,7 +2306,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1976,7 +2319,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1987,7 +2332,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -1998,7 +2345,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -2009,7 +2358,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 43; KM# 47; KM# 48; KM# 49; KM# 51; KM# 72",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -2020,7 +2371,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 73; KM# 75; KM# 76; KM# 78; KM# 79; KM# 81; KM# 82; KM# 83",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.17"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.17",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -2031,7 +2384,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 100; KM# 101; KM# 110; KM# 91; KM# 92; KM# 93; KM# 94; KM# 96; KM# 97; KM# 98; KM# 99",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.31"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.31",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -2042,7 +2397,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 107; KM# 112; KM# 129; KM# 132; KM# 135; KM# 140; KM# 148",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.13"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.13",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -2053,7 +2410,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 167; KM# 168; KM# 169; KM# 170; KM# 171; KM# 178; KM# 179; KM# 180; KM# 181; KM# 182; KM# 183; KM# 184",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.55"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.55",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -2064,7 +2423,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -2075,7 +2436,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 204; KM# 205; KM# 218; KM# 219; KM# 220; KM# 221; KM# 222; KM# 333; KM# 334; KM# 335; KM# 336; KM# 337",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.68"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.68",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -2086,7 +2449,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.69"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.69",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -2097,7 +2462,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 204; KM# 205; KM# 218; KM# 219; KM# 220; KM# 221; KM# 222; KM# 333; KM# 334; KM# 335; KM# 336; KM# 337",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.70"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.70",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -2108,7 +2475,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.71"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.71",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -2119,7 +2488,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.92"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.92",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -2130,7 +2501,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.103"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.103",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -2141,7 +2514,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 гривны",
@@ -2152,7 +2527,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 572; KM# 576; KM# 580; KM# 581; KM# 583; KM# 585; KM# 593; KM# 603; KM# 608",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: KM# 581"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: KM# 581",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -2163,7 +2540,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 572; KM# 576; KM# 580; KM# 581; KM# 583; KM# 585; KM# 593; KM# 603; KM# 608",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: KM# 583"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: KM# 583",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -2174,7 +2553,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -2185,7 +2566,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 653; KM# 696; KM# 700; KM# 701; KM# 702; KM# 705",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -2196,7 +2579,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -2207,7 +2592,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -2218,7 +2605,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -2229,7 +2618,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 789",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -2240,7 +2631,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -2251,7 +2644,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -2262,7 +2657,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -2273,7 +2670,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -2284,7 +2683,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -2295,7 +2696,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -2306,7 +2709,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -2317,7 +2722,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2000000 карбованцев",
@@ -2328,7 +2735,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 19; KM# 22; KM# 25; KM# 26; KM# 33",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "2000000 karbovanets",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 гривны",
@@ -2339,7 +2748,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 30; KM# 39; KM# 40; KM# 41",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.3"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.3",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -2350,7 +2761,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "KM# 30; KM# 39; KM# 40; KM# 41",
-   "notes": "Исполнения: мельхиор; КМ: КМ.2.6"
+   "notes": "Исполнения: мельхиор; КМ: КМ.2.6",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "2 гривны",
@@ -2361,7 +2774,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 43; KM# 47; KM# 48; KM# 49; KM# 51; KM# 72",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.8"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.8",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -2372,7 +2787,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 43; KM# 47; KM# 48; KM# 49; KM# 51; KM# 72",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.9"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.9",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -2383,7 +2800,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 73; KM# 75; KM# 76; KM# 78; KM# 79; KM# 81; KM# 82; KM# 83",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.15"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.15",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -2394,7 +2813,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 113; KM# 114; KM# 115; KM# 130; KM# 131; KM# 141; KM# 142; KM# 143; KM# 165",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.12"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.12",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -2405,7 +2826,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 106; KM# 111; KM# 133; KM# 134; KM# 136; KM# 137; KM# 138; KM# 139; KM# 147; KM# 149",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.36"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.36",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -2416,7 +2839,9 @@
    ],
    "metal": "Золото; нейзильбер; серебро",
    "catalog_numbers": "KM# 107; KM# 112; KM# 129; KM# 132; KM# 135; KM# 140; KM# 148",
-   "notes": "Исполнения: серебро, золото, нейзильбер; КМ: КМ.5.14"
+   "notes": "Исполнения: серебро, золото, нейзильбер; КМ: КМ.5.14",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "gold; neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -2427,7 +2852,8 @@
    ],
    "metal": "Біметалеві із недорогоцінних металів",
    "catalog_numbers": "KM# 107; KM# 112; KM# 129; KM# 132; KM# 135; KM# 140; KM# 148",
-   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.17"
+   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.17",
+   "nominal_en": "5 hryvnias"
   },
   {
    "nominal": "10 гривень",
@@ -2438,7 +2864,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 358; KM# 367; KM# 370; KM# 371; KM# 372; KM# 373; KM# 381; KM# 382",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -2449,7 +2877,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 392; KM# 410; KM# 421; KM# 423; KM# 424; KM# 425; KM# 427",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.51"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.51",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "20 гривень",
@@ -2460,7 +2890,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 412",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.49"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.49",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "100 гривень",
@@ -2471,7 +2903,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 414",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.50"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.50",
+   "nominal_en": "100 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -2482,7 +2916,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.114"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.114",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -2493,7 +2929,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.123"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.123",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -2504,7 +2942,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.127"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.127",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -2515,7 +2955,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 570; KM# 575; KM# 586; KM# 588; KM# 590; KM# 594; KM# 600; KM# 605; KM# 606",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 гривны",
@@ -2526,7 +2968,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 572; KM# 576; KM# 580; KM# 581; KM# 583; KM# 585; KM# 593; KM# 603; KM# 608",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -2537,7 +2981,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -2548,7 +2994,9 @@
    ],
    "metal": "Золото; нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, золото, нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: серебро, золото, нейзильбер; КМ: КМ.5.",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "gold; neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -2559,7 +3007,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 789",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -2570,7 +3020,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 789",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -2581,7 +3033,9 @@
    ],
    "metal": "Золото; нейзильбер; серебро",
    "catalog_numbers": "KM# 789",
-   "notes": "Исполнения: серебро, золото, нейзильбер"
+   "notes": "Исполнения: серебро, золото, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "gold; neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -2592,7 +3046,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -2603,7 +3059,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -2614,7 +3072,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -2625,7 +3085,9 @@
    ],
    "metal": "Золото; нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, золото, нейзильбер"
+   "notes": "Исполнения: серебро, золото, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "gold; neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -2636,7 +3098,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "40 гривень",
@@ -2647,7 +3111,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "40 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -2658,7 +3124,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 515; KM# 516; KM# 517; KM# 518; KM# 519; KM# 520; KM# 521; KM# 522; KM# 523; KM# 532",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -2669,7 +3137,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 570; KM# 575; KM# 586; KM# 588; KM# 590; KM# 594; KM# 600; KM# 605; KM# 606",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -2680,7 +3150,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "20 гривень",
@@ -2691,7 +3163,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 36; KM# 46; KM# 54; KM# 57",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "20 гривень",
@@ -2702,7 +3176,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 58",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -2713,7 +3189,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 116; KM# 117; KM# 118; KM# 77; KM# 85; KM# 86; KM# 87; KM# 88; KM# 89; KM# 90",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -2724,7 +3202,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 108; KM# 109; KM# 119; KM# 120; KM# 121; KM# 122; KM# 123",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -2735,7 +3215,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 113; KM# 114; KM# 115; KM# 130; KM# 131; KM# 141; KM# 142; KM# 143; KM# 165",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -2746,7 +3228,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 145; KM# 146; KM# 160; KM# 161; KM# 162; KM# 164; KM# 176; KM# 177; KM# 229",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -2757,7 +3241,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 151; KM# 152; KM# 157; KM# 158; KM# 159",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.21"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.21",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -2768,7 +3254,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 189; KM# 190; KM# 191; KM# 192; KM# 193; KM# 194; KM# 195; KM# 196; KM# 197; KM# 198",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -2779,7 +3267,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 206; KM# 207; KM# 223; KM# 224; KM# 225; KM# 339; KM# 342; KM# 343",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -2790,7 +3280,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 362; KM# 364; KM# 365; KM# 366; KM# 368; KM# 379; KM# 380",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.46"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.46",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -2801,7 +3293,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 466; KM# 467",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -2812,7 +3306,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 556; KM# 559; KM# 560; KM# 561; KM# 562; KM# 563; KM# 574",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -2823,7 +3319,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 570; KM# 575; KM# 586; KM# 588; KM# 590; KM# 594; KM# 600; KM# 605; KM# 606",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -2834,7 +3332,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 662; KM# 665; KM# 666; KM# 672; KM# 673; KM# 676; KM# 677; KM# 679; KM# 680; KM# 687; KM# 689; KM# 708",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -2845,7 +3345,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 708; KM# 759; KM# 785; KM# 786; KM# 790",
-   "notes": "Исполнения: серебро; КМ: КМ.1.2"
+   "notes": "Исполнения: серебро; КМ: КМ.1.2",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -2856,7 +3358,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -2867,7 +3371,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -2878,7 +3384,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 358; KM# 367; KM# 370; KM# 371; KM# 372; KM# 373; KM# 381; KM# 382",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -2889,7 +3397,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 392; KM# 410; KM# 421; KM# 423; KM# 424; KM# 425; KM# 427",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -2900,7 +3410,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 515; KM# 516; KM# 517; KM# 518; KM# 519; KM# 520; KM# 521; KM# 522; KM# 523; KM# 532",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 гривны",
@@ -2911,7 +3423,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 гривны",
@@ -2922,7 +3436,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "200000 карбованцев",
@@ -2933,7 +3449,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Исполнения: мельхиор; КМ: КМ.1.1"
+   "notes": "Исполнения: мельхиор; КМ: КМ.1.1",
+   "nominal_en": "200000 karbovanets",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "2 гривны",
@@ -2944,7 +3462,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 73; KM# 75; KM# 76; KM# 78; KM# 79; KM# 81; KM# 82; KM# 83",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.20"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.20",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -2955,7 +3475,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 100; KM# 101; KM# 110; KM# 91; KM# 92; KM# 93; KM# 94; KM# 96; KM# 97; KM# 98; KM# 99",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.24"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.24",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -2966,7 +3488,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 172; KM# 173; KM# 185; KM# 186; KM# 187; KM# 200",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "20 гривень",
@@ -2977,7 +3501,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 363; KM# 369; KM# 374",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -2988,7 +3514,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 697; KM# 699; KM# 708",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -2999,7 +3527,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 653; KM# 696; KM# 700; KM# 701; KM# 702; KM# 705",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -3010,7 +3540,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 653; KM# 696; KM# 700; KM# 701; KM# 702; KM# 705",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -3021,7 +3553,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -3032,7 +3566,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -3043,7 +3579,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -3054,7 +3592,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -3065,7 +3605,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -3076,7 +3618,9 @@
    ],
    "metal": "мельхиор; серебро",
    "catalog_numbers": "KM# 28; KM# 29",
-   "notes": "Исполнения: серебро, мельхиор; КМ: КМ.2.2"
+   "notes": "Исполнения: серебро, мельхиор; КМ: КМ.2.2",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "nickel silver; silver"
   },
   {
    "nominal": "200 гривень",
@@ -3087,7 +3631,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "",
-   "notes": "Исполнения: золото"
+   "notes": "Исполнения: золото",
+   "nominal_en": "200 hryvnias",
+   "metal_en": "gold"
   },
   {
    "nominal": "20 гривень",
@@ -3098,7 +3644,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 36; KM# 46; KM# 54; KM# 57",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "500 гривень",
@@ -3109,7 +3657,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "",
-   "notes": "Исполнения: золото"
+   "notes": "Исполнения: золото",
+   "nominal_en": "500 hryvnias",
+   "metal_en": "gold"
   },
   {
    "nominal": "50 гривень",
@@ -3120,7 +3670,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "",
-   "notes": "Исполнения: золото"
+   "notes": "Исполнения: золото",
+   "nominal_en": "50 hryvnias",
+   "metal_en": "gold"
   },
   {
    "nominal": "125 гривень",
@@ -3131,7 +3683,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "",
-   "notes": "Исполнения: золото"
+   "notes": "Исполнения: золото",
+   "nominal_en": "125 hryvnias",
+   "metal_en": "gold"
   },
   {
    "nominal": "250 гривень",
@@ -3142,7 +3696,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "",
-   "notes": "Исполнения: золото"
+   "notes": "Исполнения: золото",
+   "nominal_en": "250 hryvnias",
+   "metal_en": "gold"
   },
   {
    "nominal": "100 гривень",
@@ -3153,7 +3709,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "KM# 65; KM# 68; KM# 71",
-   "notes": "Исполнения: золото"
+   "notes": "Исполнения: золото",
+   "nominal_en": "100 hryvnias",
+   "metal_en": "gold"
   },
   {
    "nominal": "10 гривень",
@@ -3164,7 +3722,9 @@
    ],
    "metal": "Золото; нейзильбер; серебро",
    "catalog_numbers": "KM# 44; KM# 45; KM# 50; KM# 52; KM# 53; KM# 64; KM# 67; KM# 70",
-   "notes": "Исполнения: серебро, золото, нейзильбер; КМ: КМ.5.1"
+   "notes": "Исполнения: серебро, золото, нейзильбер; КМ: КМ.5.1",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "gold; neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -3175,7 +3735,9 @@
    ],
    "metal": "Золото; нейзильбер; серебро",
    "catalog_numbers": "KM# 44; KM# 45; KM# 50; KM# 52; KM# 53; KM# 64; KM# 67; KM# 70",
-   "notes": "Исполнения: серебро, золото, нейзильбер; КМ: КМ.5.2"
+   "notes": "Исполнения: серебро, золото, нейзильбер; КМ: КМ.5.2",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "gold; neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -3186,7 +3748,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 116; KM# 117; KM# 118; KM# 77; KM# 85; KM# 86; KM# 87; KM# 88; KM# 89; KM# 90",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.4"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.4",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "100 гривень",
@@ -3197,7 +3761,9 @@
    ],
    "metal": "Золото; серебро",
    "catalog_numbers": "KM# 199",
-   "notes": "Исполнения: серебро, золото"
+   "notes": "Исполнения: серебро, золото",
+   "nominal_en": "100 hryvnias",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "20 гривень",
@@ -3208,7 +3774,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 226; KM# 344",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "50 гривень",
@@ -3219,7 +3787,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "KM# 426",
-   "notes": "Исполнения: золото"
+   "notes": "Исполнения: золото",
+   "nominal_en": "50 hryvnias",
+   "metal_en": "gold"
   },
   {
    "nominal": "100 гривень",
@@ -3230,7 +3800,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "KM# 471",
-   "notes": "Исполнения: золото"
+   "notes": "Исполнения: золото",
+   "nominal_en": "100 hryvnias",
+   "metal_en": "gold"
   },
   {
    "nominal": "10 гривень",
@@ -3241,7 +3813,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 515; KM# 516; KM# 517; KM# 518; KM# 519; KM# 520; KM# 521; KM# 522; KM# 523; KM# 532",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "20 гривень",
@@ -3252,7 +3826,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 614; KM# 617; KM# 637; KM# 640; KM# 652",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "50 гривень",
@@ -3263,7 +3839,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 631; KM# 633",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "50 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "20 гривень",
@@ -3274,7 +3852,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 652; KM# 694; KM# 695; KM# 704",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -3285,7 +3865,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 697; KM# 699; KM# 708",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "50 гривень",
@@ -3296,7 +3878,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 734",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "50 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "20 гривень",
@@ -3307,7 +3891,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 652; KM# 726; KM# 750; KM# 751",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -3318,7 +3904,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 789",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -3329,7 +3917,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -3340,7 +3930,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -3351,7 +3943,9 @@
    ],
    "metal": "Золото; нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, золото, нейзильбер"
+   "notes": "Исполнения: серебро, золото, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "gold; neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -3362,7 +3956,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -3373,7 +3969,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -3384,7 +3982,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "20 гривень",
@@ -3395,7 +3995,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "20 гривень",
@@ -3406,7 +4008,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "20 гривень",
@@ -3417,7 +4021,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -3428,7 +4034,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -3439,7 +4047,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -3450,7 +4060,8 @@
    ],
    "metal": "Сплав на основі цинку",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 hryvnias"
   },
   {
    "nominal": "10 гривень",
@@ -3461,7 +4072,8 @@
    ],
    "metal": "Сплав на основі цинку",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 hryvnias"
   },
   {
    "nominal": "10 гривень",
@@ -3472,7 +4084,8 @@
    ],
    "metal": "Сплав на основі цинку",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 hryvnias"
   },
   {
    "nominal": "10 гривень",
@@ -3483,7 +4096,8 @@
    ],
    "metal": "Сплав на основі цинку",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 hryvnias"
   },
   {
    "nominal": "10 гривень",
@@ -3494,7 +4108,8 @@
    ],
    "metal": "Сплав на основі цинку",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "10 hryvnias"
   },
   {
    "nominal": "2 гривны",
@@ -3505,7 +4120,9 @@
    ],
    "metal": "Золото; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, золото"
+   "notes": "Исполнения: серебро, золото",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "5 гривень",
@@ -3516,7 +4133,9 @@
    ],
    "metal": "Золото; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, золото"
+   "notes": "Исполнения: серебро, золото",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "2 гривны",
@@ -3527,7 +4146,9 @@
    ],
    "metal": "Золото; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, золото"
+   "notes": "Исполнения: серебро, золото",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "5 гривень",
@@ -3538,7 +4159,9 @@
    ],
    "metal": "Золото; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, золото"
+   "notes": "Исполнения: серебро, золото",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "2 гривны",
@@ -3549,7 +4172,9 @@
    ],
    "metal": "Золото; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, золото"
+   "notes": "Исполнения: серебро, золото",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "10 гривень",
@@ -3560,7 +4185,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 44; KM# 45; KM# 50; KM# 52; KM# 53; KM# 64; KM# 67; KM# 70",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -3571,7 +4198,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 116; KM# 117; KM# 118; KM# 77; KM# 85; KM# 86; KM# 87; KM# 88; KM# 89; KM# 90",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -3582,7 +4211,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 108; KM# 109; KM# 119; KM# 120; KM# 121; KM# 122; KM# 123",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -3593,7 +4224,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 113; KM# 114; KM# 115; KM# 130; KM# 131; KM# 141; KM# 142; KM# 143; KM# 165",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -3604,7 +4237,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 145; KM# 146; KM# 160; KM# 161; KM# 162; KM# 164; KM# 176; KM# 177; KM# 229",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "20 гривень",
@@ -3615,7 +4250,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 652; KM# 787",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "20 гривень",
@@ -3626,7 +4263,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "20 гривень",
@@ -3637,7 +4276,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -3648,7 +4289,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 151; KM# 152; KM# 157; KM# 158; KM# 159",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -3659,7 +4302,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 172; KM# 173; KM# 185; KM# 186; KM# 187; KM# 200",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -3670,7 +4315,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 206; KM# 207; KM# 223; KM# 224; KM# 225; KM# 339; KM# 342; KM# 343",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -3681,7 +4328,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 204; KM# 205; KM# 218; KM# 219; KM# 220; KM# 221; KM# 222; KM# 333; KM# 334; KM# 335; KM# 336; KM# 337",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.32"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.32",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "20 гривень",
@@ -3692,7 +4341,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 363; KM# 369; KM# 374",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.40"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.40",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -3703,7 +4354,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -3714,7 +4367,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 204; KM# 205; KM# 218; KM# 219; KM# 220; KM# 221; KM# 222; KM# 333; KM# 334; KM# 335; KM# 336; KM# 337",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.38"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.38",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "20 гривень",
@@ -3725,7 +4380,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 591; KM# 596; KM# 602",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -3736,7 +4393,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -3747,7 +4406,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 697; KM# 699; KM# 708",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "200000 карбованцев",
@@ -3758,7 +4419,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Исполнения: мельхиор"
+   "notes": "Исполнения: мельхиор",
+   "nominal_en": "200000 karbovanets",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "5 гривень",
@@ -3769,7 +4432,8 @@
    ],
    "metal": "Біметалеві із недорогоцінних металів",
    "catalog_numbers": "KM# 102; KM# 103; KM# 104; KM# 105; KM# 107; KM# 112; KM# 129; KM# 132; KM# 135; KM# 140; KM# 148; KM# 95",
-   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.10, КМ.5.11"
+   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.10, КМ.5.11",
+   "nominal_en": "5 hryvnias"
   },
   {
    "nominal": "2 гривны",
@@ -3780,7 +4444,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "KM# 167; KM# 168; KM# 169; KM# 170; KM# 171; KM# 178; KM# 179; KM# 180; KM# 181; KM# 182; KM# 183; KM# 184",
-   "notes": "Исполнения: золото"
+   "notes": "Исполнения: золото",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "gold"
   },
   {
    "nominal": "2 гривны",
@@ -3791,7 +4457,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "",
-   "notes": "Исполнения: золото"
+   "notes": "Исполнения: золото",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "gold"
   },
   {
    "nominal": "2 гривны",
@@ -3802,7 +4470,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "",
-   "notes": "Исполнения: золото"
+   "notes": "Исполнения: золото",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "gold"
   },
   {
    "nominal": "2 гривны",
@@ -3813,7 +4483,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "",
-   "notes": "Исполнения: золото"
+   "notes": "Исполнения: золото",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "gold"
   },
   {
    "nominal": "2 гривны",
@@ -3824,7 +4496,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "",
-   "notes": "Исполнения: золото"
+   "notes": "Исполнения: золото",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "gold"
   },
   {
    "nominal": "2 гривны",
@@ -3835,7 +4509,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "",
-   "notes": "Исполнения: золото"
+   "notes": "Исполнения: золото",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "gold"
   },
   {
    "nominal": "2 гривны",
@@ -3846,7 +4522,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "",
-   "notes": "Исполнения: золото"
+   "notes": "Исполнения: золото",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "gold"
   },
   {
    "nominal": "2 гривны",
@@ -3857,7 +4535,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "KM# 572; KM# 576; KM# 580; KM# 581; KM# 583; KM# 585; KM# 593; KM# 603; KM# 608",
-   "notes": "Исполнения: золото"
+   "notes": "Исполнения: золото",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "gold"
   },
   {
    "nominal": "2 гривны",
@@ -3868,7 +4548,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "KM# 612; KM# 624; KM# 636",
-   "notes": "Исполнения: золото"
+   "notes": "Исполнения: золото",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "gold"
   },
   {
    "nominal": "2 гривны",
@@ -3879,7 +4561,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "KM# 656; KM# 658; KM# 661; KM# 675; KM# 682; KM# 688; KM# 707",
-   "notes": "Исполнения: золото"
+   "notes": "Исполнения: золото",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "gold"
   },
   {
    "nominal": "5 гривень",
@@ -3890,7 +4574,8 @@
    ],
    "metal": "Біметалеві із недорогоцінних металів",
    "catalog_numbers": "KM# 172; KM# 173; KM# 185; KM# 186; KM# 187; KM# 200",
-   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.29"
+   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.29",
+   "nominal_en": "5 hryvnias"
   },
   {
    "nominal": "5 гривень",
@@ -3901,7 +4586,8 @@
    ],
    "metal": "Біметалеві із недорогоцінних металів",
    "catalog_numbers": "KM# 204; KM# 205; KM# 218; KM# 219; KM# 220; KM# 221; KM# 222; KM# 333; KM# 334; KM# 335; KM# 336; KM# 337",
-   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.39"
+   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.39",
+   "nominal_en": "5 hryvnias"
   },
   {
    "nominal": "5 гривень",
@@ -3912,7 +4598,8 @@
    ],
    "metal": "Біметалеві із недорогоцінних металів",
    "catalog_numbers": "",
-   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.54"
+   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.54",
+   "nominal_en": "5 hryvnias"
   },
   {
    "nominal": "5 гривень",
@@ -3923,7 +4610,8 @@
    ],
    "metal": "Біметалеві із недорогоцінних металів",
    "catalog_numbers": "",
-   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.61"
+   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.61",
+   "nominal_en": "5 hryvnias"
   },
   {
    "nominal": "10 гривень",
@@ -3934,7 +4622,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 556; KM# 559; KM# 560; KM# 561; KM# 562; KM# 563; KM# 574",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.75"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.75",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -3945,7 +4635,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 556; KM# 559; KM# 560; KM# 561; KM# 562; KM# 563; KM# 574",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -3956,7 +4648,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -3967,7 +4661,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -3978,7 +4674,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 662; KM# 665; KM# 666; KM# 672; KM# 673; KM# 676; KM# 677; KM# 679; KM# 680; KM# 687; KM# 689; KM# 708",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -3989,7 +4687,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -4000,7 +4700,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.109"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.109",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -4011,7 +4713,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -4022,7 +4726,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 662; KM# 665; KM# 666; KM# 672; KM# 673; KM# 676; KM# 677; KM# 679; KM# 680; KM# 687; KM# 689; KM# 708",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -4033,7 +4739,8 @@
    ],
    "metal": "Біметалеві із недорогоцінних металів",
    "catalog_numbers": "",
-   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5."
+   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.",
+   "nominal_en": "5 hryvnias"
   },
   {
    "nominal": "5 гривень",
@@ -4044,7 +4751,8 @@
    ],
    "metal": "Біметалеві із недорогоцінних металів",
    "catalog_numbers": "KM# 653; KM# 696; KM# 700; KM# 701; KM# 702; KM# 705",
-   "notes": "Исполнения: биметалл из недорогоценных металлов"
+   "notes": "Исполнения: биметалл из недорогоценных металлов",
+   "nominal_en": "5 hryvnias"
   },
   {
    "nominal": "5 гривень",
@@ -4055,7 +4763,8 @@
    ],
    "metal": "Біметалеві із недорогоцінних металів",
    "catalog_numbers": "",
-   "notes": "Исполнения: биметалл из недорогоценных металлов"
+   "notes": "Исполнения: биметалл из недорогоценных металлов",
+   "nominal_en": "5 hryvnias"
   },
   {
    "nominal": "5 гривень",
@@ -4066,7 +4775,8 @@
    ],
    "metal": "Біметалеві із недорогоцінних металів",
    "catalog_numbers": "",
-   "notes": "Исполнения: биметалл из недорогоценных металлов"
+   "notes": "Исполнения: биметалл из недорогоценных металлов",
+   "nominal_en": "5 hryvnias"
   },
   {
    "nominal": "5 гривень",
@@ -4077,7 +4787,8 @@
    ],
    "metal": "Біметалеві із недорогоцінних металів",
    "catalog_numbers": "KM# 789",
-   "notes": "Исполнения: биметалл из недорогоценных металлов"
+   "notes": "Исполнения: биметалл из недорогоценных металлов",
+   "nominal_en": "5 hryvnias"
   },
   {
    "nominal": "5 гривень",
@@ -4088,7 +4799,8 @@
    ],
    "metal": "Біметалеві із недорогоцінних металів",
    "catalog_numbers": "",
-   "notes": "Исполнения: биметалл из недорогоценных металлов"
+   "notes": "Исполнения: биметалл из недорогоценных металлов",
+   "nominal_en": "5 hryvnias"
   },
   {
    "nominal": "5 гривень",
@@ -4099,7 +4811,8 @@
    ],
    "metal": "Біметалеві із недорогоцінних металів",
    "catalog_numbers": "",
-   "notes": "Исполнения: биметалл из недорогоценных металлов"
+   "notes": "Исполнения: биметалл из недорогоценных металлов",
+   "nominal_en": "5 hryvnias"
   },
   {
    "nominal": "5 гривень",
@@ -4110,7 +4823,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 151; KM# 152; KM# 157; KM# 158; KM# 159",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.23"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.23",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -4121,7 +4836,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 189; KM# 190; KM# 191; KM# 192; KM# 193; KM# 194; KM# 195; KM# 196; KM# 197; KM# 198",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.24"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.24",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -4132,7 +4849,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 204; KM# 205; KM# 218; KM# 219; KM# 220; KM# 221; KM# 222; KM# 333; KM# 334; KM# 335; KM# 336; KM# 337",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -4143,7 +4862,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 206; KM# 207; KM# 223; KM# 224; KM# 225; KM# 339; KM# 342; KM# 343",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.35"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.35",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -4154,7 +4875,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 358; KM# 367; KM# 370; KM# 371; KM# 372; KM# 373; KM# 381; KM# 382",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.44"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.44",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -4165,7 +4888,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 392; KM# 410; KM# 421; KM# 423; KM# 424; KM# 425; KM# 427",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.53"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.53",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -4176,7 +4901,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.64"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.64",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -4187,7 +4914,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -4198,7 +4927,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 113; KM# 114; KM# 115; KM# 130; KM# 131; KM# 141; KM# 142; KM# 143; KM# 165",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -4209,7 +4940,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 145; KM# 146; KM# 160; KM# 161; KM# 162; KM# 164; KM# 176; KM# 177; KM# 229",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -4220,7 +4953,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 189; KM# 190; KM# 191; KM# 192; KM# 193; KM# 194; KM# 195; KM# 196; KM# 197; KM# 198",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "100 гривень",
@@ -4231,7 +4966,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "KM# 345",
-   "notes": "Исполнения: золото"
+   "notes": "Исполнения: золото",
+   "nominal_en": "100 hryvnias",
+   "metal_en": "gold"
   },
   {
    "nominal": "10 гривень",
@@ -4242,7 +4979,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 206; KM# 207; KM# 223; KM# 224; KM# 225; KM# 339; KM# 342; KM# 343",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -4253,7 +4992,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 358; KM# 367; KM# 370; KM# 371; KM# 372; KM# 373; KM# 381; KM# 382",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.45"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.45",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -4264,7 +5005,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.52"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.52",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -4275,7 +5018,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 466; KM# 467",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.59"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.59",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "50 гривень",
@@ -4286,7 +5031,9 @@
    ],
    "metal": "Золото; серебро",
    "catalog_numbers": "KM# 525; KM# 526",
-   "notes": "Исполнения: серебро, золото"
+   "notes": "Исполнения: серебро, золото",
+   "nominal_en": "50 hryvnias",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "10 гривень",
@@ -4297,7 +5044,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 556; KM# 559; KM# 560; KM# 561; KM# 562; KM# 563; KM# 574",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "20 гривень",
@@ -4308,7 +5057,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 591; KM# 596; KM# 602",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -4319,7 +5070,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -4330,7 +5083,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -4341,7 +5096,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 662; KM# 665; KM# 666; KM# 672; KM# 673; KM# 676; KM# 677; KM# 679; KM# 680; KM# 687; KM# 689; KM# 708",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -4352,7 +5109,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 653; KM# 696; KM# 700; KM# 701; KM# 702; KM# 705",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -4363,7 +5122,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -4374,7 +5135,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -4385,7 +5148,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -4396,7 +5161,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 789",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -4407,7 +5174,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -4418,7 +5187,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -4429,7 +5200,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -4440,7 +5213,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -4451,7 +5226,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -4462,7 +5239,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -4473,7 +5252,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -4484,7 +5265,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -4495,7 +5278,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "20 гривень",
@@ -4506,7 +5291,8 @@
    ],
    "metal": "Біметалеві із дорогоцінних металів",
    "catalog_numbers": "KM# 126; KM# 127; KM# 128",
-   "notes": "Исполнения: биметалл из драгоценных металлов"
+   "notes": "Исполнения: биметалл из драгоценных металлов",
+   "nominal_en": "20 hryvnias"
   },
   {
    "nominal": "10 гривень",
@@ -4517,7 +5303,8 @@
    ],
    "metal": "Біметалеві із дорогоцінних металів",
    "catalog_numbers": "KM# 113; KM# 114; KM# 115; KM# 130; KM# 131; KM# 141; KM# 142; KM# 143; KM# 165",
-   "notes": "Исполнения: биметалл из драгоценных металлов"
+   "notes": "Исполнения: биметалл из драгоценных металлов",
+   "nominal_en": "10 hryvnias"
   },
   {
    "nominal": "20 гривень",
@@ -4528,7 +5315,8 @@
    ],
    "metal": "Біметалеві із дорогоцінних металів",
    "catalog_numbers": "KM# 144; KM# 174; KM# 175",
-   "notes": "Исполнения: биметалл из драгоценных металлов"
+   "notes": "Исполнения: биметалл из драгоценных металлов",
+   "nominal_en": "20 hryvnias"
   },
   {
    "nominal": "500 гривень",
@@ -4539,7 +5327,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "500 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "100 гривень",
@@ -4550,7 +5340,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "100 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "",
@@ -4561,7 +5353,8 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "",
@@ -4572,7 +5365,8 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "",
@@ -4583,7 +5377,8 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "",
@@ -4594,7 +5389,8 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "metal_en": "silver"
   },
   {
    "nominal": "20 гривень",
@@ -4605,7 +5401,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "",
@@ -4616,7 +5414,8 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "1000 гривень",
@@ -4627,7 +5426,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "1000 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "200 гривень",
@@ -4638,7 +5439,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "200 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "",
@@ -4649,7 +5452,8 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "",
@@ -4660,7 +5464,8 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -4671,7 +5476,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 206; KM# 207; KM# 223; KM# 224; KM# 225; KM# 339; KM# 342; KM# 343",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -4682,7 +5489,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 358; KM# 367; KM# 370; KM# 371; KM# 372; KM# 373; KM# 381; KM# 382",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -4693,7 +5502,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 515; KM# 516; KM# 517; KM# 518; KM# 519; KM# 520; KM# 521; KM# 522; KM# 523; KM# 532",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -4704,7 +5515,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 556; KM# 559; KM# 560; KM# 561; KM# 562; KM# 563; KM# 574",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -4715,7 +5528,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 570; KM# 575; KM# 586; KM# 588; KM# 590; KM# 594; KM# 600; KM# 605; KM# 606",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -4726,7 +5541,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 616; KM# 626; KM# 628; KM# 632; KM# 641; KM# 642; KM# 643; KM# 644",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "2000000 карбованцев",
@@ -4737,7 +5554,9 @@
    ],
    "metal": "мельхиор; серебро",
    "catalog_numbers": "KM# 19; KM# 22; KM# 25; KM# 26; KM# 33",
-   "notes": "Исполнения: серебро, мельхиор; КМ: КМ.1.11"
+   "notes": "Исполнения: серебро, мельхиор; КМ: КМ.1.11",
+   "nominal_en": "2000000 karbovanets",
+   "metal_en": "nickel silver; silver"
   },
   {
    "nominal": "2000000 карбованцев",
@@ -4748,7 +5567,9 @@
    ],
    "metal": "мельхиор; серебро",
    "catalog_numbers": "KM# 19; KM# 22; KM# 25; KM# 26; KM# 33",
-   "notes": "Исполнения: серебро, мельхиор; КМ: КМ.1.10"
+   "notes": "Исполнения: серебро, мельхиор; КМ: КМ.1.10",
+   "nominal_en": "2000000 karbovanets",
+   "metal_en": "nickel silver; silver"
   },
   {
    "nominal": "10 гривень",
@@ -4759,7 +5580,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 44; KM# 45; KM# 50; KM# 52; KM# 53; KM# 64; KM# 67; KM# 70",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -4770,7 +5593,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.25"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.25",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -4781,7 +5606,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.26"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.26",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -4792,7 +5619,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 100; KM# 101; KM# 110; KM# 91; KM# 92; KM# 93; KM# 94; KM# 96; KM# 97; KM# 98; KM# 99",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.27"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.27",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -4803,7 +5632,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 100; KM# 101; KM# 110; KM# 91; KM# 92; KM# 93; KM# 94; KM# 96; KM# 97; KM# 98; KM# 99",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.28"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.28",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "20 гривень",
@@ -4814,7 +5645,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 144; KM# 174; KM# 175",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.33"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.33",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -4825,7 +5658,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 113; KM# 114; KM# 115; KM# 130; KM# 131; KM# 141; KM# 142; KM# 143; KM# 165",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.37"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.37",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -4836,7 +5671,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 145; KM# 146; KM# 160; KM# 161; KM# 162; KM# 164; KM# 176; KM# 177; KM# 229",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.43"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.43",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -4847,7 +5684,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 150; KM# 154; KM# 155; KM# 156; KM# 166",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.45"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.45",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -4858,7 +5697,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 167; KM# 168; KM# 169; KM# 170; KM# 171; KM# 178; KM# 179; KM# 180; KM# 181; KM# 182; KM# 183; KM# 184",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.48"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.48",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -4869,7 +5710,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.60"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.60",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -4880,7 +5723,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 206; KM# 207; KM# 223; KM# 224; KM# 225; KM# 339; KM# 342; KM# 343",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "20 гривень",
@@ -4891,7 +5736,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 226; KM# 344",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -4902,7 +5749,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 392; KM# 410; KM# 421; KM# 423; KM# 424; KM# 425; KM# 427",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 гривны",
@@ -4913,7 +5762,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.111"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.111",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -4924,7 +5775,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 570; KM# 575; KM# 586; KM# 588; KM# 590; KM# 594; KM# 600; KM# 605; KM# 606",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "2 гривны",
@@ -4935,7 +5788,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 572; KM# 576; KM# 580; KM# 581; KM# 583; KM# 585; KM# 593; KM# 603; KM# 608",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -4946,7 +5801,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 616; KM# 626; KM# 628; KM# 632; KM# 641; KM# 642; KM# 643; KM# 644",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -4957,7 +5814,9 @@
    ],
    "metal": "Золото; серебро",
    "catalog_numbers": "KM# 616; KM# 626; KM# 628; KM# 632; KM# 641; KM# 642; KM# 643; KM# 644",
-   "notes": "Исполнения: серебро, золото"
+   "notes": "Исполнения: серебро, золото",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "gold; silver"
   },
   {
    "nominal": "20 гривень",
@@ -4968,7 +5827,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 614; KM# 617; KM# 637; KM# 640; KM# 652",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -4979,7 +5840,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -4990,7 +5853,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 662; KM# 665; KM# 666; KM# 672; KM# 673; KM# 676; KM# 677; KM# 679; KM# 680; KM# 687; KM# 689; KM# 708",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -5001,7 +5866,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 662; KM# 665; KM# 666; KM# 672; KM# 673; KM# 676; KM# 677; KM# 679; KM# 680; KM# 687; KM# 689; KM# 708",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -5012,7 +5879,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 656; KM# 658; KM# 661; KM# 675; KM# 682; KM# 688; KM# 707",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -5023,7 +5892,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 698; KM# 703; KM# 707",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -5034,7 +5905,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -5045,7 +5918,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -5056,7 +5931,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -5067,7 +5944,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -5078,7 +5957,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -5089,7 +5970,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -5100,7 +5983,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -5111,7 +5996,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 80; KM# 84",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.3"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.3",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5122,7 +6009,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 102; KM# 103; KM# 104; KM# 105; KM# 95",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.6"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.6",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5133,7 +6022,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 102; KM# 103; KM# 104; KM# 105; KM# 95",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.9"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.9",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5144,7 +6035,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 107; KM# 112; KM# 129; KM# 132; KM# 135; KM# 140; KM# 148",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.15"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.15",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5155,7 +6048,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 107; KM# 112; KM# 129; KM# 132; KM# 135; KM# 140; KM# 148",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.16"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.16",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5166,7 +6061,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 151; KM# 152; KM# 157; KM# 158; KM# 159",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.19"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.19",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5177,7 +6074,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 151; KM# 152; KM# 157; KM# 158; KM# 159",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.20"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.20",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5188,7 +6087,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 172; KM# 173; KM# 185; KM# 186; KM# 187; KM# 200",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.26"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.26",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5199,7 +6100,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 204; KM# 205; KM# 218; KM# 219; KM# 220; KM# 221; KM# 222; KM# 333; KM# 334; KM# 335; KM# 336; KM# 337",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.30"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.30",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5210,7 +6113,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 204; KM# 205; KM# 218; KM# 219; KM# 220; KM# 221; KM# 222; KM# 333; KM# 334; KM# 335; KM# 336; KM# 337",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.36"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.36",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5221,7 +6126,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 204; KM# 205; KM# 218; KM# 219; KM# 220; KM# 221; KM# 222; KM# 333; KM# 334; KM# 335; KM# 336; KM# 337",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.37"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.37",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5232,7 +6139,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 362; KM# 364; KM# 365; KM# 366; KM# 368; KM# 379; KM# 380",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.42"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.42",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5243,7 +6152,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 362; KM# 364; KM# 365; KM# 366; KM# 368; KM# 379; KM# 380",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.43"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.43",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5254,7 +6165,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5265,7 +6178,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.55"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.55",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5276,7 +6191,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.60"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.60",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5287,7 +6204,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.65"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.65",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -5298,7 +6217,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 515; KM# 516; KM# 517; KM# 518; KM# 519; KM# 520; KM# 521; KM# 522; KM# 523; KM# 532",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -5309,7 +6230,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.66"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.66",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5320,7 +6243,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.68"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.68",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5331,7 +6256,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.71"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.71",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5342,7 +6269,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.74"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.74",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5353,7 +6282,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.77"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.77",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5364,7 +6295,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5375,7 +6308,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5386,7 +6321,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -5397,7 +6334,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 662; KM# 665; KM# 666; KM# 672; KM# 673; KM# 676; KM# 677; KM# 679; KM# 680; KM# 687; KM# 689; KM# 708",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -5408,7 +6347,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -5419,7 +6360,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 697; KM# 699; KM# 708",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -5430,7 +6373,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 653; KM# 696; KM# 700; KM# 701; KM# 702; KM# 705",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -5441,7 +6386,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -5452,7 +6399,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 708; KM# 759; KM# 785; KM# 786; KM# 790",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -5463,7 +6412,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5474,7 +6425,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 789",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5485,7 +6438,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5496,7 +6451,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5507,7 +6464,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -5518,7 +6477,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -5529,7 +6490,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -5540,7 +6503,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -5551,7 +6516,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -5562,7 +6529,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -5573,7 +6542,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -5584,7 +6555,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 653; KM# 696; KM# 700; KM# 701; KM# 702; KM# 705",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -5595,7 +6568,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -5606,7 +6581,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -5617,7 +6594,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 789",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -5628,7 +6607,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5639,7 +6620,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5650,7 +6633,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5661,7 +6646,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "15 гривень",
@@ -5672,7 +6659,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "15 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5683,7 +6672,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 362; KM# 364; KM# 365; KM# 366; KM# 368; KM# 379; KM# 380",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.41"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.41",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "20 гривень",
@@ -5694,7 +6685,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 468; KM# 469; KM# 470",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "20 гривень",
@@ -5705,7 +6698,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 524",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -5716,7 +6711,8 @@
    ],
    "metal": "Біметалеві із недорогоцінних металів",
    "catalog_numbers": "",
-   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.70"
+   "notes": "Исполнения: биметалл из недорогоценных металлов; КМ: КМ.5.70",
+   "nominal_en": "5 hryvnias"
   },
   {
    "nominal": "5 гривень",
@@ -5727,7 +6723,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.72"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.72",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "50 гривень",
@@ -5738,7 +6736,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 564",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "50 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "50 гривень",
@@ -5749,7 +6749,9 @@
    ],
    "metal": "Золото",
    "catalog_numbers": "KM# 595; KM# 609",
-   "notes": "Исполнения: золото"
+   "notes": "Исполнения: золото",
+   "nominal_en": "50 hryvnias",
+   "metal_en": "gold"
   },
   {
    "nominal": "50 гривень",
@@ -5760,7 +6762,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 595; KM# 609",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "50 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "20 гривень",
@@ -5771,7 +6775,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 614; KM# 617; KM# 637; KM# 640; KM# 652",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -5782,7 +6788,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5793,7 +6801,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -5804,7 +6814,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 662; KM# 665; KM# 666; KM# 672; KM# 673; KM# 676; KM# 677; KM# 679; KM# 680; KM# 687; KM# 689; KM# 708",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5."
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.5.",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "20 гривень",
@@ -5815,7 +6827,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 652; KM# 694; KM# 695; KM# 704",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "20 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -5826,7 +6840,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 697; KM# 699; KM# 708",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -5837,7 +6853,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 789",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -5848,7 +6866,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -5859,7 +6879,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -5870,7 +6892,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "90 гривень",
@@ -5881,7 +6905,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": ""
+   "notes": "",
+   "nominal_en": "90 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -5892,7 +6918,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -5903,7 +6931,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -5914,7 +6944,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "KM# 789",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -5925,7 +6957,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -5936,7 +6970,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "5 гривень",
@@ -5947,7 +6983,9 @@
    ],
    "metal": "серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро"
+   "notes": "Исполнения: серебро",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "silver"
   },
   {
    "nominal": "10 гривень",
@@ -5958,7 +6996,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 44; KM# 45; KM# 50; KM# 52; KM# 53; KM# 64; KM# 67; KM# 70",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.11"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.11",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -5969,7 +7009,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 116; KM# 117; KM# 118; KM# 77; KM# 85; KM# 86; KM# 87; KM# 88; KM# 89; KM# 90",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.14"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.14",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -5980,7 +7022,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 116; KM# 117; KM# 118; KM# 77; KM# 85; KM# 86; KM# 87; KM# 88; KM# 89; KM# 90",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.18"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.18",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -5991,7 +7035,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 116; KM# 117; KM# 118; KM# 77; KM# 85; KM# 86; KM# 87; KM# 88; KM# 89; KM# 90",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.21"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.21",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -6002,7 +7048,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 108; KM# 109; KM# 119; KM# 120; KM# 121; KM# 122; KM# 123",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.30"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.30",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -6013,7 +7061,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 113; KM# 114; KM# 115; KM# 130; KM# 131; KM# 141; KM# 142; KM# 143; KM# 165",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.34"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.34",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -6024,7 +7074,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "KM# 106; KM# 111; KM# 133; KM# 134; KM# 136; KM# 137; KM# 138; KM# 139; KM# 147; KM# 149",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.39"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.39",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -6035,7 +7087,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 106; KM# 111; KM# 133; KM# 134; KM# 136; KM# 137; KM# 138; KM# 139; KM# 147; KM# 149",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -6046,7 +7100,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 150; KM# 154; KM# 155; KM# 156; KM# 166",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.46"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.46",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -6057,7 +7113,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 167; KM# 168; KM# 169; KM# 170; KM# 171; KM# 178; KM# 179; KM# 180; KM# 181; KM# 182; KM# 183; KM# 184",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.51"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.51",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -6068,7 +7126,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 167; KM# 168; KM# 169; KM# 170; KM# 171; KM# 178; KM# 179; KM# 180; KM# 181; KM# 182; KM# 183; KM# 184",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.54"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.54",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -6079,7 +7139,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.61"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.61",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -6090,7 +7152,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.82"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.82",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -6101,7 +7165,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 392; KM# 410; KM# 421; KM# 423; KM# 424; KM# 425; KM# 427",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.95"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.95",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -6112,7 +7178,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.2.118"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.2.118",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "2 гривны",
@@ -6123,7 +7191,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.119"
+   "notes": "Исполнения: серебро, нейзильбер; КМ: КМ.2.119",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -6134,7 +7204,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер; КМ: КМ.5.69"
+   "notes": "Исполнения: нейзильбер; КМ: КМ.5.69",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "10 гривень",
@@ -6145,7 +7217,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 570; KM# 575; KM# 586; KM# 588; KM# 590; KM# 594; KM# 600; KM# 605; KM# 606",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -6156,7 +7230,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 656; KM# 658; KM# 661; KM# 675; KM# 682; KM# 688; KM# 707",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -6167,7 +7243,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "KM# 698; KM# 703; KM# 707",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -6178,7 +7256,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -6189,7 +7269,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -6200,7 +7282,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -6211,7 +7295,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "10 гривень",
@@ -6222,7 +7308,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "10 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "2 гривны",
@@ -6233,7 +7321,9 @@
    ],
    "metal": "нейзильбер; серебро",
    "catalog_numbers": "",
-   "notes": "Исполнения: серебро, нейзильбер"
+   "notes": "Исполнения: серебро, нейзильбер",
+   "nominal_en": "2 hryvnias",
+   "metal_en": "neusilber; silver"
   },
   {
    "nominal": "5 гривень",
@@ -6244,7 +7334,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   },
   {
    "nominal": "5 гривень",
@@ -6255,7 +7347,9 @@
    ],
    "metal": "нейзильбер",
    "catalog_numbers": "",
-   "notes": "Исполнения: нейзильбер"
+   "notes": "Исполнения: нейзильбер",
+   "nominal_en": "5 hryvnias",
+   "metal_en": "neusilber"
   }
  ],
  "unstructured_notes": "Памятные: 801 серий 1995—2022 из каталогов OpenNumismat (НБУ). Оборотные: монеты образца 2018 года (ру-вики «Монеты Украины»)."

@@ -830,9 +830,12 @@ public class CoinCardViewModel : ObservableObject
                 Owner = Application.Current?.MainWindow
             };
             if (win.ShowDialog() != true || win.SelectedEntry is not ReferenceEntry e) return;
-            Name = string.IsNullOrWhiteSpace(e.Nominal) ? e.Series
-                : string.IsNullOrWhiteSpace(e.Series) ? e.Nominal
-                : $"{e.Nominal} — {e.Series}";
+            var en = _loc.CurrentLanguage == "en";
+            var nominal = e.NominalText(en);
+            var series = e.SeriesText(en);
+            Name = string.IsNullOrWhiteSpace(nominal) ? series
+                : string.IsNullOrWhiteSpace(series) ? nominal
+                : $"{nominal} — {series}";
             if (!string.IsNullOrWhiteSpace(win.SelectedYear)) MintYear = win.SelectedYear!;
             if (!string.IsNullOrWhiteSpace(win.SelectedMint)) Mint = win.SelectedMint!;
             Status = string.Format(T("card.ref_picked"), Name);

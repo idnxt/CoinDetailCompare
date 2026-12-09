@@ -21,7 +21,8 @@
    ],
    "metal": "серебро; серебро (90%) с медью",
    "catalog_numbers": "KM# 110",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "1 цент",
@@ -32,7 +33,9 @@
    ],
    "metal": "медно-никелевый сплав",
    "catalog_numbers": "KM# 85",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "1 cent",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "1 цент",
@@ -43,7 +46,9 @@
    ],
    "metal": "медно-никелевый сплав",
    "catalog_numbers": "KM# 85",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "1 cent",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "1 цент",
@@ -55,7 +60,8 @@
    ],
    "metal": "Copper - Tin / Zinc; медно-никелевый сплав",
    "catalog_numbers": "KM# 132; KM# 87; KM# 90a",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "1 cent"
   },
   {
    "nominal": "1 цент",
@@ -68,7 +74,8 @@
    ],
    "metal": "латунь (медь-цирк-цинк); сталь, плакированная цинком",
    "catalog_numbers": "KM# 132; KM# 90a; KM# A132",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "1 cent"
   },
   {
    "nominal": "1 цент",
@@ -82,7 +89,8 @@
    ],
    "metal": "Zinc - Copper; латунь (медно-цинковый сплав); латунь (медь-цирк-цинк)",
    "catalog_numbers": "KM# 201",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "1 cent"
   },
   {
    "nominal": "1 цент",
@@ -96,7 +104,8 @@
    ],
    "metal": "латунь (медно-цинковый сплав)",
    "catalog_numbers": "KM# 468",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "1 cent"
   },
   {
    "nominal": "10 центов",
@@ -110,7 +119,8 @@
    ],
    "metal": "Coper – Nickel; Silver- -Copper",
    "catalog_numbers": "KM# 195",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "10 cents"
   },
   {
    "nominal": "25 центов",
@@ -121,7 +131,8 @@
    ],
    "metal": "серебро (90%) с медью",
    "catalog_numbers": "KM# 145",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -134,7 +145,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "KM# A164a",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -147,7 +159,8 @@
    ],
    "metal": "серебро (90%) с медью",
    "catalog_numbers": "KM# 164",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -160,7 +173,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "KM# 164a; KM# 204; KM# 204a",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -173,7 +187,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -186,7 +201,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -199,7 +215,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -212,7 +229,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -225,7 +243,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -238,7 +257,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -251,7 +271,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -264,7 +285,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -277,7 +299,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -290,7 +313,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -303,7 +327,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -316,7 +341,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -329,7 +355,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -342,7 +369,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -355,7 +383,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -368,7 +397,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -381,7 +411,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -394,7 +425,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -407,7 +439,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -420,7 +453,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -433,7 +467,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -446,7 +481,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -459,7 +495,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -472,7 +509,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -485,7 +523,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -498,7 +537,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -511,7 +551,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -524,7 +565,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -537,7 +579,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -550,7 +593,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -563,7 +607,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -576,7 +621,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -589,7 +635,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -602,7 +649,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -615,7 +663,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -628,7 +677,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -641,7 +691,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -654,7 +705,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -667,7 +719,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -680,7 +733,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -693,7 +747,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -706,7 +761,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -719,7 +775,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -732,7 +789,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -745,7 +803,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -758,7 +817,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -771,7 +831,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -784,7 +845,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -797,7 +859,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -810,7 +873,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -823,7 +887,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -836,7 +901,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -849,7 +915,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -862,7 +929,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -875,7 +943,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -888,7 +957,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -901,7 +971,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -914,7 +985,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -927,7 +999,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -940,7 +1013,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -953,7 +1027,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -966,7 +1041,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -979,7 +1055,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -992,7 +1069,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1004,7 +1082,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1017,7 +1096,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1030,7 +1110,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1043,7 +1124,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1056,7 +1138,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1069,7 +1152,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1082,7 +1166,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1095,7 +1180,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1108,7 +1194,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1121,7 +1208,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1134,7 +1222,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1147,7 +1236,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1160,7 +1250,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1173,7 +1264,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1186,7 +1278,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1199,7 +1292,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1213,7 +1307,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1226,7 +1321,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1239,7 +1335,9 @@
    ],
    "metal": "медно-никелевый сплав; серебро",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "cupronickel; silver"
   },
   {
    "nominal": "25 центов",
@@ -1252,7 +1350,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1265,7 +1364,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1278,7 +1378,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1291,7 +1392,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1304,7 +1406,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1317,7 +1420,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1330,7 +1434,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1343,7 +1448,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1356,7 +1462,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "25 центов",
@@ -1369,7 +1476,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "25 cents"
   },
   {
    "nominal": "5 центов",
@@ -1380,7 +1488,9 @@
    ],
    "metal": "медно-никелевый сплав",
    "catalog_numbers": "KM# 112",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "5 cents",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "5 центов",
@@ -1393,7 +1503,9 @@
    ],
    "metal": "медно-никелевый сплав",
    "catalog_numbers": "KM# 134",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "5 cents",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "5 центов",
@@ -1402,7 +1514,9 @@
    "mints": [],
    "metal": "медно-никелевый сплав",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "5 cents",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "5 центов",
@@ -1415,7 +1529,8 @@
    ],
    "metal": "Copper – Silver – Manganese; медно-никелевый сплав",
    "catalog_numbers": "KM# 192; KM# A192",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "5 cents"
   },
   {
    "nominal": "5 центов",
@@ -1428,7 +1543,9 @@
    ],
    "metal": "медно-никелевый сплав",
    "catalog_numbers": "KM# 360; KM# 361",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "5 cents",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "5 центов",
@@ -1441,7 +1558,9 @@
    ],
    "metal": "медно-никелевый сплав",
    "catalog_numbers": "KM# 360; KM# 361",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "5 cents",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "5 центов",
@@ -1454,7 +1573,9 @@
    ],
    "metal": "медно-никелевый сплав",
    "catalog_numbers": "KM# 368; KM# 369",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "5 cents",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "5 центов",
@@ -1467,7 +1588,9 @@
    ],
    "metal": "медно-никелевый сплав",
    "catalog_numbers": "KM# 368; KM# 369",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "5 cents",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "5 центов",
@@ -1481,7 +1604,9 @@
    ],
    "metal": "медно-никелевый сплав",
    "catalog_numbers": "KM# 381",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "5 cents",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "50 центов",
@@ -1492,7 +1617,8 @@
    ],
    "metal": "серебро (90%) с медью",
    "catalog_numbers": "KM# 142",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "50 cents"
   },
   {
    "nominal": "50 центов",
@@ -1504,7 +1630,8 @@
    ],
    "metal": "серебро (90%) с медью",
    "catalog_numbers": "KM# 199",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "50 cents"
   },
   {
    "nominal": "50 центов",
@@ -1517,7 +1644,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "KM# 202; KM# 202b",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "50 cents"
   },
   {
    "nominal": "50 центов",
@@ -1528,7 +1656,8 @@
    ],
    "metal": "серебро (90%) с медью",
    "catalog_numbers": "KM# 202",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "50 cents"
   },
   {
    "nominal": "50 центов",
@@ -1541,7 +1670,8 @@
    ],
    "metal": "медно-никелевый сплав; серебро (90%) с медью",
    "catalog_numbers": "KM# 205; KM# 205a",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "50 cents"
   },
   {
    "nominal": "50 центов",
@@ -1552,7 +1682,8 @@
    ],
    "metal": "серебро (90%) с медью",
    "catalog_numbers": "KM# A202c",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "50 cents"
   },
   {
    "nominal": "50 центов",
@@ -1564,7 +1695,9 @@
    ],
    "metal": "медно-никелевый сплав",
    "catalog_numbers": "KM# 566; KM# 566a; KM# 567; KM# 567a; KM# 568; KM# 568a; KM# 569; KM# 569a; KM# 570; KM# 570a; KM# A202c",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "50 cents",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "50 центов",
@@ -1575,7 +1708,9 @@
    ],
    "metal": "медно-никелевый сплав",
    "catalog_numbers": "KM# 566; KM# 566a; KM# 567; KM# 567a; KM# 568; KM# 568a; KM# 569; KM# 569a; KM# 570; KM# 570a; KM# A202c",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "50 cents",
+   "metal_en": "cupronickel"
   },
   {
    "nominal": "50 центов",
@@ -1586,7 +1721,8 @@
    ],
    "metal": "серебро (90%) с медью",
    "catalog_numbers": "KM# 566; KM# 566a; KM# 567; KM# 567a; KM# 568; KM# 568a; KM# 569; KM# 569a; KM# 570; KM# 570a; KM# A202c",
-   "notes": "Данные OpenNumismat us_coins.db."
+   "notes": "Данные OpenNumismat us_coins.db.",
+   "nominal_en": "50 cents"
   }
  ],
  "commemorative": [
@@ -1600,7 +1736,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 373 400 000—401 424 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 373 400 000—401 424 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1612,7 +1750,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 349 000 000—358 332 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 349 000 000—358 332 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1624,7 +1764,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 299 028 000—363 200 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 299 028 000—363 200 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1636,7 +1778,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 451 188 000—488 744 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 451 188 000—488 744 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1648,7 +1792,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 657 880 000—688 744 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 657 880 000—688 744 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1660,7 +1806,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 535 184 000—628 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 535 184 000—628 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1672,7 +1820,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 556 532 000—678 200 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 556 532 000—678 200 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1684,7 +1834,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 373 400 000—401 424 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 373 400 000—401 424 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1696,7 +1848,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 495 976 000—673 040 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 495 976 000—673 040 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1708,7 +1862,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 651 616 000—943 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 651 616 000—943 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1720,7 +1876,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 616 640 000—655 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 616 640 000—655 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1732,7 +1890,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 427 876 000—627 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 427 876 000—627 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1744,7 +1904,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 423 000 000—447 100 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 423 000 000—447 100 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1756,7 +1918,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 423 400 000—459 404 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 423 400 000—459 404 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1768,7 +1932,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 370 564 000—723 564 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 370 564 000—723 564 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1780,7 +1946,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 286 468 000—361 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 286 468 000—361 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1792,7 +1960,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 217 200 000—414 832 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 217 200 000—414 832 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1804,7 +1974,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 362 000 000—402 204 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 362 000 000—402 204 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1816,7 +1988,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 326 600 000—327 200 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 326 600 000—327 200 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1828,7 +2002,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 289 600 000—290 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 289 600 000—290 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1840,7 +2016,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 225 800 000—237 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 225 800 000—237 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1852,7 +2030,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 225 000 000—232 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 225 000 000—232 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1864,7 +2044,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 217 400 000—231 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 217 400 000—231 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1876,7 +2058,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 225 000 000—228 200 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 225 000 000—228 200 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1888,7 +2072,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 228 000 000—229 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 228 000 000—229 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "5 центов",
@@ -1900,7 +2086,8 @@
    ],
    "metal": "военный никель (56% медь, 35% никель, 9% марганец)",
    "catalog_numbers": "KM# 360; KM# 361",
-   "notes": "Тиражи 344 880 000—366 720 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 344 880 000—366 720 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "5 cents"
   },
   {
    "nominal": "5 центов",
@@ -1912,7 +2099,8 @@
    ],
    "metal": "военный никель (56% медь, 35% никель, 9% марганец)",
    "catalog_numbers": "KM# 360; KM# 361",
-   "notes": "Тиражи 361 440 000—372 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 361 440 000—372 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "5 cents"
   },
   {
    "nominal": "25 центов",
@@ -1924,7 +2112,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 225 800 000—233 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 225 800 000—233 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1936,7 +2126,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 240 200 000—241 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 240 200 000—241 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1948,7 +2140,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 263 000 000—278 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 263 000 000—278 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1960,7 +2154,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 213 800 000—251 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 213 800 000—251 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -1972,7 +2168,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 226 400 000—226 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 226 400 000—226 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "5 центов",
@@ -1984,7 +2182,8 @@
    ],
    "metal": "военный никель (56% медь, 35% никель, 9% марганец)",
    "catalog_numbers": "KM# 368; KM# 369",
-   "notes": "Тиражи 448 320 000—487 680 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 448 320 000—487 680 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "5 cents"
   },
   {
    "nominal": "5 центов",
@@ -1996,7 +2195,8 @@
    ],
    "metal": "военный никель (56% медь, 35% никель, 9% марганец)",
    "catalog_numbers": "KM# 368; KM# 369",
-   "notes": "Тиражи 394 080 000—411 120 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 394 080 000—411 120 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "5 cents"
   },
   {
    "nominal": "25 центов",
@@ -2008,7 +2208,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 257 200 000—263 200 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 257 200 000—263 200 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -2020,7 +2222,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 239 600 000—248 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 239 600 000—248 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -2032,7 +2236,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 316 200 000—404 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 316 200 000—404 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -2044,7 +2250,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 263 400 000—300 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 263 400 000—300 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -2056,7 +2264,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 356 200 000—365 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 356 200 000—365 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -2068,7 +2278,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 277 000 000—312 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 277 000 000—312 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -2080,7 +2292,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 276 400 000—318 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 276 400 000—318 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -2092,7 +2306,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 274 800 000—294 200 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 274 800 000—294 200 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -2104,7 +2320,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 305 800 000—359 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 305 800 000—359 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -2116,7 +2334,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 245 000 000—265 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 245 000 000—265 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -2128,7 +2348,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 257 000 000—265 240 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 257 000 000—265 240 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "1 доллар",
@@ -2140,7 +2362,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 310; KM# 401; KM# 402; KM# 403; KM# 404",
-   "notes": "Тиражи 163 680 000—176 680 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 163 680 000—176 680 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "25 центов",
@@ -2152,7 +2375,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 265 200 000—280 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 265 200 000—280 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "1 доллар",
@@ -2164,7 +2389,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 310; KM# 401; KM# 402; KM# 403; KM# 404",
-   "notes": "Тиражи 112 140 000—112 420 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 112 140 000—112 420 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "25 центов",
@@ -2176,7 +2402,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 286 800 000—294 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 286 800 000—294 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "1 доллар",
@@ -2188,7 +2416,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 310; KM# 401; KM# 402; KM# 403; KM# 404",
-   "notes": "Тиражи 100 800 000—102 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 100 800 000—102 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "25 центов",
@@ -2200,7 +2429,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 243 600 000—320 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 243 600 000—320 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -2212,7 +2443,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 253 200 000—255 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 253 200 000—255 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "1 доллар",
@@ -2224,7 +2457,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 310; KM# 401; KM# 402; KM# 403; KM# 404",
-   "notes": "Тиражи 84 560 000—87 780 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 84 560 000—87 780 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "25 центов",
@@ -2236,7 +2470,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 194 600 000—222 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 194 600 000—222 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "1 доллар",
@@ -2248,7 +2484,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 310; KM# 426; KM# 427; KM# 428; KM# 429",
-   "notes": "Тиражи 60 230 000—64 260 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 60 230 000—64 260 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "25 центов",
@@ -2260,7 +2497,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 244 200 000—244 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 244 200 000—244 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "1 доллар",
@@ -2272,7 +2511,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 310; KM# 426; KM# 427; KM# 428; KM# 429",
-   "notes": "Тиражи 57 540 000—57 720 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 57 540 000—57 720 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "25 центов",
@@ -2284,7 +2524,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 244 600 000—265 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 244 600 000—265 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "1 доллар",
@@ -2296,7 +2538,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 310; KM# 426; KM# 427; KM# 428; KM# 429",
-   "notes": "Тиражи 61 070 000—61 180 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 61 070 000—61 180 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "25 центов",
@@ -2308,7 +2551,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 251 800 000—254 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 251 800 000—254 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -2320,7 +2565,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 254 000 000—263 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 254 000 000—263 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "1 доллар",
@@ -2332,7 +2579,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 310; KM# 426; KM# 427; KM# 428; KM# 429",
-   "notes": "Тиражи 50 960 000—51 520 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 50 960 000—51 520 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "1 цент",
@@ -2344,7 +2592,9 @@
    ],
    "metal": "латунь, плакированная медью",
    "catalog_numbers": "KM# 441; KM# 441a; KM# 442; KM# 442a; KM# 443; KM# 443a; KM# 444; KM# 444a",
-   "notes": "Тиражи 284 400 000—350 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 284 400 000—350 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 cent",
+   "metal_en": "copper-clad brass"
   },
   {
    "nominal": "1 цент",
@@ -2356,7 +2606,9 @@
    ],
    "metal": "латунь, плакированная медью",
    "catalog_numbers": "KM# 441; KM# 441a; KM# 442; KM# 442a; KM# 443; KM# 443a; KM# 444; KM# 444a",
-   "notes": "Тиражи 363 600 000—375 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 363 600 000—375 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 cent",
+   "metal_en": "copper-clad brass"
   },
   {
    "nominal": "1 цент",
@@ -2368,7 +2620,9 @@
    ],
    "metal": "латунь, плакированная медью",
    "catalog_numbers": "KM# 441; KM# 441a; KM# 442; KM# 442a; KM# 443; KM# 443a; KM# 444; KM# 444a",
-   "notes": "Тиражи 129 600 000—198 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 129 600 000—198 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 cent",
+   "metal_en": "copper-clad brass"
   },
   {
    "nominal": "1 цент",
@@ -2380,7 +2634,9 @@
    ],
    "metal": "латунь, плакированная медью",
    "catalog_numbers": "KM# 441; KM# 441a; KM# 442; KM# 442a; KM# 443; KM# 443a; KM# 444; KM# 444a",
-   "notes": "Тиражи 316 000 000—336 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 316 000 000—336 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 cent",
+   "metal_en": "copper-clad brass"
   },
   {
    "nominal": "1 доллар",
@@ -2392,7 +2648,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 450; KM# 451; KM# 452; KM# 453; KM# 467",
-   "notes": "Тиражи 33 880 000—37 380 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 33 880 000—37 380 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "25 центов",
@@ -2404,7 +2661,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 83 600 000—88 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 83 600 000—88 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "1 доллар",
@@ -2416,7 +2675,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 450; KM# 451; KM# 452; KM# 453; KM# 467",
-   "notes": "Тиражи 43 260 000—55 160 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 43 260 000—55 160 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "25 центов",
@@ -2428,7 +2688,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 53 000 000—86 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 53 000 000—86 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "1 доллар",
@@ -2440,7 +2702,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 450; KM# 451; KM# 452; KM# 453; KM# 467",
-   "notes": "Тираж 43 540 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тираж 43 540 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "25 центов",
@@ -2452,7 +2715,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 42 600 000—45 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 42 600 000—45 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -2464,7 +2729,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 39 600 000—42 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 39 600 000—42 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "1 доллар",
@@ -2476,7 +2743,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 450; KM# 451; KM# 452; KM# 453; KM# 467",
-   "notes": "Тиражи 41 720 000—46 620 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 41 720 000—46 620 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "25 центов",
@@ -2488,7 +2756,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тираж 41 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тираж 41 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "1 доллар",
@@ -2500,7 +2770,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 450; KM# 451; KM# 452; KM# 453; KM# 467",
-   "notes": "Тиражи 36 680 000—41 580 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 36 680 000—41 580 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "25 центов",
@@ -2512,7 +2783,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 35 200 000—37 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 35 200 000—37 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "1 доллар",
@@ -2524,7 +2797,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 474; KM# 475; KM# 476; KM# 477; KM# 478",
-   "notes": "Тиражи 32 060 000—48 720 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 32 060 000—48 720 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "1 доллар",
@@ -2536,7 +2810,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 474; KM# 475; KM# 476; KM# 477; KM# 478",
-   "notes": "Тиражи 36 960 000—37 520 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 36 960 000—37 520 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "25 центов",
@@ -2548,7 +2823,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 34 000 000—35 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 34 000 000—35 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "1 доллар",
@@ -2560,7 +2837,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 474; KM# 475; KM# 476; KM# 477; KM# 478",
-   "notes": "Тиражи 38 220 000—38 360 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 38 220 000—38 360 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "25 центов",
@@ -2572,7 +2850,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 33 600 000—34 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 33 600 000—34 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -2584,7 +2864,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 34 800 000—35 200 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 34 800 000—35 200 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "1 доллар",
@@ -2596,7 +2878,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 474; KM# 475; KM# 476; KM# 477; KM# 478",
-   "notes": "Тиражи 36 540 000—36 820 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 36 540 000—36 820 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "25 центов",
@@ -2608,7 +2891,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 34 800 000—35 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 34 800 000—35 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -2620,7 +2905,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тираж 34 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тираж 34 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "1 доллар",
@@ -2632,7 +2919,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 474; KM# 475; KM# 476; KM# 477; KM# 478; KM# 499; KM# 500; KM# 501; KM# 502; KM# 503",
-   "notes": "Тиражи 35 560 000—49 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 35 560 000—49 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "1 доллар",
@@ -2644,7 +2932,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 499; KM# 500; KM# 501; KM# 502; KM# 503",
-   "notes": "Тиражи 29 400 000—48 160 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 29 400 000—48 160 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "25 центов",
@@ -2656,7 +2945,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 30 400 000—30 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 30 400 000—30 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -2668,7 +2959,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 30 400 000—31 200 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 30 400 000—31 200 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "1 доллар",
@@ -2680,7 +2973,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 499; KM# 500; KM# 501; KM# 502; KM# 503",
-   "notes": "Тиражи 37 940 000—38 080 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 37 940 000—38 080 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "25 центов",
@@ -2692,7 +2986,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 30 400 000—30 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 30 400 000—30 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "1 доллар",
@@ -2704,7 +3000,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 499; KM# 500; KM# 501; KM# 502; KM# 503",
-   "notes": "Тиражи 36 820 000—37 660 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 36 820 000—37 660 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "25 центов",
@@ -2716,7 +3013,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 30 800 000—33 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 30 800 000—33 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -2728,7 +3027,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 69 400 000—73 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 69 400 000—73 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "1 доллар",
@@ -2740,7 +3041,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 499; KM# 500; KM# 501; KM# 502; KM# 503; KM# 524; KM# 525; KM# 526; KM# 527; KM# 528",
-   "notes": "Тиражи 6 020 000—37 100 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 6 020 000—37 100 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "1 доллар",
@@ -2752,7 +3054,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 524; KM# 525; KM# 526; KM# 527; KM# 528",
-   "notes": "Тиражи 2 800 000—3 080 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 2 800 000—3 080 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "25 центов",
@@ -2764,7 +3067,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 25 000 000—25 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 25 000 000—25 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -2776,7 +3081,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тираж 22 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тираж 22 000 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "1 доллар",
@@ -2788,7 +3095,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 524; KM# 525; KM# 526; KM# 527; KM# 528",
-   "notes": "Тиражи 2 660 000—5 460 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 2 660 000—5 460 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "25 центов",
@@ -2800,7 +3108,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 21 606 000—24 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 21 606 000—24 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "1 доллар",
@@ -2812,7 +3122,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 524; KM# 525; KM# 526; KM# 527; KM# 528",
-   "notes": "Тиражи 4 200 000—5 682 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 4 200 000—5 682 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "25 центов",
@@ -2824,7 +3135,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 46 200 000—78 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 46 200 000—78 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -2836,7 +3149,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 135 400 000—166 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 135 400 000—166 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "1 доллар",
@@ -2848,7 +3163,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 524; KM# 525; KM# 526; KM# 527; KM# 528",
-   "notes": "Тиражи 3 220 000—10 722 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 3 220 000—10 722 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "1 доллар",
@@ -2860,7 +3176,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 547; KM# 548; KM# 549; KM# 550; KM# 551; KM# 552",
-   "notes": "Тираж 1 820 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тираж 1 820 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "1 доллар",
@@ -2872,7 +3189,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 547; KM# 548; KM# 549; KM# 550; KM# 551; KM# 552",
-   "notes": "Тиражи 3 920 000—5 310 700 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 3 920 000—5 310 700 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "1 доллар",
@@ -2884,7 +3202,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 547; KM# 548; KM# 549; KM# 550; KM# 551; KM# 552",
-   "notes": "Тиражи 3 360 000—4 760 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 3 360 000—4 760 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "1 доллар",
@@ -2896,7 +3215,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 547; KM# 548; KM# 549; KM# 550; KM# 551; KM# 552",
-   "notes": "Тиражи 3 365 100—4 760 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 3 365 100—4 760 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "1 доллар",
@@ -2908,7 +3228,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 547; KM# 548; KM# 549; KM# 550; KM# 551; KM# 552",
-   "notes": "Тиражи 3 360 000—4 620 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 3 360 000—4 620 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "25 центов",
@@ -2920,7 +3241,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 68 800 000—107 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 68 800 000—107 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -2932,7 +3255,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 107 800 000—131 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 107 800 000—131 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -2944,7 +3269,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 122 400 000—141 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 122 400 000—141 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -2956,7 +3283,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 120 000 000—151 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 120 000 000—151 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -2968,7 +3297,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 231 800 000—272 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 231 800 000—272 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "1 доллар",
@@ -2980,7 +3311,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 571; KM# 572; KM# 573; KM# 574; KM# 575; KM# 575.1",
-   "notes": "Тираж 9 940 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тираж 9 940 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "1 доллар",
@@ -2992,7 +3324,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 571; KM# 572; KM# 573; KM# 574; KM# 575; KM# 575.1",
-   "notes": "Тираж 8 260 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тираж 8 260 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "1 доллар",
@@ -3004,7 +3337,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 571; KM# 572; KM# 573; KM# 574; KM# 575; KM# 575.1",
-   "notes": "Тираж 8 260 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тираж 8 260 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "1 доллар",
@@ -3016,7 +3350,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 571; KM# 572; KM# 573; KM# 574; KM# 575; KM# 575.1",
-   "notes": "Тираж 8 680 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тираж 8 680 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "1 доллар",
@@ -3028,7 +3363,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 571; KM# 572; KM# 573; KM# 574; KM# 575; KM# 575.1",
-   "notes": "Тиражи 3 080 000—5 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 3 080 000—5 600 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "25 центов",
@@ -3040,7 +3376,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 73 200 000—99 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 73 200 000—99 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -3052,7 +3390,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 112 800 000—197 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 112 800 000—197 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -3064,7 +3404,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 214 200 000—251 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 214 200 000—251 400 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -3076,7 +3418,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Тиражи 159 600 000—171 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Тиражи 159 600 000—171 800 000 шт.; Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -3088,7 +3432,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "1 доллар",
@@ -3100,7 +3446,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 603; KM# 603.1; KM# 606; KM# 607; KM# 608; KM# 609",
-   "notes": "Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   },
   {
    "nominal": "25 центов",
@@ -3112,7 +3459,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -3124,7 +3473,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -3136,7 +3487,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -3148,7 +3501,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "25 центов",
@@ -3160,7 +3515,9 @@
    ],
    "metal": "мельхиор",
    "catalog_numbers": "",
-   "notes": "Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "25 cents",
+   "metal_en": "nickel silver"
   },
   {
    "nominal": "1 доллар",
@@ -3172,7 +3529,8 @@
    ],
    "metal": "медь с латунным покрытием (манганиновая бронза)",
    "catalog_numbers": "KM# 273.1; KM# 618; KM# 620",
-   "notes": "Данные OpenNumismat std_comm_ememorative_us.db."
+   "notes": "Данные OpenNumismat std_comm_ememorative_us.db.",
+   "nominal_en": "1 dollar"
   }
  ],
  "unstructured_notes": "Извлечено из каталогов OpenNumismat: 123 оборотных серий и 132 памятных программ. Дворы: P — Филадельфия, D — Денвер, S — Сан-Франциско, W — Вест-Пойнт, CC — Карсон-Сити, O — Новый Орлеан."
