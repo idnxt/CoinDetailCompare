@@ -1,8 +1,41 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** 1 новая страна из SCOWC text-layer (china 717) → **9285/9971 (93%)**, 51 стран, integrity 0 (round 24 — последняя закоммиченная)  
-**Статус сессии:** Round 24 завершён (CHINA PRC 717: 16 оборотных + 701 памятных). Ключевые находки раунда: строгий KM#-regex отсеял 9 ложных Note-ссылок («Prev. KM#Y.»), year-guard ошибочно убивал legit «2000 YUAN» ×47 (золото), конкатенация страниц восстановила KM#1367 (Date-Mintage на след. странице). Следующие кандидаты: CHAD ~30 (franc CFA, p350–351 — проверить контаминацию PESO на p351) / SOUTH AFRICA 394 (RAND/CENT + 88 empty denoms, p1286–1301) / ALDERNEY 284 (p18–26) / GUERNSEY 269 (p664–671). MEXICO/INDIA-REPUBLIC — RUPEE/RUPIAH bleed; KOREA-NORTH/ISLE OF MAN/GIBRALTAR отложены.
+**Round:** 1 новая страна из SCOWC text-layer (southafrica 315) → **9600/10286 (93%)**, 52 стран, integrity 0 (round 25 — последняя закоммиченная)  
+**Статус сессии:** Round 25 завершён (SOUTH AFRICA 315: 83 оборотных + 232 памятных). Ключевые находки раунда: секция стартает MID-PAGE на p1285 (KM#221 CENT после хвоста SOMALILAND + intro-параграфа), straddle KM#269 восстановлен конкатенацией, 8 bi-metallic 5 RAND (SARB R5 edge lettering) — оборотные, Mandella→Mandela фикс (×1 опечатка vs ×11 корректных). Следующие кандидаты: CHAD ~30 (franc CFA, p350–351 — проверить контаминацию PESO на p351) / ALDERNEY 284 (p18–26) / GUERNSEY 269 (p664–671). MEXICO/INDIA-REPUBLIC — RUPEE/RUPIAH bleed; KOREA-NORTH/ISLE OF MAN/GIBRALTAR отложены.
+
+## Completed This Round (round 25)
+
+### ✅ Round 25: 1 новая страна из SCOWC 2001-Date (text-layer, НЕ OCR) → **9600/10286 (93%)**, 52 стран, integrity 0
+
+**Источник:** локальный текстовый дамп `scowc_2001_p.txt` (Standard Catalog of World Coins 2001-Date, 13th ed., Krause, 2019 — встроенный текстовый слой PDF, НЕ ocrpdf; по директиве пользователя OCR-данные не используются). **SOUTH AFRICA** — RAND/CENT decimal-система. Границы проверены header-зондами (`_probe_r25_s1/s7.py`): SOMALILAND → p1284–1285 (mid-page), **SOUTH AFRICA стартает MID-PAGE на p1285** (строка 31: KM#221 CENT, после хвоста Somaliland KM#6/KM#2 + intro-параграфа SA с «MONETARY SYSTEM 100 Cents = 1 Rand»), заканчивается p1301; SOUTH GEORGIA → p1302+ (running header + KM#7 2 POUNDS Shackleton). Stray-скан p1302–1310: 0 RAND/CENT чанков ✓.
+
+**Контаминация/фильтры:** p1301 содержит **4 Kon Tiki POUND-чанка** (KM#55/55a/56/56a, Ruler: Elizabeth II, Pobjoy Mint — НЕ южноафриканские; ЮАР республика без фунтов) + intro-параграф SOUTH GEORGIA → исключены denom-фильтром «только CENT/RAND/KRUGERRAND/OUNCE/PROTEA». Хвост Somaliland (KM#6 20 SHILLINGS, KM#2 1000 SHILLINGS на p1285) отсекается тем же фильтром. Остальные страницы чисты.
+
+**Ключевые находки раунда (`_probe_r25_s1–s8.py`, `_r25_build_southafrica.py`):**
+- **SOUTH AFRICA начинается mid-page на p1285**: running header «1284 SOMALILAND» устарел — секция стартает ниже, с KM#221 CENT (1 цент, Copper Plated Steel). Пер-страничный диапазон p1286–1301 терял 15 чанков (CENT ×1, 2 CENTS ×1, 5 CENTS ×11, 10 CENTS ×2) → диапазон расширен до **p1285–1301** с конкатенацией страниц.
+- **88 ложных Note-ссылок** (тот же паттерн что у Китая r24): loose-парсинг давал 394 «чанков», strict regex `KM#\s+<ref>\s+\S` — 306 на p1286–1301 (+15 на p1285). Ложные — хвосты прайс-листов («KM#268-274», «MS38 2002 (7)…»).
+- **Ambiguous-дубликат KM#552 ×2** (политика r23 — удалить оба): p1296 «2 RAND Rugby silver» vs p1298 «100 RAND Rhino gold» — два РАЗНЫХ монета с одним номером (ошибка источника). 317 чанков → 315 записей.
+- **Straddle KM#269** (10 центов, легенда Afrika Dzonga): заголовок на p1285, Date-Mintage блок («2002 — — 0.30… / 2002 3,250 PF65 6.00») на p1286 после section running header (orphan-регион). Конкатенация страниц восстановила чанк целиком (Тираж 3 250 шт.). Единственный orphan-регион в секции (скан `_probe_r25_s5.py`).
+- **Дискриминатор circulating**: у ЮАР proof-строки идут В ТОМ ЖЕ чанке что и circulation («2003 — — 0.30…» + «2003 2,909 PF65 6.00»), поэтому `has_pf` НЕ маркер proof-only (в отличие от Китая r24). Вместо этого: **circ-line > 0** (строка года без PF-грейда) → circulating-кандидат; proof-only чанки имеют 0 circ-строк.
+- **Bi-metallic 5 RAND ×8** (KM#281/297/492/346/446/470/499/506, 2004–2011): «Bi-Metallic Brass center in Copper-Nickel ring», Edge Lettering «SARB R5"» ×10 — ПОДЛИННЫЕ оборотные (circulation-строки + CW privy mintage). s3/s4-зонды их не увидели (regex обрезал до «Bi-Metallic» без base-metal токена) — исправлено BASE_METALS + is_base bi-metallic ветка.
+- **Mandella→Mandela** (KM#439 Subject «Nelson Mandella, 90th Birthday»): ×1 опечатка vs ×11 корректных вхождений в секции — тот же паттерн что Bejing→Beijing (r24). Остаток после билда: 0.
+- **Metal-фиксы**: `Bronze[^,\n]*` захватывает «Bronze Plated Steel» (r24 regex обрезал до «Bronze»); новые METAL_RU: bronze plated steel → «сталь, покрытая бронзой», nickel plated copper → «медь, покрытая никелем», copper-nickel plated nickel (KM#555) → «медно-никелевый сплав, покрытый никелем»; TRIMETAL_WHOLE_RU += «brass center in copper-nickel ring» → «латунный центр в мельхиоровом кольце».
+
+**`southafrica.json`** (315 записей: **83 оборотных + 232 памятных**), секция SCOWC SOUTH AFRICA (стр. 1284–1300):
+- Оборотные (83): KM#221 (1 цент, Copper Plated Steel, 2001), KM#222 (2 цента), 5 центов ×11 (2001–2011, Copper Plated Steel, Blue crane), 10 центов ×11 (Bronze Plated Steel; KM#465 2009 — Copper Plated Steel), 20 центов ×11, 50 центов ×14 (вкл. KM#287 2002 «Soccer player» и KM#330 2003 «Strelitzia» — тематические реверсы без Subject/Series, circulating по uniform structural rule), 1 рэнд ×11 + 2 рэнда ×11 (Nickel Plated Copper), 5 рэндов ×12 (Nickel Plated Copper ×3 2001–2003 + Bi-Metallic ×8 2004–2011 + KM#555 2012 «Black wildebeest»). Legends rotates по официальным языкам (ISEWULA AFRIKA / Afrika Dzonga / Aforika Borwa / uMzantsi Afrika…).
+- Памятные (232): 0.925 Silver / 0.999–0.9999 Gold / 0.917 Gold; Krugerrand ×4 (Paul Kruger/Springbok, 0.917 Gold), Natura series ×4 (Gemsbok, 0.9999 Gold OUNCE), Tourism ×2 (PROTEA), Wildlife-серии, Nelson Mandela «Life of…» / 90th Birthday, World Cup Soccer, 90th Anniversary of the Rand, Griqua Town Coinage; номиналы до 200 рэндов (1 кг золото); 2-1/2 CENTS ×13 серебряные.
+- Переводы: **ру «рэнд» склоняется** (м.р.: 1 рэнд / 2 рэнда / 5 рэндов — подтверждено ru-wiki + госсемант. словарь Фенглер–Гироу–Унгер использует «рэнд»); «цент» по конвенции usa.json («1 цент», «10 центов»); дробные — genitive singular («1/10 унции», «1/4 крюгерранда», «1/10 протеи», «2 1/2 цента»; конвенция niue/gb/sssr); en инвариант («2 rand», «10 cents», «2-1/2 cents»). Проба в ru опускается («0.999 Gold» → «золото») — консистентно со всеми странами.
+
+**Валидация (`_probe_r25_val.py`):** **ALL GREEN — 0 проблем**: 0 структурных / 0 nominal ASCII-leak / 0 metal-ru ASCII-leak (все 10 пар en/ru чистые) / 0 field-label bleed / 0 пустых годов / 0 mojibake / 0 KM# не найдены в секции / 0 дублей catalog_numbers; circulating set = ожидаемые 83 refs (MATCH=True); Mandella residual 0; spot-checks vs raw совпадают (KM#221/269/555/105/264/262/347/227/439/281/242/287/330).
+
+**Покрытие:** 9285/9971 (93%, 51 стран) → **+315 записей = 9600/10286 (93%), 52 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only: ukraine 300, canada 72 и т.д. — не уменьшаются от добавления стран). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=52 entries=10286 errors=0` (en-поля: nominal=9914, series=5035, metal=9060), exit=0. Дельты согласованы: +315 entries/nominal_en/metal_en, +155 series_en (= 155 тематизированных записей). Новый файл скопирован в bin-копии справочников (`src/.../bin/.../win-x64/Resources/references` и `tools/xaml-smoke/bin/.../Resources/references`, gitignored) для проверки загрузки; при реальной сборке копируется автоматически (`ReferenceCatalogService` сканирует обе папки, хардкод-списка стран нет).
+
+### App-валидация / Crawler
+- `_coverage.py`: **9600/10286 = 93%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
 
 ## Completed This Round (round 24)
 
