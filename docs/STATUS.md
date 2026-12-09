@@ -1,8 +1,58 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** BERMUDA из SCOWC text-layer, p206–210 → **11894/12580 (94%)**, 79 стран, integrity 0 (round 51 — последняя закоммиченная)
-**Статус сессии:** Round 51 завершён (**BERMUDA**, 110 записей = 13 оборотных + 97 памятных). Секция = p206–210 (печатная 205–209), мульти-страничный диапазон. Recon: p206 сверху = «BERMUDA 205» header + BENIN-хвост (KM#83/85/84 — r50); Bermuda-интро mid-p206 «The Parliamentary British Colony of Bermuda…»; КРИТИЧНО: p210 top = «BHUTAN 209» header, но его содержимое = драгметаллы BERMUDA (KM#172 Quincentennial, F157/F158/F159 Shipwrecks) — заголовок ВНУТРИ сегмента, NOISE_RE фильтрует. END = Bhutan-интро «The Kingdom of Bhutan…» (p210). Между KM#155 и интро — PIEDFORT + MINT SETS блоки (инартные STRICT_RE: «KM#107-111» без пробела после #). **Классификация по правилу r47** (precious ИЛИ genuine Subject, НЕ mintage): circ=13 (базовые металлы без Subject: KM#107/107a CENT Copper Plated Zinc/Steel, 108/109/110/189/192/195/200/203/206 Copper-Nickel, 111 Nickel-Brass, 139 Copper-Nickel), comm=97 (все precious + KM#124 Copper-Nickel с «Queen's Golden Jubilee» — прецедент Belize). Platinum 0.9995/0.999 → is_precious. 80 тем: 74 Subject + 6 Series-only (KM#164–169 Shipwreck Series) → series_en delta +80. ru цент declines (цент/цента/центов), доллар declines (доллар/доллара/долларов). Следующий кандидат: BHUTAN (p210+, интро «The Kingdom of Bhutan, a landlocked Himalayan country…»).
+**Round:** BHUTAN из SCOWC text-layer, p210–212 → **11969/12655 (94%)**, 80 стран, integrity 0 (round 52 — последняя закоммиченная)
+**Статус сессии:** Round 52 завершён (**BHUTAN**, 75 записей = 1 оборотная + 74 памятных). Секция = p210–212 (печатная 209–211), мульти-страничный диапазон. Recon: p210 сверху = «BHUTAN 209» header + BERMUDA-хвост (KM#A174/147/155 precious + PIEDFORT/MINT SETS — r51); Bhutan-интро mid-p210 «The Kingdom of Bhutan, a landlocked Himalayan country…»; КРИТИЧНО: p212 top = «BOLIVIA 211» header, но его содержимое = драгметаллы BHUTAN (KM#218/221/235/237/202/204/…) — заголовок ВНУТРИ сегмента, NOISE_RE фильтрует. END = Bolivia-интро «The Plurinational State of Bolivia…» (p212). **Классификация по правилу r47** (precious ИЛИ genuine Subject): circ=1 (KM#116 NGULTRUM Nickel Plated Steel без Subject), comm=74 (все gold/silver/bi-metallic precious ИЛИ с Subject). Особые металлы: Bi-Metallic (KM#171/200 silver+gold → «биметалл: серебро и золото», KM#201 silver+steel → «биметалл: серебро и сталь») — ru_metal расширен bi-металл-ветвью; «partially gilt» на серебре (KM#202/203) — mm обрывается на «Silver», gilt не захватывается → «серебро»; «24Kt plated/plating» на золоте (KM#225/229/232) — обрывается на «Gold» → «золото». 67 тем (+67 series_en). ru: нултром declines (нултром/нултрама/нултромов), сертром declines. Следующий кандидат: BOLIVIA (p212+, интро «The Plurinational State of Bolivia, a landlocked country in west central South America…»).
+
+## Completed This Round (round 52)
+
+### ✅ Round 52: BHUTAN из SCOWC 2001-Date (text-layer, НЕ OCR) → **11969/12655 (94%)**, 80 стран, integrity 0 — 75 записей (1 оборотная + 74 памятных)
+
+**Выбор кандидата:** BHUTAN (pdf p210–212, печатная 209–211) — следующий по порядку страниц после BERMUDA.
+
+**Границы (мульти-страничный диапазон p210–212):**
+- p210 сверху = «BHUTAN 209» header + **BERMUDA tail** (KM#A174/147/155 Shipwrecks gold + PIEDFORT/MINT SETS — сделан в r51). Bhutan-интро mid-p210 «The Kingdom of Bhutan, a landlocked Himalayan country bordered by Tibet and India…».
+- **КРИТИЧНО**: p212 top = «BOLIVIA 211» header, но его содержимое — драгметаллы BHUTAN (KM#218/221/235/237/202/204/167/171/… NGULTRUM) — заголовок ВНУТРИ сегмента; NOISE_RE фильтрует. Хедеры «BHUTAN 209» (p210 top), «210 BHUTAN» (p211 top) тоже внутри.
+- **END** = Bolivia-интро «The Plurinational State of Bolivia, a landlocked country in west central South America…» (p212). Печатные страницы 209–211 (PDF − 1).
+- Итог: **75 Bhutan-чанков**, denom-dropped=0, ambiguous=none.
+
+**Классификация (правило r47 — precious ИЛИ genuine Subject):**
+- **circ=1**: KM#116 NGULTRUM Nickel Plated Steel без Subject (базовый металл, circulating-грейды VF20/XF40/MS60).
+- **comm=74**: все precious (gold 0.999/0.9999/0.925/0.585/0.500, silver 0.999/0.925, bi-metallic) ИЛИ с Subject. Numeric mintages у части — НЕ сигнал классификации.
+
+**КЛЮЧЕВОЕ решение раунда (bi-metallic + plated/gilt-металлы):**
+- **Bi-Metallic** (KM#171/200 «…Silver … Gold», KM#201 «…Silver with … Steel»): ru_metal расширен bi-металл-ветвью ПЕРЕД silver/gold-ветками → «биметалл: серебро и золото» / «биметалл: серебро и сталь» (извлечение составных металлов, НЕ solid precious).
+- **«partially gilt» на серебре** (KM#202/203): mm-regex обрывается на precious-слове «Silver», gilt НЕ захватывается → metal_en='0.999 Silver', ru='серебро' (finish-деталь отброшена, как Bermuda plating-convention).
+- **«24Kt plated/plating» на золоте** (KM#225/229/232): обрывается на «Gold» → metal_en='0.585 Gold'/'0.500 Gold', ru='золото'.
+
+**Темы (67):** Buddhist Monastery / Buddha's of the World / Buddhist World Heritage / Wonders of the World (Taj Mahal, Pyramids, Borobudur, Angkor Wat) / Year of the (Snake/Horse/Goat/Dog) / Royal Wedding / Coronation / Olympics / FIFA World Cup / RSPN и т.д. 7 comm без тем (precious-only, нет Subject/Series) + KM#116 circ → series_en delta +67.
+
+**Металлы (ru/en):** золото/серебро (fineness в metal_en, ru без него); «биметалл: серебро и золото» ×2 (KM#171/200), «биметалл: серебро и сталь» ×1 (KM#201); «никелированная сталь» ×1 (KM#116). en = source verbatim («0.999 Gold», «Bi-Metallic 25g .925 Silver with 8g Steel», «Nickel Plated Steel»).
+
+**ru-номиналы:** **нултром** declines (нултром/нултрама/нултромов): все 100+ → «нултромов»; bare NGULTRUM → «нултром». **сертром** declines (1 Sertum = 100 Ngultrums): «5 сертромов», «10 сертромов». en = verbatim lowercased («100 ngultrums»/«500 ngultrum» — источник непоследователен в sing/plur, сохранено).
+
+**Годы:** plain Gregorian в начале строки. Диапазон 2001–2014. Опечатки источника «0.925 Gold» (KM#213), «SERTRUMS» (KM#225) — verbatim (контентные опечатки не исправляются). U+00C0/U+00BF leaks = 0.
+
+**Manual validation: 0 skip-артефактов, 0 overrides.** БЕЗ Rev-enrichment (r41).
+
+**`bhutan.json`** (75 записей: **1 оборотная + 74 памятных**). Тиражи не хранятся → notes='' у всех; mints=[] (convention раундов). series/series_en = 67 тем.
+
+**Валидация (`_r52_build_bhutan.py`):** bhutan circ=1/comm=74 (MATCH с raw-дамп); ambiguous={}; bad-empty=0; hard-assertions OK (EXPECTED_CIRC={'116'}, EXPECTED_COMM — точное множество из 74 refs); U+00C0/U+00BF leaks = 0; JSON re-parse OK.
+
+**Покрытие:** 11894/12580 (94%, 79 стран) → **+75 записей = 11969/12655 (94%), 80 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=80 entries=12655 errors=0` (en-поля: nominal=12283, series=6804, metal=11429), exit=0. Дельты согласованы: +75 entries/nominal_en/metal_en, **+67 series_en** (= 67 тем), +1 страна. Файл скопирован в bin-копии справочников (по 80 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **11969/12655 = 94%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **BOLIVIA (p212+)**: следующий кандидат. Интро «The Plurinational State of Bolivia, a landlocked country in west central South America…» mid-p212; хедеры «BOLIVIA 211» (p212 top — уже отфильтрован в r52), «212 BOLIVIA» (p213 top).
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / Canada 72 / USA 12 circulating / Germany 15 gaps — document-only.
+
 
 ## Completed This Round (round 51)
 
