@@ -1,8 +1,56 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** BRITISH ANTARCTIC TERRITORY из SCOWC text-layer, p218–219 → **12115/12801 (94%)**, 85 стран, integrity 0 (round 57 — последняя закоммиченная)
-**Статус сессии:** Round 57 завершён (**BRITISH ANTARCTIC TERRITORY**, 27 записей = 5 оборотных + 22 памятных). Секция = p218–219 (печатная 217–218). БЕЗ стандартного интро — границы по heading-block'ам: START «BRITISH TERRITORY»/«DECIMAL COINAGE» (p218, после Brazil KM#670), END «TERRITORY»/«DECIMAL COINAGE» (p219, heading-block BIOT). **Классификация по правилу r47** (механическое применение): circ=5 (KM#10/11/13/16 Cu-Ni + KM#16b Titanium без Subject — титан НЕ precious по regex); comm=22 (silver 0.925 ×10, gold 0.9999 ×2 ИЛИ genuine Subject ×14 тем). Ключевое решение раунда: **titanium добавлен в mm-regex и translate_metal_ru** («титан») — KM#16b «0.990 Titanium 0.3183 oz. Blue» (oz-split обрезает «0.3183 oz. Blue»). ru: POUNDS → фунт masc-склонение (фунт/фунта/фунтов). Следующий кандидат: BRITISH INDIAN OCEAN TERRITORY (p219–220, KM#1/1a + KM#2–9a 2 POUNDS; heading-block «TERRITORY»/«DECIMAL COINAGE»; END = BVI-интро «The Colony of the Virgin Islands…» mid-p220).
+**Round:** BRITISH INDIAN OCEAN TERRITORY из SCOWC text-layer, p219–220 → **12132/12818 (94%)**, 86 стран, integrity 0 (round 58 — последняя закоммиченная)
+**Статус сессии:** Round 58 завершён (**BRITISH INDIAN OCEAN TERRITORY**, 17 записей = 1 оборотная + 16 памятных). Секция = p219–220 (печатная 218–219). БЕЗ интро — границы по heading-block'ам: START «TERRITORY»/«DECIMAL COINAGE» (p219, после BAT KM#3 20 POUNDS — r57 tail); END = BVI-интро «The Colony of the Virgin Islands…» (mid-p220). **Классификация по правилу r47**: circ=1 (KM#1 Cu-Ni w/o Subject); comm=16 (silver 0.925 ×9 ИЛИ genuine Subject — Engagement/Royal Wedding/Prince Philip/Life of QE II/Coronation; 15 тем). Ключевое: KM#8 Subject «¿ rst anniversary» → ligature-repair → «first anniversary». **ВАЖНО**: KM# refs BIOT (1/1a/2–9a) коллидируют с BAT по номеру — разные issuer-файлы, коллизий нет. Следующий кандидат: BRITISH VIRGIN ISLANDS (p220+, интро «The Colony of the Virgin Islands…» + «BRITISH COLONY»/«STANDARD COINAGE» + KM#180+ DOLLAR series).
+
+## Completed This Round (round 58)
+
+### ✅ Round 58: BRITISH INDIAN OCEAN TERRITORY из SCOWC 2001-Date (text-layer, НЕ OCR) → **12132/12818 (94%)**, 86 стран, integrity 0 — 17 записей (1 оборотная + 16 памятных)
+
+**Выбор кандидата:** BRITISH INDIAN OCEAN TERRITORY (pdf p219–220, печатная 218–219) — следующий по порядку страниц после BRITISH ANTARCTIC TERRITORY.
+
+**Границы (БЕЗ стандартного интро):**
+- **START** = «TERRITORY» + «DECIMAL COINAGE» heading-block (p219, строка после BAT KM#3 20 POUNDS gold — r57 tail). Running-header p219 «218 BRITISH ANTARCTIC TERRITORY» — NOISE_RE фильтрует.
+- **END** = BVI-интро «The Colony of the Virgin Islands, a British colony situated in the Caribbean Sea…» (mid-p220). Running-header p220 «BRITISH VIRGIN ISLANDS 219» — NOISE_RE дополнен VIRGIN-альтернативой. Печатные страницы 218–219 (PDF − 1).
+- Итог: **17 BIOT-чанков** (KM#1/1a на p219 + KM#2–9a на p220), denom-dropped=0, ambiguous=none.
+
+**Классификация (правило r47 — precious ИЛИ genuine Subject):**
+- **circ=1**: KM#1 (Cu-Ni 2 POUNDS, Arms with supporters, 2009) — базовый металл без Subject.
+- **comm=16**: silver 0.925 ×9 (KM#1a/2/3a/4a/5a/6a/7a/8a/9a; KM#2 = silver w/ glass insert sea turtle, no Subject → precious) ИЛИ Cu-Ni с Subject ×7 (KM#3–9).
+
+**КЛЮЧЕВОЕ решение раунда (ligature-repair в Subject):**
+- **KM#8 «The Drive, ¿ rst anniversary»** — U+00BF ligature-артефакт В Subject → существующий repair `¿\s*`→'fi' даёт «The Drive, first anniversary» ✓. Проверка: leaks=0.
+- **ВАЖНО**: KM# refs BIOT (1/1a/2–9a) КОЛЛИДИРУЮТ с BAT по номеру — разные issuer-файлы (british_antarctic_territory vs british_indian_ocean_territory), коллизий в данных нет.
+
+**ru-номиналы:** «2 фунта» (фунт masc-склонение — наследие r57). en = verbatim lowercased («2 pounds»).
+
+**Темы (15):** First commemorative coin, Engagement ×2, Royal Wedding ×2, Prince Philip 90th Birthday ×2, Life of Queen Elizabeth II ×2, Elizabeth II 60th Anniversary as Queen/of reign, The Drive first anniversary, Wedding 1st Anniversary, Coronation of QE II ×2. Без Subject: KM#2 (silver glass insert) → series_en delta +15.
+
+**Металлы (ru/en):** «серебро» ×9 («0.925 Silver» verbatim en), «медно-никелевый сплав (мельхиор)» ×8 (KM#1 circ + 7 comm Cu-Ni).
+
+**Годы:** plain Gregorian в начале строки (PM mint mark не мешает YEAR_RE: «2009 PM ————12.5017.50»). Диапазон 2009–2013. U+00C0/U+00BF leaks = 0.
+
+**Manual validation: 0 skip-артефактов, 0 overrides.** БЕЗ Rev-enrichment (r41). Опечатка источника «Dutchess of Cambridge» (KM#8a Rev) — не извлекается (Rev не в fields); notes='' (convention раундов), mints=[] (PM не извлекается).
+
+**`british_indian_ocean_territory.json`** (17 записей: **1 оборотная + 16 памятных**). Тиражи не хранятся → notes='' у всех; series/series_en = 15 тем.
+
+**Валидация (`_r58_build_biot.py`):** BIOT circ=1/comm=16 (MATCH с raw-дамп); ambiguous={}; bad-empty=0; hard-assertions OK (EXPECTED_CIRC={'1'}, EXPECTED_COMM — 16 refs); U+00C0/U+00BF leaks = 0; JSON re-parse OK.
+
+**Покрытие:** 12115/12801 (94%, 85 стран) → **+17 записей = 12132/12818 (94%), 86 стран**, integrity 0 (`_coverage.py`). unfilled осталось 686 (document-only). russia/sssr 100%, usa 95%.
+
+**xaml-smoke:** `ReferenceWindow OK countries=86 entries=12818 errors=0` (en-поля: nominal=12446, series=6908, metal=11592), exit=0. Дельты согласованы: +17 entries/nominal_en/metal_en, **+15 series_en** (= 15 тем), +1 страна. Файл скопирован в bin-копии справочников (по 86 файлов); при реальной сборке копируется автоматически.
+
+### App-валидация / Crawler
+- `_coverage.py`: **12132/12818 = 94%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0). Второй инстанс не запускался. OCR-данные НЕ использовались.
+
+### Замечания / бэклог
+- **BRITISH VIRGIN ISLANDS (p220+)**: следующий кандидат. Интро «The Colony of the Virgin Islands…» mid-p220 + «BRITISH COLONY»/«STANDARD COINAGE» + KM#180+ DOLLAR series (Sir Francis Drake 2002…). Секция длинная — recon первой.
+- **Belgium SCOWC-секция (p196–203) ОТЛОЖЕНА**: belgium.json = Commons-схема. Спилл отложен по политике Armenia/Latvia.
+- **Armenian bullion spillover (p50 top)**: Noah's-Ark series KM#196–291 не в armenia.json (Commons-схема). Требует решения по схеме.
+- Latvia 4 commem gaps + Armenia 3 commem gaps: не проставлены. Ukraine 300 / Canada 72 / USA 12 circulating / Germany 15 gaps — document-only.
+
 
 ## Completed This Round (round 57)
 
