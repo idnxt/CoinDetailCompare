@@ -1,85 +1,663 @@
 {
- "issuer": "croatia",
- "issuer_ru": "Хорватия",
- "issuer_en": "Croatia",
- "sources": [
-  "https://ru.wikipedia.org/wiki/Монеты_евро_Хорватии"
- ],
- "catalog_number_structure": "",
- "circulating": [
-  {
-   "nominal": "€0,01",
-   "years": "2023—2024",
-   "mints": [],
-   "metal": "",
-   "catalog_numbers": "",
-   "notes": "",
-   "nominal_en": "1 euro cent"
-  },
-  {
-   "nominal": "€0,02",
-   "years": "2023—2024",
-   "mints": [],
-   "metal": "",
-   "catalog_numbers": "",
-   "notes": "",
-   "nominal_en": "2 euro cents"
-  },
-  {
-   "nominal": "€0,05",
-   "years": "2023—2024",
-   "mints": [],
-   "metal": "",
-   "catalog_numbers": "",
-   "notes": "",
-   "nominal_en": "5 euro cents"
-  },
-  {
-   "nominal": "€0,10",
-   "years": "2023—2024",
-   "mints": [],
-   "metal": "",
-   "catalog_numbers": "",
-   "notes": "",
-   "nominal_en": "10 euro cents"
-  },
-  {
-   "nominal": "€0,20",
-   "years": "2023—2024",
-   "mints": [],
-   "metal": "",
-   "catalog_numbers": "",
-   "notes": "",
-   "nominal_en": "20 euro cents"
-  },
-  {
-   "nominal": "€0,50",
-   "years": "2023—2024",
-   "mints": [],
-   "metal": "",
-   "catalog_numbers": "",
-   "notes": "",
-   "nominal_en": "50 euro cents"
-  },
-  {
-   "nominal": "€1,00",
-   "years": "2023—2024",
-   "mints": [],
-   "metal": "",
-   "catalog_numbers": "",
-   "notes": "",
-   "nominal_en": "1 euro"
-  },
-  {
-   "nominal": "€2,00",
-   "years": "2023—2024",
-   "mints": [],
-   "metal": "",
-   "catalog_numbers": "",
-   "notes": "",
-   "nominal_en": "2 euros"
-  }
- ],
- "commemorative": [],
- "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Хорватии»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."
+  "issuer": "croatia",
+  "issuer_ru": "Хорватия",
+  "issuer_en": "Croatia",
+  "sources": [
+    "https://ru.wikipedia.org/wiki/Монеты_евро_Хорватии",
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция CROATIA (L60895–L61609), стр. 451–454"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "€0,01",
+      "years": "2023—2024",
+      "mints": [],
+      "metal": "",
+      "catalog_numbers": "",
+      "notes": "",
+      "nominal_en": "1 euro cent"
+    },
+    {
+      "nominal": "€0,02",
+      "years": "2023—2024",
+      "mints": [],
+      "metal": "",
+      "catalog_numbers": "",
+      "notes": "",
+      "nominal_en": "2 euro cents"
+    },
+    {
+      "nominal": "€0,05",
+      "years": "2023—2024",
+      "mints": [],
+      "metal": "",
+      "catalog_numbers": "",
+      "notes": "",
+      "nominal_en": "5 euro cents"
+    },
+    {
+      "nominal": "€0,10",
+      "years": "2023—2024",
+      "mints": [],
+      "metal": "",
+      "catalog_numbers": "",
+      "notes": "",
+      "nominal_en": "10 euro cents"
+    },
+    {
+      "nominal": "€0,20",
+      "years": "2023—2024",
+      "mints": [],
+      "metal": "",
+      "catalog_numbers": "",
+      "notes": "",
+      "nominal_en": "20 euro cents"
+    },
+    {
+      "nominal": "€0,50",
+      "years": "2023—2024",
+      "mints": [],
+      "metal": "",
+      "catalog_numbers": "",
+      "notes": "",
+      "nominal_en": "50 euro cents"
+    },
+    {
+      "nominal": "€1,00",
+      "years": "2023—2024",
+      "mints": [],
+      "metal": "",
+      "catalog_numbers": "",
+      "notes": "",
+      "nominal_en": "1 euro"
+    },
+    {
+      "nominal": "€2,00",
+      "years": "2023—2024",
+      "mints": [],
+      "metal": "",
+      "catalog_numbers": "",
+      "notes": "",
+      "nominal_en": "2 euros"
+    },
+    {
+      "nominal": "липа",
+      "nominal_en": "lipa",
+      "years": "2001, 2003, 2005, 2007, 2009, 2011, 2013, 2015, 2017",
+      "mints": [],
+      "metal": "алюминий",
+      "metal_en": "Aluminum",
+      "catalog_numbers": "KM# 3",
+      "notes": ""
+    },
+    {
+      "nominal": "липа",
+      "nominal_en": "lipa",
+      "years": "2002, 2004, 2006, 2008, 2010, 2012, 2014, 2016",
+      "mints": [],
+      "metal": "алюминий",
+      "metal_en": "Aluminum",
+      "catalog_numbers": "KM# 12",
+      "notes": ""
+    },
+    {
+      "nominal": "2 липы",
+      "nominal_en": "2 lipe",
+      "years": "2001, 2003, 2005, 2007, 2009, 2011, 2013, 2015, 2017",
+      "mints": [],
+      "metal": "алюминий",
+      "metal_en": "Aluminum",
+      "catalog_numbers": "KM# 4",
+      "notes": ""
+    },
+    {
+      "nominal": "2 липы",
+      "nominal_en": "2 lipe",
+      "years": "2002, 2004, 2006, 2008, 2010, 2012, 2014, 2016",
+      "mints": [],
+      "metal": "алюминий",
+      "metal_en": "Aluminum",
+      "catalog_numbers": "KM# 14",
+      "notes": ""
+    },
+    {
+      "nominal": "5 лип",
+      "nominal_en": "5 lipa",
+      "years": "2001, 2003, 2005, 2007, 2009, 2011, 2013, 2015, 2017",
+      "mints": [],
+      "metal": "латунированная сталь",
+      "metal_en": "Brass Plated Steel",
+      "catalog_numbers": "KM# 5",
+      "notes": ""
+    },
+    {
+      "nominal": "5 лип",
+      "nominal_en": "5 lipa",
+      "years": "2002, 2004, 2006, 2008, 2010, 2012, 2014, 2016",
+      "mints": [],
+      "metal": "латунированная сталь",
+      "metal_en": "Brass Plated Steel",
+      "catalog_numbers": "KM# 15",
+      "notes": ""
+    },
+    {
+      "nominal": "10 лип",
+      "nominal_en": "10 lipa",
+      "years": "2001, 2003, 2005, 2007, 2009, 2011, 2013, 2015, 2017",
+      "mints": [],
+      "metal": "латунированная сталь",
+      "metal_en": "Brass Plated Steel",
+      "catalog_numbers": "KM# 6",
+      "notes": ""
+    },
+    {
+      "nominal": "10 лип",
+      "nominal_en": "10 lipa",
+      "years": "2002, 2004, 2006, 2008, 2010, 2012, 2014, 2016",
+      "mints": [],
+      "metal": "латунированная сталь",
+      "metal_en": "Brass Plated Steel",
+      "catalog_numbers": "KM# 16",
+      "notes": ""
+    },
+    {
+      "nominal": "20 лип",
+      "nominal_en": "20 lipa",
+      "years": "2001, 2003, 2005, 2007, 2009, 2011, 2013, 2015, 2017",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Plated Steel",
+      "catalog_numbers": "KM# 7",
+      "notes": ""
+    },
+    {
+      "nominal": "20 лип",
+      "nominal_en": "20 lipa",
+      "years": "2002, 2004, 2006, 2008, 2010, 2012, 2014, 2016",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Plated Steel",
+      "catalog_numbers": "KM# 17",
+      "notes": ""
+    },
+    {
+      "nominal": "50 лип",
+      "nominal_en": "50 lipa",
+      "years": "2001, 2003, 2005, 2007, 2009, 2011, 2013, 2015",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Plated Steel",
+      "catalog_numbers": "KM# 8",
+      "notes": ""
+    },
+    {
+      "nominal": "50 лип",
+      "nominal_en": "50 lipa",
+      "years": "2002, 2004, 2006, 2008, 2010, 2012, 2014, 2016, 2017",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Plated Steel",
+      "catalog_numbers": "KM# 19",
+      "notes": ""
+    },
+    {
+      "nominal": "куна",
+      "nominal_en": "kuna",
+      "years": "2001, 2003, 2005, 2007, 2009, 2011, 2013, 2015, 2017",
+      "mints": [],
+      "metal": "медно-никель-цинковый сплав",
+      "metal_en": "Copper-Nickel-Zinc",
+      "catalog_numbers": "KM# 9.1",
+      "notes": ""
+    },
+    {
+      "nominal": "куна",
+      "nominal_en": "kuna",
+      "years": "2002, 2006, 2008, 2010, 2012, 2016",
+      "mints": [],
+      "metal": "медно-никель-цинковый сплав",
+      "metal_en": "Copper-Nickel-Zinc",
+      "catalog_numbers": "KM# 20.2",
+      "notes": ""
+    },
+    {
+      "nominal": "2 куны",
+      "nominal_en": "2 kuna",
+      "years": "2001, 2003, 2005, 2007, 2009, 2011, 2013, 2015, 2017",
+      "mints": [],
+      "metal": "медно-никель-цинковый сплав",
+      "metal_en": "Copper-Nickel-Zinc",
+      "catalog_numbers": "KM# 10",
+      "notes": ""
+    },
+    {
+      "nominal": "2 куны",
+      "nominal_en": "2 kuna",
+      "years": "2002, 2004, 2006, 2008, 2010, 2012, 2014, 2016",
+      "mints": [],
+      "metal": "медно-никель-цинковый сплав",
+      "metal_en": "Copper-Nickel-Zinc",
+      "catalog_numbers": "KM# 21",
+      "notes": ""
+    },
+    {
+      "nominal": "5 кун",
+      "nominal_en": "5 kuna",
+      "years": "2001, 2003, 2005, 2007, 2009, 2011, 2013, 2015, 2017",
+      "mints": [],
+      "metal": "медно-никель-цинковый сплав",
+      "metal_en": "Copper-Nickel-Zinc",
+      "catalog_numbers": "KM# 11",
+      "notes": ""
+    },
+    {
+      "nominal": "5 кун",
+      "nominal_en": "5 kuna",
+      "years": "2002, 2004, 2006, 2008, 2010, 2012, 2014, 2016",
+      "mints": [],
+      "metal": "медно-никель-цинковый сплав",
+      "metal_en": "Copper-Nickel-Zinc",
+      "catalog_numbers": "KM# 23",
+      "notes": ""
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "куна",
+      "nominal_en": "kuna",
+      "series": "10th Anniversary of National Currency",
+      "series_en": "10th Anniversary of National Currency",
+      "years": "2004",
+      "mints": [],
+      "metal": "медно-никель-цинковый сплав",
+      "metal_en": "Copper-Nickel-Zinc",
+      "catalog_numbers": "KM# 79",
+      "notes": ""
+    },
+    {
+      "nominal": "куна",
+      "nominal_en": "kuna",
+      "series": "20th Anniversary of National Currency",
+      "series_en": "20th Anniversary of National Currency",
+      "years": "2014",
+      "mints": [],
+      "metal": "медно-никель-цинковый сплав",
+      "metal_en": "Copper-Nickel-Zinc",
+      "catalog_numbers": "KM# 104",
+      "notes": ""
+    },
+    {
+      "nominal": "10 кун",
+      "nominal_en": "10 kuna",
+      "series": "200th Anniversary, Birth of Louis Braille",
+      "series_en": "200th Anniversary, Birth of Louis Braille",
+      "years": "2010",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 94",
+      "notes": "Тираж 5 000 шт."
+    },
+    {
+      "nominal": "10 кун",
+      "nominal_en": "10 kuna",
+      "series": "Lace making in Croatia",
+      "series_en": "Lace making in Croatia",
+      "years": "2012",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 100",
+      "notes": "Тираж 5 000 шт."
+    },
+    {
+      "nominal": "20 кун",
+      "nominal_en": "20 kuna",
+      "series": "Croatian Rulers",
+      "series_en": "Croatian Rulers",
+      "years": "2010",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 95",
+      "notes": "Тираж 5 000 шт."
+    },
+    {
+      "nominal": "20 кун",
+      "nominal_en": "20 kuna",
+      "series": "300th Anniversary of the Alka Tournament of Sinj",
+      "series_en": "300th Anniversary of the Alka Tournament of Sinj",
+      "years": "2014",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 105",
+      "notes": "Тираж 30 000 шт."
+    },
+    {
+      "nominal": "20 кун",
+      "nominal_en": "20 kuna",
+      "series": "200th Anniversary - Birth of Josip Juraj Strossmayer",
+      "series_en": "200th Anniversary - Birth of Josip Juraj Strossmayer",
+      "years": "2015",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 108",
+      "notes": "Тираж 2 000 шт."
+    },
+    {
+      "nominal": "25 кун",
+      "nominal_en": "25 kuna",
+      "series": "10th Anniversary of International Recognition",
+      "series_en": "10th Anniversary of International Recognition",
+      "years": "2002",
+      "mints": [],
+      "metal": "биметалл: латунь в центре, медно-никелевый сплав (мельхиор) в кольце",
+      "metal_en": "Bi-Metallic Brass center in Copper-Nickel ring",
+      "catalog_numbers": "KM# 66",
+      "notes": "Тираж 200 000 шт."
+    },
+    {
+      "nominal": "25 кун",
+      "nominal_en": "25 kuna",
+      "series": "Croatian European Union Candidacy",
+      "series_en": "Croatian European Union Candidacy",
+      "years": "2004",
+      "mints": [],
+      "metal": "биметалл: латунь в центре, медно-никелевый сплав (мельхиор) в кольце",
+      "metal_en": "Bi-Metallic Brass center in Copper-Nickel ring",
+      "catalog_numbers": "KM# 78",
+      "notes": ""
+    },
+    {
+      "nominal": "25 кун",
+      "nominal_en": "25 kuna",
+      "series": "EBRD Annual Meeting, Zagreb",
+      "series_en": "EBRD Annual Meeting, Zagreb",
+      "years": "2010",
+      "mints": [],
+      "metal": "биметалл: латунь в центре, медно-никелевый сплав (мельхиор) в кольце",
+      "metal_en": "Bi-Metallic Brass center in Copper-Nickel ring",
+      "catalog_numbers": "KM# 93",
+      "notes": "Тираж 20 000 шт."
+    },
+    {
+      "nominal": "25 кун",
+      "nominal_en": "25 kuna",
+      "series": "Treaty of Croatian Accession to EU",
+      "series_en": "Treaty of Croatian Accession to EU",
+      "years": "2011",
+      "mints": [],
+      "metal": "биметалл: латунь в центре, медно-никелевый сплав (мельхиор) в кольце",
+      "metal_en": "Bi-Metallic Brass center in Copper-Nickel ring",
+      "catalog_numbers": "KM# 98",
+      "notes": ""
+    },
+    {
+      "nominal": "25 кун",
+      "nominal_en": "25 kuna",
+      "series": "Croatian entry into European Union",
+      "series_en": "Croatian entry into European Union",
+      "years": "2013",
+      "mints": [],
+      "metal": "биметалл: латунь в центре, медно-никелевый сплав (мельхиор) в кольце",
+      "metal_en": "Bi-Metallic Brass center in Copper-Nickel ring",
+      "catalog_numbers": "KM# 101",
+      "notes": ""
+    },
+    {
+      "nominal": "25 кун",
+      "nominal_en": "25 kuna",
+      "series": "25th Anniversary of Croatian Independence",
+      "series_en": "25th Anniversary of Croatian Independence",
+      "years": "2016",
+      "mints": [],
+      "metal": "биметалл: латунь в центре, медно-никелевый сплав (мельхиор) в кольце",
+      "metal_en": "Bi-Metallic Brass center in Copper-Nickel ring",
+      "catalog_numbers": "KM# 111",
+      "notes": "Тираж 50 000 шт."
+    },
+    {
+      "nominal": "25 кун",
+      "nominal_en": "25 kuna",
+      "series": "25th Anniversary of Croatia’s Admission to the United Nations",
+      "series_en": "25th Anniversary of Croatia’s Admission to the United Nations",
+      "years": "2017",
+      "mints": [],
+      "metal": "биметалл: латунь в центре, медно-никелевый сплав (мельхиор) в кольце",
+      "metal_en": "Bi-Metallic Brass center in Copper-Nickel ring",
+      "catalog_numbers": "KM# 112",
+      "notes": "Тираж 20 000 шт."
+    },
+    {
+      "nominal": "100 кун",
+      "nominal_en": "100 kuna",
+      "series": "Croatian entry into European Union",
+      "series_en": "Croatian entry into European Union",
+      "years": "2013",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 110",
+      "notes": "Тираж 4 000 шт."
+    },
+    {
+      "nominal": "150 кун",
+      "nominal_en": "150 kuna",
+      "series": "2006 Winter Olympics - Italy",
+      "series_en": "2006 Winter Olympics - Italy",
+      "years": "2006",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 83",
+      "notes": "Тираж 15 000 шт."
+    },
+    {
+      "nominal": "150 кун",
+      "nominal_en": "150 kuna",
+      "series": "2006 World Soccer Championship - Germany",
+      "series_en": "2006 World Soccer Championship - Germany",
+      "years": "2006",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 84",
+      "notes": "Тираж 50 000 шт."
+    },
+    {
+      "nominal": "150 кун",
+      "nominal_en": "150 kuna",
+      "series": "2006 World Soccer Championship - Germany",
+      "series_en": "2006 World Soccer Championship - Germany",
+      "years": "2006",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 85",
+      "notes": "Тираж 10 000 шт."
+    },
+    {
+      "nominal": "150 кун",
+      "nominal_en": "150 kuna",
+      "series": "150th Anniversary - Birth of Nikola Tesla",
+      "series_en": "150th Anniversary - Birth of Nikola Tesla",
+      "years": "2006",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 86",
+      "notes": "Тираж 5 000 шт."
+    },
+    {
+      "nominal": "150 кун",
+      "nominal_en": "150 kuna",
+      "series": "2008 Olympic Games - Peoples Republic of China",
+      "series_en": "2008 Olympic Games - Peoples Republic of China",
+      "years": "2006",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 87",
+      "notes": "Тираж 20 000 шт."
+    },
+    {
+      "nominal": "150 кун",
+      "nominal_en": "150 kuna",
+      "series": "Ivan Mestrovic",
+      "series_en": "Ivan Mestrovic",
+      "years": "2007",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 88",
+      "notes": "Тираж 3 000 шт."
+    },
+    {
+      "nominal": "150 кун",
+      "nominal_en": "150 kuna",
+      "series": "Benedikt Kotruljevic",
+      "series_en": "Benedikt Kotruljevic",
+      "years": "2007",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 89",
+      "notes": "Тираж 10 000 шт."
+    },
+    {
+      "nominal": "150 кун",
+      "nominal_en": "150 kuna",
+      "series": "Historic Ships - Dubrovnik Karaka",
+      "series_en": "Historic Ships - Dubrovnik Karaka",
+      "years": "2007",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 90",
+      "notes": "Тираж 10 000 шт."
+    },
+    {
+      "nominal": "150 кун",
+      "nominal_en": "150 kuna",
+      "series": "2010 FIFA World Cup - South Africa",
+      "series_en": "2010 FIFA World Cup - South Africa",
+      "years": "2010",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 96",
+      "notes": "Тираж 7 500 шт."
+    },
+    {
+      "nominal": "150 кун",
+      "nominal_en": "150 kuna",
+      "series": "100th Anniversary of Aviation in Croatia",
+      "series_en": "100th Anniversary of Aviation in Croatia",
+      "years": "2010",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 97",
+      "notes": "Тираж 5 000 шт."
+    },
+    {
+      "nominal": "150 кун",
+      "nominal_en": "150 kuna",
+      "series": "2014 FIFA World Cup - Brazil",
+      "series_en": "2014 FIFA World Cup - Brazil",
+      "years": "2013",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 102",
+      "notes": "Тираж 10 000 шт."
+    },
+    {
+      "nominal": "200 кун",
+      "nominal_en": "200 kuna",
+      "series": "300th Anniversary, Birth of Ruder Josip Boskovic",
+      "series_en": "300th Anniversary, Birth of Ruder Josip Boskovic",
+      "years": "2011",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 99",
+      "notes": "Тираж 5 000 шт."
+    },
+    {
+      "nominal": "200 кун",
+      "nominal_en": "200 kuna",
+      "series": "300th Anniversary of the Alka Tournament of Sinj",
+      "series_en": "300th Anniversary of the Alka Tournament of Sinj",
+      "years": "2014",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 106",
+      "notes": "Тираж 20 000 шт."
+    },
+    {
+      "nominal": "200 кун",
+      "nominal_en": "200 kuna",
+      "series": "200th Anniversary - Birth of Josip Juraj Strossmayer",
+      "series_en": "200th Anniversary - Birth of Josip Juraj Strossmayer",
+      "years": "2015",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 109",
+      "notes": "Тираж 2 000 шт."
+    },
+    {
+      "nominal": "1000 кун",
+      "nominal_en": "1000 kuna",
+      "series": "Andrija Mohorovicic, 150th Anniversary of Birth",
+      "series_en": "Andrija Mohorovicic, 150th Anniversary of Birth",
+      "years": "2007",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.986 Gold",
+      "catalog_numbers": "KM# 91",
+      "notes": "Тираж 2 000 шт."
+    },
+    {
+      "nominal": "1000 кун",
+      "nominal_en": "1000 kuna",
+      "series": "Marin Drzic",
+      "series_en": "Marin Drzic",
+      "years": "2008",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.986 Gold",
+      "catalog_numbers": "KM# 92",
+      "notes": "Тираж 2 000 шт."
+    },
+    {
+      "nominal": "1000 кун",
+      "nominal_en": "1000 kuna",
+      "series": "Croatian entry into European Union",
+      "series_en": "Croatian entry into European Union",
+      "years": "2013",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.986 Gold",
+      "catalog_numbers": "KM# 103",
+      "notes": "Тираж 3 000 шт."
+    },
+    {
+      "nominal": "1000 кун",
+      "nominal_en": "1000 kuna",
+      "series": "300th Anniversary of the Alka Tournament of Sinj",
+      "series_en": "300th Anniversary of the Alka Tournament of Sinj",
+      "years": "2014",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.986 Gold",
+      "catalog_numbers": "KM# 107",
+      "notes": "Тираж 10 000 шт."
+    }
+  ],
+  "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Хорватии»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны. Дополнение раунда 81: секция CROATIA каталога SCOWC 2001-Date (printed pages ~451–454). START = интро «The Republic of Croatia» (L60895); END = интро «The Republic of Cuba» (L61610). Под-секция REFORM COINAGE (монетная реформа 30 мая 1994: «1000 Dinara = 1 Kuna; 100 Lipa = 1 Kuna»; легенда реверса — хорватская в нечётные годы, латинская в чётные). +51 запись KM#: 18 оборотных (номиналы липа, 2 липы, 5/10/20/50 лип, куна, 2 и 5 кун; базовые металлы: алюминий ×4, латунированная сталь ×4, никелированная сталь ×4, медно-никель-цинковый сплав ×6) + 33 памятных (золото 0.999/0.986 ×9, серебро 0.925 ×15, биметалл 25 кун ×7, CNZ-памятные KM#79/104 ×2). Оборотные монеты идут парами нечётных/чётных лет (напр. KM#3/KM#12 — 1 липа; KM#11/KM#23 — 5 кун: бурый медведь MRKI MEDVJED / URSUS ARCTOS). Аномалии источника: «2 KUNE» (KM#10, KM#21 — единственные 2 occurrences слова на все 210k строк дампа) — опечатка, нормализовано к KUNA; независимая верификация: ru.wikipedia «Хорватская куна» — монета 2 кун = тунец TUNJ/THUNNUS THYNNUS (сходится с реверсом KM#10/21 «Bluefin tuna»), 5 кун = бурый медведь (сходится с KM#11/23). ND-форматы дат: «ND(2004)» (KM#79), «ND (2004)» (KM#78), «ND-YYYY» (KM#66/83–87/94/105/106/107) — захвачены ND-aware regex. Номиналы: ru по ru.wikipedia «Хорватская куна» («2 липы», «N лип», «2 куны», «N кун»; bare LIPA/KUNA честно без цифры — прецедент r80 bare-DOLLAR); en — формы самого SCOWC («2 lipe», «5 lipa», «N kuna»). Тиражи: только одиночные строки дат (конвенция mintage_note) — 28 памятных с «Тираж N шт.»; KM#78/79/98/101/104 (две строки дат) и все оборотные → notes=''. Поля Issuer (KM#87 «Croatian National Bank») не извлекаются в записи (прецедент r80 Panda America). Лигатурные артефакты дампа (кодпоинты U+00C0/U+00BF — разрушенные лигатуры в словах «flanked», «Bluefin tuna», «figure» в описаниях Obv/Rev KM#79/104/10/21/92) — только в описаниях, в поля и заметки не попадают (буквальные символы намеренно не воспроизводятся). MINT SETS (MS2) / PROOF SETS (PS36–PS47) таблицы (L61575–61609) инертны и не захватываются (прецеденты r47/r51/r74). Существующие 8 записей евро (ru.wikipedia «Монеты евро Хорватии», 2023+) не изменены — round-trip guard; каталог куны (2001–2016) и евро (2023+) не пересекаются."
 }
