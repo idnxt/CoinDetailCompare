@@ -14,7 +14,7 @@
   - Coverage: 2374/2682 entries (88%) have ≥1 en field; rest display ru.
 - **Parser spillover fix** (`_parse_scowc.py`): VATICAN CITY + VATU denoms were Vanuatu page-spillover → reassigned to VANUATU via targeted `SPILLOVER_FIX` map (general currency-dominance heuristic rejected: hundreds of false positives from shared historical currencies); `scowc_2001_p` re-parsed.
 - **Numista**: confirmed no Numista data anywhere — reference JSONs have zero `numista_url`/ucoin links, DB numista columns empty; nothing to clean. The app's live Numista lookup feature is untouched but Numista is not a data source.
-- **Tests**: Release build clean (0 errors); xaml-smoke `ReferenceWindow OK countries=39 entries=2682 errors=0`; integrity check — no Cyrillic in any `_en` field, no numista_url introduced, all 39 JSONs parse.
+- **Tests**: Release build clean (0 errors); xaml-smoke `ReferenceWindow OK countries=39 entries=2682 errors=0 en: nominal=2310 series=48 metal=1457` (en-mode window construction exercises ru-fallback selectors for all entries); integrity check — no Cyrillic in any `_en` field, no numista_url introduced, all 39 JSONs parse.
 
 ### ✅ Round 6: Krause catalog numbers (`tools/catpdfs/`)
 - **Sources**: three SCOWC volumes (Standard Catalog of World Coins) extracted to page-by-page text — `scowc_1801_1900`, `scowc_1901_2000`, `scowc_2001_p` (~84k entries, 530 countries). CWC volume parsed but EXCLUDED from matching (unreliable date tables — era-predecessor years for euro denominations).

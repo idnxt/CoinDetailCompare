@@ -115,8 +115,15 @@ internal static class Program
         // pick mode (card binding): the year/mint row must construct too
         _ = new CoinDetailCompare.App.ReferenceWindow(
             refCatalog, strings, false, true, "1985", pickMode: true, hintMint: "ММД");
+        // english mode: exercises the ru-fallback display selectors for all entries
+        _ = new CoinDetailCompare.App.ReferenceWindow(
+            refCatalog, strings, true, true, "1985");
+        int enNom = refCatalog.Countries.Sum(c => c.Entries.Count(e => !string.IsNullOrWhiteSpace(e.NominalEn)));
+        int enSer = refCatalog.Countries.Sum(c => c.Entries.Count(e => !string.IsNullOrWhiteSpace(e.SeriesEn)));
+        int enMet = refCatalog.Countries.Sum(c => c.Entries.Count(e => !string.IsNullOrWhiteSpace(e.MetalEn)));
         Console.WriteLine($"ReferenceWindow OK countries={refCatalog.Countries.Count} " +
-            $"entries={refCatalog.Countries.Sum(c => c.Entries.Count)} errors={refCatalog.LoadErrors.Count}");
+            $"entries={refCatalog.Countries.Sum(c => c.Entries.Count)} errors={refCatalog.LoadErrors.Count} " +
+            $"en: nominal={enNom} series={enSer} metal={enMet}");
         foreach (var err in refCatalog.LoadErrors) Console.WriteLine("ref load error: " + err);
 
         var main = new MainWindow { DataContext = vm };
