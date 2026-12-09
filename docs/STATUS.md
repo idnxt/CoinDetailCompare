@@ -1,33 +1,39 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-09  
-**Round:** 1 новая страна из SCOWC text-layer (palau 421) → **8094/8780 (92%)**, 48 стран, integrity 0 (round 21 — последняя закоммиченная)  
-**Статус сессии:** Round 22 (BVI) — В РАБОТЕ, черновик НЕ закоммичен (детали и план возобновления ниже).
+**Round:** 1 новая страна из SCOWC text-layer (bvi 288) → **8382/9068 (92%)**, 49 стран, integrity 0 (round 22 — последняя закоммиченная)  
+**Статус сессии:** Round 22 завершён. Следующие кандидаты: CHAD 775 / ISLE OF MAN 741 / GIBRALTAR 727 / SOUTH AFRICA 394 (KOREA-NORTH 1055 отложен — won/chon + политические темы).
 
-## Round 22 — В РАБОТЕ (черновик, НЕ закоммичен)
+## Completed This Round (round 22)
 
-**Цель:** BRITISH VIRGIN ISLANDS (BVI), секция SCOWC стр. 220–233 (печатные 219–232). Выбрана как крупнейшая оставшаяся преимущественно-десятичная секция (`_probe_r22_s1.py`).
+### ✅ Round 22: 1 новая страна из SCOWC 2001-Date (text-layer, НЕ OCR) → **8382/9068 (92%)**, 49 стран, integrity 0
 
-**Границы/контаминация (проверено `_probe_r22_s1.py`):** BRITISH ANTARCTIC TERRITORY → p219, **BVI → p220–233**, BRUNEI → p234+. 303 KM#-чанков; **15 чанков «2 POUNDS»** (KM#2–9, стр. 220 — британские royal-темы: Engagement/Royal Wedding 2011, Coronation 50th, Prince Philip 90th) = bleed/не на BVI (BVI использует доллары) → **исключены decimal-фильтром** (консервативно, как не-десятичный bleed в раундах Fiji/Cook). Остаток: **288 DOLLAR-чанков** = чистые BVI.
+**Источник:** локальный текстовый дамп `scowc_2001_p.txt` (Standard Catalog of World Coins 2001-Date, 13th ed., Krause, 2019 — встроенный текстовый слой PDF, НЕ ocrpdf; по директиве пользователя OCR-данные не используются). **BRITISH VIRGIN ISLANDS (BVI)** выбрана как крупнейшая оставшаяся преимущественно-десятичная секция (`_probe_r22_s1.py`). Границы проверены header-зондом: BRITISH ANTARCTIC TERRITORY → p219, **BVI → p220–233** (печатные 219–232), BRUNEI → p234+.
 
-**Состояние билда (`_r22_build_bvi.py`, скопирован из `_r21_build_palau.py`):**
-- Адаптации сделаны: issuer=bvi / «Британские Виргинские острова» / British Virgin Islands; `range(220,234)`; `BVI_CIRC_DENOMS={'DOLLAR','1 DOLLAR'}`; decimal-dollar ветки в `ni_ru_denom`/`ni_en_denom` («2.50 DOLLARS»→«2,50 доллара» / «2.50 dollars») — **работают** (KM#429 «1,50 доллара», KM#269.1/269.2 «2,50 доллара»).
-- Билд: **288 чанков → circulating=0, commemorative=288, skipped=0, dupes=0**, годы 2002–2015. BVI коллекционный (как Palau/Cook) — circulating=0 подтверждён (все $1 Cu-Ni тематизированы: Sir Francis Drake, Queen's Golden Jubilee, Teddy Bear Centennial, Princess Diana).
-- `bvi.json` записан в `Resources/references` (UNTRACKED, не закоммичен — не прошёл валидацию).
+**Контаминация/фильтры:** из 303 KM#-чанков **15 чанков «2 POUNDS»** (KM#2–9, стр. 220 — британские royal-темы: Engagement/Royal Wedding 2011, Coronation 50th, Prince Philip 90th) = bleed/не на BVI (BVI использует доллары) → консервативно исключены decimal-фильтром (как не-десятичный bleed в раундах Fiji/Cook). Остаток: **288 DOLLAR-чанков** = чистые BVI. Denom census: 10 DOLLARS ×101, DOLLAR ×86, 100 DOLLARS ×33, 5 DOLLARS ×19, 50/20/25/75/125/200/250/500 DOLLARS, 2/4/30 DOLLARS, десятичные «1.50/2.50 DOLLARS» ×3.
 
-**ОТКРЫТЫЕ ПРОБЛЕМЫ валидации (`_probe_r22_s2.py`) — НЕ решены:**
-1. **9 пустых metal** (KM#284, 383–387, 447, 454, 475 — все «5 долларов»): metal/metal_en пусты. Причина не выяснена — проверить raw-чанки (возможно «(No Composition)» как Fiji KM#337 → принять исключение, либо сбой парсинга → починить).
-2. **metal capture bleed (2):** KM#340 («Bi-Metallic Silver center in Gold ring») и KM#389 («Bi-Metallic Titanium and gold») — tm-regex захватил «Ruler/Obv/Rev…» т.к. у этих би-металлических монет **нет size-маркера** (`, N mm`) → fall-through к `$`. **Фикс:** добавить field-label терминаторы в tm-regex (строка ~48): `(?:,\s*[\d.]+\s*mm\.?|\s+(?:Ruler|Obv\.?|Rev\.?|Edge|Note|Shape)\s*:|$)`.
-3. **Bi/Tri-Metallic ru partial-leak:** экзотические составы («Silver center in Gold ring», «Gold and Titanium», «Silver, Gold and Titanium», «.990 Titanium 2g center in .9999 Gold 9g ring», «Titanium and gold») падают через `TRIMETAL_PART_RU` в английский (ru содержит английские слова). **Фикс:** добавить `TRIMETAL_WHOLE_RU` (whole-phrase ru-маппинг) для 5 различимых BVI-составов; сначала пересобрать после фикса capture и посмотреть точные metal_en-строки, затем написать точные переводы.
+**`bvi.json`** (288 памятных, **0 оборотных** — коллекционный эмитент, как Palau/Cook), секция SCOWC BVI (стр. 219–232):
+- Оборотные (0): BVI использует доллар США; собственная чеканка 2002–2015 полностью памятная ($1–$500). Все $1 Copper-Nickel тематизированы (Sir Francis Drake, Sir Walter Raleigh, Queen's Golden Jubilee, Teddy Bear Centennial, Princess Diana) → памятные по правилу. Пустой whitelist ⇒ 0 circulating (подтверждено: circulating-сет = []).
+- Памятные (288): серия Beijing Olympics (Tennis/Swimming + титановые KM#383–387), marine life (Sea horse/Dolphin KM#447/454, Pink Flamingo KM#475 — титан), серебряное/золотое дрейф-литьё .925/.999/.9999, royal-темы в долларовом сегменте. Номиналы $1–$500 + десятичные «1,50/2,50 доллара» (KM#429, KM#269.1/269.2).
+- Переводы: доллар/доллара/долларов; металлы (Copper-Nickel → медно-никелевый сплав (мельхиор), Titanium → титан); темы (series) — на английском по источнику.
 
-**План возобновления (Round 22):**
-1. Фикс tm-regex (field-label терминаторы) в `_r22_build_bvi.py`.
-2. Пересобрать → зонд точных bi/tri-metallic metal_en + raw 9 empty-metal чанков (`_probe_r22_s*.py`).
-3. Добавить `TRIMETAL_WHOLE_RU`; решить empty-metal (если «(No Composition)» — принять как исключение, как Fiji KM#337; иначе починить парсинг).
-4. Валидация `_probe_r22_s2.py` → цель 0 structural / 0 bleed / 0 ru-leak / 0 empty-years.
-5. Coverage (ожидание **49 стран**, numerator/denominator +288), copy `bvi.json` в оба bin-каталога, xaml-smoke (`countries=49 errors=0`, exit=0), STATUS.md → секция «✅ Round 22», commit+push.
+**Фиксы парсера/качества (`_r22_build_bvi.py`, зонды `_probe_r22_s1–s3.py`, дифф `_probe_r22_diff.py`):**
+- **tm-regex capture bleed фикс:** би-металлические монеты без size-маркера (`, N mm`) — KM#340 «Bi-Metallic Silver center in Gold ring», KM#389 «Bi-Metallic Titanium and gold» — захватывали «Ruler/Obv/Rev…». Добавлены field-label терминаторы: `(?:,\s*[\d.]+\s*mm\.?|\s+(?:Ruler|Obv\.?|Rev\.?|Edge|Note|Shape)\s*:|$)`.
+- **Титан (9 пустых metal):** причина — в regex металлов отсутствовала альтернатива `Titanium` (НЕ «(No Composition)», как Fiji KM#337). Три варианта записи: «0.990 Titanium» с пробой (KM#284/475), чистый «Titanium» (KM#447/454), металл встроен между номиналом и «Ruler:» (Beijing Olympics KM#383–387). Фикс: альтернатива `Titanium` + ru-fallback «титан»; проба в ru опускается — консистентно со конвенцией всех стран («0.999 Silver» → «серебро», «0.925 Gold» → «золото»).
+- **TRIMETAL_WHOLE_RU:** whole-phrase ru-маппинг 5 BVI-композиций устранил English-leak: «Silver center in Gold ring» → «серебряный центр в золотом кольце», «Gold and Titanium» → «золото и титан», «Silver, Gold and Titanium» → «серебро, золото и титан», «.990 Titanium 2g center in .9999 Gold 9g ring» → «.990 титан 2 г в центре, .9999 золото 9 г в кольце», «Titanium and gold» → «титан и золото».
+- **Bejing→Beijing:** систематическая опечатка text-layer (8 записей, Beijing Olympics) очищена в clean_mojibake — по прецеденту Rootball→Football (раунд 20).
+- Decimal-dollar ветки: «2.50 DOLLARS» → «2,50 доллара» / «2.50 dollars» — работают (KM#429 «1,50 доллара», KM#269.1/269.2 «2,50 доллара»).
+- Годы: фильтр [2001, 2018] (диапазон BVI-данных 2002–2015). Артефакты: 0 пропущено. Дедупликация KM#: 0 коллизий. Mojibake: 0 À/¿.
 
-**Crawler / окружение:** единственный инстанс commons_images.py жив (PID 24396 + worker 20932, gentle mode CRAWL_WORKERS=1 MIN_GAP=4.0); backend run.py PID 15628 (127.0.0.1:8300). Второй инстанс не запускался. OCR-данные НЕ используются. Python: `E:\CoinDetailCompare\env\venv\Scripts\python.exe`; прогон зондов через `cmd /c "python -X utf8 script > out.txt 2>&1"`.
+**Валидация (`_probe_r22_s2.py` + дифф `_probe_r22_diff.py`):** **0 структурных проблем, 0 metal field-label bleed, 0 записей без года, 0 ASCII-leak в ru-номиналах, 0 KM# не найдены в секции, 0 mojibake; 0 непереведённых металлов** (все 22 пары en/ru полностью переведены). Дифф исходного черновика vs финал: ровно 17 изменённых записей (9 титан + 6 би/триметалл + 2 additional Beijing-only), регрессий нет.
+
+**Покрытие:** 8094/8780 (92%, 48 стран) → **+288 записей = 8382/9068 (92%), 49 стран**, integrity 0 (`_coverage.py`). russia/sssr 100%, usa 95%. Крупнейшие остаточные пробелы: ukraine 300, canada 72, belgium 30.
+
+**xaml-smoke:** `ReferenceWindow OK countries=49 entries=9068 errors=0` (en-поля: nominal=8696, series=4253, metal=7842), exit=0. Новый файл скопирован в bin-копии справочников (`src/.../bin/.../win-x64/Resources/references` и `tools/xaml-smoke/bin/.../Resources/references`, gitignored) для проверки загрузки; при реальной сборке копируется автоматически (`ReferenceCatalogService` сканирует обе папки, хардкод-списка стран нет).
+
+### App-валидация / Crawler
+- `_coverage.py`: **8382/9068 = 92%**, integrity issues: 0 (все JSON парсятся; numista отсутствует).
+- Commons crawler: единственный инстанс работает (gentle mode CRAWL_WORKERS=1, MIN_GAP=4.0); пережил рестарт сервера (PID 24396 + worker 20932, `_commons_cache.json` обновляется). Второй инстанс не запускался. OCR-данные НЕ использовались. Python: `E:\CoinDetailCompare\env\venv\Scripts\python.exe`; прогон зондов через `cmd /c "python -X utf8 script > out.txt 2>&1"`.
 
 ## Completed This Round (round 21)
 
