@@ -1,0 +1,396 @@
+{
+  "issuer": "seychelles",
+  "issuer_ru": "Сейшельские острова",
+  "issuer_en": "Seychelles",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, стр. 1232–1233"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "цент",
+      "nominal_en": "cent",
+      "years": "2004",
+      "mints": [],
+      "metal": "латунь",
+      "metal_en": "Brass",
+      "catalog_numbers": "KM# 46.2",
+      "notes": ""
+    },
+    {
+      "nominal": "5 центов",
+      "nominal_en": "5 cents",
+      "years": "2003",
+      "mints": [],
+      "metal": "латунь",
+      "metal_en": "Brass",
+      "catalog_numbers": "KM# 47.2",
+      "notes": ""
+    },
+    {
+      "nominal": "5 центов",
+      "nominal_en": "5 cents",
+      "years": "2007, 2010",
+      "mints": [],
+      "metal": "латунированная сталь",
+      "metal_en": "Brass Plated Steel",
+      "catalog_numbers": "KM# 47a",
+      "notes": ""
+    },
+    {
+      "nominal": "10 центов",
+      "nominal_en": "10 cents",
+      "years": "2003",
+      "mints": [],
+      "metal": "латунь",
+      "metal_en": "Brass",
+      "catalog_numbers": "KM# 48.2",
+      "notes": ""
+    },
+    {
+      "nominal": "10 центов",
+      "nominal_en": "10 cents",
+      "years": "2007",
+      "mints": [],
+      "metal": "латунированная сталь",
+      "metal_en": "Brass Plated Steel",
+      "catalog_numbers": "KM# 48a",
+      "notes": ""
+    },
+    {
+      "nominal": "25 центов",
+      "nominal_en": "25 cents",
+      "years": "2003, 2007, 2010, 2012",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Clad Steel",
+      "catalog_numbers": "KM# 49a",
+      "notes": ""
+    },
+    {
+      "nominal": "рупия",
+      "nominal_en": "rupee",
+      "years": "2007, 2010",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 50.2",
+      "notes": ""
+    },
+    {
+      "nominal": "5 рупий",
+      "nominal_en": "5 rupees",
+      "years": "2007, 2010",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 51.2",
+      "notes": ""
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "5 рупий",
+      "nominal_en": "5 rupees",
+      "series": "John Paul II memorial",
+      "series_en": "John Paul II memorial",
+      "years": "2005",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 118",
+      "notes": ""
+    },
+    {
+      "nominal": "5 рупий",
+      "nominal_en": "5 rupees",
+      "years": "2005",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 119",
+      "notes": ""
+    },
+    {
+      "nominal": "5 рупий",
+      "nominal_en": "5 rupees",
+      "series": "80th Birthday of Queen Elizabeth II",
+      "series_en": "80th Birthday of Queen Elizabeth II",
+      "years": "2006",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 127",
+      "notes": ""
+    },
+    {
+      "nominal": "5 рупий",
+      "nominal_en": "5 rupees",
+      "years": "2013",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 142",
+      "notes": ""
+    },
+    {
+      "nominal": "5 рупий",
+      "nominal_en": "5 rupees",
+      "series": "Canonization",
+      "series_en": "Canonization",
+      "years": "2014",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 144",
+      "notes": ""
+    },
+    {
+      "nominal": "10 рупий",
+      "nominal_en": "10 rupees",
+      "series": "Pitcher Plant",
+      "series_en": "Pitcher Plant",
+      "years": "2012",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.585 Gold",
+      "catalog_numbers": "KM# 126",
+      "notes": ""
+    },
+    {
+      "nominal": "10 рупий",
+      "nominal_en": "10 rupees",
+      "series": "Gandhi",
+      "series_en": "Gandhi",
+      "years": "2013",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.585 Gold",
+      "catalog_numbers": "KM# 138",
+      "notes": ""
+    },
+    {
+      "nominal": "10 рупий",
+      "nominal_en": "10 rupees",
+      "years": "2013",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 141",
+      "notes": ""
+    },
+    {
+      "nominal": "25 рупий",
+      "nominal_en": "25 rupees",
+      "years": "2005",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 120",
+      "notes": ""
+    },
+    {
+      "nominal": "25 рупий",
+      "nominal_en": "25 rupees",
+      "years": "2005",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 121",
+      "notes": ""
+    },
+    {
+      "nominal": "25 рупий",
+      "nominal_en": "25 rupees",
+      "series": "80th Birthday of Queen Elizabeth II",
+      "series_en": "80th Birthday of Queen Elizabeth II",
+      "years": "2006",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 128",
+      "notes": ""
+    },
+    {
+      "nominal": "25 рупий",
+      "nominal_en": "25 rupees",
+      "series": "2006 World Cup - Germany",
+      "series_en": "2006 World Cup - Germany",
+      "years": "2006",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 129",
+      "notes": ""
+    },
+    {
+      "nominal": "25 рупий",
+      "nominal_en": "25 rupees",
+      "series": "35th Anniversary of Independence",
+      "series_en": "35th Anniversary of Independence",
+      "years": "2011",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 130",
+      "notes": ""
+    },
+    {
+      "nominal": "25 рупий",
+      "nominal_en": "25 rupees",
+      "series": "35 Years of Independence",
+      "series_en": "35 Years of Independence",
+      "years": "2011",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 131",
+      "notes": ""
+    },
+    {
+      "nominal": "25 рупий",
+      "nominal_en": "25 rupees",
+      "series": "Independence, 39th Anniversary",
+      "series_en": "Independence, 39th Anniversary",
+      "years": "2011",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 132",
+      "notes": ""
+    },
+    {
+      "nominal": "25 рупий",
+      "nominal_en": "25 rupees",
+      "years": "2011",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 133",
+      "notes": ""
+    },
+    {
+      "nominal": "25 рупий",
+      "nominal_en": "25 rupees",
+      "years": "2011",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 139",
+      "notes": ""
+    },
+    {
+      "nominal": "25 рупий",
+      "nominal_en": "25 rupees",
+      "series": "2014 FIFA World Cup - Brazil",
+      "series_en": "2014 FIFA World Cup - Brazil",
+      "years": "2012",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 125",
+      "notes": ""
+    },
+    {
+      "nominal": "25 рупий",
+      "nominal_en": "25 rupees",
+      "series": "Birth of Prince George",
+      "series_en": "Birth of Prince George",
+      "years": "2013",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 134",
+      "notes": ""
+    },
+    {
+      "nominal": "25 рупий",
+      "nominal_en": "25 rupees",
+      "series": "2016 Olympics - Kayak",
+      "series_en": "2016 Olympics - Kayak",
+      "years": "2013",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 136",
+      "notes": ""
+    },
+    {
+      "nominal": "25 рупий",
+      "nominal_en": "25 rupees",
+      "series": "Ghandi",
+      "series_en": "Ghandi",
+      "years": "2013",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 137",
+      "notes": ""
+    },
+    {
+      "nominal": "25 рупий",
+      "nominal_en": "25 rupees",
+      "years": "2013",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 140",
+      "notes": ""
+    },
+    {
+      "nominal": "25 рупий",
+      "nominal_en": "25 rupees",
+      "series": "Canonization",
+      "series_en": "Canonization",
+      "years": "2014",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 143",
+      "notes": ""
+    },
+    {
+      "nominal": "25 рупий",
+      "nominal_en": "25 rupees",
+      "series": "Gold Gram Giant",
+      "series_en": "Gold Gram Giant",
+      "years": "2014",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 145",
+      "notes": ""
+    },
+    {
+      "nominal": "50 рупий",
+      "nominal_en": "50 rupees",
+      "years": "2013",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 135",
+      "notes": ""
+    },
+    {
+      "nominal": "250 рупий",
+      "nominal_en": "250 rupees",
+      "years": "2005",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.9999 Gold",
+      "catalog_numbers": "KM# 122",
+      "notes": ""
+    },
+    {
+      "nominal": "250 рупий",
+      "nominal_en": "250 rupees",
+      "years": "2005",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.9999 Gold",
+      "catalog_numbers": "KM# 123",
+      "notes": ""
+    }
+  ],
+  "unstructured_notes": ""
+}
