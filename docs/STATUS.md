@@ -1,8 +1,8 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-10  
-**Round:** EGYPT (new-country build egypt.json: 95 записей KM# — ЗАВЕРШЕНО) → покрытие **15514/21533 (72%)**, 119 файлов references, integrity 0
-**Статус сессии:** Round 91 завершён (**EGYPT**, new-country build egypt.json: +95 записей — circulating=8 + commemorative=87; двойное датирование AH/AD → EGYPT_YEAR_RE) → 15514/21533 (72%), 119 файлов references, integrity 0. Следующая секция SCOWC — **EQUATORIAL GUINEA** (интро L66770). Полная запись раунда — в секции «Completed This Round (round 91)» ниже.
+**Round:** EQUATORIAL GUINEA (new-country build equatorial_guinea.json: 5 записей KM# — ЗАВЕРШЕНО) → покрытие **15519/21554 (72%)**, 121 файлов references, integrity 0
+**Статус сессии:** Round 92 завершён (**EQUATORIAL GUINEA**, new-country build equatorial_guinea.json: +5 записей — circulating=0 + commemorative=5; артефакт U+00C0 в Subject verbatim) → 15519/21554 (72%), 121 файлов references, integrity 0. Краулер-интерференция: czechoslovakia.json (+16 Commons-schema, verification-коммит), cyprus.json revert'нут (formatting-only). Следующая секция SCOWC — **ESTONIA** (интро L66818). Полная запись раунда — в секции «Completed This Round (round 92)» ниже.
 
 
 ## Overnight changes (Commons crawler, committed `0d30d57`)
@@ -16,6 +16,40 @@
 - Ещё 5 файлов с обновлёнными метками (austria/argentina/abkhazia/albania/andorra) байтово идентичны HEAD под нормализацией git — действий не требуют.
 
 
+
+## Completed This Round (round 92)
+
+### ✅ Round 92: EQUATORIAL GUINEA (new-country build equatorial_guinea.json, +5 записей) → **15519/21554 (72%)**, 121 файлов references, integrity 0
+
+**Открытие:** после Египта по обходу — **EQUATORIAL GUINEA**. equatorial_guinea.json НЕ существовал (проверено до билда) → new-country build по шаблону _r91_build.py. Секция маленькая (48 строк, 5 монет).
+
+**Секция EQUATORIAL GUINEA:** START = интро «The Republic of Equatorial Guinea (formerly Spanish...» (L66770); END = интро Эстонии «The Republic of Estonia (formerly the Estonian Soviet...» (L66818). Срез lines[66769:66817] = 48 строк; NOISE_RE-фильтр не удалил НИ одной строки (filtered=48 — секция чистая, нет indd/PAGE/колонтитулов). Структура: интро + легенда MINT MARK («(a) - Paris, privy marks only», L66778–66779) + REPUBLIC (L66780) + REFORM COINAGE (L66781) + «1985» (L66782). Легенда MINT MARK есть, но ни один date-line НЕ использует маркер → mints=[] у всех записей.
+
+**Инвентарь чанков:** 5 монет KM#155–KM#159, все деном «1000 FRANCOS». Металлы: Copper-Nickel ×1 (KM#155), 0.925 Silver ×1 (KM#156), 0.999 Gold ×1 (KM#157), 0.999 Silver ×2 (KM#158/159). Годы: 2001/2014/2014/2015/2016 (min=2001 max=2016), пустых нет. Датирование — обычные AD-годы (без AH-префикса) → дефолтный YEAR_RE Suffice. Date-lines в proof-стиле («2014  1,500    PF65 55.00»): год + тираж/дроч + PF65 + цена; DATE_LINE_RE берёт первый токен после года (mintage) корректно.
+
+**Решение по классификации (правило r80, locked в r84–r91):** precious | Subject | Series → comm. Результат — **circ=0 / comm=5** (ПУСТОЙ circulating-список schema-valid, прецедент poarch). KM#155 Copper-Nickel (базовый металл) но с Subject → comm по Subject-правилу; KM#156–159 драгметаллы → comm. Полей Series в секции нет.
+
+**Деном-конвенция:** N FRANCOS → «N франков» (род. мн.; прецедент cameroon/chad/burkina/central_african_states «1000 франков»). En faithful lowercase «1000 francos» — написание источника FRANCOS (испанская колония), НЕ «francs» (как у французских FRANCS в cameroon). Примечание: Экваториальная Гвинея входит в ЦАФ-денежный союз (см. central_african_states.json), но её собственная секция SCOWC использует «FRANCOS» без суффикса CFA → verbatim.
+
+**КЛЮЧЕВАЯ ОСОБЕННОСТЬ — артефакт U+00C0 ВНУТРИ извлекаемого поля Subject:** KM#158 «Butter<U+00C0> ies of the World» (ломаная лигатура «fl» → кодтовая точка U+00C0 + ЛИШНИЙ пробел перед «ies»; всего 24 символов). Сохранён VERBATIM по прецеденту sierraleone.json KM#363 («skater<U+00C0> anking» в series+series_en) — первый случай U+00C0 в извлечённом поле. Второй U+00C0 в секции (L66807, Rev «3D color butter<U+00C0> y») НЕ извлекается (Rev не входит в поля записи). File-скан entry-полей: U+00C0 ровно ×2 = series + series_en KM#158 только; U+00BF/U+FB01=0. Артефакты описаны через имя кодовой точки (house rule), без литеральных глифов.
+
+**Дефект билдера пойман asserts-ом:** первый прогон упал на subject-assert — я захватил «Butter<U+00C0>ies» БЕЗ пробела, а источник даёт «Butter<U+00C0> ies» (пробел после артефакта). Codepoint-диагностика выявила расхождение (idx 7: U+0020 vs U+0069; len 24 vs 23), исправлено в EXP_SUBJECT + спот-чеках + notes — вербатим требует точного совпадения. Второй прогон прошёл все asserts зелёными.
+
+**Тиражи:** 3 числовых notes (KM#156 «1 500», KM#158 «2 500», KM#159 «999»; dl==1 + numeric token). Dash-token dl==1 ×2 (KM#155, KM#157 — тираж «—» U+2014) → notes пустые по конвенции r80. Subject verbatim: «Fernao do Po» ×2 (KM#156/157), «Codex Gigas - Devils Bible» (в источнике «Devils» без апострофа — verbatim), «100th Anniversary - Chocolate Association» (multi-line join через пробел).
+
+**Краулер-интерференция (важно):** во время раунда фоновый Commons-краулер изменил cyprus.json (formatting-only — semantically identical к HEAD, parsed-object comparison; 398+/398−) и добавил новый czechoslovakia.json (Commons-schema: issuer «Czechoslovakia»/«Чехословакия», sources=Commons category, 16 записей nominal/years/obverse_url/reverse_url, БЕЗ catalog_numbers/metal, есть wikidata). Действия по прецеденту r90 f668db2: cyprus.json REVERT'нут через git checkout (noise не коммитится); czechoslovakia.json верифицирован (скан чист: numista=0, CJK/Bengali/лигатуры=0, все URL Commons, нет дублей, нет пустых nominal) и коммитится ОТДЕЛЬНЫМ verification-коммитом apart от раунда.
+
+**Результат билда:** `_r92_extract.py` + `_r92_build.py`. Файл `equatorial_guinea.json`: issuer equatorial_guinea / Республика Экваториальная Гвинея / Equatorial Guinea (r89 naming rule: official full name ru + common short form en); **circulating=0, commemorative=5**. Slug underscore-конвенция многословных имён (central_african_republic/costa_rica/timor_leste). Re-parse OK.
+
+**Гейты:**
+- Coverage recount: **15519/21554 = 72%**, integrity 0, **121 файлов references**. Дельта точна: EG +5 numerator/denominator; czechoslovakia (краулер) +16 denominator only (Commons-schema без catalog_numbers). Покрытие осталось на 72%.
+- Валидация файла equatorial_guinea.json: numista=0, CJK=0, Bengali=0, U+00BF/FB01=0, empty required fields=0, dupes=0, key-order drift=0; U+00C0 ×2 (легитимно, KM#158 series+series_en), U+201C/D=0 в полях; unstructured_notes без литеральных глифов.
+- Bin-копии: оба refs dirs обновлены 119→121 файлов — скопированы equatorial_guinea.json + czechoslovakia.json (оба новых файла раунда/краулера).
+- xaml-smoke: `ReferenceWindow OK countries=121 entries=21554 errors=0 en: nominal=15833 (+5) series=8849 (+5) metal=14979 (+5)`, exit=0. Дельты точны по расчёту (czechoslovakia без en-полей → +0 к en). Stack-traces «CARD CLOSED at:» в выводе — диагностика headless-WPF shutdown (Program.cs), не ошибка загрузки.
+
+**Commons-краулер:** единственный экземпляр, мягкий режим; изменений references за раунд — czechoslovakia.json (new, verification-коммит) + cyprus.json (reverted, formatting-only noise).
+
+**Бэклог (обновлён):** после Экваториальной Гвинеи в порядке обхода — **ESTONIA** (интро L66818), затем ETHIOPIA (L67115), FALKLAND ISLANDS (L67196). SHAWNEE TRIBAL NATION (L174394) — позже по обходу, племенная политика r80. Belgium SCOWC-секция + Armenian bullion spillover — отложены (Commons-схема, решение pending). Latvia 4 / Armenia 3 commem gaps; Ukraine 300 / USA 12 circulating / Germany 15 / Poland 10 (mojibake) — document-only. Bosnia dual-file flag (reference + Commons-схема) — решение за пользователем, пересечений нет.
 
 ## Completed This Round (round 91)
 

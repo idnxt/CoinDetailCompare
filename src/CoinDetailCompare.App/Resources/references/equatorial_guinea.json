@@ -1,0 +1,73 @@
+{
+  "issuer": "equatorial_guinea",
+  "issuer_ru": "Республика Экваториальная Гвинея",
+  "issuer_en": "Equatorial Guinea",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция EQUATORIAL GUINEA / REPUBLIC (L66770–L66817)"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [],
+  "commemorative": [
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francos",
+      "series": "100th Anniversary - Chocolate Association",
+      "series_en": "100th Anniversary - Chocolate Association",
+      "years": "2001",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 155",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francos",
+      "series": "Fernao do Po",
+      "series_en": "Fernao do Po",
+      "years": "2014",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 156",
+      "notes": "Тираж 1 500 шт."
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francos",
+      "series": "Fernao do Po",
+      "series_en": "Fernao do Po",
+      "years": "2014",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 157",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francos",
+      "series": "ButterÀ ies of the World",
+      "series_en": "ButterÀ ies of the World",
+      "years": "2015",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 158",
+      "notes": "Тираж 2 500 шт."
+    },
+    {
+      "nominal": "1000 франков",
+      "nominal_en": "1000 francos",
+      "series": "Codex Gigas - Devils Bible",
+      "series_en": "Codex Gigas - Devils Bible",
+      "years": "2016",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 159",
+      "notes": "Тираж 999 шт."
+    }
+  ],
+  "unstructured_notes": "Секция EQUATORIAL GUINEA (REFORM COINAGE) каталога SCOWC 2001-Date (printed pages ~490–491). START = интро «The Republic of Equatorial Guinea (formerly Spanish Guinea)...» (L66770); END = интро Эстонии «The Republic of Estonia (formerly the Estonian Soviet...» (L66818). Срез lines[66769:66817] = 48 строк; NOISE_RE-фильтр не удал ни одной строки (filtered=48 — секция чистая, нет indd/PAGE/колонтитулов). Структура: интро + легенда MINT MARK («(a) - Paris, privy marks only», L66778–66779) + REPUBLIC (L66780) + REFORM COINAGE (L66781) + «1985» (L66782). Легенда MINT MARK присутствует, но ни один date-line НЕ использует маркер (probe marks={} везде) → mints=[] у всех записей.\nИнвентарь: 5 монет KM#155–KM#159, все деном «1000 FRANCOS». Металлы: Copper-Nickel ×1 (KM#155), 0.925 Silver ×1 (KM#156), 0.999 Gold ×1 (KM#157), 0.999 Silver ×2 (KM#158, KM#159). Годы: 2001/2014/2014/2015/2016 (min=2001 max=2016), пустых нет. Датирование — обычные AD-годы (без AH-префикса) → дефолтный YEAR_RE Suffice. Date-lines в proof-стиле («2014  1,500    PF65 55.00»): год + тираж/дроч + PF65 + цена; DATE_LINE_RE берёт первый токен после года (mintage) корректно.\nКлассификация (r80 rule locked): precious | Subject | Series → comm. Результат — circ=0 / comm=5 (ПУСТОЙ circulating-список schema-valid, прецедент poarch). KM#155 Copper-Nickel (базовый металл) но с Subject → comm по Subject-правилу; KM#156–159 — драгметаллы → comm. Полей Series в секции нет.\nДеном-конвенция: N FRANCOS → «N франков» (род. мн.; прецедент cameroon/chad/burkina/central_african_states «1000 франков»). En faithful lowercase «1000 francos» — написание источника FRANCOS (испанская колониальная традиция), НЕ «francs» (как у французских FRANCS в cameroon). Примечание: Экваториальная Гвинея входит в ЦАФ-денежный союз (см. central_african_states.json), но её собственная секция SCOWC использует «FRANCOS» без суффикса CFA → verbatim.\nКЛЮЧЕВАЯ ОСОБЕННОСТЬ — артефакт U+00C0 ВНУТРИ извлекаемого поля Subject: KM#158 «Butter<U+00C0> ies of the World» (ломаная лигатура «fl» → кодтовая точка U+00C0 + ЛИШНИЙ пробел перед «ies»; всего 24 символов). Сохранён VERBATIM по прецеденту sierraleone.json KM#363 («skater<U+00C0> anking» в series+series_en) — первый случай U+00C0 в извлечённом поле. Второй U+00C0 в секции (L66807, Rev «3D color butter<U+00C0> y») НЕ извлекается (Rev не входит в поля записи). File-скан entry-полей: U+00C0 ровно ×2 = series + series_en KM#158 только; U+00BF/U+FB01 = 0. Артефакты описаны здесь через имя кодовой точки (house rule), без литеральных глифов.\nТиражи: 3 числовых notes (KM#156 «1 500», KM#158 «2 500», KM#159 «999»; dl==1 + numeric token). Dash-token dl==1 ×2 (KM#155, KM#157 — тираж «—» U+2014) → notes пустые по конвенции r80. Subject verbatim: «Fernao do Po» ×2 (KM#156/157), «Codex Gigas - Devils Bible» (в источнике «Devils» без апострофа — verbatim), «100th Anniversary - Chocolate Association» (multi-line join через пробел).\nIssuer naming (r89 rule locked): интро «The Republic of Equatorial Guinea» → issuer_ru = official full name «Республика Экваториальная Гвинея», issuer_en = common short form «Equatorial Guinea». Slug equatorial_guinea.json (underscore-конвенция многословных имён: central_african_republic/costa_rica/timor_leste). Порядок каталога монотонен по номерам KM (155–159)."
+}
