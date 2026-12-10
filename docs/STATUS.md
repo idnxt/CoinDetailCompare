@@ -1,8 +1,8 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-10  
-**Round:** FRANCE (additive merge france.json из SCOWC: +993 записей KM# — circulating 8→27, commemorative 29→1003) → числитель **16890** (+993), покрытие working-tree **16890/23223 (72%)** [знаменатель включает 4 untracked краулер-файлов с нулём заполненных catalog_numbers: east_timor +83, el_salvador +2, england +212, eritrea +1 — dilution +298; без них 16890/22925 = 74%], 123 tracked файлов references (+4 untracked краулера), integrity 0
-**Статус сессии:** Round 98 завершён (**FRANCE** — additive merge france.json из SCOWC: +993 записей, circ 8→27 + comm 29→1003). Ключевое: в файле были euro-записи ru.wikipedia (8 circulating, KM#1282–1289) + юбилейные 2-EURO записи OpenNumismat (29 commemorative; 22 уникальных refs) → diff выявил 993 недостающих чанков из 1014 — все добавлены. Классификация по locked-правилу r80/r84 + ручные оверрайды KM#1633/1723/1691 (тематические базаметалльные выпуски без Subject/Series → comm). Исправления данных: KM#1266 «65.5997»→«65.5957» (опечатка дампа, = 6,55957×10), KM#1347 металл нормализован к близнецу KM#1371, лигатурные артефакты восстановлены (KM#1434/1440/2315), KM#1514 «Leszczynski». Аномалия bare-EURO: KM#1413 → «1 EUR»; 10 коллекционных proof — исходная форма «EURO» как документированная аномалия. Предсуществующие дубли 4 refs + 12 пустых catalog_numbers сохранены и задокументированы. Краулер-интерференция: +england.json (212)/eritrea.json (1) untracked, obverse_url в KM#64 estonia.json, переформатирование finland.json — всё вне этого коммита, pending отдельной верификации. Следующая секция SCOWC — **FRENCH POLYNESIA** (интро L80025). Полная запись раунда — в секции «Completed This Round (round 98)» ниже.
+**Round:** FRENCH POLYNESIA (new-country build → новый french_polynesia.json из SCOWC: +11 записей KM# — circulating 0→11, commemorative 0) → числитель **16901** (+11), покрытие working-tree **16901/23234 (72%)**, 128 tracked файлов references (краулер закрыт, untracked dilution нет), integrity 0
+**Статус сессии:** Round 99 завершён (**FRENCH POLYNESIA** — new-country build → новый french_polynesia.json из SCOWC: +11 записей, circ=11/comm=0; все базаметалльные decimal-выпуски KM#8–14a, годы 2001–2011). Краулер закрыт и верифицирован (коммит `e75c71d`): estonia.json +obverse_url в KM# 64 (single-entry diff, формат не тронут), east_timor/el_salvador/england/eritrea — Commons-схема верифицирована; bin-sync в обе директории, three-way идентичность всех 127 файлов: ноль расхождений. **finland.json revert** (внешнее переформатирование indent=2/LF→indent=1/CRLF в 11:35:35, семантически идентичен HEAD — форматный шум не коммитится, прецедент r90 cyprus); refs-копия снова байтово идентична обеим bin-копиям. Атрибуция покрытия точна: база r97 22017 + 993 (france) + 212 (england) + 1 (eritrea) = 23223; +11 (french_polynesia) = 23234. Следующая секция SCOWC — **GABON** (интро L80210). Полная запись раунда — в секции «Completed This Round (round 99)» ниже.
 
 
 ## Overnight changes (Commons crawler, committed `0d30d57`)
@@ -15,6 +15,43 @@
 - **Флаги**: у Боснии теперь ДВА файла (bosnia_herzegovina.json reference-схема + bosnia_and_herzegovina.json Commons-схема, пересечения catalog_numbers нет) — решение о слиянии/переименовании за пользователем. URL-спотчек: 3/4 = 200, один 429 (временный rate-limit commons).
 - Ещё 5 файлов с обновлёнными метками (austria/argentina/abkhazia/albania/andorra) байтово идентичны HEAD под нормализацией git — действий не требуют.
 
+
+
+## Completed This Round (round 99)
+
+### ✅ Round 99: FRENCH POLYNESIA (new-country build → новый french_polynesia.json из SCOWC, +11 записей: circ=11, comm=0) → числитель 16901 (+11), working-tree покрытие 16901/23234 (72%), integrity 0
+
+**Ключевое — план подтверждён как new-country build:** french_polynesia.json отсутствовал во всех трёх references-директориях и не трекался в git → new-country build (шаблон r94/r95: falkland_islands.json). Формат шаблона byte-verified до изменений: indent=2/ensure_ascii=False/CRLF/trailing CRLF/БЕЗ BOM — повторная сериализация воспроизводит шаблон ТОЧНО.
+
+**Секция FRENCH POLYNESIA SCOWC:** START = интро «The Territory of French Polynesia...» (L80025); END = интро Габона «The Gabonese Republic...» (L80210). Срез lines[80024:80209] = 185 строк; NOISE_RE удалил 3 строки (indd, PAGE 584, аномальный колонтитул «GAMBIA, THE 583») → filtered=182. Структура: интро + RULER (French) + MINT MARKS («- Paris, privy marks only») + MONETARY SYSTEM («100 Centimes = 1 Franc») + FRENCH OVERSEAS TERRITORY / DECIMAL COINAGE (KM#8–14a; порядок дампа = порядок номиналов FRANC→100 FRANCS) + инертная таблица MINT SETS (L80202).
+
+**Аномалия колонтитула:** строка «GAMBIA, THE 583» стоит непосредственно перед интро Габона — аномальный колонтитул текстового слоя дампа (реальное интро Гамбии — L80356; у секции Габона собственного колонтитула нет). Отфильтрован как шум NOISE_RE; граница секции определена по тексту интро (оба интро уникальны, assert прошёл).
+
+**Отсечение inert-таблицы:** срез обрезан по маркеру MINT SETS (filtered-idx 177, удалено 5 хвостовых строк; assert: маркер ровно один, после отсечения ни одного KM#-чанка). Строки MS1–MS3 содержат «KM#8-14» в колонке Identification — STRICT_KM_RE не матчит (якорь по началу строки + отсутствие пробела после «#»), отсечение чист.
+
+**Классификация (r80/r84 field-rule locked):** precious|Subject|Series → comm. Все 11 записей — базаметалльные decimal-выпуски без полей Subject/Series → circulating=11 / commemorative=0.
+
+**Датирование:** все выпуски 2001–2011 (фильтр 2001–2018; вне диапазона 0). KM#11 — две variant-строки года 2007 («Coin rotation» / «Medal rotation») не матчатся DATE_LINE_RE (нечисловой токен) → dl=10, но YEAR_RE захватывает 2007 из обеих строк → years полны ('2001—2011').
+
+**Тиражи:** все чанки многолетние/много-date-line → notes='' у всех 11 записей (правило r98: единственный год + единственная date-line + числовой токен; diag: 0 кандидатов).
+
+**mints=[]:** легенда MINT MARKS «- Paris, privy marks only» не даёт явного сопоставления маркера с двором (буква маркера утрачена в текстовом слое; ср. легенду Габона «(a) - Paris, privy marks only» / «(t) - Poissy... thunderbolt»); все date-lines несут привизку «(a)» — извлечение не выполняется по locked-практике корпуса (r95 Falkland / r96 FIJI).
+
+**Конвенции номиналов (семейство FRANC):** bare FRANC → «франк»/"franc" (r77; прецедент France r98); N FRANCS при N≥5 → «N франков»/"N francs" (r77: burundi/dr_congo/comoros/djibouti); N=2 → «2 франка»/"2 francs" — родительный ед. после 2–4 (норма русской грамматики; прямой прецедент central_african_states.json KM# 17). Задокументировано расхождение корпуса: france.json (раунд 98) содержит «2 франков» ×2 по generic-правилу r77 — исправление committed-данных вне зоны этого раунда (preservation).
+
+**Металлы:** Aluminum → «алюминий», Nickel → «никель», Copper-Nickel → «медно-никелевый сплав (мельхиор)», Aluminum-Bronze → «алюминиевая бронза» (r77); Nickel-Bronze → «никелевая бронза» — кастомный оверрайд без прецедента корпуса (generic-путь r77 терял никель-квалификатор; параллель r77 «никелевая латунь»; australia.json хранит непереведённую old-format запись).
+
+**Артефакты дампа:** лигатурные кодпоинты U+00C0/U+00BF в Obv-описаниях (потерянный пробел после артефакта), U+FB01 в заголовке таблицы MINT SETS — только вне извлекаемых полей; guard-скан всех полей чист.
+
+**Apply mechanics:** новый файл записан в references + обе bin-директории (pre-state check: файл отсутствует во всех трёх); hash-verified копирование (sha256 433ca1d5…, 7806 bytes); счётчики 127→128 во всех трёх директориях; three-way byte-identity invariant сохранён.
+
+**Гейты:** coverage числитель 16890→**16901** (+11 точно), знаменатель 23223→**23234** (+11 = новый файл; без dilution — краулер закрыт, все файлы tracked). **Smoke gate точен:** countries=127→**128**, entries 23223→**23234** (+11), errors=**0**; en nominal +11 (17215), series **+0** (9799 — comm нет), metal +11 (16361).
+
+**Закрытие краулера (коммит `e75c71d`, вне файлов этого раунда):** estonia.json = ровно один entry-diff (KM# 64 circulating[3], только +obverse_url, формат не тронут); east_timor (+83)/el_salvador (+2)/england (+212)/eritrea (+1) верифицированы как Commons-схема (0 catalog_numbers, все commons URL, сканы чисты); bin-sync в обе директории (hash-verified), счёт 123→127, полная three-way идентичность всех 127 файлов: ноль расхождений; post-sync smoke countries=127 entries=23223 errors=0. **finland.json revert:** внешнее переформатирование в 11:35:35 (HEAD blob indent=2/LF → WT indent=1/CRLF, git diff 2028/2028; parsed objects identical=True; WT байтово воспроизводимо json.dumps(indent=1)+CRLF) → reverted по прецеденту r90 cyprus (форматный шум не коммитится); refs-копия снова байтово идентична обеим bin-копиям (75766 bytes, sha256 36a171cb…). Краулер закрыт (PID отсутствует, python-процессов нет).
+
+**Отложено (без изменений):** решение по двойному файлу Боснии — за пользователем; армянский bullion-спилловер (p50 KM#196–291) и секция Belgium SCOWC (p196–203) — pending Commons-schema решения; дыры Latvia 4 / Armenia 3 / Ukraine 300 / USA 12 / Germany 15 / Poland 10 («ZàOTY» mojibake) — document-only.
+
+**Следующая секция SCOWC:** GABON (интро L80210; первые чанки — серебряные proof 1000 FRANCS KM#18–22, далее CFA-франки).
 
 
 ## Completed This Round (round 98)
