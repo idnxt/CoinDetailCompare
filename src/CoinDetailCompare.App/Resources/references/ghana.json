@@ -1,0 +1,184 @@
+{
+  "issuer": "ghana",
+  "issuer_ru": "Гана",
+  "issuer_en": "Ghana",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция GHANA (L84435–L84543)"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "10 седи",
+      "nominal_en": "10 cedis",
+      "years": "2003",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 36",
+      "notes": ""
+    },
+    {
+      "nominal": "песева",
+      "nominal_en": "pesewa",
+      "years": "2007",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "metal_en": "Copper Plated Steel",
+      "catalog_numbers": "KM# 37",
+      "notes": ""
+    },
+    {
+      "nominal": "5 песев",
+      "nominal_en": "5 pesewas",
+      "years": "2007",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Clad Steel",
+      "catalog_numbers": "KM# 38",
+      "notes": ""
+    },
+    {
+      "nominal": "10 песев",
+      "nominal_en": "10 pesewas",
+      "years": "2007",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Clad Steel",
+      "catalog_numbers": "KM# 39",
+      "notes": ""
+    },
+    {
+      "nominal": "20 песев",
+      "nominal_en": "20 pesewas",
+      "years": "2007",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Plated Steel",
+      "catalog_numbers": "KM# 40",
+      "notes": ""
+    },
+    {
+      "nominal": "50 песев",
+      "nominal_en": "50 pesewas",
+      "years": "2007",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Plated Steel",
+      "catalog_numbers": "KM# 41",
+      "notes": ""
+    },
+    {
+      "nominal": "седи",
+      "nominal_en": "cedi",
+      "years": "2007",
+      "mints": [],
+      "metal": "биметалл: латунь в центре, никелированная сталь в кольце",
+      "metal_en": "Bi-Metallic Brass center in Nickel Plated Steel ring",
+      "catalog_numbers": "KM# 42",
+      "notes": ""
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "седи",
+      "nominal_en": "cedi",
+      "series": "Birth of Prince George",
+      "series_en": "Birth of Prince George",
+      "years": "2013",
+      "mints": [],
+      "metal": "медно-никелевый сплав, плакированный серебром",
+      "metal_en": "0.000 Silver Plated Copper-Nickel",
+      "catalog_numbers": "KM# 50",
+      "notes": ""
+    },
+    {
+      "nominal": "седи",
+      "nominal_en": "cedi",
+      "series": "Birth of Prince George",
+      "series_en": "Birth of Prince George",
+      "years": "2013",
+      "mints": [],
+      "metal": "медно-никелевый сплав, плакированный серебром",
+      "metal_en": "0.000 Silver Plated Copper-Nickel",
+      "catalog_numbers": "KM# 51",
+      "notes": ""
+    },
+    {
+      "nominal": "5 седи",
+      "nominal_en": "5 cedis",
+      "years": "2013",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 43",
+      "notes": "Тираж 2 000 шт."
+    },
+    {
+      "nominal": "5 седи",
+      "nominal_en": "5 cedis",
+      "years": "2013",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 45",
+      "notes": ""
+    },
+    {
+      "nominal": "5 седи",
+      "nominal_en": "5 cedis",
+      "series": "60th Anniversary - East African Safari Rally",
+      "series_en": "60th Anniversary - East African Safari Rally",
+      "years": "2013",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 47",
+      "notes": ""
+    },
+    {
+      "nominal": "10 седи",
+      "nominal_en": "10 cedis",
+      "series": "60th Anniversary - East African Safari Rally",
+      "series_en": "60th Anniversary - East African Safari Rally",
+      "years": "2013",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.900 Gold",
+      "catalog_numbers": "KM# 48",
+      "notes": ""
+    },
+    {
+      "nominal": "20 седи",
+      "nominal_en": "20 cedis",
+      "years": "2013",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 44",
+      "notes": "Тираж 500 шт."
+    },
+    {
+      "nominal": "20 седи",
+      "nominal_en": "20 cedis",
+      "years": "2013",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 46",
+      "notes": "Тираж 500 шт."
+    },
+    {
+      "nominal": "20 седи",
+      "nominal_en": "20 cedis",
+      "series": "60th Anniversary - East African Safari Rally",
+      "series_en": "60th Anniversary - East African Safari Rally",
+      "years": "2013",
+      "mints": [],
+      "metal": "платина",
+      "metal_en": "0.999 Platinum",
+      "catalog_numbers": "KM# 49",
+      "notes": ""
+    }
+  ],
+  "unstructured_notes": "Секция GHANA каталога SCOWC 2001-Date. START = интро «The Republic of Ghana...» (L84435); END = интро Гибралтара «The British Colony of Gibraltar...» (L84544). Срез lines[84434:84543] = 109 строк; NOISE_RE не удалил НИ ОДНОЙ строки (filtered=109 — секция чистая, нет indd/PAGE/колонтитулов GHANA/GIBRALTAR внутри среза; блуждающий колонтитул «GIBRALTAR 603» (L84434) находится ПЕРЕД началом среза — артефакт класса «GAMBIA, THE 583» (r99/r100), вне среза). Структура: интро + MONETARY SYSTEM («1 Cedi = 100 Pesewas, 1965-2007»; «1 (new) Cedi = 10,000 (old) Cedis, 2007-») + REPUBLIC / DECIMAL COINAGE (KM#36 — единственный выпуск старой эпохи седи, 2003, Gorilla family) + REFORM COINAGE / 2007- (KM#37–42 — оборотная реформа нового седи, все 2007) + памятные выпуски 2013 (KM#50/51 — Silver Plated Copper-Nickel «Birth of Prince George»; KM#43/45 — 5 CEDIS .999 Silver; KM#47/48/49 — «60th Anniversary - East African Safari Rally» Gold/Platinum; KM#44/46 — 20 CEDIS .999 Silver). Маркеров MINT SETS/PROOF SETS/BULLION COINAGE в секции НОЛЬ (diag: все пустые) — отсечение не требовалось. Легенды MINT MARKS нет → mints=[] у всех записей (locked-практика корпуса r95/r96/r99). Извлечение: базовый DATE_LINE_RE (r81) — немецкое расширение r85 не требовалось; date-lines стандарта («2003 — — —...», «2007 ————...», «2013  2,000...»). Строки «2013  IRB —...» (KM#50/51) и «2013  Proof ...» (KM#47/48/49) не матчатся DATE_LINE_RE (нечисловой токен IRB/Proof между годом и тиражом) → dl=0 у этих 5 чанков; YEAR_RE захватывает 2013 → years полны. Классификация по locked-правилу r80/r84 (precious|Subject|Series → comm): circ=7 (KM#36–42 — базаметалльные decimal-выпуски без Subject/Series) / comm=9 (KM#43–51 — драгметаллы и/или Subject); оверрайды не потребовались. РЕМОНТ ДАННЫХ (верифицирован по исходным строкам): (1) KM#36 years — строка «2007-» (L84454) является заголовком секции REFORM COINAGE, но попадает в region чанка KM#36 через YEAR_RE → generic-извлечение даёт years=[2003, 2007]; в исходнике у KM#36 ровно одна date-line «2003 — — — 1.50 2.00 2.50» (L84452) → исправлено на [2003] (монета Gorilla family — выпуск старой эпохи седи 2003 года). (2) KM#50/51 metal — generic METAL_ALT обрывает «Silver Plated Copper-Nickel» до «Silver Plated Copper» (альтернатива без продолжения); исходные строки L84494/L84500 содержат полную структуру «0.000 Silver Plated Copper-Nickel» → исправлено на «0.000 Silver Plated Copper-Nickel» (прецедент r101 Germany — ручной METAL_FIX, верифицированный по исходным строкам). НОМИНАЛЫ (семейства CEDI/PESEWA — новые, прямого корпусного прецедента нет; опора: ru.wikipedia «Ганский седи» + африканский прецедент gambia.json): bare CEDI → «седи»/\"cedi\" (имя существительное ед. ч.; ru.wikipedia: «1 седи», заголовок статьи); N CEDIS → «N седи»/\"N cedis\" (неизменяемое заимствование после числительного; ru.wikipedia: «Банкнота 50 седи», «1, 2, 5, 10, 20, 50, 100 и 200 седи»); bare PESEWA → «песева»/\"pesewa\" (имя дробной единицы ед. ч.; ru.wikipedia: «песева (1⁄100)»; параллель gambia.json bare dalasi «даласи»); N PESEWAS → «N песев»/\"N pesewas\" (родительный мн.; ru.wikipedia: «5 песев», «10 песев», «20 песев», «50 песев»; параллель gambia.json «50 бутутов» — но там иное окончание, опора на ru-источник). АНГЛИЙСКИЕ номиналы — достоверно нижний регистр источника («cedi», «5 cedis», «pesewa», «5 pesewas»; прецедент gambia.json «50 bututs»/\"dalasi\"). МЕТАЛЛЫ: Copper-Nickel → «медно-никелевый сплав (мельхиор)» (generic r77); Copper Plated Steel → «сталь, плакированная медью» (r75/r77); Nickel Clad/Plated Steel → «никелированная сталь» (r75/r77); 0.999 Silver → «серебро», 0.999/0.900 Gold → «золото», 0.999 Platinum → «платина» (generic). Ручные ru-оверрайды (generic-путь теряет квалификаторы; прецеденты корпуса): KM#42 «Bi-Metallic Brass center in Nickel Plated Steel ring» → «биметалл: латунь в центре, никелированная сталь в кольце» (generic даёт «...сталь в кольце»; прецеденты canada/egypt/ethiopia/israel/botswana — полный рендер пластинированной стали); KM#50/51 «0.000 Silver Plated Copper-Nickel» → «медно-никелевый сплав, плакированный серебром» (generic даёт «медь, плакированная серебром» — теряет никель; прямой прецедент benin.json KM#53). Тиражи (r98-эвристика: единственный год + единственная date-line + числовой токен ≠ «—»/«0»): 3 записи — KM#43 «Тираж 2 000 шт.», KM#44/KM#46 «Тираж 500 шт.»; остальные notes='' (токены «—» или dl=0). Артефакты дампа: лигатурный кодпоинт U+00BF («fi» с потерянным пробелом) в Obv/Rev-описаниях — ВНЕ извлекаемых полей (Obv/Rev не хранятся в схеме): KM#41 Rev (слово «figure» отображается повреждённым, L84482), Obv KM#43/44/45/46 (слово «field» отображается повреждённым, L84508/L84530/L84513/L84535); guard-скан всех полей чист; верифицировано: ровно 5 occurrences кодпоинта U+00BF в секции. Итог: 16 записей KM# (circ=7, comm=9), годы 2003–2013."
+}
