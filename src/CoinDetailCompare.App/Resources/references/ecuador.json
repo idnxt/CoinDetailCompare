@@ -1,0 +1,234 @@
+{
+  "issuer": "ecuador",
+  "issuer_ru": "Эквадор",
+  "issuer_en": "Ecuador",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция ECUADOR / REPUBLIC (L65997–L66134)"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "центаво (Un)",
+      "nominal_en": "centavo (Un)",
+      "years": "2003—2004",
+      "mints": [],
+      "metal": "латунь",
+      "metal_en": "Brass",
+      "catalog_numbers": "KM# 104",
+      "notes": ""
+    },
+    {
+      "nominal": "центаво (Un)",
+      "nominal_en": "centavo (Un)",
+      "years": "2003",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "metal_en": "Copper Plated Steel",
+      "catalog_numbers": "KM# 104a",
+      "notes": ""
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "5 центаво (Cinco)",
+      "nominal_en": "5 centavos (Cinco)",
+      "series": "Juan Montalvo",
+      "series_en": "Juan Montalvo",
+      "years": "2003",
+      "mints": [],
+      "metal": "сталь",
+      "metal_en": "Steel",
+      "catalog_numbers": "KM# 105",
+      "notes": ""
+    },
+    {
+      "nominal": "сукре (Un)",
+      "nominal_en": "sucre (Un)",
+      "series": "Homage to Jefferson Pérez Quezada",
+      "series_en": "Homage to Jefferson Pérez Quezada",
+      "years": "2006",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.900 Gold",
+      "catalog_numbers": "KM# 115",
+      "notes": ""
+    },
+    {
+      "nominal": "сукре (Un)",
+      "nominal_en": "sucre (Un)",
+      "series": "World Cup Soccer",
+      "series_en": "World Cup Soccer",
+      "years": "2006",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 118",
+      "notes": "Тираж 25 000 шт."
+    },
+    {
+      "nominal": "сукре (Un)",
+      "nominal_en": "sucre (Un)",
+      "years": "2007",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 119",
+      "notes": ""
+    },
+    {
+      "nominal": "сукре (Un)",
+      "nominal_en": "sucre (Un)",
+      "series": "450th Anniversary - Founding of Cuenca",
+      "series_en": "450th Anniversary - Founding of Cuenca",
+      "years": "2007",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 121",
+      "notes": "Тираж 1 000 шт."
+    },
+    {
+      "nominal": "сукре (Un)",
+      "nominal_en": "sucre (Un)",
+      "series": "Independence 200th Anniversary",
+      "series_en": "Independence 200th Anniversary",
+      "years": "2009",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 116",
+      "notes": "Тираж 200 шт."
+    },
+    {
+      "nominal": "сукре (Un)",
+      "nominal_en": "sucre (Un)",
+      "series": "Massacre, 200th Anniversary",
+      "series_en": "Massacre, 200th Anniversary",
+      "years": "2010",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 117",
+      "notes": ""
+    },
+    {
+      "nominal": "сукре (Un)",
+      "nominal_en": "sucre (Un)",
+      "series": "200th Anniversary - Independence Movement",
+      "series_en": "200th Anniversary - Independence Movement",
+      "years": "2011",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 122",
+      "notes": "Тираж 125 шт."
+    },
+    {
+      "nominal": "сукре (Un)",
+      "nominal_en": "sucre (Un)",
+      "series": "200th Anniversary - Independence Movement",
+      "series_en": "200th Anniversary - Independence Movement",
+      "years": "2011",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 123",
+      "notes": ""
+    },
+    {
+      "nominal": "сукре (Un)",
+      "nominal_en": "sucre (Un)",
+      "series": "200th Anniversary - Independence Movement",
+      "series_en": "200th Anniversary - Independence Movement",
+      "years": "2012",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 124",
+      "notes": "Тираж 120 шт."
+    },
+    {
+      "nominal": "сукре (Un)",
+      "nominal_en": "sucre (Un)",
+      "series": "FIFA",
+      "series_en": "FIFA",
+      "years": "2014",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 125",
+      "notes": "Тираж 10 000 шт."
+    },
+    {
+      "nominal": "сукре (Un)",
+      "nominal_en": "sucre (Un)",
+      "series": "FIFA",
+      "series_en": "FIFA",
+      "years": "2014",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 126",
+      "notes": "Тираж 500 шт."
+    },
+    {
+      "nominal": "сукре (Un)",
+      "nominal_en": "sucre (Un)",
+      "series": "Ibero- American series",
+      "series_en": "Ibero- American series",
+      "years": "2015",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 127",
+      "notes": ""
+    },
+    {
+      "nominal": "25000 сукре",
+      "nominal_en": "25000 sucres",
+      "series": "IBERO-AMERICA Series",
+      "series_en": "IBERO-AMERICA Series",
+      "years": "2002",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 112",
+      "notes": ""
+    },
+    {
+      "nominal": "25000 сукре",
+      "nominal_en": "25000 sucres",
+      "years": "2004",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 113",
+      "notes": "Тираж 1 000 шт."
+    },
+    {
+      "nominal": "25000 сукре",
+      "nominal_en": "25000 sucres",
+      "series": "IBERO- AMERICAN series",
+      "series_en": "IBERO- AMERICAN series",
+      "years": "2005",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 120",
+      "notes": "Тираж 12 000 шт."
+    },
+    {
+      "nominal": "25000 сукре",
+      "nominal_en": "25000 sucres",
+      "series": "2006 World Cup Soccer",
+      "series_en": "2006 World Cup Soccer",
+      "years": "2006",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 114",
+      "notes": ""
+    }
+  ],
+  "unstructured_notes": "Секция ECUADOR (REPUBLIC / REFORM COINAGE) каталога SCOWC 2001-Date (printed pages ~485–486). START = интро «The Republic of Ecuador, located astride the equator...» (L65997); END = интро Египта «The Arab Republic of Egypt, located on the northeastern...» (L66135) — ВАЖНО: первичный зонд, искавший строку, начинающуюся с «Egypt», нашёл idx 66137 (середина интро Египта) — НЕВЕРНО; корректный END = начало абзаца-интро Египта L66135. Срез lines[65996:66134] = 138 строк; после NOISE_RE-фильтра — 135 (noise 3: indd L66132, PAGE 487 L66133, бегущий колонтитул «486 EGYPT» L66134). Структура: интро + REPUBLIC (L66004) + REFORM COINAGE (L66005) + «100 Centavos = 1 Dollar» (L66006); легенды MINT MARKS нет, маркеров дворов нет → mints=[] у всех записей. 19 монет KM#104–KM#127 (включая суффикс 104a): circulating=2, commemorative=17 по locked правилу r80 (precious|Subject|Series → comm). Circulating: KM#104 (Brass) и KM#104a (Copper Plated Steel) — базовые металлы без тематических полей. Comm: 15 записей с Subject + KM#119/KM#113 (серебро без Subject → comm по precious-полю, ключ series отсутствует). Полей Series в секции НОЛЬ (проверено вручную) → тема только из Subject. Порядок каталога немонотонен по номерам KM (…127, 112, 113, 120, 114) — сохранён verbatim. ДЕНОМЫ со скобочными пометками: «(Un)»/«(Cinco)» сохранены verbatim (прецедент canada.json «1 доллар (Луи)»); значение пометок в секции не поясняется — интерпретация не вводилась (discard-unverified-data policy). «25000 SUCRES» → «25000 сукре» (без разделителя тысяч, faithful; сукре несклоняемо — новая конвенция, прецедента нет). Тиражи: 9 числовых notes (KM#118 25,000; KM#121 1,000; KM#116 200; KM#122 125; KM#124 120; KM#125 10,000; KM#126 500; KM#113 1,000; KM#120 12,000). Аномалия KM#123: date-line «2011  Proof, rare 25 — — — — —» — слово «Proof» ломает DATE_LINE_RE → dl==0 (прецедент r86 KM#41); год 2011 захвачен YEAR_RE; notes='' по конвенции r80 dl!=1; пометка «rare 25» не фиксируется. KM#114: «ND(2006)» → год 2006 через ND-префикс YEAR_RE (расширение r86, теперь в дефолте). Subject с артефактами переноса строк: «Ibero- American series» (KM#127) и «IBERO- AMERICAN series» (KM#120) сохранены verbatim (устоявшийся прецедент cuba/brazil/china/belarus/liberia — конвенция НЕ сшивает дефисный перенос). Subject KM#115 содержит U+00E9 «Pérez» (легитимный латинский символ, verbatim). Артефакты: U+00BF ×1 в Rev-легенде KM#115 (кодтовая точка U+00BF перед пробелом + «gure» — ломаная лигатура «fi», НЕ извлекается); «Pacifi c» (L65998) и «world’s» (U+2019, L66002) в интро — не извлекаются. Металлы: Brass → «латунь»; Copper Plated Steel → «сталь, плакированная медью» (r77 ветка); Steel → «сталь»; пробы .900/.925/.999 stripped в ru («золото»/«серебро»), faithful в en. Годы: min=2002 max=2015, пустых нет; KM#104 — consecutive range «2003—2004» (em-dash, конвенция r77 format_years)."
+}

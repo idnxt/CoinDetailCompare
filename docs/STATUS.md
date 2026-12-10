@@ -1,8 +1,8 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-10  
-**Round:** EAST TIMOR / TIMOR-LESTE (new-country build timor_leste.json: 7 записей KM# — ЗАВЕРШЕНО) → покрытие **15400/21414 (71%)**, 116 стран, integrity 0
-**Статус сессии:** Round 89 завершён (**EAST TIMOR / TIMOR-LESTE**, new-country build timor_leste.json: +7 записей — circulating=7, commemorative=0; секция обнаружена в раунде 88 между ECS и Эквадором) → 15400/21414 (71%), 116 стран, integrity 0. Следующая секция SCOWC — **ECUADOR** (L65997). Полная запись раунда — в секции «Completed This Round (round 89)» ниже.
+**Round:** ECUADOR (new-country build ecuador.json: 19 записей KM# — ЗАВЕРШЕНО) → покрытие **15419/21438 (71%)**, 118 файлов references, integrity 0
+**Статус сессии:** Round 90 завершён (**ECUADOR**, new-country build ecuador.json: +19 записей — circulating=2 + commemorative=17; деномы со скобочными пометками «(Un)»/«(Cinco)» verbatim) → 15419/21438 (71%), 118 файлов references, integrity 0. Следующая секция SCOWC — **EGYPT** (интро L66135). Полная запись раунда — в секции «Completed This Round (round 90)» ниже.
 
 
 ## Overnight changes (Commons crawler, committed `0d30d57`)
@@ -16,6 +16,42 @@
 - Ещё 5 файлов с обновлёнными метками (austria/argentina/abkhazia/albania/andorra) байтово идентичны HEAD под нормализацией git — действий не требуют.
 
 
+
+## Completed This Round (round 90)
+
+### ✅ Round 90: ECUADOR (new-country build ecuador.json, +19 записей) → **15419/21438 (71%)**, 118 файлов references, integrity 0
+
+**Открытие:** после Восточного Тимора по обходу — **ECUADOR**. ecuador.json НЕ существовал (проверено до билда: glob *ecuador* → пусто) → new-country build по шаблону _r89_build.py.
+
+**ВАЖНО — граница секции (ловушка зонда):** END = интро Египта «The Arab Republic of Egypt, located on the northeastern...» (L66135, idx 66134). Первичный зонд, искавший строку, начинающуюся с «Egypt», нашёл idx 66137 (середина интро Египта — L66138 «Egypt is an almost rainless expanse...») — НЕВЕРНО (захватил бы 3 строки чужого интро). Исправлено: END = начало абзаца-интро. Срез lines[65996:66134] = 138 строк; после NOISE_RE-фильтра — 135 (noise ровно 3: indd L66132, PAGE 487 L66133, бегущий колонтитул «486 EGYPT» L66134).
+
+**Секция ECUADOR:** START = интро «The Republic of Ecuador, located astride the equator...» (L65997); структура: интро + REPUBLIC (L66004) + REFORM COINAGE (L66005) + «100 Centavos = 1 Dollar» (L66006). Легенды MINT MARKS нет, маркеров дворов нет → mints=[] у всех записей.
+
+**Инвентарь чанков:** 19 монет KM#104–KM#127 (включая суффикс **104a**). Деномы: CENTAVO (Un) ×2, 5 CENTAVOS (Cinco) ×1, SUCRE (Un) ×12, 25000 SUCRES ×4. Металлы: Brass ×1, Copper Plated Steel ×1, Steel ×1, 0.900 Gold ×1, 0.999 Gold ×3, 0.999 Silver ×4, 0.925 Silver ×8. Годы: min=2002 max=2015, пустых нет. Порядок каталога немонотонен по номерам KM (…127, 112, 113, 120, 114) — сохранён verbatim.
+
+**Решение по классификации (правило r80, locked в r84–r89):** precious | Subject | Series → comm. Результат — **circ=2 / comm=17**. Circulating: KM#104 (Brass) и KM#104a (Copper Plated Steel) — базовые металлы без тематических полей. Comm: 15 записей с Subject («Juan Montalvo», «Homage to Jefferson Pérez Quezada», «World Cup Soccer», «450th Anniversary - Founding of Cuenca», «Independence 200th Anniversary», «Massacre, 200th Anniversary», «200th Anniversary - Independence Movement» ×3, «FIFA» ×2, «Ibero- American series», «IBERO-AMERICA Series», «IBERO- AMERICAN series», «2006 World Cup Soccer») + KM#119/KM#113 (серебро без Subject → comm по precious-полю locked правила; ключ series отсутствует). Полей Series в секции НОЛЬ (проверено вручную) → тема только из Subject.
+
+**Деномы со скобочными пометками:** «(Un)»/«(Cinco)» сохранены **verbatim** (прецедент canada.json «1 доллар (Луи)»); значение пометок в секции не поясняется — интерпретация НЕ вводилась (discard-unverified-data policy). Конвенция цент/сукре: CENTAVO → «центаво», N CENTAVOS → «N центаво» (несклоняемо, bolivia/brazil прецедент); SUCRE → «сукре» (новая конвенция, прецедента нет — стандартный ru термин, несклоняемо); 25000 SUCRES → «25000 сукре» (без разделителя тысяч, faithful). En faithful: «centavo (Un)», «5 centavos (Cinco)», «sucre (Un)», «25000 sucres». Баг билдера пойман asserts-ами: .upper() в d_disp верхний регистр применял и к пометкам («(UN)») — убран; regex en «sures» → «sucres» (опечатка пропущена «c») — исправлено.
+
+**Date-lines / тиражи:** 9 числовых notes: KM#118 «Тираж 25 000 шт.», KM#121 «Тираж 1 000 шт.», KM#116 «Тираж 200 шт.», KM#122 «Тираж 125 шт.», KM#124 «Тираж 120 шт.», KM#125 «Тираж 10 000 шт.», KM#126 «Тираж 500 шт.», KM#113 «Тираж 1 000 шт.», KM#120 «Тираж 12 000 шт.». Аномалия KM#123: date-line «2011  Proof, rare 25 — — — — —» — слово «Proof» ломает DATE_LINE_RE → dl==0 (прецедент r86 KM#41); год 2011 захвачен YEAR_RE; notes='' по конвенции r80 dl!=1; пометка «rare 25» не фиксируется. KM#114: «ND(2006)» → год 2006 через ND-префикс YEAR_RE (расширение r86, теперь в дефолте). Маркеров дворов нет → mints=[] у всех 19 записей.
+
+**Subject с артефактами переноса строк:** «Ibero- American series» (KM#127) и «IBERO- AMERICAN series» (KM#120) сохранены **verbatim** — устоявшийся прецедент cuba/brazil/china/belarus/liberia/cookislands/czech/kazakhstan (конвенция НЕ сшивает дефисный перенос; проверено grep по references до билда). Subject KM#115 содержит U+00E9 «Pérez» (легитимный латинский символ, verbatim — file-скан подтвердил 2 вхождения = series + series_en).
+
+**Артефакты:** U+00BF ×1 в Rev-легенде KM#115 (кодтовая точка U+00BF перед пробелом + «gure» — ломаная лигатура «fi», НЕ извлекается); «Pacifi c» (L65998, ASCII пробельный артефакт) и «world’s» (U+2019, L66002) в интро — не извлекаются. Файл-скан: numista=0, CJK=0, Bengali=0, U+00C0/BF/FB01=0 (скан чист с первого прогона после правки билдера).
+
+**Металлы:** r77 base: Brass → «латунь»; Copper Plated Steel → «сталь, плакированная медью» (r77 ветка); Steel → «сталь»; пробы .900/.925/.999 stripped в ru («золото»/«серебро»), faithful в en. En metal верbatim-регистр источника.
+
+**Результат билда:** `_r90_extract.py` + `_r90_build.py` (все asserts прошли; таблица 19 записей верифицирована визуально по сырым чанкам). New-file guard прошёл. Файл `ecuador.json`: issuer ecuador / Эквадор / Ecuador; **circulating=2, commemorative=17**; верхнеуровневая схема по прецеденту timor_leste.json. Re-parse OK. Базовые regex suffice (расширений не потребовалось).
+
+**Гейты:**
+- Coverage recount: гейт раунда (до появления colonial_america.json) — **15419/21433 = 71%**, integrity 0, 117 файлов; после гейта краулер добавил новый файл colonial_america.json (+5 записей Commons-схемы без catalog_numbers) → покрытие на момент коммита — **15419/21438 = 71%**, 118 файлов references. Знаменатель также включает +1 запись ancient_rome.json (краулер, не закоммичена; верифицируется отдельно).
+- Валидация файла: numista=0, CJK=0, Bengali=0, U+00C0/BF/FB01=0, empty required fields=0, dupes=0, key-order drift=0; U+00E9 ×2 (series + series_en KM#115 — легитимно).
+- Bin-копии: оба refs dirs обновлены 116→117 файлов — скопирован ТОЛЬКО файл раунда (ancient_rome в bin остаётся старой версии → smoke entries атрибутирован чистно).
+- xaml-smoke: `ReferenceWindow OK countries=117 entries=21432 errors=0 en: nominal=15733 (+19) series=8759 (+15 = 15 записей с темой) metal=14879 (+19)`, exit=0. Дельты точны по расчёту (entries=21413+19; ancient_rome +1 краулера в bin не попал — атрибуция чистая).
+
+**Commons-краулер:** единственный экземпляр, мягкий режим (CRAWL_WORKERS=1, MIN_GAP=4.00), python PID 18956 (pwsh-обёртка 18656), лог tools/refcrawl/crawl_r86_log.txt (пуст — stdout block-buffered). Состояние references на момент коммита раунда: (1) ancient_rome.json +1 запись Commons-схемы (nominal «1999.17 med», years 1999, reverse_url — валидна, НЕ закоммичена); (2) colonial_america.json НОВЫЙ файл краулера: issuer «U.S. Colonial Period», 5 circulating-записей Commons-схемы (nominal/obverse_url/reverse_url/years), notes — валидная кириллица (U+0410–U+044F + U+2014; CJK/Bengali/mojibake-range = 0; кракозябры в PowerShell-выводе были артефактом ANSI-чтения UTF-8, не данных) — НЕ закоммичен, верифицируется отдельно (прецедент 0d30d57); (3) croatia.json перезаписан краулером formatting-only (LF→CRLF + отступы; JSON семантически идентичен HEAD — проверено сравнением parsed-объектов) → ОТКАЧЕН через git checkout (форматирование-шум в историю не тащим).
+
+**Бэклог (обновлён):** после Эквадора в порядке обхода — **EGYPT** (интро L66135 «The Arab Republic of Egypt...»), затем EQUATORIAL GUINEA (L66770). SHAWNEE TRIBAL NATION (L174394) — позже по обходу, племенная политика r80. Belgium SCOWC-секция + Armenian bullion spillover — отложены (Commons-схема, решение pending). Latvia 4 / Armenia 3 commem gaps; Ukraine 300 / USA 12 circulating / Germany 15 / Poland 10 (mojibake) — document-only. Bosnia dual-file flag (reference + Commons-схема) — решение за пользователем, пересечений нет.
 
 ## Completed This Round (round 89)
 
