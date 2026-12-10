@@ -1,0 +1,84 @@
+{
+  "issuer": "ethiopia",
+  "issuer_ru": "Федеративная Демократическая Республика Эфиопия",
+  "issuer_en": "Ethiopia",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция ETHIOPIA (L67115–L67195)"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "5 центов",
+      "nominal_en": "5 cents",
+      "years": "2004, 2006, 2007, 2008, 2012",
+      "mints": [],
+      "metal": "латунированная сталь",
+      "metal_en": "Brass Plated Steel",
+      "catalog_numbers": "KM# 44.3",
+      "notes": ""
+    },
+    {
+      "nominal": "10 центов",
+      "nominal_en": "10 cents",
+      "years": "2004, 2005, 2006, 2008, 2012",
+      "mints": [],
+      "metal": "латунированная сталь",
+      "metal_en": "Brass Plated Steel",
+      "catalog_numbers": "KM# 45.3",
+      "notes": ""
+    },
+    {
+      "nominal": "25 центов",
+      "nominal_en": "25 cents",
+      "years": "2004, 2005, 2008, 2012",
+      "mints": [],
+      "metal": "сталь, плакированная мельхиором",
+      "metal_en": "Copper-Nickel Plated Steel",
+      "catalog_numbers": "KM# 46.3",
+      "notes": ""
+    },
+    {
+      "nominal": "50 центов",
+      "nominal_en": "50 cents",
+      "years": "2004, 2005, 2008, 2012",
+      "mints": [],
+      "metal": "сталь, плакированная мельхиором",
+      "metal_en": "Copper-Nickel Plated Steel",
+      "catalog_numbers": "KM# 47.2",
+      "notes": ""
+    },
+    {
+      "nominal": "быр",
+      "nominal_en": "birr",
+      "years": "2010",
+      "mints": [],
+      "metal": "биметалл: латунированная сталь в центре, никелированная сталь в кольце",
+      "metal_en": "Bi-Metallic Brass Plated Steel center in Nickel Plated Steel ring",
+      "catalog_numbers": "KM# 78",
+      "notes": "Тираж 416 000 000 шт."
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "20 быров",
+      "nominal_en": "20 birr",
+      "years": "2007",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.900 Silver",
+      "catalog_numbers": "KM# 76",
+      "notes": ""
+    },
+    {
+      "nominal": "600 быров",
+      "nominal_en": "600 birr",
+      "years": "2007",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "Gold",
+      "catalog_numbers": "KM# 77",
+      "notes": ""
+    }
+  ],
+  "unstructured_notes": "Секция ETHIOPIA каталога SCOWC 2001-Date. START = интро Эфиопии (L67115) — «The People’s Federal Republic of Ethiopia (formerly the Peoples Democratic Republic and the Empire of Ethiopia)...» (апостроф U+2019 в слове People’s); END = интро Фолклендских островов «The Colony of the Falkland Islands and Dependencies,...» (L67196). Срез lines[67114:67195] = 81 строк; NOISE_RE-фильтр не удалил НИ ОДНОЙ строки (filtered=81 — секция чистая, нет indd/PAGE/колонтитулов ETHIOPIA/FALKLAND). Структура: интро + DATING/EXAMPLE (эфиопская Era-календарь, L67125–67134) + «PEOPLES DEMOCRATIC REPUBLIC» (L67135–67136) + DECIMAL COINAGE («100 Santeems (Cents) = 1 Birr (Dollar)», L67137–67139) + STANDARD-монеты CENTS (KM#44.3/45.3/46.3/47.2) + «FEDERAL DEMOCRATIC REPUBLIC» (L67178–67179) + BIRR/памятные (KM#78/76/77). Легенды MINT MARKS нет, маркеров дворов в date-lines нет → mints=[] у всех записей.\nКЛЮЧЕВАЯ ОСОБЕННОСТЬ — датирование Ethiopian Era (E.E.): все 21 date-line имеют формат «EE<год> (<AD-год>)» (напр. EE1996 (2004)). Дефолтный YEAR_RE НЕ работает (строка начинается с «EE», не с цифр) → кастомный EE_LINE_RE захватывает AD-год из скобок (эфиопский год отброшен как не-AD). DATE_LINE_RE частично работает для числовых тиражей (AD-год preceded by «(», lookbehind OK), но ломается на «Est.»-строках KM#76/77 («Est.» между годом и тиражом → dl==0). Единый кастомный парсер EE_LINE_RE извлёк годы И тиражи для всех 7 чанков.\nИнвентарь: 7 монет KM#44.3–KM#77 (немонотонный порядок: 44.3/45.3/46.3/47.2 → 78 → 76 → 77 — сохранён verbatim). Классификация (r80 rule locked): precious|Subject|Series → comm. Результат circ=5 / comm=2. Circ: KM#44.3/45.3 (Brass Plated Steel), KM#46.3/47.2 (Copper-Nickel Plated Steel), KM#78 (Bi-Metallic Brass Plated Steel center in Nickel Plated Steel ring — базовые металлы, не precious). Comm: KM#76 (0.900 Silver), KM#77 (Gold) — драгметаллы. Полей Subject/Series в секции НОЛЬ → все записи без series (8-ключевой порядок nominal/nominal_en/years/mints/metal/metal_en/catalog_numbers/notes).\nДеном-конвенции: N CENTS → «N центов»/«N cents» (род. мн.; faithful к источнику CENTS — НЕ «сантимов»: ru.wikipedia «Эфиопский быр» использует «сантимов», но SCOWC source-word = CENTS; выбор «центов» подтверждён русскими нумизматическими источниками calc.ru/gcoins.net/lubercoin/monetnik.ru для этих же монет — разрешённый tiebreaker). Bare BIRR → «быр»/«birr» (r77 bare-FRANC прецедент). N BIRR → «N быров»/«N birr» (род. мн.; «20 быров» подтверждено ru.wikipedia «банкноты... 10, 50, 100 и 200 быров» + gcoins.net). En faithful lowercase (написание источника).\nМеталлы (r77 ru_metal/en_metal): Brass Plated Steel → «латунированная сталь» (r75/r77 прецедент); Copper-Nickel Plated Steel → «сталь, плакированная мельхиором» (НОВАЯ конвенция — прецедента в корпусе НЕТ; паттерн «сталь, плакированная X-ом» по аналогии с «сталь, плакированная медью/бронзой»; мельхиор = house-term для copper-nickel); Bi-Metallic Brass Plated Steel center in Nickel Plated Steel ring → «биметалл: латунированная сталь в центре, никелированная сталь в кольце» (ТОЧНЫЙ прецедент egypt.json KM#940a/1001); 0.900 Silver → «серебро», Gold → «золото» (чистота удаляется в ru, сохраняется в metal_en; oz ASW отброшен).\nОЦЕНОЧНЫЕ тиражи «Est.»: KM#76 «Est. 50000» (2007), KM#77 «Est. 1000» (2007) — каталог помечает как оценочные; по устоявшейся конвенции (прецеденты congo_republic KM#67, colombia KM#301, east_caribbean_states A88/B88/KM#88-90: «новая конвенция оценка не вводилась») → notes='' у обеих, значения задокументированы здесь, но НЕ фиксируются как Тираж-notes. Единственный числовой тираж: KM#78 «416,000,000» (2010) → «Тираж 416 000 000 шт.» (circulating-монета с числовым тиражом — прецедент r93 estonia KM#44). Годы: min=2004 max=2012; у CENTS-монет неполные наборы годов (разрывы) → format_years перечисляет все годы через запятую.\nАртефакты/апострофы: в секции U+00BF ×1 (ломаная лигатура «fi» — слово figure искажено в Rev-описании KM#44.3, НЕ извлекается), U+2019 ×2 (интро People’s / Africa’s — НЕ извлекаются в поля). File-скан записанного ethiopia.json: U+00C0/U+00BF/U+FB01 = 0 во всех полях записей; CJK/Bengali=0; в sources только SCOWC-дамп (внешние каталоги-источники не использовались).\nIssuer: SCOWC интро «The People’s Federal Republic of Ethiopia» — вариантная формулировка; официальное название (конституция 1995, секция-заголовок «FEDERAL DEMOCRATIC REPUBLIC») → issuer_ru = «Федеративная Демократическая Республика Эфиопия», issuer_en = «Ethiopia» (r91 convention: official full name / common short form)."
+}

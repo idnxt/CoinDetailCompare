@@ -1,8 +1,8 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-10  
-**Round:** ESTONIA (additive merge SCOWC в существующий estonia.json: +29 записей — circulating 8→13, commemorative 13→37, catalog_numbers 9→38) → числитель **15548** (+29), покрытие working-tree **15548/21666 (71%)** [знаменатель включает untracked east_timor.json краулера +83 image-only, pending verification; без него 15548/21583 = 72%], 121 файлов references (+1 untracked), integrity 0
-**Статус сессии:** Round 93 завершён (**ESTONIA** — additive merge SCOWC-данных в СУЩЕСТВУЮЩИЙ estonia.json, построенный в ранних раундах из ru.wikipedia/OpenNumismat; +29 записей: крон-эра circulating KM#22/23a/24/35/44 + commemorative KM#38–56 и KM#69/71–75). Ключевое открытие: estonia.json НЕ был «новой страной» — файл уже существовал (евро-фокус), план раунда уточнён пользователем как additive merge. Аномалия KM#41/45 («Proof-like» + U+00C0 между годом и тиражом) — тиражи захвачены кастомно. Краулер-интерференция: east_timor.json (Commons-schema, untracked, pending verification). Следующая секция SCOWC — **ETHIOPIA** (интро L67115). Полная запись раунда — в секции «Completed This Round (round 93)» ниже.
+**Round:** ETHIOPIA (new-country build ethiopia.json из SCOWC: +7 записей KM# — circulating=5 + commemorative=2) → числитель **15555** (+7), покрытие working-tree **15555/21673 (71%)** [знаменатель включает untracked east_timor.json краулера +83 image-only, pending verification; без него 15555/21590 = 72%], 122 файлов references (+1 untracked east_timor), integrity 0
+**Статус сессии:** Round 94 завершён (**ETHIOPIA** — new-country build ethiopia.json из SCOWC: +7 записей, circulating=5 [KM#44.3/45.3/46.3/47.2 CENTS + KM#78 BIRR] + commemorative=2 [KM#76 0.900 Silver, KM#77 Gold]). Проверка до билда (урок Эстонии r93): ethiopia.json НЕ существует → настоящая new-country build. Ключевая особенность — датирование Ethiopian Era (E.E.): все 21 date-lines «EE<год> (<AD>)» → кастомный EE_LINE_RE захватывает AD-год из скобок (дефолтный YEAR_RE не работает, строка начинается с «EE»). Оценочные тиражи «Est.» (KM#76 50000, KM#77 1000) → notes='' по конвенции congo/colombia/east_caribbean. Новая метал-конвенция Copper-Nickel Plated Steel → «сталь, плакированная мельхиором». Краулер-интерференция: east_timor.json (Commons-schema, untracked, pending verification). Следующая секция SCOWC — **FALKLAND ISLANDS** (интро L67196). Полная запись раунда — в секции «Completed This Round (round 94)» ниже.
 
 
 ## Overnight changes (Commons crawler, committed `0d30d57`)
@@ -15,6 +15,45 @@
 - **Флаги**: у Боснии теперь ДВА файла (bosnia_herzegovina.json reference-схема + bosnia_and_herzegovina.json Commons-схема, пересечения catalog_numbers нет) — решение о слиянии/переименовании за пользователем. URL-спотчек: 3/4 = 200, один 429 (временный rate-limit commons).
 - Ещё 5 файлов с обновлёнными метками (austria/argentina/abkhazia/albania/andorra) байтово идентичны HEAD под нормализацией git — действий не требуют.
 
+
+
+## Completed This Round (round 94)
+
+### ✅ Round 94: ETHIOPIA (new-country build ethiopia.json из SCOWC, +7 записей: circ=5 + comm=2) → числитель 15555 (+7), working-tree покрытие 15555/21673 (71%), integrity 0
+
+**Проверка до билда (урок Эстонии r93):** премиса «ETHIOPIA = new-country build» ПРОВЕРЕНА — glob по references/*ethiopia*.json не нашёл файла → ethiopia.json действительно НОВЫЙ (в отличие от Эстонии, где файл уже существовал). Чистый билд как r90–r92 (без merge-сложности).
+
+**Секция ETHIOPIA SCOWC:** START = интро «The People’s Federal Republic of Ethiopia (formerly the Peoples Democratic Republic and the Empire of Ethiopia)...» (L67115, апостроф U+2019 в «People’s»); END = интро Фолклендских островов «The Colony of the Falkland Islands and Dependencies,...» (L67196). Срез lines[67114:67195] = 81 строк; NOISE_RE-фильтр не удалил НИ ОДНОЙ строки (filtered=81 — секция чистая, нет indd/PAGE/колонтитулов ETHIOPIA/FALKLAND). Структура: интро + DATING/EXAMPLE (эфиопская Era-календарь, L67125–67134) + «PEOPLES DEMOCRATIC REPUBLIC» (L67135–67136) + DECIMAL COINAGE («100 Santeems (Cents) = 1 Birr (Dollar)», L67137–67139) + STANDARD-монеты CENTS (KM#44.3/45.3/46.3/47.2) + «FEDERAL DEMOCRATIC REPUBLIC» (L67178–67179) + BIRR/памятные (KM#78/76/77). Легенды MINT MARKS нет, маркеров дворов нет → mints=[] у всех записей.
+
+**КЛЮЧЕВАЯ ОСОБЕННОСТЬ — датирование Ethiopian Era (E.E.):** все 21 date-line имеют формат «EE<год> (<AD-год>)» (напр. «EE1996 (2004)»; эфиопский календарь commenced на 7 лет 8 месяцев позже AD, см. DATING/EXAMPLE L67125–67134). Дефолтный YEAR_RE НЕ работает (строка начинается с «EE», не с цифр — ^[ \t]* затем требует (19|20)\d{2}, встречает «E») → кастомный EE_LINE_RE `^\s*EE(\d{4})\s+\((\d{4})\)\s+(.*)$` захватывает AD-год из скобок (эфиопский год отброшен как не-AD). DATE_LINE_RE частично работает для числовых тиражей (AD-год preceded by «(», lookbehind OK), но ломается на «Est.»-строках KM#76/77 («Est.» между годом и тиражом → dl==0). Единый кастомный парсер EE_LINE_RE извлёк годы И тиражи для всех 7 чанков.
+
+**Инвентарь чанков:** 7 KM#-чанков (немонотонный порядок: KM#44.3/45.3/46.3/47.2 → KM#78 → KM#76 → KM#77 — сохранён verbatim). Классификация (r80 rule locked): precious|Subject|Series → comm. Результат circ=5 / comm=2. Circ: KM#44.3/45.3 (Brass Plated Steel), KM#46.3/47.2 (Copper-Nickel Plated Steel), KM#78 (Bi-Metallic Brass Plated Steel center in Nickel Plated Steel ring — базовые металлы, не precious). Comm: KM#76 (0.900 Silver), KM#77 (Gold) — драгметаллы. Полей Subject/Series в секции НОЛЬ → все 7 записей без series (8-ключевой порядок nominal/nominal_en/years/mints/metal/metal_en/catalog_numbers/notes).
+
+**Деном-конвенции (новые, этот раунд — задокументированы в unstructured_notes):** N CENTS → «N центов»/«N cents» (род. мн.; faithful к source-word CENTS — НЕ «сантимов»: ru.wikipedia «Эфиопский быр» использует «сантимов», но SCOWC source = CENTS; выбор «центов» подтверждён русскими нумизматическими источниками calc.ru/gcoins.net/lubercoin/monetnik.ru для этих же монет — разрешённый tiebreaker, websearch). Bare BIRR → «быр»/«birr» (r77 bare-FRANC прецедент). N BIRR → «N быров»/«N birr» (род. мн.; «20 быров» подтверждено ru.wikipedia «банкноты... 10, 50, 100 и 200 быров» + gcoins.net). En faithful lowercase (написание источника SCOWC).
+
+**Металлы (r77 ru_metal/en_metal):** Brass Plated Steel → «латунированная сталь» (r75/r77 прецедент); Copper-Nickel Plated Steel → «сталь, плакированная мельхиором» (НОВАЯ конвенция — прецедента в корпусе НЕТ, grep=0; паттерн «сталь, плакированная X-ом» по аналогии с «сталь, плакированная медью/бронзой»; мельхиор = house-term для copper-nickel); Bi-Metallic Brass Plated Steel center in Nickel Plated Steel ring → «биметалл: латунированная сталь в центре, никелированная сталь в кольце» (ТОЧНЫЙ прецедент egypt.json KM#940a/1001 — кастомный comp_ru сохраняет qualifiers «plated», naive part_ru теряет их); 0.900 Silver → «серебро», Gold → «золото» (чистота удаляется в ru, сохраняется в metal_en; oz ASW отброшен).
+
+**Оценочные тиражи «Est.»:** KM#76 «Est. 50000» (2007), KM#77 «Est. 1000» (2007) — каталог помечает как оценочные; по устоявшейся конвенции (прецеденты congo_republic KM#67, colombia KM#301, east_caribbean_states A88/B88/KM#88-90: «новая конвенция оценка не вводилась») → notes='' у обеих, значения задокументированы в unstructured_notes, но НЕ фиксируются как Тираж-notes. Единственный числовой тираж: KM#78 «416,000,000» (2010) → «Тираж 416 000 000 шт.» (circulating-монета с числовым тиражом — прецедент r93 estonia KM#44).
+
+**Годы:** min=2004 max=2012. У CENTS-монет неполные наборы годов с разрывами (напр. KM#44.3: 2004/2006/2007/2008/2012) → format_years перечисляет все годы через запятую (без range-compression для частичных разрывов). KM#78/76/77 — одиночные годы (2010/2007/2007).
+
+**Артефакты/апострофы:** в секции U+00BF ×1 (ломаная лигатура «fi» — слово figure искажено в Rev-описании KM#44.3, НЕ извлекается в поле), U+2019 ×2 (интро People’s / Africa’s — НЕ извлекаются в поля). File-скан записанного ethiopia.json: U+00C0/U+00BF/U+FB01 = 0 во всём файле; numista=0; CJK/Bengali=0; U+2019 ×5 только в unstructured_notes (цитаты), 0 в полях записей.
+
+**Формат файла (new-country convention):** ethiopia.json = indent=2, ensure_ascii=False, CRLF, trailing CRLF, no BOM — ТОЧНО воспроизводит формат egypt.json (r91) / equatorial_guinea.json (r92) (byte-verified реконструкция). НЕ формат estonia.json (indent=1, merge-исключение). On-disk verify: bytes match, round-trip entries+notes equal.
+
+**Issuer:** SCOWC интро «The People’s Federal Republic of Ethiopia» — вариантная формулировка; официальное название (конституция 1995, секция-заголовок «FEDERAL DEMOCRATIC REPUBLIC») → issuer_ru = «Федеративная Демократическая Республика Эфиопия», issuer_en = «Ethiopia» (r91 convention: official full name / common short form). issuer = slug «ethiopia».
+
+**Краулер-интерференция:** фоновый Commons-краулер (PID 18956, активен) ранее создал untracked east_timor.json (Commons-schema, ~83 записей, dual-file с timor_leste.json); mtime стабилен (не перезаписывается). НЕ коммитится в этом раунде (pending verification при закрытии краулера). Влияет на знаменатель покрытия (+83 denom-only).
+
+**Гейты:**
+- Coverage recount: числитель **15548→15555 (+7, ровно catalog_numbers Эфиопии)**; знаменатель working-tree 21666→21673 (+7 = записи Эфиопии). Ratio 71% (разбавление east_timor +83 denom-only); без east_timor → 15555/21590 = 72% (Эфиопия не регресс). integrity 0.
+- File-scan ethiopia.json (re-read с диска): U+00C0/U+00BF/U+FB01=0 везде, numista=0, CJK/Bengali=0, U+2019 ×5 только в unstructured_notes (0 в полях), refs=7 unique=7, key-order violations=0 (все 8-ключевые), sources=1 (SCOWC), формат CRLF/trailing/no-BOM.
+- Bin-копии: ethiopia.json скопирован в обе refs dirs → счёт **121→122** (файл НОВЫЙ; east_timor НЕ копировался — pending).
+- xaml-smoke: `ReferenceWindow OK countries=122 entries=21590 errors=0 en: nominal=15869 series=8870 metal=15015`, exit=0. Дельты ТОЧНЫ по расчёту: countries +1 (новый файл), entries +7, nominal_en +7 (все 7), series_en +0 (нет series в Эфиопии), metal_en +7 (все 7). Stack-traces «CARD CLOSED at:» — benign headless-WPF shutdown.
+
+**Результат:** `_r94_build.py` (извлечение 7 записей + asserts) + `_r94_apply.py` (unstructured_notes + guard-scan + запись). ethiopia.json: issuer «Федеративная Демократическая Республика Эфиопия»/«Ethiopia», circulating=5, commemorative=2. Re-parse OK.
+
+**Следующие раунды:** FALKLAND ISLANDS (интро L67196). Проверить до билда, существует ли falkland_islands.json (урок Эстонии).
 
 
 ## Completed This Round (round 93)
