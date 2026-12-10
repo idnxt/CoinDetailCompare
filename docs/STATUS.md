@@ -1,8 +1,8 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-10  
-**Round:** GREECE (additive merge из SCOWC 2001-Date → greece.json, +85 записей: circ=5, comm=80) → числитель **17888** (+85), покрытие working-tree **17888/24221 (73.9%)**, 130 tracked файлов references, integrity 0
-**Статус сессии:** Round 105 завершён (**GREECE** — additive merge: greece.json +85 записей (чанки SCOWC), circulating=13 / commemorative=121 (total 134; filled 115); покрытие 17888/24221 = 73.9%). Классификация locked-правилом r80/r84: circ=5 (базаметалл без Subject)/comm=80 (72 themed + 8 precious). Конвенции номиналов classification-aware (circ «€0,N»/«€N,00», comm «N EUR»). Схема themed → series=series_en=английский Subject (прецедент r101). Металлы r77 generic (precious-лексика новая для файла). Исправлены 2 Subject-артефакта U+00BF (KM#261 Kavafis, KM#237 Sofia Vempo) по внешним не-каталожным источникам. Legacy-аномалии (8 дублей, 19 пустых catalog) сохранены. Формат indent=2/CRLF/БЕЗ завершающего переноса. Smoke-gate: countries=130 entries=24221 errors=0; en nominal +85, series +72, metal +85. Следующая секция SCOWC — **GUATEMALA** (интро L95149). Полная запись раунда — в секции «Completed This Round (round 105)» ниже.
+**Round:** GUATEMALA (new-country build из SCOWC 2001-Date → guatemala.json, +13 записей: circ=5, comm=8) → стран **131** (+1), числитель **17901** (+13), покрытие working-tree **17901/24234 (73.9%)**, 131 tracked файлов references, integrity 0
+**Статус сессии:** Round 106 завершён (**GUATEMALA** — new-country build: guatemala.json создан с нуля, +13 записей (circ=5/comm=8), стран 131; покрытие 17901/24234 = 73.9%). Классификация locked-правилом r80/r84: circ=5 (базаметалл без Subject)/comm=8 (6 themed + 2 precious). Конвенции номиналов: центаво несклоняемо «N центаво»/"N centavos" (brazil/bolivia/cuba), пометка «(Un)» verbatim (ecuador), кетсаль «кетсаль»/"quetzal" (ru.wikipedia GTQ, bare main-unit без «1»). Ремонт: «Ibero- American» → «Ibero-American» (KM#291/292/293). U+00BF-артефакты только в Obv/Rev-описаниях (вне схемы), guard чист. Формат indent=2/CRLF/trailing-CRLF. Smoke-gate: countries=131 entries=24234 errors=0; en nominal +13, series +6, metal +13. Следующая секция SCOWC — **GUERNSEY** (интро L95282; guernsey.json существует → additive-merge). Полная запись раунда — в секции «Completed This Round (round 106)» ниже.
 
 
 ## Overnight changes (Commons crawler, committed `0d30d57`)
@@ -15,6 +15,34 @@
 - **Флаги**: у Боснии теперь ДВА файла (bosnia_herzegovina.json reference-схема + bosnia_and_herzegovina.json Commons-схема, пересечения catalog_numbers нет) — решение о слиянии/переименовании за пользователем. URL-спотчек: 3/4 = 200, один 429 (временный rate-limit commons).
 - Ещё 5 файлов с обновлёнными метками (austria/argentina/abkhazia/albania/andorra) байтово идентичны HEAD под нормализацией git — действий не требуют.
 
+
+
+## Completed This Round (round 106)
+
+### ✅ Round 106: GUATEMALA (new-country build из SCOWC 2001-Date → guatemala.json, +13 записей: circ=5, comm=8) → стран **131** (+1), числитель **17901** (+13), покрытие working-tree **17901/24234 (73.9%)**, integrity 0
+
+**Тип раунда — new-country build** (прецеденты r103 GIBRALTAR / r86 ECUADOR): guatemala.json отсутствовал во всех трёх директориях → создан с нуля из SCOWC-секции. Формат: **indent=2, CRLF, завершающий CRLF** (прецедент ecuador/gibraltar/cuba — byte-verified репродукция формулы до записи). Top-level key-порядок как у ecuador/gibraltar: issuer/issuer_ru/issuer_en/sources/catalog_number_structure/circulating/commemorative/unstructured_notes.
+
+**Секция GUATEMALA:** START = интро «The Republic of Guatemala, the northernmost of the...» (L95149); END = интро Гернси «The Bailiwick of Guernsey, a British crown dependency...» (L95282). Срез lines[95148:95281] = 133 строк; NOISE_GT удалил 3 строки (indd/PAGE-маркеры + бегущий колонтитул «662 GUATEMALA») → filtered=130. Извлечение: STRICT_KM_RE + DENMARK_DL_RE → 13 чанков, 13 уникальных refs (0 дублей), каждый ref — ровно 1 raw KM# header line. Структура дампа: интро + MINT MARKS (L — London, Royal Mint) + REPUBLIC + REFORM COINAGE + «100 Centavos = 1 Quetzal».
+
+**Классификация (locked-правило r80/r84):** precious|Subject|Series → comm. Итог circ=5 / comm=8. Circulating — 5 базаметалльных монет без Subject: KM#276.6/277.6 (Copper-Nickel), KM#277.6a (Nickel Plated Steel), KM#283/284 (Nickel-Brass). Commemorative — 8: 6 с Subject (themed) + KM#289/290 (0.925 Silver без Subject → comm по precious-полю, ключ series отсутствует, 8-полевая схема). Themed=6 → все с series/series_en. Полей Series в секции НОЛЬ → тема только из Subject.
+
+**Конвенции номиналов (корпус attested):**
+- «CENTAVO (Un)» → «центаво (Un)»/"centavo (Un)" — пометка «(Un)» сохранена verbatim (прецедент ecuador.json «центаво (Un)»/"centavo (Un)"); интерпретация пометки не вводилась (discard-unverified-data policy, как в ecuador).
+- «N CENTAVOS» → «N центаво»/"N centavos" — центаво несклоняемо (прецедент brazil/bolivia/cuba: «5/10/25/50 центаво», "N centavos").
+- bare «QUETZAL» → «кетсаль»/"quetzal" — ru.wikipedia «Гватемальский кетсаль» (ISO 4217 GTQ); bare main-unit без «1» (прецедент brazil.json «реал», barbados/belize "dollar").
+
+**Схема записей:** circulating и non-themed commemorative — 8-полевой порядок (nominal, nominal_en, years, mints, metal, metal_en, catalog_numbers, notes); themed commemorative — 10-полевой (… series, series_en после nominal_en). Совпадает с ecuador.json (KM#119 — non-themed comm без series; themed — с series/series_en = английский Subject).
+
+**Металлы (r77 generic):** Aluminum → «алюминий»/"Aluminum"; Copper-Nickel → «медно-никелевый сплав (мельхиор)»/"Copper-Nickel"; Nickel Plated Steel → «никелированная сталь»/"Nickel Plated Steel"; Nickel-Brass → «никелевая латунь»/"Nickel-Brass"; 0.925/0.999/0.9999 Silver → «серебро»/<purity> Silver (словарь france.json). METAL_FIX не потребовался — все металлы стандартные.
+
+**Ремонт данных (единственный):** Subject KM#291/292/293 несут артефакт переноса строки «Ibero- American» (пробел после дефиса из-за line-wrap в PDF) → исправлено на «Ibero-American» (стандартное написание сложного термина; единственное occurrence-семейство, верифицировано по контексту «Ibero-American series»). Артефакты кодпоинта U+00BF присутствуют только в Obv/Rev-описаниях (L95184/L95246/L95258) — ВНЕШНЕ извлекаемых полей (не попадают в схему); guard-скан всех строк файла (включая unstructured_notes/sources) чист: артефакты=0, CJK/Bengali=0, запрещённый токен=0.
+
+**Тиражи (r103 inline-эвристика, [2]=mintage-токен):** notes заполнены у 7/13 через fmt_mintage → «Тираж N шт.» (KM#287 4,000; KM#288 11,000; KM#289 6,000; KM#290 3,000; KM#291 2,000; KM#292 10,000; KM#293 12,000). Пустые notes (6): тираж «—» (KM#282/KM#277.6a) или multi-date-line/multi-year чанки (KM#276.6/277.6/283/284). KM#287 «ND(2002)» → год 2002 захвачен YEAR_RE, тираж 4,000 из date-line. Годы 2001–2015; немонотонный порядок KM (…282, 276.6, 277.6, 277.6a, 283, 284, 287–293) сохранён verbatim.
+
+**Гейты:** guatemala.json: 7745 bytes, sha256 cd0cad3a…; round-trip check (parse == file); three-way копии идентичны (references + обе bin-директории, hash-verified); file count 130→131 во всех директориях (+1 новый файл). Coverage recount: числитель 17888→17901 (+13), знаменатель 24221→24234 (+13), покрытие 73.9%; three-way check всех 131 файлов: 0 расхождений. Smoke-gate: countries=131 (+1 GUATEMALA) entries=24234 errors=0, exit=0; en nominal +13 (18215), series +6 (10628 — ровно themed-count), metal +13 (17361).
+
+**Следующая секция SCOWC:** GUERNSEY (интро L95282 «The Bailiwick of Guernsey...»). guernsey.json УЖЕ существует → следующий раунд = additive-merge (как r104/r105), не new-country.
 
 
 ## Completed This Round (round 105)

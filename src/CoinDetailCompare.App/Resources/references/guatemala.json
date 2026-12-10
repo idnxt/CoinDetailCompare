@@ -1,0 +1,156 @@
+{
+  "issuer": "guatemala",
+  "issuer_ru": "Гватемала",
+  "issuer_en": "Guatemala",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция GUATEMALA / REPUBLIC (L95149–L95281)"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "5 центаво",
+      "nominal_en": "5 centavos",
+      "years": "2006, 2008, 2009, 2010",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 276.6",
+      "notes": ""
+    },
+    {
+      "nominal": "10 центаво",
+      "nominal_en": "10 centavos",
+      "years": "2006, 2008, 2009",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 277.6",
+      "notes": ""
+    },
+    {
+      "nominal": "10 центаво",
+      "nominal_en": "10 centavos",
+      "years": "2010",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Plated Steel",
+      "catalog_numbers": "KM# 277.6a",
+      "notes": ""
+    },
+    {
+      "nominal": "50 центаво",
+      "nominal_en": "50 centavos",
+      "years": "2001, 2007",
+      "mints": [],
+      "metal": "никелевая латунь",
+      "metal_en": "Nickel-Brass",
+      "catalog_numbers": "KM# 283",
+      "notes": ""
+    },
+    {
+      "nominal": "кетсаль",
+      "nominal_en": "quetzal",
+      "years": "2001, 2006, 2008, 2011",
+      "mints": [],
+      "metal": "никелевая латунь",
+      "metal_en": "Nickel-Brass",
+      "catalog_numbers": "KM# 284",
+      "notes": ""
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "центаво (Un)",
+      "nominal_en": "centavo (Un)",
+      "series": "Fray Bartolome de las Casas",
+      "series_en": "Fray Bartolome de las Casas",
+      "years": "2007",
+      "mints": [],
+      "metal": "алюминий",
+      "metal_en": "Aluminum",
+      "catalog_numbers": "KM# 282",
+      "notes": ""
+    },
+    {
+      "nominal": "кетсаль",
+      "nominal_en": "quetzal",
+      "series": "Canonization of Brother Pedro Betancourt",
+      "series_en": "Canonization of Brother Pedro Betancourt",
+      "years": "2002",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.9999 Silver",
+      "catalog_numbers": "KM# 287",
+      "notes": "Тираж 4 000 шт."
+    },
+    {
+      "nominal": "кетсаль",
+      "nominal_en": "quetzal",
+      "series": "Discovery of the Americas",
+      "series_en": "Discovery of the Americas",
+      "years": "2002",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 288",
+      "notes": "Тираж 11 000 шт."
+    },
+    {
+      "nominal": "кетсаль",
+      "nominal_en": "quetzal",
+      "years": "2005",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 289",
+      "notes": "Тираж 6 000 шт."
+    },
+    {
+      "nominal": "кетсаль",
+      "nominal_en": "quetzal",
+      "years": "2007",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 290",
+      "notes": "Тираж 3 000 шт."
+    },
+    {
+      "nominal": "кетсаль",
+      "nominal_en": "quetzal",
+      "series": "Ibero-American series",
+      "series_en": "Ibero-American series",
+      "years": "2010",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 291",
+      "notes": "Тираж 2 000 шт."
+    },
+    {
+      "nominal": "кетсаль",
+      "nominal_en": "quetzal",
+      "series": "Ibero-American series - 20th Anniversary",
+      "series_en": "Ibero-American series - 20th Anniversary",
+      "years": "2012",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 292",
+      "notes": "Тираж 10 000 шт."
+    },
+    {
+      "nominal": "кетсаль",
+      "nominal_en": "quetzal",
+      "series": "Ibero-American series - Cultural Roots",
+      "series_en": "Ibero-American series - Cultural Roots",
+      "years": "2015",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 293",
+      "notes": "Тираж 12 000 шт."
+    }
+  ],
+  "unstructured_notes": "Секция GUATEMALA (REPUBLIC / REFORM COINAGE) каталога SCOWC 2001-Date (printed pages ~661–663). START = интро «The Republic of Guatemala, the northernmost of the...» (L95149); END = интро Гернси «The Bailiwick of Guernsey, a British crown dependency...» (L95282). Срез lines[95148:95281] = 133 строк; NOISE_GT-фильтр удалил 3 строки (indd/PAGE-маркеры + бегущий колонтитул «662 GUATEMALA») → filtered=130. Структура: интро + MINT MARKS (L — London, Royal Mint) + REPUBLIC (L95177) + REFORM COINAGE (L95178) + «100 Centavos = 1 Quetzal» (L95179). 13 монет KM#276.6–KM#293 (включая суффикс 277.6a): circulating=5, commemorative=8 по locked-правилу r80/r84 (precious|Subject|Series → comm). Circulating: KM#276.6/277.6 (Copper-Nickel), KM#277.6a (Nickel Plated Steel), KM#283/284 (Nickel-Brass) — базовые металлы без тематических полей. Comm: 6 записей с Subject (KM#282 Fray Bartolome de las Casas; KM#287 Canonization of Brother Pedro Betancourt; KM#288 Discovery of the Americas; KM#291/292/293 Ibero-American series) + KM#289/290 (0.925 Silver без Subject → comm по precious-полю, ключ series отсутствует). Полей Series в секции НОЛЬ → тема только из Subject. ДЕНОМЫ: «CENTAVO (Un)» → «центаво (Un)»/\"centavo (Un)\" (пометка «(Un)» сохранена verbatim, прецедент ecuador.json «центаво (Un)»; интерпретация не вводилась — discard-unverified-data policy); «N CENTAVOS» → «N центаво»/\"N centavos\" (центаво несклоняемо, прецедент brazil/bolivia/cuba); bare «QUETZAL» → «кетсаль»/\"quetzal\" (ru.wikipedia «Гватемальский кетсаль», ISO 4217 GTQ; bare main-unit без «1», прецедент brazil.json «реал»/barbados «dollar»). РЕМОНТ ДАННЫХ: Subject KM#291/292/293 несут артефакт переноса строки «Ibero- American» (пробел после дефиса) → исправлено на «Ibero-American» (стандартное написание сложного термина). Артефакты кодпоинта U+00BF в Obv/Rev-описаниях (L95184/L95246/L95258) — ВНЕШНЕ извлекаемых полей (не попадают в схему); guard-скан всех строк файла чист. Тиражи: 7 числовых notes через fmt_mintage (KM#287 4,000; KM#288 11,000; KM#289 6,000; KM#290 3,000; KM#291 2,000; KM#292 10,000; KM#293 12,000); пустые notes (6): тираж «—» (KM#282/277.6a) или multi-date-line/multi-year чанки (KM#276.6/277.6/283/284). Годы 2001–2015; немонотонный порядок KM сохранён verbatim."
+}
