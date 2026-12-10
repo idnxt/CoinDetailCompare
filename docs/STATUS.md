@@ -1,8 +1,8 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-10  
-**Round:** EQUATORIAL GUINEA (new-country build equatorial_guinea.json: 5 записей KM# — ЗАВЕРШЕНО) → покрытие **15519/21554 (72%)**, 121 файлов references, integrity 0
-**Статус сессии:** Round 92 завершён (**EQUATORIAL GUINEA**, new-country build equatorial_guinea.json: +5 записей — circulating=0 + commemorative=5; артефакт U+00C0 в Subject verbatim) → 15519/21554 (72%), 121 файлов references, integrity 0. Краулер-интерференция: czechoslovakia.json (+16 Commons-schema, verification-коммит), cyprus.json revert'нут (formatting-only). Следующая секция SCOWC — **ESTONIA** (интро L66818). Полная запись раунда — в секции «Completed This Round (round 92)» ниже.
+**Round:** ESTONIA (additive merge SCOWC в существующий estonia.json: +29 записей — circulating 8→13, commemorative 13→37, catalog_numbers 9→38) → числитель **15548** (+29), покрытие working-tree **15548/21666 (71%)** [знаменатель включает untracked east_timor.json краулера +83 image-only, pending verification; без него 15548/21583 = 72%], 121 файлов references (+1 untracked), integrity 0
+**Статус сессии:** Round 93 завершён (**ESTONIA** — additive merge SCOWC-данных в СУЩЕСТВУЮЩИЙ estonia.json, построенный в ранних раундах из ru.wikipedia/OpenNumismat; +29 записей: крон-эра circulating KM#22/23a/24/35/44 + commemorative KM#38–56 и KM#69/71–75). Ключевое открытие: estonia.json НЕ был «новой страной» — файл уже существовал (евро-фокус), план раунда уточнён пользователем как additive merge. Аномалия KM#41/45 («Proof-like» + U+00C0 между годом и тиражом) — тиражи захвачены кастомно. Краулер-интерференция: east_timor.json (Commons-schema, untracked, pending verification). Следующая секция SCOWC — **ETHIOPIA** (интро L67115). Полная запись раунда — в секции «Completed This Round (round 93)» ниже.
 
 
 ## Overnight changes (Commons crawler, committed `0d30d57`)
@@ -15,6 +15,45 @@
 - **Флаги**: у Боснии теперь ДВА файла (bosnia_herzegovina.json reference-схема + bosnia_and_herzegovina.json Commons-схема, пересечения catalog_numbers нет) — решение о слиянии/переименовании за пользователем. URL-спотчек: 3/4 = 200, один 429 (временный rate-limit commons).
 - Ещё 5 файлов с обновлёнными метками (austria/argentina/abkhazia/albania/andorra) байтово идентичны HEAD под нормализацией git — действий не требуют.
 
+
+
+## Completed This Round (round 93)
+
+### ✅ Round 93: ESTONIA (additive merge SCOWC → существующий estonia.json, +29 записей) → числитель 15548 (+29), working-tree покрытие 15548/21666 (71%), integrity 0
+
+**Ключевое открытие — план раунда уточнён:** премиса «Round 93 = ESTONIA new-country build, estonia.json создать» оказалась ЛОЖНОЙ. Проверка до билда выявила: **estonia.json УЖЕ существует** и отслеживается git (создан в раннем раунде a987bf4 «Add 24 eurozone reference JSONs from ru.wikipedia crawl», затем обогащён OpenNumismat в c3ff052 и Round 6 b6bc21f/c1140d6). Текущее состояние: circulating=8 (KM#61–68, евро), commemorative=13 (все «2 EUR», только KM#70 с catalog_numbers, 12 пустых) → всего 9 catalog_numbers. Файл euro-фокусный (источник — ru.wikipedia «Монеты евро Эстонии» + OpenNumismat БД), НЕ из SCOWC.
+
+**Решение пользователя (question-tool):** additive merge — добавить 29 НОВЫХ записей из SCOWC, НЕ трогая существующие. Альтернативы (skip → Ethiopia; rebuild из SCOWC) отклонены. Конфликт источников зафиксирован: KM#61–68 есть в обоих источниках но с разными годами/металлами (Wikipedia «скандинавское золото» vs SCOWC «Brass») — эти ref НЕ дублируются (пропущены при merge, collision=∅).
+
+**Секция ESTONIA SCOWC:** START = интро «The Republic of Estonia (formerly the Estonian Soviet...» (L66818); END = интро Эфиопии «The People’s Federal Republic of Ethiopia...» (L67115, U+2019 в «People’s»). Срез lines[66817:67114] = 297 строк; NOISE_RE-фильтр удалил 9 строк (indd/PAGE/колонтитулы ESTONIA + bleed «FALKLAND ISLANDS 493») → filtered=288. Структура: интро + MODERN REPUBLIC («1991 - present») + STANDARD COINAGE (крон-эра) + EURO COINAGE + MINT SETS (MS2) + PROOF SETS (PS1, инертные таблицы).
+
+**Инвентарь чанков:** 38 KM#-чанков (KM#22…KM#69). Классификация (r80 rule): circ=13 / comm=25. circ refs: KM#22/23a/24/35/44 (крон-эра: 10/20/50 SENTI + 2×KROON, базовые металлы) + KM#61–68 (евро-circulating). comm: крон-эра памятные KM#38–56 (серебро/золото/платина) + евро-памятные KM#69/70/71–75.
+
+**Merge — что добавлено (29 записей):** circulating +5: KM#22 (10 SENTI), KM#23a (20 SENTI), KM#24 (50 SENTI), KM#35 (KROON), KM#44 (KROON) — крон-эра, базовые металлы. commemorative +24: KM#38/40/42/46/48/49/51/53/55/50/54/39/41/43/45/47/52/56 (крон, 18) + KM#69/71/72/73/74/75 (евро, 6). Пропущены (уже присутствуют): KM#61–68 (circulating) + KM#70 (commemorative «Ten years of the Euro») → дублей catalog_numbers НЕТ. Итог файла: circulating 8→13, commemorative 13→37; catalog_numbers 9→38 (все 38 чанков SCOWC представлены).
+
+**Конвенции деномов (новые, этот раунд — задокументированы в unstructured_notes):** KROON (bare) → «крон»/«kroon» (r77 bare-FRANC прецедент). N KROONI → «N крон»/«N krooni» (род. мн.; «10 крон» подтверждено русскими нумизматическими источниками russian-money.ru/monetnik.ru через websearch — разрешённый tiebreaker). N SENTI → «N сентов»/«N senti» (род. мн., паттерн r77 «сантимов»; monetnik.ru «5, 10, 20, 50 сентов»). N EURO (памятные) → «N EUR»/«N euro» (прецедент austria.json + existing comm estonia «2 EUR»/«2 euro»). En — faithful lowercase (написание источника SCOWC, r92 прецедент).
+
+**Металлы (r77 ru_metal/en_metal):** Aluminum-Bronze → «алюминиевая бронза»; Nickel Plated Steel → «никелированная сталь»; 0.9xx Silver/Gold/Platinum → «серебро»/«золото»/«платина»; Bi-Metallic .9999 Gold center in .9999 Silver ring → «биметалл: золото в центре, серебро в кольце»; Bi-Metallic Copper-Nickel/Nickel-Brass → соответствующие комбо. KM#54 «Estonian Nature»: металл захвачен как «0.999 Silver» (Wood insert не входит в поле metal — зафиксировано в notes).
+
+**Аномалия «Proof-like» (KM#41/KM#45):** date-lines «2004  Proo<U+00C0> ike 5,000————550» и «2007  Proo<U+00C0> ike 6,000    PF63 600» содержат текстовый токен «Proof-like» с артефактом U+00C0 (ломаная лигатура) между годом и тиражом → стандартный DATE_LINE_RE не матчит (dl==0). Тиражи захвачены КАСТОМНО (regex по date-line, артефакт-токен отброшен как не-данные каталога): KM#41 «Тираж 5 000 шт.» (5 000), KM#45 «Тираж 6 000 шт.» (6 000). Asserts верифицировали точные значения + уникальность date-line.
+
+**Артефакты/апострофы:** артефакты секции (U+00C0 ×7, U+00BF ×1, U+FB01 ×2) — ВСЕ в Rev/date-line/инертных таблицах MINT SETS/PROOF SETS, НЕ в извлекаемых полях. File-скан записанного estonia.json: U+00C0/U+00BF/U+FB01 = 0 во всех полях. U+2019 (апострофы) легитимны в Subject KM#71 «Estonia’s Future» и KM#69 «Estonia’s entry into Eurozone» — сохранены verbatim в series+series_en (прецедент egypt.json «National Women’s Council»). U+2019 ×8 в файле = 5 в полях записей (KM#71/69 series+series_en + 1 существующая comm-запись) + 3 в unstructured_notes (цитаты).
+
+**Формат слияния (byte-identical preservation):** формат estonia.json верифицирован: indent=1, ensure_ascii=False, CRLF, без trailing newline — json.dumps(...).replace(LF, CRLF) воспроизводит оригинал ТОЧНО. Существующие записи сохранены байт-идентично (assert: circulating[:8] и commemorative[:13] deep-equal до merge). Git diff: 335 insertions / 2 deletions — удаления ТОЛЬКО metadata-строки (запятая в sources + unstructured_notes), НИ ОДНА существующая запись не модифицирована. Новые записи — по текущему стандарту дома (key order egypt.json/r91: nominal, nominal_en, [series, series_en], years, mints, metal, metal_en, catalog_numbers, notes); существующие old-format записи не тронуты.
+
+**Тиражи:** 15 числовых notes среди новых записей — KM#44 (circ, «Тираж 20 000 000 шт.»; корпусный прецедент bulgaria.json KM#22.1 подтверждает, что circulating-монеты ДОПУскают Тираж-notes) + 12 comm numeric (KM#38/40/42/46/43 «10 000», KM#39 «2 000», KM#47 «3 000», KM#69 «10 000», KM#71 «30 000», KM#72/73/74 «7 500») + KM#41/45 anomaly (5 000/6 000). Dash-token dl==1 → notes пустые (KM#48/49/51/53/55/50/54/52/56/75).
+
+**Краулер-интерференция:** во время раунда фоновый Commons-краулер (PID 18956, активен) создал untracked east_timor.json (Commons-schema: issuer «Timor-Leste»/«Восточный Тимор», nominal/years/obverse_url/reverse_url, БЕЗ catalog_numbers/metal; ~83 записей; dual-file с существующим timor_leste.json reference-схемой — аналогично боснийскому флагу). Файл написан ~8.7 мин назад, краулер ещё работает → НЕ коммитится в этом раунде (pending verification при закрытии краулера). Влияет на знаменатель покрытия (+83 denom-only).
+
+**Гейты:**
+- Coverage recount: числитель **15519→15548 (+29, ровно catalog_numbers Эстонии)**; знаменатель working-tree 21554→21666 (+112 = Эстония +29 + east_timor +83 denom-only). Ratio 72%→71% ИСКЛЮЧИТЕЛЬНО из-за разбавления east_timor (denom-only без числителя); без east_timor → 15548/21583 = 72% (Эстония не регресс). integrity 0.
+- File-scan estonia.json (re-read с диска): numista=0, CJK/Bengali=0, U+00C0/U+00BF/U+FB01 в полях=0, U+2019 только в series/series_en, dupes=0, key-order violations (новые записи)=0, sources=4 (3 существующих + SCOWC), unstructured_notes начинается с оригинала + содержит merge-doc.
+- Bin-копии: estonia.json обновлён в обеих refs dirs (счёт 121→121 — файл не новый, in-place update; east_timor НЕ копировался — pending).
+- xaml-smoke: `ReferenceWindow OK countries=121 entries=21583 errors=0 en: nominal=15862 series=8870 metal=15008`, exit=0. Дельты ТОЧНЫ по расчёту: entries +29, nominal_en +29, series_en +21 (21 comm с Subject; KM#50/55/56 без), metal_en +29. Stack-traces «CARD CLOSED at:» — benign headless-WPF shutdown.
+
+**Результат:** `_r93_extract.py` (зонд) + `_r93_merge.py` (построение 29 записей → temp) + `_r93_apply.py` (слияние + guards + запись). estonia.json: issuer «Эстония»/«Estonia» (без изменений), circulating=13, commemorative=37. Re-parse OK.
+
+**Следующие раунды:** ETHIOPIA (интро L67115), FALKLAND ISLANDS (L67196).
 
 
 ## Completed This Round (round 92)

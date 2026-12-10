@@ -5,7 +5,8 @@
  "sources": [
   "https://ru.wikipedia.org/wiki/Монеты_евро_Эстонии",
   "OpenNumismat base_regular_eu.db",
-  "OpenNumismat std_comm_ememorative_eu.db"
+  "OpenNumismat std_comm_ememorative_eu.db",
+  "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция ESTONIA / REPUBLIC OF ESTONIA (L66818–L67114)"
  ],
  "catalog_number_structure": "",
  "circulating": [
@@ -83,6 +84,56 @@
    "catalog_numbers": "KM# 68",
    "notes": "",
    "nominal_en": "2 euros"
+  },
+  {
+   "nominal": "10 сентов",
+   "nominal_en": "10 senti",
+   "years": "2002, 2006, 2008",
+   "mints": [],
+   "metal": "алюминиевая бронза",
+   "metal_en": "Aluminum-Bronze",
+   "catalog_numbers": "KM# 22",
+   "notes": ""
+  },
+  {
+   "nominal": "20 сентов",
+   "nominal_en": "20 senti",
+   "years": "2003, 2004, 2006, 2008",
+   "mints": [],
+   "metal": "никелированная сталь",
+   "metal_en": "Nickel Plated Steel",
+   "catalog_numbers": "KM# 23a",
+   "notes": ""
+  },
+  {
+   "nominal": "50 сентов",
+   "nominal_en": "50 senti",
+   "years": "2004, 2006, 2007",
+   "mints": [],
+   "metal": "алюминиевая бронза",
+   "metal_en": "Aluminum-Bronze",
+   "catalog_numbers": "KM# 24",
+   "notes": ""
+  },
+  {
+   "nominal": "крон",
+   "nominal_en": "kroon",
+   "years": "2001, 2003, 2006",
+   "mints": [],
+   "metal": "алюминиевая бронза",
+   "metal_en": "Aluminum-Bronze",
+   "catalog_numbers": "KM# 35",
+   "notes": ""
+  },
+  {
+   "nominal": "крон",
+   "nominal_en": "kroon",
+   "years": "2008",
+   "mints": [],
+   "metal": "алюминиевая бронза",
+   "metal_en": "Aluminum-Bronze",
+   "catalog_numbers": "KM# 44",
+   "notes": "Тираж 20 000 000 шт."
   }
  ],
  "commemorative": [
@@ -215,7 +266,289 @@
    "catalog_numbers": "",
    "notes": "Тираж 1 000 000 шт.; Данные OpenNumismat std_comm_ememorative_eu.db.",
    "nominal_en": "2 euro"
+  },
+  {
+   "nominal": "10 крон",
+   "nominal_en": "10 krooni",
+   "series": "Tartu University",
+   "series_en": "Tartu University",
+   "years": "2002",
+   "mints": [],
+   "metal": "серебро",
+   "metal_en": "0.999 Silver",
+   "catalog_numbers": "KM# 38",
+   "notes": "Тираж 10 000 шт."
+  },
+  {
+   "nominal": "10 крон",
+   "nominal_en": "10 krooni",
+   "series": "Estonian Flag",
+   "series_en": "Estonian Flag",
+   "years": "2004",
+   "mints": [],
+   "metal": "серебро",
+   "metal_en": "0.999 Silver",
+   "catalog_numbers": "KM# 40",
+   "notes": "Тираж 10 000 шт."
+  },
+  {
+   "nominal": "10 крон",
+   "nominal_en": "10 krooni",
+   "series": "Torino Winter Olympics",
+   "series_en": "Torino Winter Olympics",
+   "years": "2006",
+   "mints": [],
+   "metal": "серебро",
+   "metal_en": "0.999 Silver",
+   "catalog_numbers": "KM# 42",
+   "notes": "Тираж 10 000 шт."
+  },
+  {
+   "nominal": "10 крон",
+   "nominal_en": "10 krooni",
+   "series": "90th Anniversary of Independence",
+   "series_en": "90th Anniversary of Independence",
+   "years": "2008",
+   "mints": [],
+   "metal": "серебро",
+   "metal_en": "0.999 Silver",
+   "catalog_numbers": "KM# 46",
+   "notes": "Тираж 10 000 шт."
+  },
+  {
+   "nominal": "10 крон",
+   "nominal_en": "10 krooni",
+   "series": "Olympics",
+   "series_en": "Olympics",
+   "years": "2008",
+   "mints": [],
+   "metal": "серебро",
+   "metal_en": "0.999 Silver",
+   "catalog_numbers": "KM# 48",
+   "notes": ""
+  },
+  {
+   "nominal": "10 крон",
+   "nominal_en": "10 krooni",
+   "series": "National Museum",
+   "series_en": "National Museum",
+   "years": "2008",
+   "mints": [],
+   "metal": "серебро",
+   "metal_en": "0.999 Silver",
+   "catalog_numbers": "KM# 49",
+   "notes": ""
+  },
+  {
+   "nominal": "10 крон",
+   "nominal_en": "10 krooni",
+   "series": "Song and Dance Festival",
+   "series_en": "Song and Dance Festival",
+   "years": "2009",
+   "mints": [],
+   "metal": "серебро",
+   "metal_en": "0.999 Silver",
+   "catalog_numbers": "KM# 51",
+   "notes": ""
+  },
+  {
+   "nominal": "10 крон",
+   "nominal_en": "10 krooni",
+   "series": "Vancouver Winter Olympics",
+   "series_en": "Vancouver Winter Olympics",
+   "years": "2010",
+   "mints": [],
+   "metal": "серебро",
+   "metal_en": "0.999 Silver",
+   "catalog_numbers": "KM# 53",
+   "notes": ""
+  },
+  {
+   "nominal": "25 крон",
+   "nominal_en": "25 krooni",
+   "years": "2010",
+   "mints": [],
+   "metal": "серебро",
+   "metal_en": "0.9999 Silver",
+   "catalog_numbers": "KM# 55",
+   "notes": ""
+  },
+  {
+   "nominal": "50 крон",
+   "nominal_en": "50 krooni",
+   "years": "2008",
+   "mints": [],
+   "metal": "золото",
+   "metal_en": "0.999 Gold",
+   "catalog_numbers": "KM# 50",
+   "notes": ""
+  },
+  {
+   "nominal": "50 крон",
+   "nominal_en": "50 krooni",
+   "series": "Estonian Nature",
+   "series_en": "Estonian Nature",
+   "years": "2010",
+   "mints": [],
+   "metal": "серебро",
+   "metal_en": "0.999 Silver",
+   "catalog_numbers": "KM# 54",
+   "notes": ""
+  },
+  {
+   "nominal": "100 крон",
+   "nominal_en": "100 krooni",
+   "series": "Monetary Reform",
+   "series_en": "Monetary Reform",
+   "years": "2002",
+   "mints": [],
+   "metal": "золото",
+   "metal_en": "0.9999 Gold",
+   "catalog_numbers": "KM# 39",
+   "notes": "Тираж 2 000 шт."
+  },
+  {
+   "nominal": "100 крон",
+   "nominal_en": "100 krooni",
+   "series": "Olympic Games",
+   "series_en": "Olympic Games",
+   "years": "2004",
+   "mints": [],
+   "metal": "золото",
+   "metal_en": "0.9999 Gold",
+   "catalog_numbers": "KM# 41",
+   "notes": "Тираж 5 000 шт."
+  },
+  {
+   "nominal": "100 крон",
+   "nominal_en": "100 krooni",
+   "series": "National Opera",
+   "series_en": "National Opera",
+   "years": "2006",
+   "mints": [],
+   "metal": "серебро",
+   "metal_en": "0.999 Silver",
+   "catalog_numbers": "KM# 43",
+   "notes": "Тираж 10 000 шт."
+  },
+  {
+   "nominal": "100 крон",
+   "nominal_en": "100 krooni",
+   "series": "15th Anniversary Reintroduction of the Estonian Kroon",
+   "series_en": "15th Anniversary Reintroduction of the Estonian Kroon",
+   "years": "2007",
+   "mints": [],
+   "metal": "золото",
+   "metal_en": "0.9999 Gold",
+   "catalog_numbers": "KM# 45",
+   "notes": "Тираж 6 000 шт."
+  },
+  {
+   "nominal": "100 крон",
+   "nominal_en": "100 krooni",
+   "series": "90th Anniversary of Republic",
+   "series_en": "90th Anniversary of Republic",
+   "years": "2008",
+   "mints": [],
+   "metal": "платина",
+   "metal_en": "0.999 Platinum",
+   "catalog_numbers": "KM# 47",
+   "notes": "Тираж 3 000 шт."
+  },
+  {
+   "nominal": "100 крон",
+   "nominal_en": "100 krooni",
+   "series": "Song and dance festival",
+   "series_en": "Song and dance festival",
+   "years": "2009",
+   "mints": [],
+   "metal": "золото",
+   "metal_en": "0.999 Gold",
+   "catalog_numbers": "KM# 52",
+   "notes": ""
+  },
+  {
+   "nominal": "100 крон",
+   "nominal_en": "100 krooni",
+   "years": "2010",
+   "mints": [],
+   "metal": "золото",
+   "metal_en": "0.999 Gold",
+   "catalog_numbers": "KM# 56",
+   "notes": ""
+  },
+  {
+   "nominal": "7 EUR",
+   "nominal_en": "7 euro",
+   "series": "Raymond Valgre",
+   "series_en": "Raymond Valgre",
+   "years": "2013",
+   "mints": [],
+   "metal": "серебро",
+   "metal_en": "0.925 Silver",
+   "catalog_numbers": "KM# 73",
+   "notes": "Тираж 7 500 шт."
+  },
+  {
+   "nominal": "10 EUR",
+   "nominal_en": "10 euro",
+   "series": "Estonia’s Future",
+   "series_en": "Estonia’s Future",
+   "years": "2011",
+   "mints": [],
+   "metal": "серебро",
+   "metal_en": "0.9999 Silver",
+   "catalog_numbers": "KM# 71",
+   "notes": "Тираж 30 000 шт."
+  },
+  {
+   "nominal": "10 EUR",
+   "nominal_en": "10 euro",
+   "series": "2014 Winter Olympics, Sochi",
+   "series_en": "2014 Winter Olympics, Sochi",
+   "years": "2014",
+   "mints": [],
+   "metal": "серебро",
+   "metal_en": "0.925 Silver",
+   "catalog_numbers": "KM# 74",
+   "notes": "Тираж 7 500 шт."
+  },
+  {
+   "nominal": "10 EUR",
+   "nominal_en": "10 euro",
+   "series": "Miina Hermann, 150th Anniversary of Birth",
+   "series_en": "Miina Hermann, 150th Anniversary of Birth",
+   "years": "2014",
+   "mints": [],
+   "metal": "серебро",
+   "metal_en": "0.925 Silver",
+   "catalog_numbers": "KM# 75",
+   "notes": ""
+  },
+  {
+   "nominal": "12 EUR",
+   "nominal_en": "12 euro",
+   "series": "London Olympics",
+   "series_en": "London Olympics",
+   "years": "2012",
+   "mints": [],
+   "metal": "серебро",
+   "metal_en": "0.999 Silver",
+   "catalog_numbers": "KM# 72",
+   "notes": "Тираж 7 500 шт."
+  },
+  {
+   "nominal": "20 EUR",
+   "nominal_en": "20 euro",
+   "series": "Estonia’s entry into Eurozone",
+   "series_en": "Estonia’s entry into Eurozone",
+   "years": "2011",
+   "mints": [],
+   "metal": "биметалл: золото в центре, серебро в кольце",
+   "metal_en": "Bi-Metallic .9999 Gold center in .9999 Silver ring",
+   "catalog_numbers": "KM# 69",
+   "notes": "Тираж 10 000 шт."
   }
  ],
- "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Эстонии»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны."
+ "unstructured_notes": "Файл построен по статье ru.wikipedia «Монеты евро Эстонии»: таблица тиражей (годы чеканки по номиналам). Металлы в статье не указаны. Раунд 93 — ADDITIVE MERGE данных каталога SCOWC 2001-Date (секция ESTONIA / REPUBLIC OF ESTONIA, L66818–L67114, 38 KM#-чанков): добавлены записи, которых в файле не было — крон-эра circulating KM#22/23a/24/35/44 (5) и commemorative KM#38–56 (крон, 18) + KM#69/71/72/73/74/75 (евро, 6) = 24 новых памятных. Пропущены KM#61–68 (circulating, уже присутствуют из Wikipedia/OpenNumismat) и KM#70 (commemorative «Ten years of the Euro», уже присутствует) — дублей catalog_numbers нет. Итог: circulating 8→13, commemorative 13→37; каталожных номеров 9→38 (все 38 чанков SCOWC представлены). Существующие записи раннего формата сохранены без изменений; новые записи — по текущему стандарту дома (key order egypt.json/r92: nominal, nominal_en, [series, series_en], years, mints, metal, metal_en, catalog_numbers, notes). Конвенции деномов (новые, этот раунд): KROON → «крон»/«kroon»; N KROONI → «N крон»/«N krooni» (род. мн., подтверждено русскими нумизматическими источниками); N SENTI → «N сентов»/«N senti» (род. мн., паттерн r77 «сантимов»); N EURO (памятные) → «N EUR»/«N euro» (прецедент austria.json и existing comm). En — faithful lowercase (написание источника SCOWC). Аномалия: KM#41/KM#45 date-lines содержат текстовый токен «Proof-like» с артефактом U+00C0 между годом и тиражом, что ломает стандартный DATE_LINE_RE (dl==0); тиражи захвачены кастомно — KM#41 «Тираж 5 000 шт.» (5 000), KM#45 «Тираж 6 000 шт.» (6 000), артефакт-токен отброшен (не данные каталога). Артефакты U+00C0/U+00BF/U+FB01 секции — в Rev/date-line/неизвлекаемых таблицах, НЕ в полях записей. U+2019 (апострофы) легитимны в Subject KM#71 «Estonia’s Future» и KM#69 «Estonia’s entry into Eurozone» — сохранены verbatim (прецедент egypt.json «National Women’s Council»). KM#54 «Estonian Nature»: металл захвачен как «0.999 Silver» (Wood insert не входит в поле metal). KM#50/55/56 — precious без Subject → comm по precious-правилу (r80). Металлы: Aluminum-Bronze → «алюминиевая бронза»; Bi-Metallic .9999 Gold/Silver → «биметалл: золото в центре, серебро в кольце» и т.п. (r77 ru_metal/en_metal). Тираж-notes: 15 шт (KM#44 circ + 12 comm numeric + KM#41/45 anomaly)."
 }
