@@ -1,0 +1,80 @@
+{
+  "issuer": "dominican_republic",
+  "issuer_ru": "Доминиканская Республика",
+  "issuer_en": "Dominican Republic",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция DOMINICAN REPUBLIC (L65523–L65590)"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "песо",
+      "nominal_en": "peso",
+      "years": "2003",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 90",
+      "notes": ""
+    },
+    {
+      "nominal": "10 песо",
+      "nominal_en": "10 pesos",
+      "years": "2005, 2007, 2008, 2010",
+      "mints": [],
+      "metal": "биметалл: латунь в центре, медно-никелевый сплав (мельхиор) в кольце",
+      "metal_en": "Bi-Metallic Brass center in Copper-Nickel ring",
+      "catalog_numbers": "KM# 106",
+      "notes": ""
+    },
+    {
+      "nominal": "25 песо",
+      "nominal_en": "25 pesos",
+      "years": "2005, 2008, 2010",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 107",
+      "notes": ""
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "песо",
+      "nominal_en": "peso",
+      "series": "Juan Pablo Duarte",
+      "series_en": "Juan Pablo Duarte",
+      "years": "2002, 2005, 2008",
+      "mints": [],
+      "metal": "латунь",
+      "metal_en": "Brass",
+      "catalog_numbers": "KM# 80.2",
+      "notes": ""
+    },
+    {
+      "nominal": "5 песо",
+      "nominal_en": "5 pesos",
+      "series": "Sanchez",
+      "series_en": "Sanchez",
+      "years": "2002, 2005, 2007, 2008",
+      "mints": [],
+      "metal": "биметалл: нержавеющая сталь в центре, латунь в кольце",
+      "metal_en": "Bi-Metallic Stainless Steel center in Brass ring",
+      "catalog_numbers": "KM# 89",
+      "notes": ""
+    },
+    {
+      "nominal": "60 песо",
+      "nominal_en": "60 pesos",
+      "series": "60th Anniversary - Central Bank",
+      "series_en": "60th Anniversary - Central Bank",
+      "years": "2007",
+      "mints": [],
+      "metal": "биметалл: золото в центре, серебро в кольце",
+      "metal_en": "Bi-Metallic Gold .750 center in Silver .925 ring",
+      "catalog_numbers": "KM# 123",
+      "notes": "Тираж 2 000 шт."
+    }
+  ],
+  "unstructured_notes": "Секция DOMINICAN REPUBLIC каталога SCOWC 2001-Date (printed pages ~482–483). START = интро «The Dominican Republic, which occupies the eastern two-thirds of the island of Hispaniola...» (L65523); END = интро Восточно-Карибских штатов «The East Caribbean States, formerly the British Caribbean Territories...» (L65591) — примечание: заголовок секции «EAST CARIBBEAN STATES» находится на L65611, ВНЕ среза; интро-абзац ECS занимает L65591–L65610. Срез lines[65522:65590] = 68 строк; после NOISE_RE-фильтра — 68 (noise в срезе отсутствует). Структура: заголовки REPUBLIC + REFORM COINAGE; строка MONETARY SYSTEM «1937: 100 Centavos = 1 Peso Oro» (Доминиканская Республика использует песо); легенды MINT MARKS нет, маркеры в date-lines отсутствуют → mints=[] у всех записей. 6 монет KM#: circulating=3, commemorative=3. Классификация — правило r80 (precious|Subject|Series → comm), locked в r84/r85/r86: KM#80.2 (Subject «Juan Pablo Duarte») и KM#89 (Subject «Sanchez») → comm; KM#123 (Bi-Metallic Gold .750 center in Silver .925 ring + Subject «60th Anniversary - Central Bank») → comm; KM#90/106/107 (базовые металлы, без тематических полей) → circ. Аномалия KM#90: Obv описывает «Pan American Games logo» (2003), но Subject/Series-поля каталогом не предоставлены → по locked field-based правилу относится к circulating (задокументировано как judgment-case; locked правило существует именно ради отказа от ad-hoc решений). Тиражи: KM#80.2 — 3 date-lines (тираж 2002 г. 80,000,000); KM#89 — ДВА блока «Date Mintage» в одном чанке (всего 4 date-lines, тираж 2002 г. 40,000,000) → по конвенции r80 notes='' (dl!=1), тиражи присутствуют в источнике но не фиксируются; KM#123 — единственный числовой notes «Тираж 2 000 шт.» (2007, цена грейда PF65 450). Металлы: три биметалла через r77 bm-шаблон («биметалл: ... в центре, ... в кольце»); пробы KM#123 .750/.925 stripped в ru («золото»/«серебро»), faithful в en. Номиналы: песо-конвенция по прецеденту chile/colombia/cuba — «N песо» несклоняемо, bare PESO → «песо»; en faithful («N pesos», «peso»). Темы verbatim: «Juan Pablo Duarte», «Sanchez» (только фамилия в источнике), «60th Anniversary - Central Bank». Лигатурные артефакты в срезе = 0 (артефакт «fi rst» находится в интро ECS L65602 — вне среза). Годы: min=2002 max=2010, пустых нет. Порядок каталога немонотонен по номерам KM (80.2, 90, 89, 106, 107, 123) — сохранён verbatim."
+}

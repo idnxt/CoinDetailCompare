@@ -1,8 +1,8 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-10  
-**Round:** DJIBOUTI (new-country build djibouti.json: 11 записей KM# — ЗАВЕРШЕНО) → покрытие **15348/21361 (71%)**, 113 стран, integrity 0
-**Статус сессии:** Round 86 завершён (**DJIBOUTI**, new-country build djibouti.json: +11 записей — circulating=7 + commemorative=4; маркер «(a)» без легенды в секции → mints не извлечены у всех записей) → 15348/21361 (71%), 113 стран, integrity 0. Следующая секция SCOWC — **DOMINICAN REPUBLIC** (L65523). Полная запись раунда — в секции «Completed This Round (round 86)» ниже.
+**Round:** DOMINICAN REPUBLIC (new-country build dominican_republic.json: 6 записей KM# — ЗАВЕРШЕНО) → покрытие **15354/21368 (71%)**, 114 стран, integrity 0
+**Статус сессии:** Round 87 завершён (**DOMINICAN REPUBLIC**, new-country build dominican_republic.json: +6 записей — circulating=3 + commemorative=3; единственный числовой тираж KM#123 «Тираж 2 000 шт.») → 15354/21368 (71%), 114 стран, integrity 0. Следующая секция SCOWC — **EAST CARIBBEAN STATES** (интро L65591). Полная запись раунда — в секции «Completed This Round (round 87)» ниже.
 
 
 ## Overnight changes (Commons crawler, committed `0d30d57`)
@@ -16,6 +16,43 @@
 - Ещё 5 файлов с обновлёнными метками (austria/argentina/abkhazia/albania/andorra) байтово идентичны HEAD под нормализацией git — действий не требуют.
 
 
+
+## Completed This Round (round 87)
+
+### ✅ Round 87: DOMINICAN REPUBLIC (new-country build dominican_republic.json, +6 записей) → **15354/21368 (71%)**, 114 стран, integrity 0
+
+**Открытие:** обход раундов 60–86 — алфавитный/страничный по странам «B/C/D» (... → Czech Republic → Denmark → Djibouti). Следующая секция SCOWC после Джибути — **DOMINICAN REPUBLIC**. dominican_republic.json НЕ существовал (урок r61 проверен до билда: `*dominican*.json` среди 113 справочников → пусто; grep «Dominican/Доминикан» по references → единственное упоминание в границе djibouti.json) → new-country build по шаблону _r86_build.py/djibouti.json.
+
+**Секция DOMINICAN REPUBLIC:** L65523–L65590 (printed pages ~482–483), START = интро «The Dominican Republic, which occupies the eastern two-thirds of the island of Hispaniola...» (L65523, idx 65522), END = интро Восточно-Карибских штатов «The East Caribbean States, formerly the British Caribbean Territories...» (L65591, idx 65590). ВАЖНО: заголовок секции «EAST CARIBBEAN STATES» находится на L65611 — ВНЕ среза; интро-абзац ECS занимает L65591–L65610. Срез lines[65522:65590] = 68 строк; после NOISE_RE-фильтра — 68 (noise в срезе отсутствует). Структура: заголовки REPUBLIC + REFORM COINAGE; строка MONETARY SYSTEM «1937: 100 Centavos = 1 Peso Oro» (Доминиканская Республика использует песо, не доллар); легенды MINT MARKS нет, маркеры в date-lines отсутствуют → mints=[] у всех записей.
+
+**Инвентарь чанков (denom/metal Counters):**
+- Деномы: PESO ×2, 5 PESOS ×1, 10 PESOS ×1, 25 PESOS ×1, 60 PESOS ×1 (сумма 6).
+- Металлы: Brass ×1, Copper-Nickel ×2 (= 3 базовых), три биметалла: Stainless Steel center in Brass ring ×1, Brass center in Copper-Nickel ring ×1, Gold .750 center in Silver .925 ring ×1.
+- Годы: min=2002 max=2010, пустых нет.
+
+**Решение по классификации (правило r80, locked в r84/r85/r86):** precious | Subject | Series → comm. Результат — **circ=3 / comm=3**. KM#80.2 (Subject «Juan Pablo Duarte») и KM#89 (Subject «Sanchez») → comm; KM#123 (Bi-Metallic Gold .750 center in Silver .925 ring + Subject «60th Anniversary - Central Bank») → comm; KM#90/106/107 (базовые металлы, без тематических полей) → circ. Аномалия KM#90: Obv описывает «Pan American Games logo» (2003), но Subject/Series-поля каталогом не предоставлены → по locked field-based правилу относится к circulating — judgment-case задокументирован (locked правило существует именно ради отказа от ad-hoc решений; прецедент r85: классификация чисто по полям). Позиционная заметка: порядок каталога немонотонен по номерам KM (80.2, 90, 89, 106, 107, 123) — сохранён verbatim.
+
+**Date-lines / тиражи:** KM#80.2 — 3 date-lines (тираж 2002 г. 80,000,000); KM#89 — ДВА блока «Date Mintage» в одном чанке (всего 4 date-lines: 2002 с тиражом 40,000,000 + 2005/2007/2008) → по конвенции r80 notes='' (dl!=1), тиражи присутствуют в источнике но не фиксируются; KM#106 — 4 date-lines, KM#107 — 3, KM#90 — 1 (прочерк); KM#123 — единственный числовой тираж секции: «Тираж 2 000 шт.» (2007, цена грейда PF65 450). Маркеров дворов нет → mints=[] у всех 6 записей.
+
+**Конвенции номиналов:** песо-конвенция по прецеденту chile/colombia/cuba — «N песо» несклоняемо («5/10/25/60 песо»), bare PESO → «песо» (куба-прецедент); en faithful строчные («peso», «N pesos»). Проверено grep по существующим справочникам до билда.
+
+**Конвенции металлов:** r77 base: Brass→«латунь»; Copper-Nickel→«медно-никелевый сплав (мельхиор)». Три биметалла через r77 bm-шаблон («биметалл: ... в центре, ... в кольце»): KM#89 → «биметалл: нержавеющая сталь в центре, латунь в кольце»; KM#106 → «биметалл: латунь в центре, медно-никелевый сплав (мельхиор) в кольце»; KM#123 → «биметалл: золото в центре, серебро в кольце» (пробы .750/.925 stripped в ru — конвенция r77/r82/r85; metal_en faithful: «Bi-Metallic Gold .750 center in Silver .925 ring»).
+
+**Темы verbatim:** «Juan Pablo Duarte» (основатель Доминиканы), «Sanchez» (только фамилия в источнике — сохранена verbatim + задокументирована), «60th Anniversary - Central Bank» (KM#123, Rev-легенда «60 ANNIVERSARIO BANCO CENTRAL • 1947-2007»). Subject priority, Series fallback (r77) → series; у всех трёх памятных есть тема → ключ series присутствует.
+
+**Лигатурные артефакты:** в срезе Доминиканы = 0 (артефакт «fi rst» U+00BF находится в интро ECS L65602 — вне среза). Легенды «REPUBLICA DOMINICANA»/«BANCO CENTRAL DE LA REPUBLICA DOMINICANA» — чистый ASCII, не извлекаются (Obv/Rev текст).
+
+**Результат билда:** `_r87_extract.py` + `_r87_build.py` (все asserts прошли; таблица 6 записей верифицирована визуально по сырым чанкам). New-file guard прошёл. Файл `dominican_republic.json`: issuer dominican_republic / Доминиканская Республика / Dominican Republic; **circulating=3, commemorative=3**; верхнеуровневая схема по прецеденту djibouti.json. Re-parse OK. Базовые regex suffice (расширений YEAR_RE/DATE_LINE_RE не потребовалось).
+
+**Гейты:**
+- Coverage recount: **15354/21368 = 71%**, integrity 0, **114 стран**. Примечание: знаменатель включает +1 запись из параллельного Commons-краула (ancient_rome.json — новая circulating-запись схемы Commons без catalog_numbers; изменение НЕ закоммичено в этом раунде, будет верифицировано отдельно после завершения прохода краулера).
+- Валидация файла: numista=0, CJK=0, Bengali=0, U+00C0/BF=0 (скан чист с первого прогона), empty required fields=0, dupes=0, key-order drift=0.
+- Bin-копии: оба refs dirs обновлены 113→114 файлов — скопирован ТОЛЬКО файл раунда (ancient_rome в bin остаётся старой версии → smoke entries атрибутирован чистно).
+- xaml-smoke: `ReferenceWindow OK countries=114 entries=21367 errors=0 en: nominal=15668 (+6) series=8716 (+3 = KM#80.2/89/123 с темой) metal=14814 (+6)`, exit=0 (бэкенд run.py 127.0.0.1:8300 жив, PID 19056). Дельты точны по расчёту (entries=21361+6; ancient_rome +1 краулера в bin не попал — атрибуция чистая).
+
+**Commons-краулер (перезапущен в этом раунде):** единственный экземпляр, мягкий режим (CRAWL_WORKERS=1, MIN_GAP=4.00), PID 18656, лог tools/refcrawl/crawl_r86_log.txt; вчерашний проход остановился в 6:23 на странах «C» без COVERAGE SUMMARY. Первый результат нового прохода: +1 запись в ancient_rome.json (fill-логика существующих каталогов). Изменения краулера верифицируются и коммитятся отдельно от раундов (прецедент `0d30d57`).
+
+**Бэклог (обновлён):** после Доминиканы в порядке обхода — **EAST CARIBBEAN STATES** (интро L65591, заголовок L65611; секция общей валюты — East Caribbean Dollar; решение по issuer-файлу pending), ECUADOR (L65997), EGYPT (L66135), EQUATORIAL GUINEA (L66770). SHAWNEE TRIBAL NATION (L174394) — позже по обходу, племенная политика r80. Belgium SCOWC-секция + Armenian bullion spillover — отложены (Commons-схема, решение pending). Latvia 4 / Armenia 3 commem gaps; Ukraine 300 / USA 12 circulating / Germany 15 / Poland 10 (mojibake) — document-only. Bosnia dual-file flag (reference + Commons-схема) — решение за пользователем, пересечений нет.
 
 ## Completed This Round (round 86)
 
