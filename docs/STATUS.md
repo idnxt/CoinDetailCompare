@@ -1,8 +1,8 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-10  
-**Round:** HAITI (new-country build из SCOWC 2001-Date → haiti.json, +2 записи: circ=2, comm=0) → стран **134** (+1), числитель **17916** (+2), покрытие working-tree **17916/24249 (73.9%)**, 134 tracked файлов references, integrity 0
-**Статус сессии:** Round 110 завершён (**HAITI** — new-country build: haiti.json создан с нуля, +2 записи (circ=2/comm=0), стран 134; покрытие 17916/24249 = 73.9%). Классификация locked-правилом r80/r84: обе монеты Brass Plated Steel без Subject → circ=2, comm=0 (пустой commemorative аттестован в корпусе). Конвенция номиналов: «гурд»/"gourde", «5 гурдов»/"5 gourdes" (верифицировано через ru.wikipedia — не-каталожный источник; HTG, мужской род). Металл: r77 generic «латунированная сталь» (METAL_FIX не требуется). Тиражи «—» → notes пустые у обеих записей. Формат indent=2/CRLF/trailing-CRLF. Smoke-gate: countries=134 entries=24249 errors=0; en nominal +2, series +0, metal +2. Следующая секция SCOWC — **HONDURAS** (интро L97023). Полная запись раунда — в секции «Completed This Round (round 110)» ниже.
+**Round:** HONDURAS (new-country build из SCOWC 2001-Date → honduras.json, +6 записей: circ=5, comm=1) → стран **135** (+1), числитель **17922** (+6), покрытие working-tree **17922/24255 (73.9%)**, 135 tracked файлов references, integrity 0
+**Статус сессии:** Round 111 завершён (**HONDURAS** — new-country build: honduras.json создан с нуля, +6 записей (circ=5/comm=1), стран 135; покрытие 17922/24255 = 73.9%). Классификация locked-правилом r80/r84: circ=5 (базаметалл без Subject)/comm=1 (KM#91 10 LEMPIRAS 0.925 Silver, не-themed). Конвенции номиналов: «N центаво»/"N centavos" (центаво несклоняемо — корпус attested); «10 лемпир»/"10 lempiras" (лемпира женского рода, род.п. мн.ч. = «лемпир»; верифицировано через ru.wikipedia). Металлы: r77 generic (латунь/никелированная сталь/серебро), METAL_FIX не требуется. Тиражи «—» → notes пустые у всех 6 записей. Формат indent=2/CRLF/trailing-CRLF. Smoke-gate: countries=135 entries=24255 errors=0; en nominal +6, series +0, metal +6. Следующая секция SCOWC — **HONG KONG** (интро L97089). Полная запись раунда — в секции «Completed This Round (round 111)» ниже.
 
 
 ## Overnight changes (Commons crawler, committed `0d30d57`)
@@ -15,6 +15,29 @@
 - **Флаги**: у Боснии теперь ДВА файла (bosnia_herzegovina.json reference-схема + bosnia_and_herzegovina.json Commons-схема, пересечения catalog_numbers нет) — решение о слиянии/переименовании за пользователем. URL-спотчек: 3/4 = 200, один 429 (временный rate-limit commons).
 - Ещё 5 файлов с обновлёнными метками (austria/argentina/abkhazia/albania/andorra) байтово идентичны HEAD под нормализацией git — действий не требуют.
 
+
+
+## Completed This Round (round 111)
+
+### ✅ Round 111: HONDURAS (new-country build из SCOWC 2001-Date → honduras.json, +6 записей: circ=5, comm=1) → стран **135** (+1), числитель **17922** (+6), покрытие working-tree **17922/24255 (73.9%)**, integrity 0
+
+**Тип раунда — new-country build** (прецеденты r110 HAITI / r109 GUYANA): honduras.json отсутствовал во всех трёх директориях → создан с нуля из SCOWC-секции. Формат: **indent=2, CRLF, завершающий CRLF** (прецедент guinea/guyana/haiti — byte-verified репродукция формулы до записи). Top-level key-порядок как у haiti/guyana: issuer/issuer_ru/issuer_en/sources/catalog_number_structure/circulating/commemorative/unstructured_notes.
+
+**Секция HONDURAS:** START = интро «The Republic of Honduras, situated in Central America...» (L97023); END = интро Гонконга «Hong Kong, a former British colony...» (L97089). Срез lines[97022:97088] = 66 строк; NOISE_HN удалил **0** строк (в срезе нет indd/PAGE/колонтитулов) → filtered=66. Извлечение STRICT_KM_RE + DENMARK_DL_RE → **6 чанков, 6 уникальных refs (0 дублей)**, каждый ref — ровно 1 raw KM# header line. Структура дампа: интро + MONETARY SYSTEM «100 Centavos = 1 Lempira» + REPUBLIC + REFORM COINAGE.
+
+**Классификация (locked-правило r80/r84):** precious|Subject → comm. Итог circ=5 / comm=1. Circulating — 5 базаметалльных монет без Subject: KM#72.4 (5 CENTAVOS, Brass), KM#76.3/KM#76.4 (10 CENTAVOS, Brass — две разные монеты одного денома, разные refs), KM#83a.2 (20 CENTAVOS) и KM#84a.2 (50 CENTAVOS, Nickel Plated Steel). Commemorative — KM#91 «10 LEMPIRAS» 0.925 Silver (0.803 oz. ASW), 2005, Obv: State arms, Rev: Bust of Jose Trinidad Cabanas Fiallos, president 1852-1855 — precious → comm; Subject-поле в дампе ОТСУТСТВУЕТ → не-themed comm (8-полевая схема, ключ series отсутствует). Themed=0. Персоналия KM#91 подтверждена: Хосе Тринидад Кобаньяс изображён на банкноте 10 лемпир (ru.wikipedia «Гондурасская лемпира» — не-каталожный источник). Полей Series в секции НОЛЬ.
+
+**Конвенция номиналов:** «N CENTAVOS» → «N центаво»/"N centavos" — центаво НЕсклоняемо (корпус attested: brazil/bolivia/cuba/ecuador/guatemala/timor_leste; guatemala-прецедент r106 явно фиксирует конвенцию). «10 LEMPIRAS» → **«10 лемпир»/"10 lempiras"** — лемпира женского рода, склоняемое; после числительных род.п. мн.ч. = «лемпир» с нулевым окончанием (верифицировано через ru.wikipedia: «1, 2, 5, 10 и 20 лемпир», «50 и 100 лемпир», «200 лемпир», «500 лемпир»; кейс 2–4 «лемпиры» — «две лемпиры за доллар США»). В корпусе прецедента «лемпир» не было (Гондурас — единственная страна-лемпира), конвенция выведена из грамматики + внешнего подтверждения.
+
+**Металлы (r77 generic, METAL_FIX НЕ требуется):** Brass → «латунь»/"Brass" (corpus-attested: egypt.json); Nickel Plated Steel → «никелированная сталь»; 0.925 Silver → «серебро»/"0.925 Silver".
+
+**Тиражи:** ВСЕ date-lines с токеном «—» → notes пустые у всех 6 записей (r103 inline-эвристика: нечисловой токен → пусто). Годы 2002–2010: KM#72.4/KM#76.3 — по 5 date-lines (2002/2003/2005/2006/2007), KM#76.4 — 3 (2006/2007/2010), KM#83a.2 — 2 (2007/2010), KM#84a.2 — 2 (2005/2007), KM#91 — 1 (2005, proof-стиль date-line «PF63 100 PF65 120»).
+
+**Артефакты:** кодпоинты U+00BF/U+00C0/U+FB01 в извлекаемых полях ОТСУТСТВуют (artifact scan чист, issue count=0); Subjects нет. Guard-скан всех строк файла (включая unstructured_notes/sources) чист: артефакты=0, CJK/Bengali=0, запрещённый токен=0.
+
+**Гейты:** honduras.json: 5212 bytes, sha256 9214e067…; round-trip check (parse == file); three-way копии идентичны (references + обе bin-директории, hash-verified); file count 134→135 во всех директориях (+1 новый файл). Coverage recount: числитель 17916→17922 (+6), знаменатель 24249→24255 (+6), покрытие 73.9%; three-way check всех 135 файлов: 0 расхождений (первый прогон three-way поймал transient PermissionError на greatbritain.json из-за параллельного запуска smoke-gate — повторный последовательный прогон чист). Smoke-gate: countries=135 (+1 HONDURAS) entries=24255 errors=0, exit=0; en nominal +6 (18236), series +0 (10635 — все не-themed), metal +6 (17382).
+
+**Следующая секция SCOWC:** HONG KONG (интро L97089 «Hong Kong, a former British colony...»; SPECIAL ADMINISTRATION REGION (S.A.R.) / DECIMAL COINAGE; KM#80–84 «50 DOLLARS» 0.925 Silver Series: Five Blessings + PROOF SETS PS8). Проверить наличие hong_kong.json → new-country либо merge.
 
 
 ## Completed This Round (round 110)
