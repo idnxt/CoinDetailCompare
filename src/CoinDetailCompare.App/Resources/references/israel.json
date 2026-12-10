@@ -20,7 +20,7 @@
     {
       "nominal": "10 агор",
       "nominal_en": "10 agorot",
-      "years": "2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2015",
+      "years": "2001—2017",
       "mints": [],
       "metal": "алюминиевая бронза",
       "metal_en": "Aluminum-Bronze",
@@ -30,7 +30,7 @@
     {
       "nominal": "1/2 нового шекеля",
       "nominal_en": "1/2 new sheqel",
-      "years": "2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2014, 2015, 2016",
+      "years": "2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2014, 2015, 2016",
       "mints": [],
       "metal": "алюминиевая бронза",
       "metal_en": "Aluminum-Bronze",
@@ -40,7 +40,7 @@
     {
       "nominal": "новый шекель",
       "nominal_en": "new sheqel",
-      "years": "2001, 2002, 2003, 2005, 2006, 2007, 2009, 2011, 2013, 2015, 2016",
+      "years": "2001, 2002, 2003, 2005, 2006, 2007, 2009, 2011, 2012, 2013, 2014, 2015, 2016",
       "mints": [],
       "metal": "никелированная сталь",
       "metal_en": "Nickel Plated Steel",
@@ -135,7 +135,7 @@
       "metal": "алюминиевая бронза",
       "metal_en": "Aluminum-Bronze",
       "catalog_numbers": "KM# 354",
-      "notes": ""
+      "notes": "Тираж 4 000 шт."
     },
     {
       "nominal": "1/2 нового шекеля",
@@ -147,7 +147,7 @@
       "metal": "алюминиевая бронза",
       "metal_en": "Aluminum-Bronze",
       "catalog_numbers": "KM# 355",
-      "notes": ""
+      "notes": "Тираж 4 000 шт."
     },
     {
       "nominal": "1/2 нового шекеля",
@@ -159,7 +159,7 @@
       "metal": "алюминиевая бронза",
       "metal_en": "Aluminum-Bronze",
       "catalog_numbers": "KM# 389",
-      "notes": ""
+      "notes": "Тираж 3 000 шт."
     },
     {
       "nominal": "1/2 нового шекеля",
@@ -171,7 +171,7 @@
       "metal": "алюминиевая бронза",
       "metal_en": "Aluminum-Bronze",
       "catalog_numbers": "KM# 390",
-      "notes": ""
+      "notes": "Тираж 3 000 шт."
     },
     {
       "nominal": "1/2 нового шекеля",
@@ -183,7 +183,7 @@
       "metal": "алюминиевая бронза",
       "metal_en": "Aluminum-Bronze",
       "catalog_numbers": "KM# 391",
-      "notes": ""
+      "notes": "Тираж 2 500 шт."
     },
     {
       "nominal": "1/2 нового шекеля",
@@ -195,7 +195,7 @@
       "metal": "алюминиевая бронза",
       "metal_en": "Aluminum-Bronze",
       "catalog_numbers": "KM# 415",
-      "notes": ""
+      "notes": "Тираж 3 000 шт."
     },
     {
       "nominal": "1/2 нового шекеля",
@@ -207,7 +207,7 @@
       "metal": "алюминиевая бронза",
       "metal_en": "Aluminum-Bronze",
       "catalog_numbers": "KM# 422",
-      "notes": ""
+      "notes": "Тираж 3 000 шт."
     },
     {
       "nominal": "1/2 нового шекеля",
@@ -219,7 +219,7 @@
       "metal": "алюминиевая бронза",
       "metal_en": "Aluminum-Bronze",
       "catalog_numbers": "KM# 434",
-      "notes": ""
+      "notes": "Тираж 3 000 шт."
     },
     {
       "nominal": "1/2 нового шекеля",
@@ -231,7 +231,7 @@
       "metal": "алюминиевая бронза",
       "metal_en": "Aluminum-Bronze",
       "catalog_numbers": "KM# 436",
-      "notes": ""
+      "notes": "Тираж 1 800 шт."
     },
     {
       "nominal": "1/2 нового шекеля",
@@ -243,7 +243,7 @@
       "metal": "алюминиевая бронза",
       "metal_en": "Aluminum-Bronze",
       "catalog_numbers": "KM# 466",
-      "notes": ""
+      "notes": "Тираж 1 800 шт."
     },
     {
       "nominal": "новый шекель",
@@ -255,7 +255,7 @@
       "metal": "никелированная сталь",
       "metal_en": "Nickel Plated Steel",
       "catalog_numbers": "KM# 163a",
-      "notes": ""
+      "notes": "Тираж 3 000 шт."
     },
     {
       "nominal": "новый шекель",
@@ -279,7 +279,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 344",
-      "notes": ""
+      "notes": "Тираж 1 653 шт."
     },
     {
       "nominal": "новый шекель",
@@ -291,7 +291,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 351",
-      "notes": ""
+      "notes": "Тираж 1 182 шт."
     },
     {
       "nominal": "новый шекель",
@@ -303,7 +303,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 356",
-      "notes": ""
+      "notes": "Тираж 1 364 шт."
     },
     {
       "nominal": "новый шекель",
@@ -315,7 +315,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 359",
-      "notes": ""
+      "notes": "Тираж 1 312 шт."
     },
     {
       "nominal": "новый шекель",
@@ -327,7 +327,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 371",
-      "notes": ""
+      "notes": "Тираж 1 233 шт."
     },
     {
       "nominal": "новый шекель",
@@ -339,7 +339,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 374",
-      "notes": ""
+      "notes": "Тираж 1 661 шт."
     },
     {
       "nominal": "новый шекель",
@@ -351,7 +351,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 377",
-      "notes": ""
+      "notes": "Тираж 930 шт."
     },
     {
       "nominal": "новый шекель",
@@ -363,19 +363,19 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 380",
-      "notes": ""
+      "notes": "Тираж 1 446 шт."
     },
     {
       "nominal": "новый шекель",
       "nominal_en": "new sheqel",
-      "series": "2004 Summer Olympics, Windsur¿ ng",
-      "series_en": "2004 Summer Olympics, Windsur¿ ng",
+      "series": "2004 Summer Olympics, Windsurfing",
+      "series_en": "2004 Summer Olympics, Windsurfing",
       "years": "2004",
       "mints": [],
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 383",
-      "notes": ""
+      "notes": "Тираж 2 800 шт."
     },
     {
       "nominal": "новый шекель",
@@ -387,7 +387,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 386",
-      "notes": ""
+      "notes": "Тираж 1 274 шт."
     },
     {
       "nominal": "новый шекель",
@@ -399,7 +399,7 @@
       "metal": "золото",
       "metal_en": "0.999 Gold",
       "catalog_numbers": "KM# 405.1",
-      "notes": ""
+      "notes": "Тираж 6 057 шт."
     },
     {
       "nominal": "новый шекель",
@@ -411,7 +411,7 @@
       "metal": "золото",
       "metal_en": "0.999 Gold",
       "catalog_numbers": "KM# 405.2",
-      "notes": ""
+      "notes": "Тираж 682 шт."
     },
     {
       "nominal": "новый шекель",
@@ -423,7 +423,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 406",
-      "notes": ""
+      "notes": "Тираж 1 200 шт."
     },
     {
       "nominal": "новый шекель",
@@ -435,7 +435,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 396",
-      "notes": ""
+      "notes": "Тираж 1 100 шт."
     },
     {
       "nominal": "новый шекель",
@@ -447,7 +447,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 399",
-      "notes": ""
+      "notes": "Тираж 1 400 шт."
     },
     {
       "nominal": "новый шекель",
@@ -459,7 +459,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 402",
-      "notes": ""
+      "notes": "Тираж 1 100 шт."
     },
     {
       "nominal": "новый шекель",
@@ -471,7 +471,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 412",
-      "notes": ""
+      "notes": "Тираж 1 100 шт."
     },
     {
       "nominal": "новый шекель",
@@ -483,7 +483,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 409",
-      "notes": ""
+      "notes": "Тираж 1 075 шт."
     },
     {
       "nominal": "новый шекель",
@@ -495,7 +495,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 416",
-      "notes": ""
+      "notes": "Тираж 737 шт."
     },
     {
       "nominal": "новый шекель",
@@ -507,7 +507,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 419",
-      "notes": ""
+      "notes": "Тираж 844 шт."
     },
     {
       "nominal": "новый шекель",
@@ -519,7 +519,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 423",
-      "notes": ""
+      "notes": "Тираж 765 шт."
     },
     {
       "nominal": "новый шекель",
@@ -531,7 +531,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 426",
-      "notes": ""
+      "notes": "Тираж 1 160 шт."
     },
     {
       "nominal": "новый шекель",
@@ -543,7 +543,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 429",
-      "notes": ""
+      "notes": "Тираж 1 363 шт."
     },
     {
       "nominal": "новый шекель",
@@ -555,7 +555,7 @@
       "metal": "золото",
       "metal_en": "0.999 Gold",
       "catalog_numbers": "KM# 437",
-      "notes": ""
+      "notes": "Тираж 1 500 шт."
     },
     {
       "nominal": "новый шекель",
@@ -567,7 +567,7 @@
       "metal": "золото",
       "metal_en": "0.999 Gold",
       "catalog_numbers": "KM# 438",
-      "notes": ""
+      "notes": "Тираж 2 467 шт."
     },
     {
       "nominal": "новый шекель",
@@ -579,7 +579,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 439",
-      "notes": ""
+      "notes": "Тираж 666 шт."
     },
     {
       "nominal": "новый шекель",
@@ -591,7 +591,7 @@
       "metal": "золото",
       "metal_en": "0.999 Gold",
       "catalog_numbers": "KM# 440",
-      "notes": ""
+      "notes": "Тираж 3 302 шт."
     },
     {
       "nominal": "новый шекель",
@@ -603,7 +603,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 441",
-      "notes": ""
+      "notes": "Тираж 1 800 шт."
     },
     {
       "nominal": "новый шекель",
@@ -615,7 +615,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 442",
-      "notes": ""
+      "notes": "Тираж 492 шт."
     },
     {
       "nominal": "новый шекель",
@@ -627,7 +627,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 444",
-      "notes": ""
+      "notes": "Тираж 987 шт."
     },
     {
       "nominal": "новый шекель",
@@ -639,7 +639,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 453",
-      "notes": ""
+      "notes": "Тираж 783 шт."
     },
     {
       "nominal": "новый шекель",
@@ -651,7 +651,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 456",
-      "notes": ""
+      "notes": "Тираж 790 шт."
     },
     {
       "nominal": "новый шекель",
@@ -663,7 +663,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 459",
-      "notes": ""
+      "notes": "Тираж 771 шт."
     },
     {
       "nominal": "новый шекель",
@@ -675,7 +675,7 @@
       "metal": "золото",
       "metal_en": "0.999 Gold",
       "catalog_numbers": "KM# 462",
-      "notes": ""
+      "notes": "Тираж 5 000 шт."
     },
     {
       "nominal": "новый шекель",
@@ -687,7 +687,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 463",
-      "notes": ""
+      "notes": "Тираж 1 800 шт."
     },
     {
       "nominal": "новый шекель",
@@ -699,7 +699,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 468",
-      "notes": ""
+      "notes": "Тираж 1 800 шт."
     },
     {
       "nominal": "новый шекель",
@@ -711,7 +711,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 471",
-      "notes": ""
+      "notes": "Тираж 1 800 шт."
     },
     {
       "nominal": "новый шекель",
@@ -723,7 +723,7 @@
       "metal": "золото",
       "metal_en": "0.999 Gold",
       "catalog_numbers": "KM# 474",
-      "notes": ""
+      "notes": "Тираж 5 000 шт."
     },
     {
       "nominal": "новый шекель",
@@ -735,7 +735,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 475",
-      "notes": ""
+      "notes": "Тираж 1 800 шт."
     },
     {
       "nominal": "новый шекель",
@@ -747,7 +747,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 478",
-      "notes": ""
+      "notes": "Тираж 2 800 шт."
     },
     {
       "nominal": "новый шекель",
@@ -1100,8 +1100,8 @@
     {
       "nominal": "новый шекель",
       "nominal_en": "new shekel",
-      "series": "50th Anniversary or Reuni¿ cation of Jerusalem and 69th Anniversary of Israel",
-      "series_en": "50th Anniversary or Reuni¿ cation of Jerusalem and 69th Anniversary of Israel",
+      "series": "50th Anniversary or Reunification of Jerusalem and 69th Anniversary of Israel",
+      "series_en": "50th Anniversary or Reunification of Jerusalem and 69th Anniversary of Israel",
       "years": "2017",
       "mints": [],
       "metal": "серебро",
@@ -1136,8 +1136,8 @@
     {
       "nominal": "новый шекель",
       "nominal_en": "new shekel",
-      "series": "50th Anniversary or Reuni¿ cation of Jerusalem and 69th Anniversary of Israel",
-      "series_en": "50th Anniversary or Reuni¿ cation of Jerusalem and 69th Anniversary of Israel",
+      "series": "50th Anniversary or Reunification of Jerusalem and 69th Anniversary of Israel",
+      "series_en": "50th Anniversary or Reunification of Jerusalem and 69th Anniversary of Israel",
       "years": "2017",
       "mints": [],
       "metal": "серебро",
@@ -1160,8 +1160,8 @@
     {
       "nominal": "новый шекель",
       "nominal_en": "new shekel",
-      "series": "50th Anniversary or Reuni¿ cation of Jerusalem and 69th Anniversary of Israel",
-      "series_en": "50th Anniversary or Reuni¿ cation of Jerusalem and 69th Anniversary of Israel",
+      "series": "50th Anniversary or Reunification of Jerusalem and 69th Anniversary of Israel",
+      "series_en": "50th Anniversary or Reunification of Jerusalem and 69th Anniversary of Israel",
       "years": "2017",
       "mints": [],
       "metal": "золото",
@@ -1203,19 +1203,19 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 345",
-      "notes": ""
+      "notes": "Тираж 1 847 шт."
     },
     {
       "nominal": "2 новых шекеля",
       "nominal_en": "2 new sheqalim",
       "series": "Wild Goat and Acacia Tree",
       "series_en": "Wild Goat and Acacia Tree",
-      "years": "",
+      "years": "2000",
       "mints": [],
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 349",
-      "notes": ""
+      "notes": "Тираж 2 000 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1227,7 +1227,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 352",
-      "notes": ""
+      "notes": "Тираж 1 747 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1239,7 +1239,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 357",
-      "notes": ""
+      "notes": "Тираж 1 426 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1251,7 +1251,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 360",
-      "notes": ""
+      "notes": "Тираж 1 295 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1263,7 +1263,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 372",
-      "notes": ""
+      "notes": "Тираж 1 249 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1275,7 +1275,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 375",
-      "notes": ""
+      "notes": "Тираж 1 377 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1287,7 +1287,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 378",
-      "notes": ""
+      "notes": "Тираж 1 084 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1299,7 +1299,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 381",
-      "notes": ""
+      "notes": "Тираж 1 182 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1311,7 +1311,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 384",
-      "notes": ""
+      "notes": "Тираж 2 800 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1323,7 +1323,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 387",
-      "notes": ""
+      "notes": "Тираж 1 354 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1335,7 +1335,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 407",
-      "notes": ""
+      "notes": "Тираж 5 000 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1347,7 +1347,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 397",
-      "notes": ""
+      "notes": "Тираж 1 600 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1359,7 +1359,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 400",
-      "notes": ""
+      "notes": "Тираж 1 400 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1371,7 +1371,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 403",
-      "notes": ""
+      "notes": "Тираж 1 100 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1383,7 +1383,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 413",
-      "notes": ""
+      "notes": "Тираж 1 100 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1395,7 +1395,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 410",
-      "notes": ""
+      "notes": "Тираж 967 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1407,7 +1407,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 417",
-      "notes": ""
+      "notes": "Тираж 846 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1419,7 +1419,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 420",
-      "notes": ""
+      "notes": "Тираж 837 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1431,7 +1431,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 424",
-      "notes": ""
+      "notes": "Тираж 756 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1443,7 +1443,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 427",
-      "notes": ""
+      "notes": "Тираж 5 211 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1455,7 +1455,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 430",
-      "notes": ""
+      "notes": "Тираж 1 734 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1479,7 +1479,7 @@
       "metal": "золото",
       "metal_en": "0.999 Gold",
       "catalog_numbers": "KM# 443",
-      "notes": ""
+      "notes": "Тираж 1 896 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1491,7 +1491,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 445",
-      "notes": ""
+      "notes": "Тираж 666 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1503,7 +1503,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 446",
-      "notes": ""
+      "notes": "Тираж 1 800 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1515,7 +1515,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 447",
-      "notes": ""
+      "notes": "Тираж 481 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1527,7 +1527,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 448",
-      "notes": ""
+      "notes": "Тираж 1 800 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1539,7 +1539,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 454",
-      "notes": ""
+      "notes": "Тираж 1 037 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1551,7 +1551,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 457",
-      "notes": ""
+      "notes": "Тираж 2 800 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1563,7 +1563,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 460",
-      "notes": ""
+      "notes": "Тираж 1 767 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1575,7 +1575,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 464",
-      "notes": ""
+      "notes": "Тираж 2 800 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1587,7 +1587,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 469",
-      "notes": ""
+      "notes": "Тираж 2 800 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1599,7 +1599,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 472",
-      "notes": ""
+      "notes": "Тираж 1 800 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1611,7 +1611,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 476",
-      "notes": ""
+      "notes": "Тираж 2 800 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1623,7 +1623,7 @@
       "metal": "серебро",
       "metal_en": "0.925 Silver",
       "catalog_numbers": "KM# 479",
-      "notes": ""
+      "notes": "Тираж 2 800 шт."
     },
     {
       "nominal": "2 новых шекеля",
@@ -1851,7 +1851,7 @@
       "metal": "золото",
       "metal_en": "0.999 Gold",
       "catalog_numbers": "KM# 408",
-      "notes": ""
+      "notes": "Тираж 655 шт."
     },
     {
       "nominal": "5 новых шекелей",
@@ -1863,7 +1863,7 @@
       "metal": "золото",
       "metal_en": "0.999 Gold",
       "catalog_numbers": "KM# 461",
-      "notes": ""
+      "notes": "Тираж 391 шт."
     },
     {
       "nominal": "5 новых шекелей",
@@ -1899,7 +1899,7 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 346",
-      "notes": ""
+      "notes": "Тираж 660 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -1911,7 +1911,7 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 353",
-      "notes": ""
+      "notes": "Тираж 766 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -1923,7 +1923,7 @@
       "metal": "золото",
       "metal_en": "0.9166 Gold",
       "catalog_numbers": "KM# 358",
-      "notes": ""
+      "notes": "Тираж 617 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -1935,7 +1935,7 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 361",
-      "notes": ""
+      "notes": "Тираж 750 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -1947,7 +1947,7 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 373",
-      "notes": ""
+      "notes": "Тираж 573 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -1959,7 +1959,7 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 376",
-      "notes": ""
+      "notes": "Тираж 686 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -1971,7 +1971,7 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 379",
-      "notes": ""
+      "notes": "Тираж 555 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -1983,19 +1983,19 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 382",
-      "notes": ""
+      "notes": "Тираж 539 шт."
     },
     {
       "nominal": "10 новых шекелей",
       "nominal_en": "10 new sheqalim",
-      "series": "2004 Summer Olympics, Windsur¿ ng",
-      "series_en": "2004 Summer Olympics, Windsur¿ ng",
+      "series": "2004 Summer Olympics, Windsurfing",
+      "series_en": "2004 Summer Olympics, Windsurfing",
       "years": "2004",
       "mints": [],
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 385",
-      "notes": ""
+      "notes": "Тираж 540 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -2007,7 +2007,7 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 388",
-      "notes": ""
+      "notes": "Тираж 555 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -2019,7 +2019,7 @@
       "metal": "золото",
       "metal_en": "0.9166 Gold",
       "catalog_numbers": "KM# 398",
-      "notes": ""
+      "notes": "Тираж 555 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -2031,7 +2031,7 @@
       "metal": "золото",
       "metal_en": "0.9166 Gold",
       "catalog_numbers": "KM# 401",
-      "notes": ""
+      "notes": "Тираж 555 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -2043,7 +2043,7 @@
       "metal": "золото",
       "metal_en": "0.9166 Gold",
       "catalog_numbers": "KM# 404",
-      "notes": ""
+      "notes": "Тираж 485 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -2055,7 +2055,7 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 414",
-      "notes": ""
+      "notes": "Тираж 455 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -2067,7 +2067,7 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 411",
-      "notes": ""
+      "notes": "Тираж 555 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -2079,7 +2079,7 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 418",
-      "notes": ""
+      "notes": "Тираж 444 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -2091,7 +2091,7 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 421",
-      "notes": ""
+      "notes": "Тираж 383 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -2103,7 +2103,7 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 425",
-      "notes": ""
+      "notes": "Тираж 332 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -2115,7 +2115,7 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 428",
-      "notes": ""
+      "notes": "Тираж 548 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -2127,7 +2127,7 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 431",
-      "notes": ""
+      "notes": "Тираж 553 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -2139,7 +2139,7 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 449",
-      "notes": ""
+      "notes": "Тираж 322 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -2151,7 +2151,7 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 450",
-      "notes": ""
+      "notes": "Тираж 444 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -2163,7 +2163,7 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 451",
-      "notes": ""
+      "notes": "Тираж 262 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -2175,7 +2175,7 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 452",
-      "notes": ""
+      "notes": "Тираж 491 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -2187,7 +2187,7 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 455",
-      "notes": ""
+      "notes": "Тираж 548 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -2199,7 +2199,7 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 458",
-      "notes": ""
+      "notes": "Тираж 445 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -2211,7 +2211,7 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 465",
-      "notes": ""
+      "notes": "Тираж 555 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -2223,7 +2223,7 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 470",
-      "notes": ""
+      "notes": "Тираж 555 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -2235,7 +2235,7 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 473",
-      "notes": ""
+      "notes": "Тираж 555 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -2247,7 +2247,7 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 477",
-      "notes": ""
+      "notes": "Тираж 555 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -2259,7 +2259,7 @@
       "metal": "золото",
       "metal_en": "0.917 Gold",
       "catalog_numbers": "KM# 480",
-      "notes": ""
+      "notes": "Тираж 888 шт."
     },
     {
       "nominal": "10 новых шекелей",
@@ -2475,7 +2475,7 @@
       "metal": "золото",
       "metal_en": "0.9999 Gold",
       "catalog_numbers": "KM# 467",
-      "notes": ""
+      "notes": "Тираж 3 600 шт."
     },
     {
       "nominal": "20 новых шекелей",
@@ -2487,7 +2487,7 @@
       "metal": "золото",
       "metal_en": "0.9999 Gold",
       "catalog_numbers": "KM# 491",
-      "notes": ""
+      "notes": "Тираж 3 600 шт."
     },
     {
       "nominal": "20 новых шекелей",
@@ -2499,7 +2499,7 @@
       "metal": "золото",
       "metal_en": "0.9999 Gold",
       "catalog_numbers": "KM# 507",
-      "notes": ""
+      "notes": "Тираж 3 600 шт."
     },
     {
       "nominal": "20 новых шекелей",
@@ -2511,7 +2511,7 @@
       "metal": "золото",
       "metal_en": "0.999 Gold",
       "catalog_numbers": "KM# 511",
-      "notes": ""
+      "notes": "Тираж 3 600 шт."
     },
     {
       "nominal": "20 новых шекелей",
@@ -2523,19 +2523,19 @@
       "metal": "золото",
       "metal_en": "0.9999 Gold",
       "catalog_numbers": "KM# 525",
-      "notes": ""
+      "notes": "Тираж 3 600 шт."
     },
     {
       "nominal": "20 новых шекелей",
       "nominal_en": "20 new shekels",
       "series": "50th Anniversary - Israel Museum",
       "series_en": "50th Anniversary - Israel Museum",
-      "years": "2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2015",
+      "years": "2015",
       "mints": [],
       "metal": "золото",
       "metal_en": "0.9999 Gold",
       "catalog_numbers": "KM# 542",
-      "notes": ""
+      "notes": "Тираж 589 шт."
     }
   ],
   "unstructured_notes": ""
