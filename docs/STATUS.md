@@ -1,8 +1,8 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-10  
-**Round:** FALKLAND ISLANDS (new-country build falkland_islands.json из SCOWC: +209 записей KM# — circulating=31 + commemorative=178) → числитель **15764** (+209), покрытие working-tree **15764/21884 (72%)** [знаменатель включает untracked east_timor.json (+83) и el_salvador.json (+2) краулера, pending verification; без них 15764/21799 = 72%], 123 файлов references (+2 untracked краулера), integrity 0
-**Статус сессии:** Round 95 завершён (**FALKLAND ISLANDS** — new-country build falkland_islands.json из SCOWC: +209 записей, circulating=31 + commemorative=178; крупнейшая обработанная секция — 1539 строк, noise=29). Ключевые особенности: кастомный date-парсер (double-date «2002(2001)» ×5 → основной год 2002; ND(2002) ×3 и ведущий «(2014)» ×2 — год из скобок); маркер «PM» ×28 пропущен (нет локальной легенды MINT MARKS — прецедент r85 Denmark); лигатурный артефакт U+00BF восстановлен в Subject KM#153 («Spitfire»). Краулер-интерференция: el_salvador.json создан краулером во время apply (Commons-schema, wikidata Q792) — верификация отдельным коммитом вместе с east_timor.json. Следующая секция SCOWC — **FIJI** (интро L68735). Полная запись раунда — в секции «Completed This Round (round 95)» ниже.
+**Round:** FIJI (additive merge fiji.json из SCOWC: +3 записей KM# — circulating 8→9, commemorative 441→443) → числитель **15767** (+3), покрытие working-tree **15767/21887 (72%)** [знаменатель включает untracked east_timor.json (+83) и el_salvador.json (+2) краулера, pending verification; без них 15767/21802 = 72%], 123 файлов references (+2 untracked краулера), integrity 0
+**Статус сессии:** Round 96 завершён (**FIJI** — additive merge fiji.json из SCOWC: +3 записей, circ 8→9 + comm 441→443). Ключевое открытие (урок Эстонии r93 применён превентивно): fiji.json УЖЕ существует (Round 20 `d276af5`, 449 записей из того же SCOWC-дампа) → merge, не new-country build. Diff: 452 чанков дампа vs 449 refs файла → ровно 3 пропущенных (KM#95 — чанк пересекает границу страниц; KM#136/215 — GOLD BULLION COINAGE в конце секции). Новый номинал: PACIFIC SOVEREIGN → «тихоокеанский соверен»/«pacific sovereign» (прецедент greatbritain «соверен» + tiebreaker rarecoin.store). Краулер-интерференция: east_timor.json/el_salvador.json остаются untracked pending. Следующая секция SCOWC — **FINLAND** (интро L71528). Полная запись раунда — в секции «Completed This Round (round 96)» ниже.
 
 
 ## Overnight changes (Commons crawler, committed `0d30d57`)
@@ -15,6 +15,31 @@
 - **Флаги**: у Боснии теперь ДВА файла (bosnia_herzegovina.json reference-схема + bosnia_and_herzegovina.json Commons-схема, пересечения catalog_numbers нет) — решение о слиянии/переименовании за пользователем. URL-спотчек: 3/4 = 200, один 429 (временный rate-limit commons).
 - Ещё 5 файлов с обновлёнными метками (austria/argentina/abkhazia/albania/andorra) байтово идентичны HEAD под нормализацией git — действий не требуют.
 
+
+
+## Completed This Round (round 96)
+
+### ✅ Round 96: FIJI (additive merge → существующий fiji.json из SCOWC, +3 записи: circ=8→9 + comm=441→443) → числитель 15767 (+3), working-tree покрытие 15767/21887 (72%), integrity 0
+
+**Ключевое открытие — план раунда уточнён (урок Эстонии r93 применён превентивно):** премиса «FIJI = секция для разбора» ПРОВЕРЕНА как merge, НЕ new-country build: fiji.json УЖЕ существует и отслеживается git (создан в **Round 20** `d276af5` — «add FIJI reference catalog (449 entries) from SCOWC 2001-Date text-layer», тот же дамп). Формат файла byte-verified до изменений: indent=2/ensure_ascii=False/CRLF/trailing CRLF/no BOM — повторная сериализация воспроизводит оригинал ТОЧНО.
+
+**Секция FIJI SCOWC:** START = интро «The Republic of Fiji consists of about 320 islands...» (L68735); END = интро Финляндии «The Republic of Finland, the third most northerly state...» (L71528). Срез lines[68734:71527] = 2793 строк; NOISE_RE удалил 63 строки (indd ×21, PAGE ×21, колонтитулы FIJI ×21) → filtered=2730. Структура: интро + MINT MARK легенда («(o) - Royal Canadian Mint, Ottawa») + REPUBLIC + DECIMAL COINAGE («100 Cents = 1 Dollar») + памятные серии (Birds of Fiji, Pacific Explorers, Wildlife и др.) + GOLD BULLION COINAGE (конец секции).
+
+**Diff-анализ (ядро раунда):** 452 KM#-чанков в дампе vs 449 refs в файле → **ровно 3 отсутствующих**: KM#95 (20 CENTS — чанк пересекает границу страниц 504/505: заголовок до indd/PAGE/колонтитула, date-lines после) + KM#136/KM#215 (PACIFIC SOVEREIGN 0.999 Gold — подраздел GOLD BULLION COINAGE в самом конце секции). Обратного diff нет: все 449 file-refs присутствуют в дампе, дублей нет.
+
+**Классификация (r80 rule locked):** KM#95 — базовый металл Copper-Nickel без Subject/Series → circulating (дизайн «South Pacific Games Flame logo» памятный, но правило чисто полевое); KM#136/215 — precious (0.999 Gold) → commemorative. Итог: circ 8→9, comm 441→443; всего 452 refs = все чанки секции представлены.
+
+**Номинал PACIFIC SOVEREIGN:** «тихоокеанский соверен»/«pacific sovereign» — корпусный прецедент «соверен»/«sovereign» (greatbritain.json, 6 записей) + web tiebreaker rarecoin.store «Тихоокеанский Соверен» (внешний не-каталожный источник); en дословно lowercase по конвенции файла.
+
+**Конвенции файла сохранены (сверены с существующими 449 записями):** mints=[] у всех (маркеры (o)/(l) в date-lines с легендой MINT MARK не извлекались — Round 20 так же, как во всех существующих записях); notes по правилу «единственная date-line + числовой тираж → Тираж N шт.» (KM#95: две date-lines обе 2003 → years='2003', notes='' — прецедент KM#49a в этом файле; KM#136/215: дефис+цены Proof-grade → notes=''); тиражи через артефакт-токен «Proof-like» с кодпоинтом U+00C0 не захватываются (прецедент KM#114–118: notes='' при наличии числового тиража в такой строке). Металлы: Copper-Nickel → «медно-никелевый сплав (мельхиор)» (16 существующих), 0.999 Gold → «золото» (34 существующих) — совпадают с r77 lib.
+
+**Merge mechanics:** новые записи ДОБАВЛЕНЫ в конец списков (прецедент r93 Estonia: circ tail KM#22/23a/24/35/44 после существующей KM#68). Сохранение существующих: circulating[:8]/commemorative[:441] deep-equal до и после; issuer/sources/catalog_number_structure не изменены; дельта строк ровно +30 (3 × 10-строчных записей; unstructured_notes — одна строка). unstructured_notes (был пуст) заполнен документацией merge.
+
+**Гейты:** coverage числитель 15764→**15767** (+3 точно), знаменатель 21884→**21887** (+3), integrity 0. File-scan: артефакты U+00C0/U+00BF/U+FB01 = 0 во всём файле, CJK/Bengali = 0, запрещённый токен = 0. Bin-копии: fiji.json in-place в обе refs dirs (143590→146283 bytes, hash-verified; счёт 123 не изменился). **Smoke gate точен:** countries=123 (merge, не новый файл), entries 21799→**21802** (+3), errors=**0**; en nominal +3 (16081), series **+0** (8989 — нет новых theme-полей), metal +3 (15227).
+
+**Краулер:** east_timor.json (+83) и el_salvador.json (+2, создан во время раунда 95) остаются untracked — верификация отдельным коммитом при закрытии краулера (PID 18956 ещё работает).
+
+**Следующая секция SCOWC:** FINLAND (интро L71528; KM#65 10 PENNI'A' начинается на L71563).
 
 
 ## Completed This Round (round 95)

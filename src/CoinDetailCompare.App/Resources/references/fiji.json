@@ -86,6 +86,16 @@
       "metal_en": "Brass",
       "catalog_numbers": "KM# 336",
       "notes": ""
+    },
+    {
+      "nominal": "20 центов",
+      "nominal_en": "20 cents",
+      "years": "2003",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 95",
+      "notes": ""
     }
   ],
   "commemorative": [
@@ -4844,7 +4854,27 @@
       "metal_en": "0.999 Silver",
       "catalog_numbers": "KM# 232",
       "notes": ""
+    },
+    {
+      "nominal": "тихоокеанский соверен",
+      "nominal_en": "pacific sovereign",
+      "years": "2009",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 136",
+      "notes": ""
+    },
+    {
+      "nominal": "тихоокеанский соверен",
+      "nominal_en": "pacific sovereign",
+      "years": "2011",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 215",
+      "notes": ""
     }
   ],
-  "unstructured_notes": ""
+  "unstructured_notes": "Раунд 96 — ADDITIVE MERGE данных каталога SCOWC 2001-Date (секция FIJI / REPUBLIC OF FIJI, L68735–L71527, 452 KM#-чанков): Round 20 извлёк 449 записей; diff выявил ровно 3 отсутствующих refs — добавлены circulating KM#95 (20 CENTS, Copper-Nickel; чанк пересекает границу страниц 504/505 в дампе) + commemorative KM#136/KM#215 (PACIFIC SOVEREIGN, 0.999 Gold; подраздел GOLD BULLION COINAGE в конце секции). Классификация по locked-правилу r80/r84: KM#95 — базовый металл без Subject/Series → circulating; KM#136/215 — precious (0.999 Gold) → commemorative. Номинал PACIFIC SOVEREIGN → «тихоокеанский соверен»/«pacific sovereign» (корпусный прецедент «соверен»/«sovereign» greatbritain.json + tiebreaker rarecoin.store «Тихоокеанский Соверен»). Конвенции файла сохранены: mints=[] у всех записей (маркеры (o)/(l) с легендой MINT MARK не извлекались — как во всех 449 существующих); notes по правилу «единственная date-line + числовой тираж → Тираж N шт.» (KM#95: две date-lines → ''; KM#136/215: дефис+цены Proof-grade → ''); тиражи через артефакт-токен Proof-like с кодпоинтом U+00C0 не захватываются (прецедент KM#114–118 в этом файле). Лигатурные артефакты дампа (U+00BF/U+00C0) — только в не-извлекаемых Rev/Note-описаниях, в поля новых записей не попали."
 }
