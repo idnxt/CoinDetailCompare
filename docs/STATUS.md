@@ -1,8 +1,8 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-10  
-**Round:** ICELAND (new-country build из SCOWC 2001-Date → iceland.json, +5 записей: circ=5, comm=0) → стран **138** (+1), числитель **18133** (+5), покрытие working-tree **18133/24466 (74.1%)**, 138 tracked файлов references, integrity 0
-**Статус сессии:** Round 114 завершён (**ICELAND** — new-country build: iceland.json создан с нуля, +5 записей (circ=5/comm=0), стран 138; покрытие 18133/24466 = 74.1%). Классификация: все базовые металлы (Nickel Plated Steel ×3, Nickel-Brass ×2), Subject/Series отсутствуют → comm=0, themed=0; plain 8-полевая схема (прецедент haiti с пустым commemorative). Номиналы: крона — женский род ru («крона», «5 крон» — склонение аттестовано в denmark.json r85); голый «KRÓNA» сохранён как в источнике; английская форма сохраняет исландскую орфографию с диакритикой ("krónur"; прецедент сохранения акцентов: denmark «25 øre», albania «5 lekë»). Металлы r77 generic без METAL_FIX («никелированная сталь»/«никелевая латунь»). Артефакт U+00BF×1 в срезе — в описании KM#35 (не хранимое поле) → инертен. notes=0 (все чанки многолетние). Формат indent=2/CRLF/trailing-CRLF, 5695 bytes; ошибка документального текста первой pass обнаружена до коммита и заменена (sha 548e039b → be5fa754). Smoke-gate: countries=138 entries=24466 errors=0; en nominal +5, series +0, metal +5. Следующая секция SCOWC — **INDIA-REPUBLIC** (интро L98973 «The Republic of India...»; заглавные скобочные маркеры монетных дворов в date-lines — исследовать захват dl в r115). Полная запись раунда — в секции «Completed This Round (round 114)» ниже.
+**Round:** INDIA-REPUBLIC (verification-only из SCOWC 2001-Date → india.json уже полон для секции, +0 записей: circ=20, comm=132) → стран **138**, числитель **18133**, покрытие working-tree **18133/24466 (74.1%)**, 138 tracked файлов references, integrity 0
+**Статус сессии:** Round 115 завершён (**INDIA-REPUBLIC** — verification-only: india.json существует во всех трёх директориях и полностью покрыт SCOWC-секцией → 0 новых refs, изменений данных НЕТ; стран 138, покрытие 18133/24466 = 74.1%). Дифф: извлечение даёт 152 чанков / 152 уникальных refs (вкл. A-префиксы A308/A324/A330/A365/A391), существующий файл — 152 refs → OVERLAP=152, NEW=0, ONLY-EXISTING=0 (точное 1:1). Re-derivation по locked-конвенциям: nominal/metal/series/notes совпадают для всех 152 (0 diff), кроме years KM#429/430 (экстракция теряет скобочные «(2012)» строки; существующее '2012' корректно). Классификация legacy frozen: comm=132 = 122 Subject-themed + 10 manual-thematization из реверс-легенд (Veer Durgadas/K. Kamaraj/Shastri/Basaveshwara/Subramaniam/Pratap) без поля «Subject:» → автоматическое правило даёт comm=122/circ=30; расхождение задокументировано, данные не изменены. Empty-years KM#406/409/410 (range-даты) preserved+documented. Guard-скан whole-file чист (артефакты NONE, CJK=0, токен NONE; sha256 243775bd…). Smoke-gate: countries=138 entries=24466 errors=0 — идентично r114; en nominal=18447, series=10810, metal=17593. Следующая секция SCOWC — **INDONESIA** (интро L100761 «The Republic of Indonesia...»; рупах; блуждающий колонтитул «IRAN 695» L100828 — NOISE). Полная запись раунда — в секции «Completed This Round (round 115)» ниже.
 
 
 ## Overnight changes (Commons crawler, committed `0d30d57`)
@@ -15,6 +15,37 @@
 - **Флаги**: у Боснии теперь ДВА файла (bosnia_herzegovina.json reference-схема + bosnia_and_herzegovina.json Commons-схема, пересечения catalog_numbers нет) — решение о слиянии/переименовании за пользователем. URL-спотчек: 3/4 = 200, один 429 (временный rate-limit commons).
 - Ещё 5 файлов с обновлёнными метками (austria/argentina/abkhazia/albania/andorra) байтово идентичны HEAD под нормализацией git — действий не требуют.
 
+
+
+## Completed This Round (round 115)
+
+### ✅ Round 115: INDIA-REPUBLIC — verification-only (india.json уже ПОЛОН для SCOWC-секции; +0 записей), стран **138**, числитель **18133**, покрытие working-tree **18133/24466 (74.1%)**, integrity 0
+
+**Тип раунда — verification-only** (прецеденты r100 GABON/GAMBIA/GEORGIA / r107 GUERNSEY): india.json существует во всех трёх директориях и уже полностью покрыт SCOWC-секцией INDIA-REPUBLIC → additive-merge не требует вставок (0 новых refs). Изменений в reference-файлах НЕТ; раунд документирует верификацию полноты.
+
+**Секция INDIA-REPUBLIC:** START = интро «The Republic of India, a subcontinent jutting southward...» (L98973); END = интро Индонезии «The Republic of Indonesia...» (L100761). Срез lines[98972:100760] = 1788 строк; NOISE_IN удалил 30 строк (indd-маркеры ×10 + PAGE-маркеры ×10 + бегущие колонтитулы «INDIA-REPUBLIC 685»…«694 INDIA-REPUBLIC» ×10) → filtered=1758. Страницы дампа: **684–694** (sources существующего файла «стр. 684–694» — совпадает). Хвост секции: MINT SETS (~L100392, инертный фрагмент «O.N.G.C.» L100460) + PROOF SETS (L100568–L100760, PS105..PS122) — строки начинаются с MS/PS-токенов → STRICT_KM_RE по ним не срабатывает. ВАЖНО: следующая страна после Индии — **ИНДОНЕЗИЯ** (не Иран); колонтитул «IRAN 695» L100828 — блуждающий внутри секции Индонезии (аналог r109/r112/r113).
+
+**Дифф (ключевой результат):** извлечение STRICT_KM_RE + DENMARK_DL_RE → **152 чанков, 152 уникальных refs (0 дублей)**, включая A-префиксы A308/A324/A330/A365/A391. Существующий india.json: **152 refs** (circ=20, comm=132). **OVERLAP=152, NEW=0, ONLY-EXISTING=0** — множества refs тождественны, точное 1:1 соответствие. Вставок не требуется.
+
+**Верификация достоверности (re-derivation по locked-конвенциям):** nominal ru/en, metal ru/en, series/series_en, notes — совпадают для всех 152 записей (**0 diff**), кроме years у KM#429/KM#430 (exp='' vs act='2012'). Причина: date-lines этих чанков — скобочные «(2012)» строки, которые YEAR_RE/DENMARK_DL_RE не захватывают; существующее значение '2012' корректно (legacy-сборка faithful к дампу). Структурная целостность: circ=20, comm=132, total=152, **filled=152/152**, dups=[], пустых refs=0.
+
+**Классификация (legacy, frozen):** circulating=20 — оборотные базаметалльные монеты без Subject. comm=132: 122 с series из Subject (themed) + **10 manual-thematization** из реверс-легенд/персон без явного поля «Subject:» (KM#316/317.1/317.2/329/329a/A324/324/377/319/332: Veer Durgadas, K. Kamaraj, Lal Bahadur Shastri Birth Centenary, Mahatma Basaveshwara, C. Subramaniam, Maharana Pratap). Автоматическое правило (precious|Subject|Series) даёт comm_auto=122/circ_auto=30; эти 10 чанков несут тему в Obv/Rev-описании («Rev: ... bust», «Rev. Legend: ... BIRTH CENTENARY») но не «Subject:» → legacy-сборка интуитивно отнесла их к comm и заполнила series из реверса. Legacy-решение заморожено (deep-equal preservation); расхождение конвенций задокументировано, данные не изменены.
+
+**Empty-years (documented, frozen):** KM#406/409/410 имеют years='' — range-даты «1907-2007»/«1857-2007» не захватываются YEAR_RE (формат range); preservation по директиве («pre-existing empties preserved+documented»). KM#429/430 имеют years='2012' (legacy captured «(2012)»).
+
+**Source-faithful spelling:** KM#429 series='Shri Mata Vaishmo Devi Shrine Board' (опечатка источника «Vaishmo») vs KM#430 'Shri Mata Vaishno Devi Shrine Board' — сохранено verbatim из дампа, не редактируется.
+
+**Номиналы (конвенции совпадают с locked, 0 diff):** рупия — женский род ru («2 рупии», «N рупий» genitive plural, голая «рупия»/"rupee" bare-denom); пайса — «N пайса»/"N paise". Legacy-файл уже использует эти конвенции.
+
+**Металлы (r77 generic, 0 diff):** Stainless Steel→«нержавеющая сталь» ×37, Copper-Nickel→«медно-никелевый сплав (мельхиор)» ×29, Nickel-Brass→«никелевая латунь» ×29, 0.500/0.562/0.5626 Silver→«серебро» ×41; биметалл: Copper-Nickel center in Aluminum-Bronze ring→«биметалл: медно-никелевый сплав (мельхиор) в центре, алюминиевая бронза в кольце» ×12, Brass ring→«...латунь в кольце» ×4. METAL_FIX не потребовался.
+
+**notes=0:** все 152 записей с пустыми notes; census триггеров mintage-note = **0** (date_lines histogram {0:108, 1:19, 2:24, 4:1} — UPPER-paren маркеры ×390 не захватываются DENMARK_DL_RE, поэтому dl-окно уже фактического; ни один чанк не удовлетворяет len(years)==1 И len(date_lines)==1 с числовым токеном). Согласовано с locked-логикой.
+
+**Guard-скан всего india.json (whole-file):** артефакты U+00C0/U+00BF/U+FB01 = **NONE**, CJK/Bengali=0, запрещённый токен=NONE. Файл чист (59373 bytes, sha256 243775bd…).
+
+**Гейты:** изменений reference-файлов нет → coverage recount без изменений: числитель **18133**, знаменатель **24466**, покрытие **74.1%**, стран **138**; three-way check всех 138 файлов: **0 расхождений** (recount и smoke-gate запущены ПОСЛЕДОВАТЕЛЬНО). Smoke-gate (exit=0): countries=138 entries=24466 errors=0 — идентично r114 (регрессий нет; india.json грузится корректно); en nominal=**18447**, series=**10810**, metal=**17593**. Three-way копии india.json не тронуты (sha256 243775bd… во всех трёх директориях, hash-verified).
+
+**Следующая секция SCOWC:** INDONESIA (интро L100761 «The Republic of Indonesia...»; рупах KM#59/60/61/66/67/70–74; блуждающий колонтитул «IRAN 695» L100828 — NOISE). Проверить наличие indonesia.json → new-country либо merge.
 
 
 ## Completed This Round (round 114)
