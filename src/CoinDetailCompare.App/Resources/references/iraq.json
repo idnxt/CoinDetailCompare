@@ -1,0 +1,43 @@
+{
+  "issuer": "iraq",
+  "issuer_ru": "Республика Ирак",
+  "issuer_en": "Iraq",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция IRAQ / REPUBLIC / DECIMAL COINAGE (L101098–L101151)"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "25 динаров",
+      "nominal_en": "25 dinars",
+      "years": "2004",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "metal_en": "Copper Plated Steel",
+      "catalog_numbers": "KM# 175",
+      "notes": ""
+    },
+    {
+      "nominal": "50 динаров",
+      "nominal_en": "50 dinars",
+      "years": "2004",
+      "mints": [],
+      "metal": "латунированная сталь",
+      "metal_en": "Brass Plated Steel",
+      "catalog_numbers": "KM# 176",
+      "notes": ""
+    },
+    {
+      "nominal": "100 динаров",
+      "nominal_en": "100 dinars",
+      "years": "2004",
+      "mints": [],
+      "metal": "нержавеющая сталь",
+      "metal_en": "Stainless Steel",
+      "catalog_numbers": "KM# 177",
+      "notes": ""
+    }
+  ],
+  "commemorative": [],
+  "unstructured_notes": "Секция IRAQ (REPUBLIC / DECIMAL COINAGE) каталога SCOWC 2001-Date. START = интро «The Republic of Iraq, historically known as Mesopotamia...» (L101098); END = интро Ирландии «Ireland, which occupies fi ve-sixths of the island of Ireland...» (L101152). Срез lines[101097:101151] = 54 строк; NOISE_IQ удалил 3 строки (двойной indd-маркер L101122 + PAGE-маркер «===== PAGE 698 =====» L101123 + блуждающий заголовок следующей страны «IRELAND REPUBLIC 697» L101124, аналог r116/r117) → filtered=51. Структура дампа: интро (L101098–L101121: площадь 167 925 sq. mi / 434 920 sq. km, население 19 млн, столица Багдад; экономика — сельское хозяйство и нефть, до начала войны с Ираном в 1980 году нефть давала 94% экспорта; Месопотамия — колыбель цивилизций Шумера/Ассии/Вавилонии/Парфии/Персии и библейских городов Ур/Ниневия/Вавилон; территория завоёвана Киром Великим, Александром Македонским и арабами — Багдад стал столицей халифата; Сулейман Великолепный завладел Месопотамией для Турции в 1534 году, часть Османской империи до 1623 года, затем с 1638 по 1917; мандат Лиги Наций Великобритании в 1920, признание Ирака королевством в 1922; независимая конституционная монархия под династией Хашимитов с 1932 года; армейская революция 14 июля 1958 свергла монархию и провозгласила республику) + MONETARY SYSTEM (L101125–L101131: Falus/Fulus, Fals/Fils, Falsa; «50 Fils = 1 Dirham», «200 Fils = 1 Riyal», «1000 Fils = 1 Dinar (Pound)» — информационный текст, не извлекается) + REPUBLIC / DECIMAL COINAGE (L101132–L101133) + 3 KM#-чанка оборота: KM#175 25 DINARS (2.50 g., Copper Plated Steel, 17.4 mm., Obv: Value, Rev: Map, Edge: Plain); KM#176 50 DINARS (4.34 g., Brass Plated Steel, 22 mm., Obv: Value and legend, Rev: Map, Edge: Plain); KM#177 100 DINARS (4.30 g., Stainless Steel, 22 mm., Obv: Value, Rev: Map, Edge: Reeded — описание Edge перенесено на следующую строку «Reeded», экстрактор корректно обрывает металл на «Edge:»). Секции MINT MARKS и хвостовых таблиц в срезе НЕТ — секция Ирака завершается сразу перед интро Ирландии. ДАТИРОВКА: формат date-lines «AH1425-2004» — AH-год + дефис + AD-год (новый формат относительно Ирана r117 со скобочным AD); каталог печатает обе нотации явно → AD-значение авторитетно из источника, вывод SH+621 не требуется. Кастомный IRAQ_DL_RE (5 групп: префикс SH/AH / год AH / AD после дефиса / маркер двора / токен) — baseline DENMARK_DL_RE также матчит «2004» после дефиса (lookbehind блокирует «1425» после буквы H) и даёт тот же результат: 3 date-lines, год 2004 — согласование задокументировано; авторитетен IRAQ_DL_RE. AH1425 ≈ 2004 CE — согласуется с печатным AD. Первичная экстракция YEAR_RE пуста для всех 3 чанков (date-lines начинаются с AH) → годы из date-line кортежей: [2004] у каждой записи. Классификация: все 3 чанка — базовые металлы (Copper Plated Steel / Brass Plated Steel / Stainless Steel), Subject/Series отсутствуют → circulating=3, commemorative=0 (пустой список аттестован в корпусе: haiti/iceland/libya/saudiarabia/timor_leste и др.); все записи — plain 8-полевая схема. ДЕНОМЫ — конвенция «динар» (прецедент serbia.json: «5/10/20/1000/5000/10000 динаров» — генитив множественного числа после числительных): мужской род ru; 25/50/100 DINARS → «25 динаров»/«50 динаров»/«100 динаров»; en — источник печатает множественное число «DINARS» → \"25 dinars\"/\"50 dinars\"/\"100 dinars\" (сербская en-форма «N dinara» — частный случай транслитерации сербского родительного падежа, для Ирака не переносится; libya.json аттестует дробную форму «1/4 dinar»). МЕТАЛЛЫ: r77 generic без METAL_FIX — Copper Plated Steel → «сталь, плакированная медью» (прецеденты andorra/barbados/austria/azerbaijan); Brass Plated Steel → «латунированная сталь» (прецеденты barbados/azerbaijan); Stainless Steel → «нержавеющая сталь» (прецеденты bangladesh/bolivia); metal_en дословно с нормализацией пробелов. ТИРАЖИ: все 3 date-lines имеют токен «—» → notes пустые у всех записей. MINT MARKS: легенды в секции НЕТ; в date-lines нет знаков монетного двора/инициалов → mints=[] у всех записей. SOURCE-FAITHFUL написания интро (verbatim, не извлекаются в хранимые поля — инертны): «fl ourishing» (L101105, разрыв лигатуры fi), «Magnifi cent» (L101113), «in1534» (L101114, слитно), «Ninevehand» (L101107, опечатка вместо Nineveh and). АРТЕФАКТЫ: не-ASCII кодпоинты в сыром срезе — только легитимная пунктуация: U+2014 ×6 (em-dash в date-lines и интро), U+2018 ×1 + U+2019 ×1 (кавычки-ёлочки вокруг фразы «land between the rivers» L101110); кодпоинты U+00C0/U+00BF/U+FB01 в срезе ОТСУТСТВЮТ → в собранном файле census нулевой. Guard prose-only чист. ISSUER: интро «The Republic of Iraq» → официальное полное ru-название + общепринятая короткая en-форма (конвенция r89/r91 — прецеденты egypt/timor_leste/ethiopia/iran r117): issuer_ru = «Республика Ирак», issuer_en = «Iraq»; issuer = slug «iraq». Итог: 3 записи KM# (circ=3, comm=0), год 2004 у всех."
+}
