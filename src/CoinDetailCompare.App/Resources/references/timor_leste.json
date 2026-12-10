@@ -1,0 +1,83 @@
+{
+  "issuer": "timor_leste",
+  "issuer_ru": "Демократическая Республика Восточный Тимор",
+  "issuer_en": "Timor-Leste",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция EAST TIMOR / DEMOCRATIC REPUBLIC OF TIMOR-LESTE (L65879–L65996)"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "центаво",
+      "nominal_en": "centavo",
+      "years": "2003, 2004, 2005, 2012",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Clad Steel",
+      "catalog_numbers": "KM# 1",
+      "notes": ""
+    },
+    {
+      "nominal": "5 центаво",
+      "nominal_en": "5 centavos",
+      "years": "2003, 2004, 2005, 2006, 2010, 2012",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Clad Steel",
+      "catalog_numbers": "KM# 2",
+      "notes": ""
+    },
+    {
+      "nominal": "10 центаво",
+      "nominal_en": "10 centavos",
+      "years": "2003, 2004, 2005, 2006, 2010, 2011, 2012",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Clad Steel",
+      "catalog_numbers": "KM# 3",
+      "notes": ""
+    },
+    {
+      "nominal": "25 центаво",
+      "nominal_en": "25 centavos",
+      "years": "2003, 2004, 2005, 2006, 2011, 2012",
+      "mints": [],
+      "metal": "никелевая латунь",
+      "metal_en": "Nickel-Brass",
+      "catalog_numbers": "KM# 4",
+      "notes": ""
+    },
+    {
+      "nominal": "50 центаво",
+      "nominal_en": "50 centavos",
+      "years": "2003, 2004, 2005, 2006, 2011, 2012",
+      "mints": [],
+      "metal": "никелевая латунь",
+      "metal_en": "Nickel-Brass",
+      "catalog_numbers": "KM# 5",
+      "notes": ""
+    },
+    {
+      "nominal": "100 центаво",
+      "nominal_en": "100 centavos",
+      "years": "2012",
+      "mints": [],
+      "metal": "биметалл: медно-никелевый сплав (мельхиор) в центре, алюминиевая бронза в кольце",
+      "metal_en": "Bi-Metallic Copper-nickel center in aluminum-bronze ring",
+      "catalog_numbers": "KM# 6",
+      "notes": ""
+    },
+    {
+      "nominal": "200 центаво",
+      "nominal_en": "200 centavos",
+      "years": "2017",
+      "mints": [],
+      "metal": "биметалл: алюминиевая бронза в центре, медно-никелевый сплав (мельхиор) в кольце",
+      "metal_en": "Bi-Metallic Aluminum-bronze center in Copper-nickel ring",
+      "catalog_numbers": "KM# 7",
+      "notes": ""
+    }
+  ],
+  "commemorative": [],
+  "unstructured_notes": "Секция EAST TIMOR (DEMOCRATIC REPUBLIC OF TIMOR-LESTE) каталога SCOWC 2001-Date (printed pages ~485). ОБНАРУЖЕНА В РАУНДЕ 88: секция находится между EAST CARIBBEAN STATES и ECUADOR; старый бэклог её полностью пропускал — исправлено здесь. START = интро «East Timor, population: 522,433...» (L65879); END = интро Эквадора «The Republic of Ecuador, located astride the equator...» (L65997). Срез lines[65878:65996] = 118 строк; после NOISE_RE-фильтра — 115 (noise 3: indd L65971, PAGE 486 L65972, бегущий колонтитул «ECUADOR 485» L65973). Структура: интро + заголовок «DEMOCRATIC REPUBLIC OF / TIMOR-LESTE» (L65899–L65900, две строки) + DECIMAL COINAGE (L65901); строки MONETARY SYSTEM нет (центаво — валюта Тимора); легенды MINT MARKS нет, маркеров дворов нет → mints=[] у всех записей. 7 монет KM#1–KM#7: circulating=7, commemorative=0 (все базовые металлы без тематических полей — locked правило r80; пустой список commemorative допустим по схеме, прецедент poarch_creek_indians.json с пустым circulating). ХВОСТ MINT SETS/PROOF SETS (MS1-3/PS1-3, L65987–L65996): НЕ извлекается — наборы не имеют номинала, locked конвенция = чанки монет KM#; строки MS/PS не матчат STRICT_KM_RE (требует цифры после «KM#»), года в начале строк нет → DATE_LINE_RE/YEAR_RE инертны для хвоста. ТИРАЖИ: многострочные блоки (член+proof чередуются: например KM#1 — 2003 с тиражом 1,500,000 + proof 12,500; 2004 — 1,500,000; 2005 — proof 12,500; 2012 — proof 2,000) → dl!=1 у 6 из 7 чанков, у KM#7 единственная date-line с токеном «—» → по конвенции r80 notes='' у всех записей; тиражи присутствуют в источнике но не фиксируются (прецедент Djibouti KM#89, раунд 86). Номиналы: центаво-конвенция по прецеденту bolivia/brazil — «N центаво» несклоняемо, bare CENTAVO → «центаво»; en faithful строчные («centavo», «N centavos»). Металлы: Nickel Clad Steel → «никелированная сталь» (прецедент r75/r77); Nickel-Brass → «никелевая латунь» (r77 base); два биметалла через r77 bm-шаблон (KM#6 — медно-никель в центре / алюминиевая бронза в кольце; KM#7 — наоборот). Артефакты: U+FB01 ×2 ONLY в строках заголовков MINT/PROOF SETS («Identi...cation», L65988/L65993) — НЕ извлекаются; «fl edgling» (L65884) и «fi rst» (L65897) в интро — чистый ASCII пробельный артефакт (non-ascii codepoints = 0), не извлекается. Иssuer: каталожный заголовок verbatim «DEMOCRATIC REPUBLIC OF TIMOR-LESTE»; интро: «Emerging as the Democratic Republic of Timor-Leste and commonly known as East Timor» → issuer_ru официальное полное название, issuer_en/common — Timor-Leste. Годы: min=2003 max=2017, пустых нет. Первая монета новой республики — 2003 (интро L65897–L65898)."
+}

@@ -1,8 +1,8 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-10  
-**Round:** EAST CARIBBEAN STATES (new-country build east_caribbean_states.json: 39 записей KM# — ЗАВЕРШЕНО) → покрытие **15393/21407 (71%)**, 115 стран, integrity 0
-**Статус сессии:** Round 88 завершён (**EAST CARIBBEAN STATES**, new-country build east_caribbean_states.json: +39 записей — circulating=9 + commemorative=30; групповой эмитент валютного союза Восточной группы) → 15393/21407 (71%), 115 стран, integrity 0. Следующая секция SCOWC — **EAST TIMOR** (интро L65879; обнаружена между ECS и Эквадором). Полная запись раунда — в секции «Completed This Round (round 88)» ниже.
+**Round:** EAST TIMOR / TIMOR-LESTE (new-country build timor_leste.json: 7 записей KM# — ЗАВЕРШЕНО) → покрытие **15400/21414 (71%)**, 116 стран, integrity 0
+**Статус сессии:** Round 89 завершён (**EAST TIMOR / TIMOR-LESTE**, new-country build timor_leste.json: +7 записей — circulating=7, commemorative=0; секция обнаружена в раунде 88 между ECS и Эквадором) → 15400/21414 (71%), 116 стран, integrity 0. Следующая секция SCOWC — **ECUADOR** (L65997). Полная запись раунда — в секции «Completed This Round (round 89)» ниже.
 
 
 ## Overnight changes (Commons crawler, committed `0d30d57`)
@@ -16,6 +16,42 @@
 - Ещё 5 файлов с обновлёнными метками (austria/argentina/abkhazia/albania/andorra) байтово идентичны HEAD под нормализацией git — действий не требуют.
 
 
+
+## Completed This Round (round 89)
+
+### ✅ Round 89: EAST TIMOR / TIMOR-LESTE (new-country build timor_leste.json, +7 записей) → **15400/21414 (71%)**, 116 стран, integrity 0
+
+**Открытие:** секция EAST TIMOR была обнаружена в раунде 88 (находится между EAST CARIBBEAN STATES и ECUADOR; старый бэклог её полностью пропускал — исправлено там же). timor_leste.json НЕ существовал (проверено до билда: glob *timor* → пусто) → new-country build по шаблону _r88_build.py.
+
+**Секция EAST TIMOR (DEMOCRATIC REPUBLIC OF TIMOR-LESTE):** L65879–L65996 (printed page ~485), START = интро «East Timor, population: 522,433...» (L65879, idx 65878), END = интро Эквадора «The Republic of Ecuador, located astride the equator...» (L65997, idx 65996). Срез lines[65878:65996] = 118 строк; после NOISE_RE-фильтра — 115 (noise ровно 3: indd L65971, PAGE 486 L65972, бегущий колонтитул «ECUADOR 485» L65973). Структура: интро + заголовок «DEMOCRATIC REPUBLIC OF / TIMOR-LESTE» (L65899–L65900, две строки) + DECIMAL COINAGE (L65901); строки MONETARY SYSTEM нет; легенды MINT MARKS нет, маркеров дворов нет → mints=[] у всех записей.
+
+**Инвентарь чанков:** 7 монет KM#1–KM#7. Деномы: CENTAVO ×1, 5/10/25/50/100/200 CENTAVOS ×1 каждая. Металлы: Nickel Clad Steel ×3, Nickel-Brass ×2, два биметалла (Copper-nickel center in aluminum-bronze ring ×1; Aluminum-bronze center in Copper-nickel ring ×1). Годы: min=2003 max=2017, пустых нет. dl-структура: KM#1=7, KM#2=9, KM#3=10, KM#4=9, KM#5=9, KM#6=2, KM#7=1 date-lines.
+
+**Классификация (правило r80, locked в r84–r88):** precious | Subject | Series → comm. Результат — **circ=7 / comm=0**: все чанки базовые металлы без тематических полей (полей Subject/Series в секции НОЛЬ — проверено вручную). Пустой список commemorative допустим по схеме (прецедент poarch_creek_indians.json с пустым circulating).
+
+**Хвост MINT SETS/PROOF SETS (MS1-3/PS1-3, L65987–L65996):** НЕ извлекается — наборы не имеют номинала, locked конвенция = чанки монет KM#. Технически инертен: строки MS/PS не матчат STRICT_KM_RE (требует цифры после «KM#»; заголовочная строка «KM# Date Mintage...» — тоже нет), года в начале строк нет → YEAR_RE/DATE_LINE_RE инертны для хвоста. Задокументировано в unstructured_notes.
+
+**Тиражи:** многострочные блоки (член+proof чередуются: например KM#1 — 2003 с тиражом 1,500,000 + proof 12,500; 2004 — 1,500,000; 2005 — proof 12,500; 2012 — proof 2,000) → dl!=1 у 6 из 7 чанков, у KM#7 единственная date-line с токеном «—» → по конвенции r80 notes='' у всех записей; тиражи присутствуют в источнике но не фиксируются (прецедент Djibouti KM#89, раунд 86).
+
+**Конвенции номиналов:** центаво-конвенция по прецеденту bolivia/brazil — «N центаво» несклоняемо («5/10/25/50/100/200 центаво»), bare CENTAVO → «центаво»; en faithful строчные («centavo», «N centavos»). Проверено grep по существующим справочникам до билда.
+
+**Конвенции металлов:** r77 base: Nickel Clad Steel → «никелированная сталь» (прецедент r75/r77: bosnia/barbados/azerbaijan/seychelles); Nickel-Brass → «никелевая латунь»; два биметалла через r77 bm-шаблон («биметалл: ... в центре, ... в кольце»): KM#6 → «биметалл: медно-никелевый сплав (мельхиор) в центре, алюминиевая бронза в кольце»; KM#7 → «биметалл: алюминиевая бронза в центре, медно-никелевый сплав (мельхиор) в кольце». en faithful (включая регистр источника «Copper-nickel»/«aluminum-bronze»).
+
+**Артефакты:** U+FB01 ×2 ТОЛЬКО в строках заголовков MINT/PROOF SETS («Identi…cation», L65988/L65993) — НЕ извлекаются (leak-guard билдера расширен кодовой точкой U+FB01); «fl edgling» (L65884) и «fi rst» (L65897) в интро — чистый ASCII пробельный артефакт (non-ascii codepoints = 0), не извлекается. Файл-скан: numista=0, CJK=0, Bengali=0, U+00C0/BF/FB01=0.
+
+**Issuer naming:** каталожный заголовок verbatim «DEMOCRATIC REPUBLIC OF TIMOR-LESTE»; интро: «Emerging as the Democratic Republic of Timor-Leste and commonly known as East Timor» → issuer_ru = официальное полное название «Демократическая Республика Восточный Тимор», issuer_en = общепринятая короткая форма «Timor-Leste». Первая монета новой республики — 2003 (интро L65897–L65898).
+
+**Результат билда:** `_r89_extract.py` + `_r89_build.py` (все asserts прошли; таблица 7 записей верифицирована визуально по сырым чанкам). New-file guard прошёл. Файл `timor_leste.json`: issuer timor_leste / Демократическая Республика Восточный Тимор / Timor-Leste; **circulating=7, commemorative=0**; верхнеуровневая схема по прецеденту east_caribbean_states.json. Re-parse OK. Базовые regex suffice (расширений не потребовалось).
+
+**Гейты:**
+- Coverage recount: **15400/21414 = 71%**, integrity 0, **116 стран**. Примечание: знаменатель включает +1 запись из параллельного Commons-краула (ancient_rome.json — ещё не закоммичена; верифицируется отдельно после завершения прохода).
+- Валидация файла: numista=0, CJK=0, Bengali=0, U+00C0/BF/FB01=0 (скан чист с первого прогона), empty required fields=0, dupes=0, key-order drift=0.
+- Bin-копии: оба refs dirs обновлены 115→116 файлов — скопирован ТОЛЬКО файл раунда (ancient_rome в bin остаётся старой версии → smoke entries атрибутирован чистно).
+- xaml-smoke: `ReferenceWindow OK countries=116 entries=21413 errors=0 en: nominal=15714 (+7) series=8744 (+0 — тем в секции нет) metal=14860 (+7)`, exit=0. Дельты точны по расчёту (entries=21406+7; ancient_rome +1 краулера в bin не попал — атрибуция чистая).
+
+**Commons-краулер:** единственный экземпляр, мягкий режим (CRAWL_WORKERS=1, MIN_GAP=4.00), PID 18656, лог tools/refcrawl/crawl_r86_log.txt; изменений references сверх ancient_rome (+1) за время раунда нет.
+
+**Бэклог (обновлён):** после Тимора в порядке обхода — **ECUADOR** (L65997), затем EGYPT (L66135), EQUATORIAL GUINEA (L66770). SHAWNEE TRIBAL NATION (L174394) — позже по обходу, племенная политика r80. Belgium SCOWC-секция + Armenian bullion spillover — отложены (Commons-схема, решение pending). Latvia 4 / Armenia 3 commem gaps; Ukraine 300 / USA 12 circulating / Germany 15 / Poland 10 (mojibake) — document-only. Bosnia dual-file flag (reference + Commons-схема) — решение за пользователем, пересечений нет.
 
 ## Completed This Round (round 88)
 
