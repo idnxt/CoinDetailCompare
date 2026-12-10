@@ -1,0 +1,316 @@
+{
+  "issuer": "iran",
+  "issuer_ru": "Исламская Республика Иран",
+  "issuer_en": "Iran",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция IRAN / ISLAMIC REPUBLIC / MILLED COINAGE + REFORM COINAGE + BULLION COINAGE (L100886–L101097)"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "50 риалов",
+      "nominal_en": "50 rials",
+      "years": "2003—2006",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 1266",
+      "notes": ""
+    },
+    {
+      "nominal": "100 риалов",
+      "nominal_en": "100 rials",
+      "years": "2001, 2003",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 1261.2",
+      "notes": ""
+    },
+    {
+      "nominal": "100 риалов",
+      "nominal_en": "100 rials",
+      "years": "2003—2006",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 1267",
+      "notes": ""
+    },
+    {
+      "nominal": "250 риалов",
+      "nominal_en": "250 rials",
+      "years": "2002—2003",
+      "mints": [],
+      "metal": "биметалл: медно-никелевый сплав (мельхиор) в центре, латунь в кольце",
+      "metal_en": "Bi-Metallic Copper-Nickel center in Brass ring",
+      "catalog_numbers": "KM# 1262",
+      "notes": ""
+    },
+    {
+      "nominal": "250 риалов",
+      "nominal_en": "250 rials",
+      "years": "2003—2006",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 1268",
+      "notes": ""
+    },
+    {
+      "nominal": "250 риалов",
+      "nominal_en": "250 rials",
+      "years": "2007",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 1282",
+      "notes": ""
+    },
+    {
+      "nominal": "500 риалов",
+      "nominal_en": "500 rials",
+      "years": "2003—2007",
+      "mints": [],
+      "metal": "биметалл: алюминиевая бронза в центре, медно-никелевый сплав (мельхиор) в кольце",
+      "metal_en": "Bi-Metallic Aluminum-Bronze center in Copper-Nickel ring",
+      "catalog_numbers": "KM# 1269",
+      "notes": ""
+    },
+    {
+      "nominal": "500 риалов",
+      "nominal_en": "500 rials",
+      "years": "2007",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 1283",
+      "notes": ""
+    },
+    {
+      "nominal": "250 риалов",
+      "nominal_en": "250 rials",
+      "years": "2008—2011",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 1270",
+      "notes": ""
+    },
+    {
+      "nominal": "500 риалов",
+      "nominal_en": "500 rials",
+      "years": "2008—2011",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 1271",
+      "notes": ""
+    },
+    {
+      "nominal": "500 риалов",
+      "nominal_en": "500 rials",
+      "years": "2011",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 1285",
+      "notes": "Тираж 50 000 000 шт."
+    },
+    {
+      "nominal": "1000 риалов",
+      "nominal_en": "1000 rials",
+      "years": "2008—2010",
+      "mints": [],
+      "metal": "алюминиевая латунь",
+      "metal_en": "Aluminum-Brass",
+      "catalog_numbers": "KM# 1272",
+      "notes": ""
+    },
+    {
+      "nominal": "2000 риалов",
+      "nominal_en": "2000 rials",
+      "years": "2010",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 1278",
+      "notes": ""
+    },
+    {
+      "nominal": "5000 риалов",
+      "nominal_en": "5000 rials",
+      "years": "2010",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 1279",
+      "notes": ""
+    },
+    {
+      "nominal": "5000 риалов",
+      "nominal_en": "5000 rials",
+      "years": "2013",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 1289",
+      "notes": ""
+    },
+    {
+      "nominal": "10000 риалов",
+      "nominal_en": "10000 rials",
+      "years": "2010",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 1290",
+      "notes": ""
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "50 риалов",
+      "nominal_en": "50 rials",
+      "series": "Shrine of Hazrat Masumah",
+      "series_en": "Shrine of Hazrat Masumah",
+      "years": "2001, 2003",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 1260",
+      "notes": ""
+    },
+    {
+      "nominal": "500 риалов",
+      "nominal_en": "500 rials",
+      "series": "Freedom of Khorramshahr",
+      "series_en": "Freedom of Khorramshahr",
+      "years": "2011",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 1281",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 риалов",
+      "nominal_en": "1000 rials",
+      "series": "Eid al-Ghadeer",
+      "series_en": "Eid al-Ghadeer",
+      "years": "2010",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 1274",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 риалов",
+      "nominal_en": "1000 rials",
+      "series": "Eid al-Adha",
+      "series_en": "Eid al-Adha",
+      "years": "2010",
+      "mints": [],
+      "metal": "латунь",
+      "metal_en": "Brass",
+      "catalog_numbers": "KM# 1275",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 риалов",
+      "nominal_en": "1000 rials",
+      "series": "National Statistical Of¿ ce, 75th Anniversary",
+      "series_en": "National Statistical Of¿ ce, 75th Anniversary",
+      "years": "2010",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 1284",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 риалов",
+      "nominal_en": "1000 rials",
+      "series": "15 Shaaban",
+      "series_en": "15 Shaaban",
+      "years": "2011",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 1286",
+      "notes": "Тираж 60 000 000 шт."
+    },
+    {
+      "nominal": "1000 риалов",
+      "nominal_en": "1000 rials",
+      "series": "Shah Cheragh",
+      "series_en": "Shah Cheragh",
+      "years": "2012",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 1287",
+      "notes": ""
+    },
+    {
+      "nominal": "2000 риалов",
+      "nominal_en": "2000 rials",
+      "series": "Central Bank of the Islamic Republic of Iran, 50th Anniversary",
+      "series_en": "Central Bank of the Islamic Republic of Iran, 50th Anniversary",
+      "years": "2010",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 1276",
+      "notes": ""
+    },
+    {
+      "nominal": "2000 риалов",
+      "nominal_en": "2000 rials",
+      "series": "Master plan",
+      "series_en": "Master plan",
+      "years": "2012",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 1288",
+      "notes": ""
+    },
+    {
+      "nominal": "5000 риалов",
+      "nominal_en": "5000 rials",
+      "series": "Central Bank, 50th Anniversary",
+      "series_en": "Central Bank, 50th Anniversary",
+      "years": "2010",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 1277",
+      "notes": ""
+    },
+    {
+      "nominal": "5000 риалов",
+      "nominal_en": "5000 rials",
+      "series": "Muslim Week",
+      "series_en": "Muslim Week",
+      "years": "2010",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 1280",
+      "notes": ""
+    },
+    {
+      "nominal": "1/2 азади",
+      "nominal_en": "1/2 azadi",
+      "years": "2002, 2004",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.900 Gold",
+      "catalog_numbers": "KM# 1250.2",
+      "notes": ""
+    }
+  ],
+  "unstructured_notes": "Секция IRAN каталога SCOWC 2001-Date. START = интро «The Islamic Republic of Iran, located between the Caspian Sea...» (L100886); END = интро Ирака «The Republic of Iraq, historically known as Mesopotamia» (L101098). Срез lines[100885:101097] = 212 строк; NOISE_ID удалил ровно 3 строки (двойной indd-маркер L100975 + PAGE-маркер «===== PAGE 697 =====» L100976 + блуждающий колонтитул «696 IRAN» L100977, аналог r109/r112/r113/r116) → filtered=209. Структура дампа: интро (L100886–L100894: площадь 636 296 sq. mi / 1 648 000 sq. km, население 59.7 млн, столица Тегеран; экспорт нефти/ковров/сельхозпродуктов; 22 марта 1935 Kingdom of Persia переименован в Kingdom of Iran; 1979 — свержение монархии, провозглашение исламской республики) + COIN DATING (L100895–L100901: датировка по мусульманскому лунному календарю до 21 марта 1925 года (AD), затем переход на солнечное исламское датирование с нотацией SH; монархический календарь принят в 1976 = MS2535 и оставлен в 1978 = MS2537) + MONETARY SYSTEM «20 Shahis = 1 Rial (100 Dinars)» (L100902–L100903) + ISLAMIC REPUBLIC / MILLED COINAGE (L100904–L100905) + 9 KM#-чанков оборота + REFORM COINAGE (L100984, между KM#1283 и KM#1270) + 18 KM#-чанков реформы + BULLION COINAGE «Issued by the National Bank of Iran» (L101090–L101091) + KM#1250.2. Секции MINT MARKS и хвостовых таблиц в срезе НЕТ — секция Ирана завершается сразу перед интро Ирака. Классификация: circulating=16 (базаметалльные выпуски без Subject/Series), commemorative=12 (11 тематических с Subject + 1 precious-but-untouched: KM#1250.2 — золотой выпуск «1/2 AZADI» без Subject/Series → 8-ключевая схема по прецеденту ghana.json KM#43–46); themed=11, plain-comm=1; строк Series: в секции НЕТ → series/series_en = Subject дословно на обоих языках (locked-конвенция r112/r113). Порядок каталога немонотонен по номерам KM (1260, 1266, 1261.2, 1267, 1262, 1268, 1282, 1269, 1283 | реформа: 1270, 1271, 1281, 1285, 1272, 1274, 1275, 1284, 1286, 1287, 1276, 1278, 1288, 1277, 1279, 1280, 1289, 1290 | BULLION: 1250.2) — сохранён verbatim (прецедент ecuador/hungary/indonesia). ISSUER: интро «The Islamic Republic of Iran» → официальное полное ru-название + общепринятая короткая en-форма (конвенция r89/r91 — прецеденты egypt/timor_leste/ethiopia): issuer_ru = «Исламская Республика Иран», issuer_en = «Iran». ДАТИРОВКА SH/AH: все date-lines начинаются с префикса SH или AH (год по хиджре); AD-год в скобках присутствует не всегда. Форматы: bare «SH1380 — — — 1.00...» (без AD), скобочный без пробела «SH1382(2003)», скобочный с пробелом «SH1386 (2007)». Вывод AD = SH + 621 верифицирован самим каталогом: все скобочные пары SH удовлетворяют ему КРОМЕ одной — KM#1271 «SH1387 (2009)» (ожидаемо SH1388; опечатка источника: дубль SH1387 с AD 2008/2009 в одной монете); использован скобочный AD как авторитетный. Единственная AH-строка: KM#1270 «AH1387 (2008)» — AH1387 соответствовал бы 1967, но скобочный AD = 2008 (= SH1387+621); источник напечатал AH вместо SH; захвачено префикс-группой кастомного IRAN_DL_RE (5 групп: префикс/год SH-AH/AD в скобках/маркер двора/токен), использован скобочный AD 2008. Годы вычисляются из date-line кортежей (AD из скобок либо SH+621 для bare-SH строк); первичная экстракция YEAR_RE пуста для всех 28 чанков (YEAR_RE матчит только AD-годы в начале строки, а date-lines Ирана начинаются с SH/AH). ДЕНОМЫ — конвенция «риал»: мужской род ru; после числительных ≥5 → генитив множественного числа «N риалов» (tiebreaker ru.wikipedia: аттестация «250, 500, 1 000, 2 000 и 5 000 риалов»); en «N rials». Номиналы 50/100/250/500/1000/2000/5000/10000 RIALS. Дробный номинал KM#1250.2 «1/2 AZADI» → «1/2 азади»/\"1/2 azadi\" (дробные цифры и слэш дословно, имя существительное переведено; прецеденты israel/brunei/egypt). МЕТАЛЛЫ: Copper-Nickel ×12 → «медно-никелевый сплав (мельхиор)» (generic r77); Aluminum-Bronze ×11 → «алюминиевая бронза» (r77; прецедент r116 indonesia); Brass ×1 (KM#1275) → «латунь»; Bi-Metallic Copper-Nickel center in Brass ring ×1 (KM#1262) → «биметалл: медно-никелевый сплав (мельхиор) в центре, латунь в кольце» (generic полон; прецеденты bahrain/bulgaria/botswana/cape_verde); Bi-Metallic Aluminum-Bronze center in Copper-Nickel ring ×1 (KM#1269) → «биметалл: алюминиевая бронза в центре, медно-никелевый сплав (мельхиор) в кольце» (generic полон; прецеденты finland/georgia); 0.900 Gold ×1 (KM#1250.2) → «золото» (пробирный префикс срезан core-regex; metal_en дословно «0.900 Gold» — прецедент aruba.json). METAL_FIX: Aluminum-Brass ×1 (KM#1272) → «алюминиевая латунь»/\"Aluminum-Brass\" — generic-путь неточен (translate_metal_ru матчит подстроку brass раньше составных альтернатив и теряет aluminum); прецедент niue.json L2033–2034. АРТЕФАКТЫ дампа: кодпоинт U+00C0 ×6 в срезе — все в Rev-описаниях (KM#1262/1268/1282 и KM#1281 — слово Flower с повреждённой начальной буквой; KM#1269/1283 — слово Flowers); описания Obv/Rev НЕ извлекаются в хранимые поля → артефакты инертны, задокументированы. Кодпоинт U+00BF ×1 — в Subject KM#1284 «National Statistical Of[U+00BF] ce, 75th Anniversary» (слово Office с артефактом вместо лигатуры fi) → хранится verbatim в series/series_en (прецедент sierraleone.json — поля данных сохраняют артефакты дословно); в собранном файле U+00BF встречается ровно 2 раза (series + series_en KM#1284), U+00C0 и U+FB01 — ноль; guard-скан прозы (issuer/sources/unstructured_notes) — ноль артефактов/CJK/запрещённых токенов. SOURCE-FAITHFUL написания (verbatim, не редактируются): KM#1260 Subject «Shrine of Hazrat Masumah» (написание Masumah источника); KM#1285 Obv «Vlaue» (опечатка Value — в описании, не хранится); KM#1275 Rev «Kaaba Cubus» и KM#1286 Rev «Dafoldills» (описания). Note-строка KM#1261.2 «Note: Thick denomination and numerals» экстрактором не захватывается (notes хранит только тираж) — задокументировано. ТИРАЖИ: notes=2 — KM#1285 «Тираж 50 000 000 шт.» и KM#1286 «Тираж 60 000 000 шт.» (единственная date-line + единственный год + числовой токен колонки Mintage); у остальных date-lines токен «—» → notes пуст. MINT MARKS: легенды в секции НЕТ; в date-lines нет ни знаков монетного двора, ни инициалов → mints=[] у всех записей (locked-практика корпуса r95/r96/r99/r102/r116). Описания содержат «Mint: Tehran» (KM#1266/1267/1268/1269/1282/1283/1284/1285/1286/1290) — текст описания, не легенда маркеров; в mints не захватывается. Дупликация refs отсутствует (28 уникальных). Итог: 28 записей KM# (circ=16, comm=12), годы 2001–2013."
+}
