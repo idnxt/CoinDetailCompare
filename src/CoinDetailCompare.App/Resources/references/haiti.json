@@ -1,0 +1,33 @@
+{
+  "issuer": "haiti",
+  "issuer_ru": "Гаити",
+  "issuer_en": "Haiti",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция HAITI / REPUBLIC (L96993–L97022)"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "гурд",
+      "nominal_en": "gourde",
+      "years": "2003, 2009",
+      "mints": [],
+      "metal": "латунированная сталь",
+      "metal_en": "Brass Plated Steel",
+      "catalog_numbers": "KM# 155",
+      "notes": ""
+    },
+    {
+      "nominal": "5 гурдов",
+      "nominal_en": "5 gourdes",
+      "years": "2007",
+      "mints": [],
+      "metal": "латунированная сталь",
+      "metal_en": "Brass Plated Steel",
+      "catalog_numbers": "KM# 156",
+      "notes": ""
+    }
+  ],
+  "commemorative": [],
+  "unstructured_notes": "Секция HAITI (REPUBLIC / DECIMAL COINAGE) каталога SCOWC 2001-Date. START = интро «The Republic of Haiti, which occupies the western one-...» (L96993); END = интро Гондураса «The Republic of Honduras...» (L97023). Срез lines[96992:97022] = 30 строк; NOISE_HT удалил 0 строк (в срезе нет indd/PAGE/колонтитулов) → filtered=30. Структура дампа: интро + MONETARY SYSTEM «100 Centimes = 1 Gourde» + REPUBLIC + «1863 -» + DECIMAL COINAGE. 2 монеты KM#155–KM#156: circulating=2, commemorative=0 по locked-правилу r80/r84 (precious|Subject → comm; обе монеты — Brass Plated Steel без Subject → circ). Пустой commemorative хорошо аттестован в корпусе (17 прецедентов: alderney/burkina_faso/gabon/chad и др.). Обе монеты семисторонние (Shape: 7-sided): KM#155 GOURDE 6.30 g., 23 mm., Obv: Citadelle de Roi Christophe; KM#156 5 GOURDES 9.20 g., 28 mm., Obv: Four portraits in circle of Haitian statesmen (Toussaint Louverture, Henri Christophe, Jean Jacques Dessalines, Alexandre Petion), Rev: National arms. Полей Series в секции НОЛЬ; Subject тоже отсутствует → обе записи без ключей series (8-полевая схема). ДЕНОМЫ (корпус attested): «GOURDE» → «гурд»/\"gourde\"; «5 GOURDES» → «5 гурдов»/\"5 gourdes\" — гаитянский гурд (HTG) мужского рода, им.п. мн.ч. после числительных = «гурдов» (подтверждено ru.wikipedia: «80 гурдов», «38 гурдов»; кейс 2–4 «гурда» в секции отсутствует). Металл: Brass Plated Steel → r77 generic «латунированная сталь»/\"Brass Plated Steel\" (corpus-attested: azerbaijan/barbados/botswana/brazil) — METAL_FIX не требуется. Тиражи: обе date-line с токеном «—» → notes пустые у обеих записей (KM#155 годы 2003/2009, две date-line; KM#156 год 2007, одна date-line с «—»). Артефакты кодпоинта U+00BF/U+00C0/U+FB01 в извлекаемых полях ОТСУТСТВуют (artifact scan чист); Subjects нет."
+}

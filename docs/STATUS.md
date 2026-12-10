@@ -1,8 +1,8 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-10  
-**Round:** GUYANA (new-country build из SCOWC 2001-Date → guiana.json, +12 записей: circ=4, comm=8) → стран **133** (+1), числитель **17914** (+12), покрытие working-tree **17914/24247 (73.9%)**, 133 tracked файлов references, integrity 0
-**Статус сессии:** Round 109 завершён (**GUYANA** — new-country build: guiana.json создан с нуля, +12 записей (circ=4/comm=8), стран 133; покрытие 17914/24247 = 73.9%). Классификация locked-правилом r80/r84: circ=4 (базаметалл без Subject)/comm=8 (7 themed + KM#55 precious). Блуждающий колонтитул «HONG KONG 671» отфильтрован как NOISE; KM#59/61 подтверждены Guyana (Bank of Guyana / 50th Anniversary of Independence). Конвенция номиналов: «доллар»/"dollar", «N долларов»/"N dollars" (barbados/belize). METAL_FIX: KM#60 «Brass Gilt» → «латунь, позолоченная» (guernsey-прецедент; r77 gilt-правило misrenders основу). Тонкость: KM#59/61 «0.999 Silver Gilt» → metal_en="0.999 Silver" (экстрактор отсекает «Gilt», согласовано с guernsey). Формат indent=2/CRLF/trailing-CRLF. Smoke-gate: countries=133 entries=24247 errors=0; en nominal +12, series +7, metal +12. Следующая секция SCOWC — **HAITI** (интро L96993). Полная запись раунда — в секции «Completed This Round (round 109)» ниже.
+**Round:** HAITI (new-country build из SCOWC 2001-Date → haiti.json, +2 записи: circ=2, comm=0) → стран **134** (+1), числитель **17916** (+2), покрытие working-tree **17916/24249 (73.9%)**, 134 tracked файлов references, integrity 0
+**Статус сессии:** Round 110 завершён (**HAITI** — new-country build: haiti.json создан с нуля, +2 записи (circ=2/comm=0), стран 134; покрытие 17916/24249 = 73.9%). Классификация locked-правилом r80/r84: обе монеты Brass Plated Steel без Subject → circ=2, comm=0 (пустой commemorative аттестован в корпусе). Конвенция номиналов: «гурд»/"gourde", «5 гурдов»/"5 gourdes" (верифицировано через ru.wikipedia — не-каталожный источник; HTG, мужской род). Металл: r77 generic «латунированная сталь» (METAL_FIX не требуется). Тиражи «—» → notes пустые у обеих записей. Формат indent=2/CRLF/trailing-CRLF. Smoke-gate: countries=134 entries=24249 errors=0; en nominal +2, series +0, metal +2. Следующая секция SCOWC — **HONDURAS** (интро L97023). Полная запись раунда — в секции «Completed This Round (round 110)» ниже.
 
 
 ## Overnight changes (Commons crawler, committed `0d30d57`)
@@ -15,6 +15,31 @@
 - **Флаги**: у Боснии теперь ДВА файла (bosnia_herzegovina.json reference-схема + bosnia_and_herzegovina.json Commons-схема, пересечения catalog_numbers нет) — решение о слиянии/переименовании за пользователем. URL-спотчек: 3/4 = 200, один 429 (временный rate-limit commons).
 - Ещё 5 файлов с обновлёнными метками (austria/argentina/abkhazia/albania/andorra) байтово идентичны HEAD под нормализацией git — действий не требуют.
 
+
+
+## Completed This Round (round 110)
+
+### ✅ Round 110: HAITI (new-country build из SCOWC 2001-Date → haiti.json, +2 записи: circ=2, comm=0) → стран **134** (+1), числитель **17916** (+2), покрытие working-tree **17916/24249 (73.9%)**, integrity 0
+
+**Тип раунда — new-country build** (прецеденты r109 GUYANA / r108 GUINEA): haiti.json отсутствовал во всех трёх директориях → создан с нуля из SCOWC-секции. Формат: **indent=2, CRLF, завершающий CRLF** (прецедент guinea/guyana — byte-verified репродукция формулы до записи). Top-level key-порядок как у guinea/guyana: issuer/issuer_ru/issuer_en/sources/catalog_number_structure/circulating/commemorative/unstructured_notes.
+
+**Секция HAITI:** START = интро «The Republic of Haiti, which occupies the western one-...» (L96993); END = интро Гондураса «The Republic of Honduras...» (L97023). Срез lines[96992:97022] = 30 строк; NOISE_HT удалил **0** строк (в срезе нет indd/PAGE/колонтитулов) → filtered=30. Извлечение STRICT_KM_RE + DENMARK_DL_RE → **2 чанка, 2 уникальных refs (0 дублей)**, каждый ref — ровно 1 raw KM# header line. Структура дампа: интро + MONETARY SYSTEM «100 Centimes = 1 Gourde» + REPUBLIC + «1863 -» + DECIMAL COINAGE.
+
+**Классификация (locked-правило r80/r84):** precious|Subject → comm. Итог circ=2 / comm=0. Обе монеты — Brass Plated Steel (precious=False) без Subject → обе circulating. Пустой commemorative хорошо аттестован в корпусе (17 прецедентов: alderney/burkina_faso/gabon/chad/congo_republic и др.). Themed=0 → ни у одной записи нет ключей series (8-полевая схема); Subject/Series полей в секции НОЛЬ.
+
+**Монеты (обе семисторонние, Shape: 7-sided):** KM#155 GOURDE — 6.30 g., 23 mm., Obv: Citadelle de Roi Christophe, годы 2003/2009 (две date-line с тиражом «—»); KM#156 5 GOURDES — 9.20 g., 28 mm., Obv: Four portraits in circle of Haitian statesmen (Toussaint Louverture, Henri Christophe, Jean Jacques Dessalines, Alexandre Petion), Rev: National arms, год 2007 (одна date-line с тиражом «—»).
+
+**Конвенция номиналов (верифицировано через ru.wikipedia — не-каталожный источник):** гаитянский гурд (HTG) — мужской род; bare «GOURDE» → «гурд»/"gourde"; «5 GOURDES» → «5 гурдов»/"5 gourdes" (им.п. мн.ч. после числительных = «гурдов»; подтверждено ru.wikipedia: «80 гурдов», «38 гурдов»). Кейс 2–4 «гурда» (gen. sing.) в секции отсутствует. В корпусе прецедента «гурд» не было (Гаити — единственная страна-гурд), конвенция выведена из грамматики + внешнего подтверждения.
+
+**Металл (r77 generic, METAL_FIX НЕ требуется):** Brass Plated Steel → «латунированная сталь»/"Brass Plated Steel" (corpus-attested: azerbaijan/barbados/botswana/brazil; r77-строка 65–66 корректно матчит 'brass plated steel').
+
+**Тиражи:** обе date-line с токеном «—» → notes пустые у обеих записей (r103 inline-эвристика: токен не числовой → пусто). Годы 2003–2009.
+
+**Артефакты:** кодпоинты U+00BF/U+00C0/U+FB01 в извлекаемых полях ОТСУТСТВуют (artifact scan чист, issue count=0); Subjects нет. Guard-скан всех строк файла (включая unstructured_notes/sources) чист: артефакты=0, CJK/Bengali=0, запрещённый токен=0.
+
+**Гейты:** haiti.json: 3361 bytes, sha256 d984b89f…; round-trip check (parse == file); three-way копии идентичны (references + обе bin-директории, hash-verified); file count 133→134 во всех директориях (+1 новый файл). Coverage recount: числитель 17914→17916 (+2), знаменатель 24247→24249 (+2), покрытие 73.9%; three-way check всех 134 файлов: 0 расхождений. Smoke-gate: countries=134 (+1 HAITI) entries=24249 errors=0, exit=0; en nominal +2 (18230), series +0 (10635 — обе не-themed), metal +2 (17376).
+
+**Следующая секция SCOWC:** HONDURAS (интро L97023 «The Republic of Honduras...»). Проверить наличие honduras.json → new-country либо merge.
 
 
 ## Completed This Round (round 109)
