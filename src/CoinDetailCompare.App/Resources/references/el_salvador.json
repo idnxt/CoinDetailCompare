@@ -1,0 +1,20 @@
+{
+ "issuer": "El Salvador",
+ "issuer_ru": "Сальвадор",
+ "issuer_en": "El Salvador",
+ "sources": [
+  "https://commons.wikimedia.org/wiki/Category%3ACoins_of_El_Salvador"
+ ],
+ "notes": "Автоматически из Wikimedia Commons: номиналы/годы из названий категорий и файлов; ссылки аверс/реверс — только при явных маркерах сторон.",
+ "circulating": [
+  {
+   "nominal": "1 salvadoran",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_Salvadoran_col%C3%B3n_%28reverse%29.jpg"
+  },
+  {
+   "nominal": "1 savadoran",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_Savadoran_col%C3%B3n_%28obverse%29.jpg"
+  }
+ ],
+ "wikidata": "Q792"
+}

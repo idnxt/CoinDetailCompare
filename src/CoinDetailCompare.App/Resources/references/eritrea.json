@@ -1,0 +1,17 @@
+{
+ "issuer": "Eritrea",
+ "issuer_ru": "Эритрея",
+ "issuer_en": "Eritrea",
+ "sources": [
+  "https://commons.wikimedia.org/wiki/Category%3ACoins_of_Eritrea"
+ ],
+ "notes": "Автоматически из Wikimedia Commons: номиналы/годы из названий категорий и файлов; ссылки аверс/реверс — только при явных маркерах сторон.",
+ "circulating": [
+  {
+   "nominal": "1 tallero",
+   "years": "1891",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_Tallero%2C_Obverse%2C_1891._Eritrea.JPG"
+  }
+ ],
+ "wikidata": "Q986"
+}

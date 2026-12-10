@@ -1,0 +1,1098 @@
+{
+ "issuer": "England",
+ "issuer_ru": "Англия",
+ "issuer_en": "England",
+ "sources": [
+  "https://commons.wikimedia.org/wiki/Category%3ACoins_of_England"
+ ],
+ "notes": "Автоматически из Wikimedia Commons: номиналы/годы из названий категорий и файлов; ссылки аверс/реверс — только при явных маркерах сторон.",
+ "circulating": [
+  {
+   "nominal": "0 primary",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KENT-B0F955._Primary_Sceat%2C_type_B%2C_obverse._%28FindID_81725%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KENT-B0F955._Primary_Sceat%2C_type_B%2C_reverse._%28FindID_81725%29.jpg"
+  },
+  {
+   "nominal": "1 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_1st_penny_obv_%28FindID_455401%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_1st_penny_rev_%28FindID_455401%29.jpg"
+  },
+  {
+   "nominal": "1 puffin",
+   "years": "1929, 2011",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lundy_1_Puffin_-_Obv.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lundy_1_Puffin_1929_Martin_Coles_Harman%28rev%29-4044.jpg"
+  },
+  {
+   "nominal": "1 st",
+   "years": "1822, 1969, 1986",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Medieval_coin_Richard_1st_cut_half_obv_%28FindID_557883%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Medieval_coin_Richard_1st_cut_half_rev_%28FindID_557883%29.jpg"
+  },
+  {
+   "nominal": "1 sthalfgroatobv",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/PostMedCoinEliz1stHalfgroatObv_%28FindID_585104%29.jpg"
+  },
+  {
+   "nominal": "1 sthalfgroatrev",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/PostMedCoinEliz1stHalfgroatRev_%28FindID_585104%29.jpg"
+  },
+  {
+   "nominal": "1 stpennyobv",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward1stPennyObv_%28FindID_475675%29.jpg"
+  },
+  {
+   "nominal": "1 stpennyrev",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward1stPennyRev_%28FindID_475675%29.jpg"
+  },
+  {
+   "nominal": "1 strosefarthingobv",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/PostMedCoinCharles1stRoseFarthingObv_%28FindID_578316%29.jpg"
+  },
+  {
+   "nominal": "1 strosefarthingrev",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/PostMedCoinCharles1stRoseFarthingRev_%28FindID_578316%29.jpg"
+  },
+  {
+   "nominal": "2 cut",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Medieval_coin_henry_2_cut_quarter_obv_%28FindID_535648%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Medieval_coin_henry_2_cut_quarter_rev_%28FindID_535648%29.jpg"
+  },
+  {
+   "nominal": "2 east",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sceat_C2_East_Anglia_Obverse.png",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sceat_C2_East_Anglia_Reverse.png"
+  },
+  {
+   "nominal": "2 herbert",
+   "years": "1893",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Catalogue_of_English_Coins_in_the_British_Museum_-_Anglo-Saxon_Vol_2_-_Herbert_A._Grueber%2C_F.S.A._%26_Charles_Francis_Keary%2C_M.A.%2C_F.S.A._%281893%29.pdf"
+  },
+  {
+   "nominal": "2 nd",
+   "years": "1852, 1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Post_medieval_Charles_2nd_threepence_obverse_%28FindID_518521%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England_%28Ancient_Britain%29%2C_2nd_century_B.C._-_Bellovaci_Stater_%28reverse%29_-_1969.143.b_-_Cleveland_Museum_of_Art.jpg"
+  },
+  {
+   "nominal": "2 ndpennyobv",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/EDW2ndPennyObv_%28FindID_515472%29.jpg"
+  },
+  {
+   "nominal": "2 ndpennyrev",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/EDW2ndPennyRev_%28FindID_515472%29.jpg"
+  },
+  {
+   "nominal": "2 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_III_class_2_long_cross_penny_of_London._OBVERSE_%28FindID_658294%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_III_class_2_long_cross_penny_of_London._REVERSE_%28FindID_658294%29.jpg"
+  },
+  {
+   "nominal": "2 pennyobv",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard2_pennyobv_%28FindID_494656%29.jpg"
+  },
+  {
+   "nominal": "2 pennyrev",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard2_pennyrev_%28FindID_494656%29.jpg"
+  },
+  {
+   "nominal": "2 styca",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/NCL-2C06B5%2C_A_styca_of_Aethilred_II_from_Carthorpe%2C_North_Yorkshire%2C_obverse_%28FindID_127967%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/NCL-2C06B5%2C_A_styca_of_Aethilred_II_from_Carthorpe%2C_North_Yorkshire%2C_reverse_%28FindID_127967%29.jpg"
+  },
+  {
+   "nominal": "3 anglo",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KENT3E6037_obverse_Anglo-Saxon_sceat_%28FindID_52965%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KENT3E6037_reverse_Anglo-Saxon_sceat_%28FindID_52965%29.jpg"
+  },
+  {
+   "nominal": "3 cut",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_III_class_3_cut_long_cross_halfpenny_of_London._OBVERSE_%28FindID_658848%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_III_class_3_cut_long_cross_halfpenny_of_London._REVERSE_%28FindID_658848%29.jpg"
+  },
+  {
+   "nominal": "3 lovetokenobv",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Will3LoveTokenObv_%28FindID_466325%29.jpg"
+  },
+  {
+   "nominal": "3 lovetokenrev",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Will3LoveTokenRev_%28FindID_466325%29.jpg"
+  },
+  {
+   "nominal": "3 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kent-3CB7A7._Early_Medieval._Coin._Broad_penny_of_Aethilheard_Archbishop_of_Canterbury._Obverse._%28FindID_251456%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kent-3CB7A7._Early_Medieval._Coin._Broad_penny_of_Aethilheard_Archbishop_of_Canterbury._Reverse._%28FindID_251456%29.jpg"
+  },
+  {
+   "nominal": "3 pennyobv",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hen3PennyObv_%28FindID_466975%29.jpg"
+  },
+  {
+   "nominal": "3 pennyrev",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hen3PennyRev_%28FindID_466975%29.jpg"
+  },
+  {
+   "nominal": "3 rdcutquartobv",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hen3rdCutQuartObv_%28FindID_515908%29.jpg"
+  },
+  {
+   "nominal": "3 rdcutquartrev",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hen3rdCutQuartRev_%28FindID_515908%29.jpg"
+  },
+  {
+   "nominal": "3 threepence",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/03-754_Threepence_of_Elizabeth_I_%28obverse%29_%28FindID_66481%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/03-754_Threepence_of_Elizabeth_I_%28reverse%29_%28FindID_66481%29.jpg"
+  },
+  {
+   "nominal": "4 cut",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard_I_class_4a_cut_short_cross_halfpenny_of_Canterbury._Obverse_%28FindID_658272%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard_I_class_4a_cut_short_cross_halfpenny_of_Canterbury._Reverse_%28FindID_658272%29.jpg"
+  },
+  {
+   "nominal": "4 porcupine",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/04-474_%27Porcupine%27_sceat%2C_obv_%28FindID_84309%29.jpg"
+  },
+  {
+   "nominal": "4 puffins",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lundy_4_Puffins_-_rev.jpg"
+  },
+  {
+   "nominal": "4 series",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/04-401_Series_C_sceat_%28obv%29_%28FindID_80737%29.jpg"
+  },
+  {
+   "nominal": "5 ba",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/John_class_5ba2_OBVERSE_%28FindID_658290%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/John_class_5ba2_REVERSE_%28FindID_658290%29.jpg"
+  },
+  {
+   "nominal": "5 class",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/John_class_5b_-_class_6a_cut_short_cross_halfpenny_of_London._OBVERSE_%28FindID_658289%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/John_class_5b_-_class_6a_cut_short_cross_halfpenny_of_London._REVERSE_%28FindID_658289%29.jpg"
+  },
+  {
+   "nominal": "5 cut",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/05-393_Cut_halfpenny_of_Harthacnut_%28obverse%29_%28FindID_116261%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/05-393_Cut_halfpenny_of_Harthacnut_%28reverse%29_%28FindID_116261%29.jpg"
+  },
+  {
+   "nominal": "5 or",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/John_class_5b_or_5c_OBVERSE_%28FindID_658287%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/John_class_5b_or_5c_short_cross_halfpenny_of_Ipswich._REVERSE_%28FindID_658287%29.jpg"
+  },
+  {
+   "nominal": "5 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_obverse_of_a_struck-_hammered_silver_penny_of_Edgar%2C_minted_by_Wulfric_in_York_between_AD_973-5._%28FindID_85187%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_reverse_of_a_struck-_hammered_silver_penny_of_Edgar%2C_minted_by_Wulfric_in_York_between_AD_973-5._%28FindID_85187%29.jpg"
+  },
+  {
+   "nominal": "5 series",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KENT-AADCF5._Series_W_Sceat%2C_obverse._%28FindID_83886%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KENT-AADCF5._Series_W_Sceat%2C_reverse._%28FindID_83886%29.jpg"
+  },
+  {
+   "nominal": "6 puffins",
+   "years": "2011",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lundy_6_Puffins_-_obv.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lundy_6_Puffins_-_rev.jpg"
+  },
+  {
+   "nominal": "7 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_III_class_7c_short_cross_penny_of_Canterbury._OBVERSE_%28FindID_658839%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_III_class_7c_short_cross_penny_of_Canterbury._REVERSE_%28FindID_658839%29.jpg"
+  },
+  {
+   "nominal": "7 th",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Anglo-Saxon%2C_early_7th_century_-_Witmen_Tremissis_%28obverse%29_-_1969.159.a_-_Cleveland_Museum_of_Art.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Anglo-Saxon%2C_early_7th_century_-_Witmen_Tremissis_%28reverse%29_-_1969.159.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "8 posthumous",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Post_Medieval_Coin_%2C_Henry_8_Posthumous_Groat_%28obverse%29_%28FindID_623651%29.jpg"
+  },
+  {
+   "nominal": "8 th",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/8th_century_Saxon_sceat_obverse_%28FindID_66725%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/8th_century_Saxon_sceat_reverse_%28FindID_66725%29.jpg"
+  },
+  {
+   "nominal": "9 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KENT-9C5E53._Silver_Medieval_coin%2C_penny_of_Richard_I_%28obverse%29._%28FindID_138934%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KENT-9C5E53._Silver_Medieval_coin%2C_penny_of_Richard_I_%28reverse%29._%28FindID_138934%29.jpg"
+  },
+  {
+   "nominal": "9 sceat",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/PUBLIC-9F2F76%2C_Sceat_reverse_view_%28FindID_522768%29.jpg"
+  },
+  {
+   "nominal": "10 pobv",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Offa10pobv.jpg"
+  },
+  {
+   "nominal": "10 prev",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Offa10prev.jpg"
+  },
+  {
+   "nominal": "14 medieval",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hoard_of_14_Medieval_silver_coins_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hoard_of_14_Medieval_silver_coins_reverse.jpg"
+  },
+  {
+   "nominal": "14 penny",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reverse_of_Abbey_Token_C14th%3B_Edward_III_silver_penny_Wellcome_M0013087.jpg"
+  },
+  {
+   "nominal": "14 th",
+   "years": "1964",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Anglo-Gallic%2C_Gothic_period%2C_14th_century_-_Leopard_d%27Or_of_Edward_III_of_England_%28obverse%29_-_1964.373.a_-_Cleveland_Museum_of_Art.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Anglo-Gallic%2C_Gothic_period%2C_14th_century_-_Leopard_d%27Or_of_Edward_III_of_England_%28reverse%29_-_1964.373.b_-_Cleveland_Museum_of_Art.jpg"
+  },
+  {
+   "nominal": "15 th",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/IHSjetton_obv_%28FindID_460206%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Medieval_Coin_%2C_Penny_of_Henry_VII_%28reverse%29_%28FindID_598681%29.jpg"
+  },
+  {
+   "nominal": "41 aureus",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Roman%2C_Claudius_I%2C_41-54_A.D._-_Aureus_%28obverse%29_-_1969.158.a_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "52 sceat",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KENT-BF52D5._Sceat_obverse._%28FindID_76463%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KENT-BF52D5._Sceat_reverse._%28FindID_76463%29.jpg"
+  },
+  {
+   "nominal": "58 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/58_Penny_Obv_%28FindID_73538%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/58_Penny_Rev_%28FindID_73538%29.jpg"
+  },
+  {
+   "nominal": "59 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/59_Penny_Obv_%28FindID_73539%29.jpg"
+  },
+  {
+   "nominal": "64 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/NARC-64FCB4%2C_coenwulf_penny_obverse_%28FindID_546394%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/NARC-64FCB4%2C_coenwulf_penny_reverse_%28FindID_546394%29.jpg"
+  },
+  {
+   "nominal": "66 hoard",
+   "years": "2013",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/2013_T66_hoard_of_four_William_III_sixpences_%28FindID_542583-1obv%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/2013_T66_hoard_of_four_William_III_sixpences_%28FindID_542583-1rev%29.jpg"
+  },
+  {
+   "nominal": "73 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KENT-AC73A1._Penny_of_Cnut%2C_obverse._%28FindID_75007%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KENT-AC73A1._Penny_of_Cnut%2C_reverse._%28FindID_75007%29.jpg"
+  },
+  {
+   "nominal": "126 sceattas",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/03-741_Sceat_%28obverse%29_%28FindID_66442%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/03-741_Sceat_%28reverse%29_%28FindID_66442%29.jpg"
+  },
+  {
+   "nominal": "128 sceattas",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/05-504_Sceat_%28obv%29_%28FindID_117677%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/05-504_Sceat_%28rev%29_%28FindID_117677%29.jpg"
+  },
+  {
+   "nominal": "210 seven",
+   "years": "2010",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Treasure_case_2010_T210_seven_Anglo-Saxon_silver_pennies_from_Preston%2C_Lancashire-_obverse_%28FindID_384861%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Treasure_case_2010_T210_seven_Anglo-Saxon_silver_pennies_from_Preston%2C_Lancashire-_reverse_%28FindID_384861%29.jpg"
+  },
+  {
+   "nominal": "247 berk",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/247b_BERK-F85587%2C_Reverse_of_Charles_II_Farthing_%28FindID_547834%29.jpg"
+  },
+  {
+   "nominal": "252 penny",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/252b_BERK-089651%2C_Reverse_of_Henry_III_Long_Cross_Penny_%28FindID_547891%29.jpg"
+  },
+  {
+   "nominal": "356 be",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KENT-356BE5._Sceat%2C_obverse._%28FindID_80336%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KENT-356BE5._Sceat%2C_reverse._%28FindID_80336%29.jpg"
+  },
+  {
+   "nominal": "397 series",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KENT-E397D6._Series_A_sceat%2C_obverse._%28FindID_86371%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KENT-E397D6._Series_A_sceat%2C_reverse._%28FindID_86371%29.jpg"
+  },
+  {
+   "nominal": "399 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/399_Harold_I_Penny_Obv_%28FindID_111749%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/399_Harold_I_Penny_Rev_%28FindID_111749%29.jpg"
+  },
+  {
+   "nominal": "452 penny",
+   "years": "2014",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_Edward_I_%28YORYM_2014_452_203%29_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_Edward_I_%28YORYM_2014_452_203%29_reverse.jpg"
+  },
+  {
+   "nominal": "541 berk",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/541b_BERK-F06281%2C_Reverse_of_Elizabethen_Half_Groat_%28FindID_549750%29.jpg"
+  },
+  {
+   "nominal": "594 penny",
+   "years": "2000",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_Cnut_%28YORYM_2000_594%29_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_Cnut_%28YORYM_2000_594%29_reverse.jpg"
+  },
+  {
+   "nominal": "623 penny",
+   "years": "2000",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_King_Aethestan_%28YORYM_2000_623%29_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_King_Aethestan_%28YORYM_2000_623%29_reverse.jpg"
+  },
+  {
+   "nominal": "632 penny",
+   "years": "2000",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_Aethelred_II_%28YORYM_2000_632%29_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_Aethelred_II_%28YORYM_2000_632%29_reverse.jpg"
+  },
+  {
+   "nominal": "646 penny",
+   "years": "2000",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_Cnut_the_Great_%28YORYM_2000_646%29_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_Cnut_the_Great_%28YORYM_2000_646%29_reverse.jpg"
+  },
+  {
+   "nominal": "681 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KENT681_Early_Medieval_Coin%2C_Penny_of_Cnut_%28Obverse%29_%28FindID_5114%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KENT681_Early_Medieval_Coin%2C_Penny_of_Cnut_%28reverse%29_%28FindID_5114%29.jpg"
+  },
+  {
+   "nominal": "683 penny",
+   "years": "2000",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_Harold_I_%28YORYM_2000_683%29_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_Harold_I_%28YORYM_2000_683%29_reverse.jpg"
+  },
+  {
+   "nominal": "687 penny",
+   "years": "2000",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_Harthacnut_%28YORYM_2000_687%29_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_Harthacnut_%28YORYM_2000_687%29_reverse.jpg"
+  },
+  {
+   "nominal": "702 penny",
+   "years": "2000",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_Edward_the_Confessor_%28YORYM_2000_702%29_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_Edward_the_Confessor_%28YORYM_2000_702%29_reverse.jpg"
+  },
+  {
+   "nominal": "821 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceolwulf_I%2C_King_of_Mercia%2C_silver_penny%3B_struck_821%E2%80%93823_AD_%28obverse%29.png"
+  },
+  {
+   "nominal": "823 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beornwulf%2C_King_of_Mercia%2C_silver_penny_%28group_I%29%3B_struck_823%E2%80%93825_AD_%28obverse%29.png"
+  },
+  {
+   "nominal": "825 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludeca%2C_King_of_Mercia%2C_silver_penny_%28London_mint%29%3B_struck_825%E2%80%93827_AD_%28obverse%29.png"
+  },
+  {
+   "nominal": "866 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Burgred%2C_King_of_Mercia%2C_silver_penny_%28phase_IIb%29%3B_struck_866%E2%80%93868%E2%88%95870_AD_%28obverse%29.jpg"
+  },
+  {
+   "nominal": "874 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceolwulf_II%2C_King_of_Mercia%2C_silver_penny%3B_struck_874%E2%80%93circa_880_AD_%28obverse%29.jpg"
+  },
+  {
+   "nominal": "875 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred_the_Great%2C_silver_penny%3B_struck_875%E2%80%93880_%28obverse%29.png"
+  },
+  {
+   "nominal": "879 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%86thelstan_II_Guthrum%2C_silver_penny%3B_struck_circa_879%E2%80%93890_%28obverse%29.png"
+  },
+  {
+   "nominal": "952 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eric_Bloodaxe_silver_penny%3B_struck_952-954_AD_%28obverse%29.jpg"
+  },
+  {
+   "nominal": "1247 or",
+   "years": "2082",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Medieval_coins%2C_Pennies_or_cut_fractions_of_the_English_Long_Cross_coinage_%281247-79%29%2C_or_contemporary_related_coinages%28obverses_1%29_%28FindID_208283%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Medieval_coins%2C_Pennies_or_cut_fractions_of_the_English_Long_Cross_coinage_%281247-79%29%2C_or_contemporary_related_coinages_%28reverses_2%29_%28FindID_208283%29.jpg"
+  },
+  {
+   "nominal": "1327 noble",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Edward_III%2C_1327-1377_-_Noble_%28obverse%29_-_1969.160.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Edward_III%2C_1327-1377_-_Noble_%28reverse%29_-_1969.160.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1348 penny",
+   "years": "2000",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_Harold_II_%28YORYM_2000_1348%29_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_Harold_II_%28YORYM_2000_1348%29_reverse.jpg"
+  },
+  {
+   "nominal": "1351 penny",
+   "years": "2013",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_Eadgar_%28YORYM_2013_1351_6%29_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_Eadgar_%28YORYM_2013_1351_6%29_reverse.jpg"
+  },
+  {
+   "nominal": "1366 penny",
+   "years": "2000",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_William_the_Conqueror_%28YORYM_2000_1366%29_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_William_the_Conqueror_%28YORYM_2000_1366%29_reverse.jpg"
+  },
+  {
+   "nominal": "1377 noble",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Richard_II%2C_1377-1399_-_Noble_%28obverse%29_-_1969.162.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Richard_II%2C_1377-1399_-_Noble_%28reverse%29_-_1969.162.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1399 noble",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Henry_IV%2C_1399-1413_-_Noble_%28obverse%29_-_1969.163.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Henry_IV%2C_1399-1413_-_Noble_%28reverse%29_-_1969.163.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1413 noble",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Henry_V%2C_1413-1422_-_Noble_%28obverse%29_-_1969.164.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Henry_V%2C_1413-1422_-_Noble_%28reverse%29_-_1969.164.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1422 noble",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Henry_VI_1422-1461_-_Noble_%28obverse%29_-_1969.167.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Henry_VI_1422-1461_-_Noble_%28reverse%29_-_1969.167.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1458 penny",
+   "years": "2000",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_King_John_%28YORYM_2000_1458%29_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_King_John_%28YORYM_2000_1458%29_reverse.jpg"
+  },
+  {
+   "nominal": "1483 angel",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Richard_III%2C_1483-1485_-_Angel_%28obverse%29_-_1969.168.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Richard_III%2C_1483-1485_-_Angel_%28reverse%29_-_1969.168.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1485 sovereign",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Henry_VII%2C_1485-1509_-_Sovereign_%28obverse%29_-_1969.169.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Henry_VII%2C_1485-1509_-_Sovereign_%28reverse%29_-_1969.169.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1493 penny",
+   "years": "2000",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_Edmund_I_%28YORYM_2000_1493%29_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_Edmund_I_%28YORYM_2000_1493%29_reverse.jpg"
+  },
+  {
+   "nominal": "1495 penny",
+   "years": "2000",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_King_Eadred_%28YORYM_2000_1495%29_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_King_Eadred_%28YORYM_2000_1495%29_reverse.jpg"
+  },
+  {
+   "nominal": "1509 crown",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Henry_VIII%2C_1509-1547_-_Crown_of_the_Double_Rose_%28obverse%29_-_1969.172.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Henry_VIII%2C_1509-1547_-_Crown_of_the_Double_Rose_%28reverse%29_-_1969.172.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1509 half",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Henry_VIII%2C_1509-1547_-_Half_Angel_%28obverse%29_-_1969.171.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Henry_VIII%2C_1509-1547_-_Half_Angel_%28reverse%29_-_1969.171.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1509 sovereign",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Henry_VIII%2C_1509-1547_-_Sovereign_%28obverse%29_-_1969.170.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Henry_VIII%2C_1509-1547_-_Sovereign_%28reverse%29_-_1969.170.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1547 half",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Edward_VI%2C_1547-1553_-_Half_Sovereign_%28obverse%29_-_1969.175.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Edward_VI%2C_1547-1553_-_Half_Sovereign_%28reverse%29_-_1969.175.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1547 sovereign",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Edward_VI%2C_1547-1553_-_Sovereign_of_Thirty_Shillings_%28obverse%29_-_1969.177.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Edward_VI%2C_1547-1553_-_Sovereign_of_Thirty_Shillings_%28reverse%29_-_1969.177.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1553 angel",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Mary%2C_1553-1554_-_Angel_%28obverse%29_-_1969.180.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Mary%2C_1553-1554_-_Angel_%28reverse%29_-_1969.180.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1553 sovereign",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Mary%2C_1553-1554_-_Sovereign_%28obverse%29_-_1969.179.a_-_Cleveland_Museum_of_Art.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Mary%2C_1553-1554_-_Sovereign_%28reverse%29_-_1969.179.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1558 half",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Elizabeth_I%2C_1558-1603_-_Half_Pound_%28obverse%29_-_1969.186.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Elizabeth_I%2C_1558-1603_-_Half_Pound_%28reverse%29_-_1969.187.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1558 halfcrown",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Elizabeth_I%2C_1558-1603_-_Halfcrown_%28obverse%29_-_1969.182.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Elizabeth_I%2C_1558-1603_-_Halfcrown_%28reverse%29_-_1969.182.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1558 pound",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Elizabeth_I%2C_1558-1603_-_Pound_%28obverse%29_-_1969.185.a_-_Cleveland_Museum_of_Art.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Elizabeth_I%2C_1558-1603_-_Pound_%28reverse%29_-_1969.185.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1558 ryal",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Elizabeth_I%2C_1558-1603_-_Ryal_%28obverse%29_-_1969.183.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Elizabeth_I%2C_1558-1603_-_Ryal_%28reverse%29_-_1969.183.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1558 sovereign",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Elizabeth_I%2C_1558-1603_-_Sovereign_of_Thirty_Shillings_%28obverse%29_-_1969.181.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Elizabeth_I%2C_1558-1603_-_Sovereign_of_Thirty_Shillings_%28reverse%29_-_1969.181.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1603 laurel",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_James_I%2C_1603-1625_-_Laurel_%28obverse%29_-_1969.191.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_James_I%2C_1603-1625_-_Laurel_%28reverse%29_-_1969.191.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1603 rose",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_James_I%2C_1603-1625_-_Rose_Ryal_%28obverse%29_-_1969.190.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_James_I%2C_1603-1625_-_Rose_Ryal_%28reverse%29_-_1969.190.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1603 sovereign",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_James_I%2C_1603-1625_-_Sovereign_%28obverse%29_-_1969.188.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_James_I%2C_1603-1625_-_Sovereign_%28reverse%29_-_1969.188.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1603 unite",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_James_I%2C_1603-1625_-_Unite_%28obverse%29_-_1969.189.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_James_I%2C_1603-1625_-_Unite_%28reverse%29_-_1969.189.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1625 briot",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Charles_I%2C_1625-1649_-_Briot_Unite_%28obverse%29_-_1969.194.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Charles_I%2C_1625-1649_-_Briot_Unite_%28reverse%29_-_1969.194.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1625 tower",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Charles_I%2C_1625-1649_-_Tower_Unite_%28obverse%29_-_1969.192.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Charles_I%2C_1625-1649_-_Tower_Unite_%28reverse%29_-_1969.192.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1625 triple",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Charles_I%2C_1625-1649_-_Triple_Unite_%28obverse%29_-_1969.195.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Charles_I%2C_1625-1649_-_Triple_Unite_%28reverse%29_-_1969.195.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1644 triple",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England_%28Great_Britain%29_1644_Triple_Unite_of_Charles_I_%28obv%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England_%28Great_Britain%29_1644_Triple_Unite_of_Charles_I_%28rev%29.jpg"
+  },
+  {
+   "nominal": "1653 broad",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Oliver_Cromwell%2C_Lord_Protector%2C_1653-1658_-_Broad_pattern_%28obverse%29_-_1969.197.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Oliver_Cromwell%2C_Lord_Protector%2C_1653-1658_-_Broad_pattern_%28reverse%29_-_1969.197.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1660 five",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Charles_II%2C_1660-1685_-_Five_Guineas_%28obverse%29_-_1969.199.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Charles_II%2C_1660-1685_-_Five_Guineas_%28reverse%29_-_1969.199.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1679 charles",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1679_Charles_II_Silver_Threepence_OBC_and_REV.jpg"
+  },
+  {
+   "nominal": "1685 two",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_James_II%2C_1685-1688_-_Two_Guineas_%28obverse%29_-_1969.200.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_James_II%2C_1685-1688_-_Two_Guineas_%28reverse%29_-_1969.200.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1688 five",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_William_and_Mary%2C_1688-1694_-_Five_Guineas_%28obverse%29_-_1969.201.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_William_and_Mary%2C_1688-1694_-_Five_Guineas_%28reverse%29_-_1969.201.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1694 five",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_William_III%2C_1694-1702_-_Five_Guineas_%28obverse%29_-_1969.202.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_William_III%2C_1694-1702_-_Five_Guineas_%28reverse%29_-_1969.202.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1702 five",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Anne%2C_1702-1714_-_Five_Guineas_%28obverse%29_-_1969.203.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Anne%2C_1702-1714_-_Five_Guineas_%28reverse%29_-_1969.203.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1702 guinea",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Anne%2C_1702-1714_-_Guinea_%28obverse%29_-_1969.204.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Anne%2C_1702-1714_-_Guinea_%28reverse%29_-_1969.204.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1702 half",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Anne%2C_1702-1714_-_Half_Guinea_%28obverse%29_-_1969.205.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Anne%2C_1702-1714_-_Half_Guinea_%28reverse%29_-_1969.205.b_-_Cleveland_Museum_of_Art.jpg"
+  },
+  {
+   "nominal": "1703 vigo",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England_Sixpence_1703_VIGO_Anne%28obv%29-91759.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England_Sixpence_1703_VIGO_Anne%28rev%29-91760.jpg"
+  },
+  {
+   "nominal": "1706 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny%2C_Great_Britain%2C_1706_Anne_Obverse.jpg"
+  },
+  {
+   "nominal": "1714 five",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_George_I%2C_1714-1727_-_Five_Guineas_%28obverse%29_-_1969.206.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_George_I%2C_1714-1727_-_Five_Guineas_%28reverse%29_-_1969.206.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1727 five",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_George_II%2C_1727-1760_-_Five_Guineas_%28obverse%29_-_1969.207.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_George_II%2C_1727-1760_-_Five_Guineas_%28reverse%29_-_1969.207.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1760 guinea",
+   "years": "1969",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_George_III%2C_1760-1820_-_Guinea_pattern_%28reverse%29_-_1969.209.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1760 sovereign",
+   "years": "1969",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_George_III%2C_1760-1820_-_Sovereign_%28reverse%29_-_1969.212.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1969.16 cleveland",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England_-_Stater_of_the_Coritani_%28obverse%29_-_1969.157.a_-_Cleveland_Museum_of_Art.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England_-_Stater_of_the_Coritani_%28reverse%29_-_1969.157.b_-_Cleveland_Museum_of_Art.jpg"
+  },
+  {
+   "nominal": "1969.17 cleveland",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Edward_IV_-_Ryal_%28obverse%29_-_1969.166.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_Edward_IV_-_Ryal_%28reverse%29_-_1969.166.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1969.2 cleveland",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Simon_-_Broad_pattern_%28obverse%29_-_1969.198.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Simon_-_Broad_pattern_%28reverse%29_-_1969.198.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1969.21 cleveland",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard_Yeo_-_Guinea_pattern_%28obverse%29_-_1969.209.a_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1969.21 cleveland",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Sigismund_Tanner_-_Two_Guineas_pattern_%28obverse%29_-_1969.210.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Sigismund_Tanner_-_Two_Guineas_pattern_%28reverse%29_-_1969.210.b_-_Cleveland_Museum_of_Art.jpg"
+  },
+  {
+   "nominal": "1969.21 cleveland",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard_Yeo_-_Five_Guineas_pattern_%28obverse%29_-_1969.211.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard_Yeo_-_Five_Guineas_pattern_%28reverse%29_-_1969.211.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1969.21 cleveland",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benedetto_Pistrucci_-_Sovereign_%28obverse%29_-_1969.212.a_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1969.21 cleveland",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benedetto_Pistrucci_-_Two_Pounds_%28obverse%29_-_1969.213.a_-_Cleveland_Museum_of_Art.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benedetto_Pistrucci_-_Two_Pounds_%28reverse%29_-_1969.213.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1969.21 cleveland",
+   "years": "1969",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/J._B._Merlen_-_Two_Pounds_-_1969.214_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1969.21 cleveland",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_George_IV%2C_1820-1830_-_Five_Pounds_pattern_%28obverse%29_-_1969.215.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/England%2C_George_IV%2C_1820-1830_-_Five_Pounds_pattern_%28reverse%29_-_1969.215.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1969.22 cleveland",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Wyon_-_Two_Pounds_pattern_%28obverse%29_-_1969.216.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Wyon_-_Two_Pounds_pattern_%28reverse%29_-_1969.216.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1969.22 cleveland",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Wyon_-_Five_Pounds_%28obverse%29_-_1969.217.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Wyon_-_Five_Pounds_%28reverse%29_-_1969.217.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1969.22 cleveland",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Wyon_-_Sovereign_%28obverse%29_-_1969.218.a_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1969.22 cleveland",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Boehm_-_Five_Pounds_%28obverse%29_-_1969.219.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benedetto_Pistrucci_-_Five_Pounds_%28reverse%29_-_1969.219.b_-_Cleveland_Museum_of_Art.jpg"
+  },
+  {
+   "nominal": "1969.22 cleveland",
+   "years": "1969",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Brock_-_Five_Pounds_%28obverse%29_-_1969.220.a_-_Cleveland_Museum_of_Art.tif",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benedetto_Pistrucci_-_Five_Pounds_%28reverse%29_-_1969.220.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1969.22 cleveland",
+   "years": "1969",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benedetto_Pistrucci_-_Five_Pounds_%28reverse%29_-_1969.221.b_-_Cleveland_Museum_of_Art.jpg"
+  },
+  {
+   "nominal": "1969.22 cleveland",
+   "years": "1969",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benedetto_Pistrucci_-_Two_Pounds_%28reverse%29_-_1969.222.b_-_Cleveland_Museum_of_Art.jpg"
+  },
+  {
+   "nominal": "1969.22 cleveland",
+   "years": "1969",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benedetto_Pistrucci_-_Five_Pounds_%28reverse%29_-_1969.223.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "2147 penny",
+   "years": "2000",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_Richard_I_%28YORYM_2000_2147%29_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_Richard_I_%28YORYM_2000_2147%29_reverse.jpg"
+  },
+  {
+   "nominal": "2844 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KENT-2844F3._EARLY_MEDIEVAL._COIN._Offa_penny._OBVERSE_VIEW._%28FindID_110242%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KENT-2844F3._EARLY_MEDIEVAL._COIN._Offa_penny._REVERSE_VIEW._%28FindID_110242%29.jpg"
+  },
+  {
+   "nominal": "3706 henryviiihalfcrown",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/CORN-3706A0_HenryVIIIhalfcrown_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/CORN-3706A0_HenryVIIIhalfcrown_reverse.jpg"
+  },
+  {
+   "nominal": "4761 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kent-4761B7._Early_Medieval_Coin_Penny_of_Aethelstan_I._Obverse_view._%28FindID_179945%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kent-4761B7._Early_Medieval_Coin_Penny_of_Aethelstan_I._Reverse_view._%28FindID_179945%29.jpg"
+  },
+  {
+   "nominal": "4980 anglo",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KENT4980._Anglo-Saxon_coin%2C_obverse._%28FindID_42496%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KENT4980._Anglo-Saxon_coin%2C_reverse._%28FindID_42496%29.jpg"
+  },
+  {
+   "nominal": "7131 early",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KENT-AC7131_early_Med_coin_reverse_%28FindID_578652%29.jpg"
+  },
+  {
+   "nominal": "12090 secondary",
+   "years": "2090",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KENT-B12090._Secondary_Sceat%2C_type_cf.Z%2C_obverse._%28FindID_81728%29.jpg"
+  },
+  {
+   "nominal": "31973 penny",
+   "years": "1973",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny_of_Coenwulf_of_Mercia_Obverse_%28FindID_31973%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny_of_Coenwulf_of_Mercia_reverse_%28FindID_31973%29.jpg"
+  },
+  {
+   "nominal": "56481 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Coenwolf_penny_obverse_%28FindID_56481%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Coenwolf_penny_reverse_%28FindID_56481%29.jpg"
+  },
+  {
+   "nominal": "57495 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_I_penny_obverse_%28FindID_57495%29.jpg"
+  },
+  {
+   "nominal": "68320 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny_of_Cnut%2C_obverse_%28FindID_68320%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny_of_Cnut%2C_reverse_%28FindID_68320%29.jpg"
+  },
+  {
+   "nominal": "68938 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny_of_Harold_I_obverse_%28FindID_68938%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny_of_Harold_I_reverse_%28FindID_68938%29.jpg"
+  },
+  {
+   "nominal": "78539 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny_of_Offa%2C_obverse_%28FindID_78539%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny_of_Offa%2C_reverse_%28FindID_78539%29.jpg"
+  },
+  {
+   "nominal": "79977 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny_of_Coenwulf_obverse_%28FindID_79977%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny_of_Coenwulf_reverse_%28FindID_79977%29.jpg"
+  },
+  {
+   "nominal": "80359 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny_of_Alexander_III_of_Scotland%2C_obverse._%28FindID_80359%29.jpg"
+  },
+  {
+   "nominal": "80906 cropped",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Coin_obverse_%28FindID_80906%29_%28Cropped%29.jpg"
+  },
+  {
+   "nominal": "95871 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Early_medieval_penny_of_Coenwulf%2C_obverse_%28FindID_95871%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Early_medieval_penny_of_Coenwulf%2C_reverse_%28FindID_95871%29.jpg"
+  },
+  {
+   "nominal": "98512 penny",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Early-medieval_penny_of_Aethelred_II%2C_reverse_%28FindID_98512%29.jpg"
+  },
+  {
+   "nominal": "109085 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_King_Cnut%2C_obverse_%28FindID_109085%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_penny_of_King_Cnut%2C_reverse_%28FindID_109085%29.jpg"
+  },
+  {
+   "nominal": "109093 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_Viking_memorial_penny_of_St_Edmund%2C_obverse_%28FindID_109093%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_Viking_memorial_penny_of_St_Edmund%2C_reverse_%28FindID_109093%29.jpg"
+  },
+  {
+   "nominal": "109099 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_Anglo-saxon_penny_of_Edward_the_Elder%2C_obverse_%28FindID_109099%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_Anglo-saxon_penny_of_Edward_the_Elder%2C_reverse_%28FindID_109099%29.jpg"
+  },
+  {
+   "nominal": "119761 penny",
+   "years": "1976",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny_of_Cnut_%28obv%29_%28FindID_119761%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny_of_Cnut_%28rev%29_%28FindID_119761%29.jpg"
+  },
+  {
+   "nominal": "119873 penny",
+   "years": "1987",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Early_Medieval_silver_penny_of_Cnut%2C_obverse_%28FindID_119873%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Early_Medieval_silver_penny_of_Cnut%2C_reverse_%28FindID_119873%29.jpg"
+  },
+  {
+   "nominal": "146021 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Medieval_coin%2C_penny_of_Alexander_III_%28obverse%29_%28FindID_146021%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Medieval_coin%2C_penny_of_Alexander_III_%28reverse%29_%28FindID_146021%29.jpg"
+  },
+  {
+   "nominal": "146552 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny_of_Cnut_%28obv%29_%28FindID_146552%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny_of_Cnut_%28rev%29_%28FindID_146552%29.jpg"
+  },
+  {
+   "nominal": "146561 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny_of_Cnut_%28obv%29_%28FindID_146561%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny_of_Cnut_%28rev%29_%28FindID_146561%29.jpg"
+  },
+  {
+   "nominal": "195478 penny",
+   "years": "1954",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Early_medieval_penny_of_Eadwald_of_East_Anglia%2C_moneyer_Botred_-_obverse_%28Scan_of_finder%27s_photograph%29_%28FindID_195478%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Early_medieval_penny_of_Eadwald_of_East_Anglia%2C_moneyer_Botred_-_reverse_%28Scan_of_finder%27s_photograph%29_%28FindID_195478%29.jpg"
+  },
+  {
+   "nominal": "272532 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Early_Medieval_coin%2C_penny_of_Eadmund_of_East_Anglia_%28obverse%29_%28FindID_272532%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Early_Medieval_coin%2C_penny_of_Eadmund_of_East_Anglia_%28reverse%29_%28FindID_272532%29.jpg"
+  },
+  {
+   "nominal": "429991 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Front_of_Henry_III_voided_penny_%28FindID_429991%29.jpg"
+  },
+  {
+   "nominal": "439609 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny_of_Cnut_%28obverse%29_%28FindID_439609%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny_of_Cnut_%28reverse%29_%28FindID_439609%29.jpg"
+  },
+  {
+   "nominal": "457767 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Offa_penny_obverse_%28FindID_457767%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Offa_penny_reverse_%28FindID_457767%29.jpg"
+  },
+  {
+   "nominal": "460234 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/James_I_Penny_Obverse_%28FindID_460234%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/James_I_Penny_Reverse_%28FindID_460234%29.jpg"
+  },
+  {
+   "nominal": "469284 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_III_Penny_ANGLIE_obverse_%28FindID_469284%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_III_Penny_ANGLIE_reverse_%28FindID_469284%29.jpg"
+  },
+  {
+   "nominal": "470598 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_III_Penny_Eboraci_obverse_%28FindID_470598%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_Penny_Eboraci_reverse_%28FindID_470598%29.jpg"
+  },
+  {
+   "nominal": "470628 penny",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_penny_reverse_%28FindID_470628%29.jpg"
+  },
+  {
+   "nominal": "471709 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_I_Cantor_penny_obverse_%28FindID_471709%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_I_Cantor_penny_reverse_%28FindID_471709%29.jpg"
+  },
+  {
+   "nominal": "511466 penny",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Medieval_penny_reverse_%28FindID_511466%29.jpg"
+  },
+  {
+   "nominal": "532951 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny_of_Elizabeth_I_%28obverse%29_%28FindID_532951%29.jpg"
+  },
+  {
+   "nominal": "549710 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Post_Medieval_Coin_%2C_Penny_of_Charles_I_%28obverse%29_%28FindID_549710%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Post_Medieval_Coin_%2C_Penny_of_Charles_I_%28reverse%29_%28FindID_549710%29.jpg"
+  },
+  {
+   "nominal": "559931 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_II_penny_or_halfpenny_obverse_%28FindID_559931%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_II_penny_or_halfpenny_reverse_%28FindID_559931%29.jpg"
+  },
+  {
+   "nominal": "559936 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elizabeth_I_penny_fragment_obverse_%28FindID_559936%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elizabeth_I_penny_fragment_reverse_%28FindID_559936%29.jpg"
+  },
+  {
+   "nominal": "581858 penny",
+   "years": "1858",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Post_Medieval_Coin_%2C_Henry_VIII_Penny_%28obverse%29_%28FindID_581858%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Post_Medieval_Coin_%2C_Henry_VIII_Penny_%28reverse%29_%28FindID_581858%29.jpg"
+  },
+  {
+   "nominal": "586749 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Medieval_Coin_%2C_Penny_of_Edward_IV_%28obverse%29_%28FindID_586749%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Medieval_Coin_%2C_Penny_of_Edward_IV_%28reverse%29_%28FindID_586749%29.jpg"
+  },
+  {
+   "nominal": "587957 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Medieval_coin%2C_Penny_of_Edward_IV_%28obverse%29_%28FindID_587957%29.jpg"
+  },
+  {
+   "nominal": "591611 penny",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Early_Medieval_coin%2C_penny_of_Eadred_%28reverse%29_%28FindID_591611%29.jpg"
+  },
+  {
+   "nominal": "596960 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Post-Medieval_Coin_%2C_Penny_of_Elizabeth_I_%28obverse%29_%28FindID_596960%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Post-Medieval_Coin_%2C_Penny_of_Elizabeth_I_%28reverse%29_%28FindID_596960%29.jpg"
+  },
+  {
+   "nominal": "597166 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Post-Medieval_Coin_%2C_Penny_of_Elizabeth_I_%28obverse%29_%28FindID_597166%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Post-Medieval_Coin_%2C_Penny_of_Elizabeth_I_%28reverse%29_%28FindID_597166%29.jpg"
+  },
+  {
+   "nominal": "598681 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Medieval_Coin_%2C_Penny_of_Henry_VII_%28obverse%29_%28FindID_598681%29.jpg"
+  },
+  {
+   "nominal": "606043 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Medieval_Coin_%2C_Penny_of_Edward_I_%28obverse%29_%28FindID_606043%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Medieval_Coin_%2C_Penny_of_Edward_I_%28reverse%29_%28FindID_606043%29.jpg"
+  },
+  {
+   "nominal": "620222 penny",
+   "years": "2022",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny_of_Harthacnut_%28obverse%29_%28FindID_620222%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny_of_Harthacnut_%28reverse%29_%28FindID_620222%29.jpg"
+  },
+  {
+   "nominal": "625772 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_penny_obv_%28FindID_625772%29.jpg"
+  },
+  {
+   "nominal": "642182 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Medieval_Coin_%2C_Penny_of_Edward_I_to_III_%28obverse%29_%28FindID_642182%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Medieval_Coin_%2C_Penny_of_Edward_I_to_III_%28reverse%29_%28FindID_642182%29.jpg"
+  },
+  {
+   "nominal": "658286 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/John_penny_OBVERSE_%28FindID_658286%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/John_penny_REVERSE_%28FindID_658286%29.jpg"
+  },
+  {
+   "nominal": "761714 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Early-medieval_coin%2C_Penny_of_Aethelred_II_%28obverse%29_%28FindID_761714%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Early-medieval_coin%2C_Penny_of_Aethelred_II_%28reverse%29_%28FindID_761714%29.jpg"
+  },
+  {
+   "nominal": "802002 penny",
+   "years": "2002",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Scotland_penny_802002_%28obverse%29.jpg"
+  },
+  {
+   "nominal": "814819 rv",
+   "years": "1820",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_III._England_DE-MUS-814819-18204699-rv.jpg"
+  },
+  {
+   "nominal": "857259 penny",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Early-medieval_coin%2C_Penny_of_Harthacnut_%28reverse%29_%28FindID_857259%29.jpg"
+  },
+  {
+   "nominal": "857636 penny",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Early_Medieval_coin%2C_Harthacnut_penny_%28obverse%29_%28FindID_857636%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Early_Medieval_coin%2C_Harthacnut_penny_%28reverse%29_%28FindID_857636%29.jpg"
+  },
+  {
+   "nominal": "952052 penny",
+   "years": "2052",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny_of_Cnut_%28obverse%29_%28FindID_952052-1055617%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penny_of_Cnut_%28reverse%29_%28FindID_952052-1055618%29.jpg"
+  }
+ ],
+ "wikidata": "Q21"
+}

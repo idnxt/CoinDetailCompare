@@ -1,0 +1,417 @@
+{
+ "issuer": "Timor-Leste",
+ "issuer_ru": "Восточный Тимор",
+ "issuer_en": "Timor-Leste",
+ "sources": [
+  "https://commons.wikimedia.org/wiki/Category%3ACoins_of_East_Timor"
+ ],
+ "notes": "Автоматически из Wikimedia Commons: номиналы/годы из названий категорий и файлов; ссылки аверс/реверс — только при явных маркерах сторон.",
+ "circulating": [
+  {
+   "nominal": "1 cent",
+   "years": "1952",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_cID_Rp_y1952_obvs_260307-145058_tdp.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_cID_Rp_y1952_revs_260307-144520_tdp.jpg"
+  },
+  {
+   "nominal": "1 cid",
+   "years": "1952",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_cID_Rp_y1952_obvs_260307-145117_tdp.jpg"
+  },
+  {
+   "nominal": "1.1 koin",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.1.1._Koin_emas_Kesultanan_Gowa-Tallo_1739-1742%3B_1.jpg"
+  },
+  {
+   "nominal": "1.11 koin",
+   "years": "1819",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.1.11._Koin_Kesultanan_Pontianak_1808-1819%3B_1.jpg"
+  },
+  {
+   "nominal": "1.12 koin",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.1.12._Koin_Celebes_Gowa-Tallo%3B_1.jpg"
+  },
+  {
+   "nominal": "1.13 token",
+   "years": "1819",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.1.13._Token_He-Shun_Gongshi_1780-1819%3B_1.jpg"
+  },
+  {
+   "nominal": "1.14 cetakan",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.1.14._Cetakan_token_He-Shun_Gongshi%2C_Sambas%3B_1.jpg"
+  },
+  {
+   "nominal": "1.15 token",
+   "years": "1863",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.1.15._Token_Da-Gang_Gongshi_1776-1863%3B_1.jpg"
+  },
+  {
+   "nominal": "1.2 koin",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.1.2._Koin_emas_Kesultanan_Gowa-Tallo_1653-1669%3B_1.jpg"
+  },
+  {
+   "nominal": "1.3 koin",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.1.3._Koin_emas_Kesultanan_Makassar_1609-1639%3B_1.jpg"
+  },
+  {
+   "nominal": "1.6 koin",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.1.6._Koin_Kesultanan_Banjarmasin_1785%3B_1.jpg"
+  },
+  {
+   "nominal": "1.7 koin",
+   "years": "1807",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.1.7._Koin_Kesultanan_Mempawa_1787-1807%3B_1.jpg"
+  },
+  {
+   "nominal": "1.8 token",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.1.8._Token_lokal_perdagangan_Kalimantan%3B_1.jpg"
+  },
+  {
+   "nominal": "1.9 stempel",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.1.9._Stempel_penanda_pencetakan_%22Bekal_Minting%22%3B_1.jpg"
+  },
+  {
+   "nominal": "4.1 token",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.4.1._Token_perkebunan_Unternehmung_Tanah_Radja%3B_1.jpg"
+  },
+  {
+   "nominal": "4.11 token",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.4.11._Token_perkebunan_Van_Steeden_%26_Van_Wijnen_%26_Rimboen%3B_1.jpg"
+  },
+  {
+   "nominal": "4.12 token",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.4.12._Token_perbankan_State_Bank_of_India_Narasaraopet%3B_1.jpg"
+  },
+  {
+   "nominal": "4.13 token",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.4.13._Token_perkebunan_Poeloe_Samboe_Tandjong_Pinang%3B_1.jpg"
+  },
+  {
+   "nominal": "4.14 token",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.4.14._Token_pertambangan_NHM_Sumatera_Selatan%3B_1.jpg"
+  },
+  {
+   "nominal": "4.15 token",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.4.15._Token_pertambangan_minyak_NKPM_Soengei_Gerong%3B_1.jpg"
+  },
+  {
+   "nominal": "4.16 token",
+   "years": "1981",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.4.16._Token_tabungan_Postspaarbank_1898-1981%3B_1.jpg"
+  },
+  {
+   "nominal": "4.17 token",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.4.17._Token_perkebunan_Unternehmung_Goerach_Batoe_Asahan%3B_1.jpg"
+  },
+  {
+   "nominal": "4.18 token",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.4.18._Token_perkebunan_Unternehmung_Bindjey%3B_1.jpg"
+  },
+  {
+   "nominal": "4.19 token",
+   "years": "1863",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.4.19._Token_pertambangan_Banka_1710-1863%3B_1.jpg"
+  },
+  {
+   "nominal": "4.2 token",
+   "years": "1892",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.4.2._Token_perkebunan_Unternehmung_Poelau_Radja%3B_1.jpg"
+  },
+  {
+   "nominal": "4.21 token",
+   "years": "1970",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.4.21._Token_Stoomvart_Maatschappij_Nederland_1870-1970%3B_1.jpg"
+  },
+  {
+   "nominal": "4.22 token",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.4.22._Token_pertambangan_di_Sungai_Musi%3B_1.jpg"
+  },
+  {
+   "nominal": "4.23 token",
+   "years": "1960",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.4.23._Token_perjudian_di_Kepulauan_Riau_1940-1960%3B_1.jpg"
+  },
+  {
+   "nominal": "4.24 token",
+   "years": "1861",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.4.24._Token_pertambangan_Ballarat_J.R._Grundi_1861%3B_1.jpg"
+  },
+  {
+   "nominal": "4.25 token",
+   "years": "1928",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.4.25._Token_perkebunan_Tjirohani_1865-1928%3B_1.jpg"
+  },
+  {
+   "nominal": "4.26 token",
+   "years": "1896",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.4.26._Token_perkebunan_London_Borneo_Tobacco_Company_1896%3B_1.jpg"
+  },
+  {
+   "nominal": "4.3 token",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.4.3._Token_perkebunan_Unternehmung_Tandjung_Alam%3B_1.jpg"
+  },
+  {
+   "nominal": "4.4 token",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.4.4._Token_perkebunan_Unternehmung_Kisaran%3B_1.jpg"
+  },
+  {
+   "nominal": "4.5 token",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.4.5._Token_perkebunan_Unternehmung_Asahan%3B_1.jpg"
+  },
+  {
+   "nominal": "4.6 token",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.4.6._Token_perkebunan_Unternehmung_Asahan%3B_1.jpg"
+  },
+  {
+   "nominal": "4.7 token",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.4.7._Token_perkebunan_H%C3%BCttenbach_%26_Co._Goed_Voor_Tandjoeng_Poera%3B_1.jpg"
+  },
+  {
+   "nominal": "4.8 token",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.4.8._Token_perkebunan_Dolok_Estate_O.E._Bovenkerk_Tebing_Tinggi%3B_1.jpg"
+  },
+  {
+   "nominal": "4.9 token",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.4.9._Token_perkebunan_Toentoengan_Eong_Hong_Soenggal%3B_1.jpg"
+  },
+  {
+   "nominal": "5 cent",
+   "years": "1954",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_cID_Rp_y1954_obvs_260307-145550_tdp.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_cID_Rp_y1954_revs_260307-145400_tdp.jpg"
+  },
+  {
+   "nominal": "5 cid",
+   "years": "1954",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_cID_Rp_y1954_obvs_260307-145636_tdp.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_cID_Rp_y1954_revs_260307-145442_tdp.jpg"
+  },
+  {
+   "nominal": "5.1 koin",
+   "years": "1962",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.5.1._Koin_negara-negara_di_dunia_pada_abad_ke-19_dan_ke-20.jpg"
+  },
+  {
+   "nominal": "5.12 logam",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.5.12._Logam_mulia_batangan_%28contoh%29.jpg"
+  },
+  {
+   "nominal": "5.14 koin",
+   "years": "2017",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.5.14._Koin_set_suvenir_Sumatera_Utara_500_Rupiah_2017%3B_1.jpg"
+  },
+  {
+   "nominal": "5.2 koin",
+   "years": "2016",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.5.2._Koin_Indonesia_1945-2016.jpg"
+  },
+  {
+   "nominal": "5.3 token",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.5.3._Token_pada_abad_ke-19_dan_ke-20.jpg"
+  },
+  {
+   "nominal": "5.4 informasi",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.5.4._Informasi_koin_pitis_Kesultanan_Palembang_Darussalam.jpg"
+  },
+  {
+   "nominal": "5.5 koin",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.5.5._Koin_digrading_oleh_Penggredan_Numismatik_Malaysia%3B_1.jpg"
+  },
+  {
+   "nominal": "5.6 koin",
+   "years": "1963",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.5.6._Koin_corak_Soekarno_2%2C5_Rupiah_1963%3B_1.jpg"
+  },
+  {
+   "nominal": "5.8 koin",
+   "years": "1974",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.5.8._Koin_perak_2.000_Rupiah_seri_WWF_1974%3B_1.jpg"
+  },
+  {
+   "nominal": "5.9 koin",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.5.9._Koin_Soekarno_Kepulauan_Riau_10_sen%3B_1.jpg"
+  },
+  {
+   "nominal": "9.2 singapore",
+   "years": "1835",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.9.2._Singapore_Merchant_Token_1804-1835.jpg"
+  },
+  {
+   "nominal": "9.3 koin",
+   "years": "1911",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.9.3._Koin_gobog_Kerajaan_China_1271-1911.jpg"
+  },
+  {
+   "nominal": "9.4 media",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.9.4._Media_barter%2C_amulet%2C_dan_token_Kedah.jpg"
+  },
+  {
+   "nominal": "9.5 koin",
+   "years": "1825",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.9.5._Koin_Kesultanan_Palembang_Darussalam_1659-1825.jpg"
+  },
+  {
+   "nominal": "9.6 koin",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.9.6._Koin_Kesultanan_Banten_1596-1640.jpg"
+  },
+  {
+   "nominal": "9.7 koin",
+   "years": "1885",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.9.7._Koin_Kerajaan_Malaka_dan_Johor_1528-1885.jpg"
+  },
+  {
+   "nominal": "9.8 koin",
+   "years": "1825",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.9.8._Koin_Kerajaan_Aceh_Darussalam_1659-1825.jpg"
+  },
+  {
+   "nominal": "9.9 koin",
+   "years": "1800",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.9.9._Koin_VOC_%26_Nederlandsch_Indies_1700-1800.jpg"
+  },
+  {
+   "nominal": "10 cent",
+   "years": "1954, 1957",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/10_cID_Rp_y1954_obvs_260307-151957_tdp.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/10_cID_Rp_y1954_revs_260307-151047_tdp.jpg"
+  },
+  {
+   "nominal": "10 id",
+   "years": "1971, 1974",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/10_ID_Rp_y1971_obvs_260306-104154_tdp.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/10_ID_Rp_y1971_revs_260306-103755_tdp.jpg"
+  },
+  {
+   "nominal": "10 indonesian",
+   "years": "1971, 1974",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/10_ID_Rp_y1974_obvs_260306-094614_tdp.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/10_ID_Rp_y1974_revs_260306-094719_tdp.jpg"
+  },
+  {
+   "nominal": "25 cent",
+   "years": "1913, 1955, 1957, 2044",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/25_cID_Rp_y1955_obvs_260307-162044_tdp.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/25_cID_Rp_y1955_revs_260307-161913_tdp.jpg"
+  },
+  {
+   "nominal": "25 cid",
+   "years": "1913, 1957, 2044",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/25_cID_Rp_y1957_revs_260307-162827_tdp.jpg"
+  },
+  {
+   "nominal": "25 coinobverse",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rp25coinobverse.jpg"
+  },
+  {
+   "nominal": "25 coinreverse",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rp25coinreverse.jpg"
+  },
+  {
+   "nominal": "25 indonesian",
+   "years": "1971",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Indonesia1971rp25obv.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Indonesia1971rp25rev.jpg"
+  },
+  {
+   "nominal": "50 cent",
+   "years": "1957, 1959",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/50_cID_Rp_y1957_obvs_260307-171708_tdp.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/50_cID_Rp_y1957_revs_260307-171708_tdp.jpg"
+  },
+  {
+   "nominal": "50 cid",
+   "years": "1957, 1959",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/50_cID_Rp_y1959_obvs_260307-171206_tdp.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/50_cID_Rp_y1959_revs_260307-165930_tdp.jpg"
+  },
+  {
+   "nominal": "50 indonesian",
+   "years": "1971, 1991",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Indonesia1971rp50obv.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Indonesia1971rp50rev.jpg"
+  },
+  {
+   "nominal": "100 id",
+   "years": "1973",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/100_ID_Rp_y1973_obvs_260306-104737_tdp.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/100_ID_Rp_y1973_revs_260306-105227_tdp.jpg"
+  },
+  {
+   "nominal": "100 indonesian",
+   "years": "1973, 1978, 2016",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/100_rupiah_coin_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/100_rupiah_coin_reverse.jpg"
+  },
+  {
+   "nominal": "100 rupiah",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/New_100_rupiah_front.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/New_100_rupiah_back.jpg"
+  },
+  {
+   "nominal": "100 series",
+   "years": "2016",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/IDR_100_coin_2016_series_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/IDR_100_coin_2016_series_reverse.jpg"
+  },
+  {
+   "nominal": "200 indonesian",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/200_rupiah_coin_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/200_rupiah_coin_reverse.jpg"
+  },
+  {
+   "nominal": "200 rupiah",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/New_200_rupiah_front.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/New_200_rupiah_back.jpg"
+  },
+  {
+   "nominal": "200 series",
+   "years": "2016",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/IDR_200_coin_2016_series_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/IDR_200_coin_2016_series_reverse.jpg"
+  },
+  {
+   "nominal": "500 id",
+   "years": "1992, 2003",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/500_ID_Rp_y1992_obvs_260306-101129_tdp.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/500_ID_Rp_y1992_revs_260306-100122_tdp.jpg"
+  },
+  {
+   "nominal": "500 indonesian",
+   "years": "1992, 2003, 2014, 2016",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/500_ID_Rp_y2003_obvs_260306-102855_tdp.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/500_ID_Rp_y2003_revs_260306-102722_tdp.jpg"
+  },
+  {
+   "nominal": "500 rupiah",
+   "years": "2014",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/500_rupiah_coin_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/500_rupiah_coin_reverse.jpg"
+  },
+  {
+   "nominal": "500 series",
+   "years": "2016",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/IDR_500_coin_2016_series_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/IDR_500_coin_2016_series_reverse.jpg"
+  },
+  {
+   "nominal": "1000 indonesian",
+   "years": "2016",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1000_rupiah_coin_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1000_rupiah_coin_reverse.jpg"
+  },
+  {
+   "nominal": "1000 series",
+   "years": "2016",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/IDR_1000_coin_2016_series_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/IDR_1000_coin_2016_series_reverse.jpg"
+  }
+ ],
+ "commemorative": [
+  {
+   "nominal": "5.13 koin",
+   "years": "1983",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MUS_A.5.13._Koin-medali_Ketetapan_Sidang_Umum_MPR_RI_1983_motif_wajah_Soeharto_warna_perak%3B_1.jpg"
+  }
+ ],
+ "wikidata": "Q574"
+}
