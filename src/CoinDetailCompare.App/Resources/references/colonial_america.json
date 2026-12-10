@@ -1,0 +1,42 @@
+{
+ "issuer": "U.S. Colonial Period",
+ "issuer_ru": "",
+ "issuer_en": "U.S. Colonial Period",
+ "sources": [
+  "https://commons.wikimedia.org/wiki/Category%3ACoins_of_Colonial_America"
+ ],
+ "notes": "Автоматически из Wikimedia Commons: номиналы/годы из названий категорий и файлов; ссылки аверс/реверс — только при явных маркерах сторон.",
+ "circulating": [
+  {
+   "nominal": "1940.44 cleveland",
+   "years": "1940",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Sanderson_-_Pine_Tree_Shilling_%28obverse%29_-_1940.438.a_-_Cleveland_Museum_of_Art.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Sanderson_-_Pine_Tree_Shilling_%28reverse%29_-_1940.438.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1940.44 cleveland",
+   "years": "1940",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Sanderson_-_Oak_Tree_Shilling_%28obverse%29_-_1940.439.a_-_Cleveland_Museum_of_Art.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Sanderson_-_Oak_Tree_Shilling_%28reverse%29_-_1940.439.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1940.44 cleveland",
+   "years": "1940",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Sanderson_-_Pine_Tree_Sixpence_%28obverse%29_-_1940.440.a_-_Cleveland_Museum_of_Art.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Sanderson_-_Pine_Tree_Sixpence_%28reverse%29_-_1940.440.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1940.44 penny",
+   "years": "1940",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Sanderson_-_Pine_Tree_Three_Pence_%28obverse%29_-_1940.441.a_-_Cleveland_Museum_of_Art.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Sanderson_-_Pine_Tree_Three_Pence_%28reverse%29_-_1940.441.b_-_Cleveland_Museum_of_Art.tif"
+  },
+  {
+   "nominal": "1940.44 penny",
+   "years": "1940",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Sanderson_-_Oak_Tree_Two_Pence_%28obverse%29_-_1940.442.a_-_Cleveland_Museum_of_Art.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Sanderson_-_Oak_Tree_Two_Pence_%28reverse%29_-_1940.442.b_-_Cleveland_Museum_of_Art.jpg"
+  }
+ ],
+ "wikidata": "Q108757228"
+}
