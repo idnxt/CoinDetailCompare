@@ -1,8 +1,8 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-10  
-**Round:** GUATEMALA (new-country build из SCOWC 2001-Date → guatemala.json, +13 записей: circ=5, comm=8) → стран **131** (+1), числитель **17901** (+13), покрытие working-tree **17901/24234 (73.9%)**, 131 tracked файлов references, integrity 0
-**Статус сессии:** Round 106 завершён (**GUATEMALA** — new-country build: guatemala.json создан с нуля, +13 записей (circ=5/comm=8), стран 131; покрытие 17901/24234 = 73.9%). Классификация locked-правилом r80/r84: circ=5 (базаметалл без Subject)/comm=8 (6 themed + 2 precious). Конвенции номиналов: центаво несклоняемо «N центаво»/"N centavos" (brazil/bolivia/cuba), пометка «(Un)» verbatim (ecuador), кетсаль «кетсаль»/"quetzal" (ru.wikipedia GTQ, bare main-unit без «1»). Ремонт: «Ibero- American» → «Ibero-American» (KM#291/292/293). U+00BF-артефакты только в Obv/Rev-описаниях (вне схемы), guard чист. Формат indent=2/CRLF/trailing-CRLF. Smoke-gate: countries=131 entries=24234 errors=0; en nominal +13, series +6, metal +13. Следующая секция SCOWC — **GUERNSEY** (интро L95282; guernsey.json существует → additive-merge). Полная запись раунда — в секции «Completed This Round (round 106)» ниже.
+**Round:** GUERNSEY — verification-only (guernsey.json подтверждён полным для SCOWC-секции, +0 записей) → стран **131**, числитель **17901**, покрытие working-tree **17901/24234 (73.9%)**, 131 tracked файлов references, integrity 0
+**Статус сессии:** Round 107 завершён (**GUERNSEY** — verification-only: guernsey.json подтверждён полным для SCOWC-секции L95282–L96865 / стр. 662–670, +0 записей; стран 131; покрытие 17901/24234 = 73.9%). Дифф: 255 SCOWC-чанков == 255 существующих refs (overlap=255, new=0, only-existing=0). Re-derivation года: 255/255 match. Структура: circ=10/comm=245, filled=255/255, dups=[], guard чист (артефакты=0, CJK=0). Legacy-опечатки («Passager»/«Annviversary»/«Unite of»/«Decimialization») — источник-verbatim, заморожены. Smoke-gate: countries=131 entries=24234 errors=0 (без регрессий). Следующая секция SCOWC — **GUINEA** (интро L96866). Полная запись раунда — в секции «Completed This Round (round 107)» ниже.
 
 
 ## Overnight changes (Commons crawler, committed `0d30d57`)
@@ -15,6 +15,29 @@
 - **Флаги**: у Боснии теперь ДВА файла (bosnia_herzegovina.json reference-схема + bosnia_and_herzegovina.json Commons-схема, пересечения catalog_numbers нет) — решение о слиянии/переименовании за пользователем. URL-спотчек: 3/4 = 200, один 429 (временный rate-limit commons).
 - Ещё 5 файлов с обновлёнными метками (austria/argentina/abkhazia/albania/andorra) байтово идентичны HEAD под нормализацией git — действий не требуют.
 
+
+
+## Completed This Round (round 107)
+
+### ✅ Round 107: GUERNSEY — verification-only (guernsey.json уже ПОЛОН для SCOWC-секции; +0 записей), стран **131**, числитель **17901**, покрытие working-tree **17901/24234 (73.9%)**, integrity 0
+
+**Тип раунда — verification-only** (прецедент r100): guernsey.json существует и уже полностью покрыт SCOWC-секцией GUERNSEY → additive-merge не требует вставок (0 новых refs). Изменений в reference-файлах НЕТ; раунд документирует верификацию полноты.
+
+**Секция GUERNSEY:** START = интро «The Bailiwick of Guernsey, a British crown dependency...» (L95282); END = интро Гвинеи «The Republic of Guinea, situated on the Atlantic Coast of...» (L96866). Срез lines[95281:96865] = 1584 строк; NOISE_GY удалил 24 строки (бегущие колонтитулы «GUERNSEY 663»…«670 GUERNSEY», PAGE-маркеры, indd) → filtered=1560. Страницы дампа: **662–670** (колонтитулы L95317=663 … L96787=670; интро до первого колонтитула = стр. 662) — совпадает с sources существующего файла «стр. 662–670». Хвост секции: KM#279 (L96842–96847) + инертные таблицы PIEDFORT (L96848, префикс P3) и MINT SETS (L96853, префиксы MS10/MS11) — STRICT_KM_RE по ним не срабатывает.
+
+**Дифф (ключевой результат):** извлечение STRICT_KM_RE + DENMARK_DL_RE → **255 чанков, 255 уникальных refs (0 дублей)**. Существующий guernsey.json: **255 refs**. **OVERLAP=255, NEW=0, ONLY-EXISTING=0** — точное 1:1 соответствие. Секция покрыта полностью, вставок не требуется.
+
+**Верификация достоверности (re-derivation):** год для всех 255 чанков пересчитан через format_years → **match=255, mismatch=0** (legacy-сборка faithful к дампу). Структурная целостность: circ=10, comm=245, total=255, **filled=255/255**, dups=[], записей с нестандартным порядком ключей=0. en-покрытие: nominal_en=255, metal_en=255, themed(series present)=227.
+
+**Классификация (legacy, frozen):** circulating=10 — оборотные монеты penny→pound (KM#89/96/97/97a/149/149a/90/156/110/83). comm=245: 227 с series (themed) + 18 без series-ключа (не-themed precious: silver/gold/Copper-Nickel памятные). **KM#110** (1 фунт, Nickel-Brass) имеет в дампе Subject='Circulation Type', но классифицирован в circulating — это descriptor из каталога («тип оборота»), не тема; legacy-решение корректно и заморожено (228 subject-чанков vs 227 series-ключей объяснено именно этой записью).
+
+**Guard-скан всего guernsey.json (whole-file):** артефакты U+00C0/U+00BF/U+FB01 = **0**, CJK/Bengali=0, запрещённый токен=0. Файл чист. В сыром дампе subject KM#240/240a/242/242a несут разрыв лигатуры (кодпоинт U+00BF в слове «Traffic»), но **предыдущая сборка уже очистила** его → committed series = «…Passager Traffic on Supersonic Aircraft» (arts=[]). Изменений не потребовалось.
+
+**Legacy-опечатки (documented, frozen — НЕ guard-нарушения):** в series присутствуют источник-производные написания «Passager» (KM#240/240a/242/242a), «Annviversary» (KM#243/243a), «Unite of» (KM#252/252a), «Decimialization» (KM#225) — это орфография источника, сохранённая verbatim; запрещённых глифов не несут, legacy-записи заморожены (deep-equal preservation), не редактируются.
+
+**Гейты:** изменений reference-файлов нет → coverage recount без изменений: числитель 17901, знаменатель 24234, покрытие 73.9%, стран 131. Smoke-gate (exit=0): countries=131 entries=24234 errors=0 — идентично r106 (регрессий нет; guernsey.json грузится корректно). Three-way копии guernsey.json не тронуты.
+
+**Следующая секция SCOWC:** GUINEA (интро L96866 «The Republic of Guinea...»; MONETARY SYSTEM «100 Centimes = 1 Franc»). guatemala/guernsey закрыты → следующий раунд = новая страна GUINEA (проверить наличие guinea.json).
 
 
 ## Completed This Round (round 106)
