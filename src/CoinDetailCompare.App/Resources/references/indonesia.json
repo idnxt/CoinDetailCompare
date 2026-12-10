@@ -1,0 +1,162 @@
+{
+  "issuer": "indonesia",
+  "issuer_ru": "Индонезия",
+  "issuer_en": "Indonesia",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция INDONESIA / REPUBLIC / STANDARD COINAGE (L100761–L100885)"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "50 рупий",
+      "nominal_en": "50 rupiah",
+      "years": "2001—2002",
+      "mints": [],
+      "metal": "алюминий",
+      "metal_en": "Aluminum",
+      "catalog_numbers": "KM# 60",
+      "notes": ""
+    },
+    {
+      "nominal": "100 рупий",
+      "nominal_en": "100 rupiah",
+      "years": "2001—2005",
+      "mints": [],
+      "metal": "алюминий",
+      "metal_en": "Aluminum",
+      "catalog_numbers": "KM# 61",
+      "notes": ""
+    },
+    {
+      "nominal": "100 рупий",
+      "nominal_en": "100 rupiah",
+      "years": "2016",
+      "mints": [],
+      "metal": "алюминий",
+      "metal_en": "Aluminum",
+      "catalog_numbers": "KM# 71",
+      "notes": ""
+    },
+    {
+      "nominal": "200 рупий",
+      "nominal_en": "200 rupiah",
+      "years": "2003",
+      "mints": [],
+      "metal": "алюминий",
+      "metal_en": "Aluminum",
+      "catalog_numbers": "KM# 66",
+      "notes": ""
+    },
+    {
+      "nominal": "200 рупий",
+      "nominal_en": "200 rupiah",
+      "years": "2016",
+      "mints": [],
+      "metal": "алюминий",
+      "metal_en": "Aluminum",
+      "catalog_numbers": "KM# 72",
+      "notes": ""
+    },
+    {
+      "nominal": "500 рупий",
+      "nominal_en": "500 rupiah",
+      "years": "2001—2003",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 59",
+      "notes": ""
+    },
+    {
+      "nominal": "500 рупий",
+      "nominal_en": "500 rupiah",
+      "years": "2003",
+      "mints": [],
+      "metal": "алюминий",
+      "metal_en": "Aluminum",
+      "catalog_numbers": "KM# 67",
+      "notes": ""
+    },
+    {
+      "nominal": "500 рупий",
+      "nominal_en": "500 rupiah",
+      "years": "2016",
+      "mints": [],
+      "metal": "алюминий",
+      "metal_en": "Aluminum",
+      "catalog_numbers": "KM# 73",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 рупий",
+      "nominal_en": "1000 rupiah",
+      "years": "2010",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Plated Steel",
+      "catalog_numbers": "KM# 70",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 рупий",
+      "nominal_en": "1000 rupiah",
+      "years": "2016",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Plated Steel",
+      "catalog_numbers": "KM# 74",
+      "notes": ""
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "25000 рупий",
+      "nominal_en": "25000 rupiah",
+      "series": "Centennial of Sukarno’s Birth",
+      "series_en": "Centennial of Sukarno’s Birth",
+      "years": "2001",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 64",
+      "notes": "Тираж 500 шт."
+    },
+    {
+      "nominal": "25000 рупий",
+      "nominal_en": "25000 rupiah",
+      "series": "Mohammas Hatta, vice-president (1945-1956)",
+      "series_en": "Mohammas Hatta, vice-president (1945-1956)",
+      "years": "2002",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 68",
+      "notes": "Тираж 2 000 шт."
+    },
+    {
+      "nominal": "500000 рупий",
+      "nominal_en": "500000 rupiah",
+      "series": "Centennial of Sukarno’s Birth",
+      "series_en": "Centennial of Sukarno’s Birth",
+      "years": "2001",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 65",
+      "notes": "Тираж 500 шт."
+    },
+    {
+      "nominal": "500000 рупий",
+      "nominal_en": "500000 rupiah",
+      "series": "Mohammad Hatta, vice-president (1945-1956)",
+      "series_en": "Mohammad Hatta, vice-president (1945-1956)",
+      "years": "2002",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.999 Gold",
+      "catalog_numbers": "KM# 69",
+      "notes": "Тираж 2 000 шт."
+    }
+  ],
+  "unstructured_notes": "Секция INDONESIA (REPUBLIC / STANDARD COINAGE) каталога SCOWC 2001-Date. START = интро «The Republic of Indonesia, the world's largest archipelago...» (L100761); END = интро Ирана «The Islamic Republic of Iran, located between the Caspian Sea...» (L100886). Срез lines[100760:100885] = 125 строк; NOISE_ID удалил 3 строки (indd-маркер L100826 + PAGE-маркер «===== PAGE 696 =====» L100827 + блуждающий колонтитул следующей страны «IRAN 695» L100828, аналог r109/r112/r113) → filtered=122. Структура дампа: интро (L100761–L100774, архипелаг 17508 островов, площадь/население, столица Джакарта, экспорт нефти/лесины/резины/кофе; упоминание отдельных серий West Irian и Riau Archipelago) + MONETARY SYSTEM «100 Sen = 1 Rupiah» (L100775–76) + заголовки «REPUBLIC»/«STANDARD COINAGE» (L100777–78) + 14 KM#-чанков. Секции MINT MARKS и хвостовых таблиц (MINT/PROOF SETS) в срезе НЕТ — секция Индонезии завершается сразу перед интро Ирана. Классификация: circulating=10 (базовые металлы Aluminum ×7, Aluminum-Bronze ×1, Nickel Plated Steel ×2, без Subject/Series), commemorative=4 (0.925 Silver ×2 + 0.999 Gold ×2, все с Subject → themed); themed=4, plain-comm=0. Порядок каталога немонотонен по номерам KM (…61, 71, 66, 72, 59, 67, 73, 70, 74…) — сохранён verbatim (прецедент ecuador/hungary). ДЕНОМЫ — НОВАЯ конвенция «рупия»: женский род ru (стандартная морфология -ия; tiebreaker ru.wikipedia: «Индонезийская ру́пия — денежная единица», аттестация генитива множественного числа в «1 западноирианская рупия = 66,25 индонезийских рупий»): все номиналы ≥50 → генитив plural «N рупий»; en «N rupiah» (rupiah инвариантен после числительных; source печатает RUPIAH дословно). Тысячный разделитель удалён в оба языка («500,000 RUPIAH» → «500000 рупий»/\"500000 rupiah\"; корпусная конвенция целых: hungary r113 «500000 форинтов»/\"500000 forints\", czech «10000 крон», denmark «1000 крон»). Голых номиналов в секции НЕТ. МЕТАЛЛЫ: r77 generic — Aluminum → «алюминий», Aluminum-Bronze → «алюминиевая бронза», Nickel Plated Steel → «никелированная сталь» (r77 строка 63; прецедент r114 iceland), 0.925 Silver → «серебро», 0.999 Gold → «золото» (пробирный префикс срезан core-regex); metal_en дословно. АРТЕФАКТЫ: в срезе кодпоинты U+00C0 ×1 (L100832, Obv/Rev-описание реверса KM#67, слово «Flower» с заменой начальной буквы) и U+00BF ×1 (L100849, Obv-описание KM#70, «Office» с артефактом вместо лигатуры); оба описания НЕ извлекаются в хранимые поля → артефакты инертны, задокументированы (прецедент r114 U+00BF в KM#35). Кодпоинт U+2019 — легитимная типографская апостроф-кавычка (4 раза: «Sukarno's», «Provincial's»), НЕ артефакт. КОРЕКЦИЯ YEARS KM#66/67: Note-строки «Note: The typeface of the date often makes 2003 look like / 2008» ставят голый «2008» в начало строки → YEAR_RE захватывает его → первичная экстракция years=[2003,2008]. Истина: единственная date-line «2003» (DENMARK_DL_RE не контаминирован — у «2008» нет хвостового токена); Note явно указывает, что 2008 = типографский двойник, НЕ год выпуска → целевая коррекция years=[2003] в build (формат «2003»). ТИРАЖИ: notes=4 — KM#64/KM#65 (2001, тираж 500) и KM#68/KM#69 (2002, тираж 2 000): proof-чанки с единственной date-line и числовым токеном колонки Mintage → «Тираж 500 шт.»/«Тираж 2 000 шт.» (locked-логика len(years)==1 И len(date_lines)==1 И числовой токен); у circulating-чанков токены «—» → notes=''. MINT MARKS: в date-lines Индонезии нет ни знак монетного двора, ни инициалов → mints=[]. SOURCE-FAITHFUL написания: KM#68 Subject «Mohammas Hatta» (опечатка источника) vs KM#69 «Mohammad Hatta» — сохранено verbatim, не редактируется; «Centennial of Sukarno's Birth» с U+2019. Дупликация refs отсутствует (14 уникальных)."
+}
