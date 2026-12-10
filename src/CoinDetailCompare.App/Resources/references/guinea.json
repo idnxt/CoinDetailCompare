@@ -1,0 +1,23 @@
+{
+  "issuer": "guinea",
+  "issuer_ru": "Гвинея",
+  "issuer_en": "Guinea",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция GUINEA / REPUBLIC (L96866–L96895)"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [],
+  "commemorative": [
+    {
+      "nominal": "2000 франков",
+      "nominal_en": "2000 francs",
+      "years": "2002",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.900 Silver",
+      "catalog_numbers": "KM# 65",
+      "notes": "Тираж 500 шт."
+    }
+  ],
+  "unstructured_notes": "Секция GUINEA (REPUBLIC / REFORM COINAGE) каталога SCOWC 2001-Date. START = интро «The Republic of Guinea, situated on the Atlantic Coast of...» (L96866); END = интро Гайаны «The Cooperative Republic of Guyana...» (L96896). Срез lines[96865:96895] = 30 строк. Структура дампа: интро + MONETARY SYSTEM («100 Centimes = 1 Franc») + REPUBLIC + REFORM COINAGE. Единственная монета секции: KM#65 «2000 FRANCS» (0.900 Silver, 2002, тираж 500). Классификация locked-правилом r80/r84: precious (0.900 Silver) → commemorative; Subject отсутствует → non-themed comm (8-полевая схема, ключ series отсутствует). circulating=[] — оборотных монет в секции нет (17 прецедентов пустого circulating в корпусе: alderney/burkina_faso/gabon и др.). ДЕНОМ: «2000 FRANCS» → «2000 франков»/\"2000 francs\" (прецедент burundi.json «5000 франков»/\"5000 francs\"; гвинейский франк GNF — не CFA-франк, поэтому без суффикса КФА/cfa, в отличие от burkina_faso). Тираж: notes=«Тираж 500 шт.» через fmt_mintage (single-year single-date-line). Артефакт кодпоинта U+00BF в Rev-описании KM#65 (L96893, разрыв слова «figure») — ВНЕШНЕ извлекаемых полей (не попадает в схему); guard-скан всех строк файла чист."
+}

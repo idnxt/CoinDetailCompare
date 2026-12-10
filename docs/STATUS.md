@@ -1,8 +1,8 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-10  
-**Round:** GUERNSEY — verification-only (guernsey.json подтверждён полным для SCOWC-секции, +0 записей) → стран **131**, числитель **17901**, покрытие working-tree **17901/24234 (73.9%)**, 131 tracked файлов references, integrity 0
-**Статус сессии:** Round 107 завершён (**GUERNSEY** — verification-only: guernsey.json подтверждён полным для SCOWC-секции L95282–L96865 / стр. 662–670, +0 записей; стран 131; покрытие 17901/24234 = 73.9%). Дифф: 255 SCOWC-чанков == 255 существующих refs (overlap=255, new=0, only-existing=0). Re-derivation года: 255/255 match. Структура: circ=10/comm=245, filled=255/255, dups=[], guard чист (артефакты=0, CJK=0). Legacy-опечатки («Passager»/«Annviversary»/«Unite of»/«Decimialization») — источник-verbatim, заморожены. Smoke-gate: countries=131 entries=24234 errors=0 (без регрессий). Следующая секция SCOWC — **GUINEA** (интро L96866). Полная запись раунда — в секции «Completed This Round (round 107)» ниже.
+**Round:** GUINEA (new-country build из SCOWC 2001-Date → guinea.json, +1 запись: circ=0, comm=1) → стран **132** (+1), числитель **17902** (+1), покрытие working-tree **17902/24235 (73.9%)**, 132 tracked файлов references, integrity 0
+**Статус сессии:** Round 108 завершён (**GUINEA** — new-country build: guinea.json создан с нуля, +1 запись (circ=0/comm=1), стран 132; покрытие 17902/24235 = 73.9%). Единственная монета секции KM#65 «2000 FRANCS» (0.900 Silver, 2002, тираж 500) → non-themed comm (precious, без Subject); circulating=[] (17 прецедентов пустого circulating в корпусе). Конвенция номинала: «2000 франков»/"2000 francs" (прецедент burundi.json «5000 франков»; GNF не CFA — без суффикса КФА/cfa). Артефакт U+00BF только в Rev-описании (вне схемы), guard чист. Формат indent=2/CRLF/trailing-CRLF. Smoke-gate: countries=132 entries=24235 errors=0; en nominal +1, series +0, metal +1. Следующая секция SCOWC — **GUYANA** (интро L96896). Полная запись раунда — в секции «Completed This Round (round 108)» ниже.
 
 
 ## Overnight changes (Commons crawler, committed `0d30d57`)
@@ -15,6 +15,29 @@
 - **Флаги**: у Боснии теперь ДВА файла (bosnia_herzegovina.json reference-схема + bosnia_and_herzegovina.json Commons-схема, пересечения catalog_numbers нет) — решение о слиянии/переименовании за пользователем. URL-спотчек: 3/4 = 200, один 429 (временный rate-limit commons).
 - Ещё 5 файлов с обновлёнными метками (austria/argentina/abkhazia/albania/andorra) байтово идентичны HEAD под нормализацией git — действий не требуют.
 
+
+
+## Completed This Round (round 108)
+
+### ✅ Round 108: GUINEA (new-country build из SCOWC 2001-Date → guinea.json, +1 запись: circ=0, comm=1) → стран **132** (+1), числитель **17902** (+1), покрытие working-tree **17902/24235 (73.9%)**, integrity 0
+
+**Тип раунда — new-country build** (прецеденты r106 GUATEMALA / r103 GIBRALTAR): guinea.json отсутствовал во всех трёх директориях → создан с нуля из SCOWC-секции. Формат: **indent=2, CRLF, завершающий CRLF** (прецедент burundi/ecuador/gibraltar — byte-verified репродукция формулы до записи). Top-level key-порядок как у burundi/ecuador: issuer/issuer_ru/issuer_en/sources/catalog_number_structure/circulating/commemorative/unstructured_notes.
+
+**Секция GUINEA (минимальная):** START = интро «The Republic of Guinea, situated on the Atlantic Coast of...» (L96866); END = интро Гайаны «The Cooperative Republic of Guyana...» (L96896). Срез lines[96865:96895] = 30 строк. Структура дампа: интро + MONETARY SYSTEM («100 Centimes = 1 Franc») + REPUBLIC + REFORM COINAGE. Извлечение STRICT_KM_RE + DENMARK_DL_RE → **1 чанк, KM#65** (ровно 1 raw KM# header line).
+
+**Единственная монета — KM#65 «2000 FRANCS»:** 0.900 Silver (0.6424 oz. ASW), 2002, тираж 500. Классификация locked-правилом r80/r84: precious (0.900 Silver) → **commemorative**; Subject отсутствует → **non-themed comm** (8-полевая схема, ключ series отсутствует). **circulating=[]** — оборотных монет в секции нет; пустой circulating хорошо аттестован в корпусе (**17 прецедентов**: alderney/burkina_faso/gabon/chad/congo_republic и др.).
+
+**Конвенция номинала (корпус attested):** «2000 FRANCS» → «2000 франков»/"2000 francs" — точный прецедент **burundi.json** («5000 франков»/"5000 francs", KM#23, non-themed comm 8-полевая). Гвинейский франк (GNF) — не CFA-франк, поэтому **без суффикса КФА/cfa** (в отличие от burkina_faso.json «1000 франков КФА»/"1000 francs cfa"). Франк в ru — мужской род, им.п. мн. ч. после числительных = «франков» (burundi attested).
+
+**Металл (r77 generic):** 0.900 Silver → «серебро»/"0.900 Silver" (is_precious=True). METAL_FIX не потребовался.
+
+**Тираж (r103 inline-эвристика, [2]=mintage-токен):** date-line ('2002','','500') → single-year single-date-line → notes=«Тираж 500 шт.» через fmt_mintage. Годы: 2002.
+
+**Артефакты:** кодпоинт U+00BF присутствует только в Rev-описании KM#65 (L96893, разрыв слова «figure») — ВНЕШНЕ извлекаемых полей (не попадает в схему). Guard-скан всех строк файла (включая unstructured_notes/sources) чист: артефакты=0, CJK/Bengali=0, запрещённый токен=0.
+
+**Гейты:** guinea.json: 2309 bytes, sha256 fe59bea8…; round-trip check (parse == file); three-way копии идентичны (references + обе bin-директории, hash-verified); file count 131→132 во всех директориях (+1 новый файл). Coverage recount: числитель 17901→17902 (+1), знаменатель 24234→24235 (+1), покрытие 73.9%; three-way check всех 132 файлов: 0 расхождений. Smoke-gate: countries=132 (+1 GUINEA) entries=24235 errors=0, exit=0; en nominal +1 (18216), series +0 (10628 — KM#65 non-themed, без series), metal +1 (17362).
+
+**Следующая секция SCOWC:** GUYANA (интро L96896 «The Cooperative Republic of Guyana...»; MONETARY SYSTEM «$1 = 100 cents», DECIMAL COINAGE, KM#50 DOLLAR и др.). Проверить наличие guyana.json → new-country либо merge.
 
 
 ## Completed This Round (round 107)
