@@ -1,8 +1,8 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-10  
-**Round:** HONDURAS (new-country build из SCOWC 2001-Date → honduras.json, +6 записей: circ=5, comm=1) → стран **135** (+1), числитель **17922** (+6), покрытие working-tree **17922/24255 (73.9%)**, 135 tracked файлов references, integrity 0
-**Статус сессии:** Round 111 завершён (**HONDURAS** — new-country build: honduras.json создан с нуля, +6 записей (circ=5/comm=1), стран 135; покрытие 17922/24255 = 73.9%). Классификация locked-правилом r80/r84: circ=5 (базаметалл без Subject)/comm=1 (KM#91 10 LEMPIRAS 0.925 Silver, не-themed). Конвенции номиналов: «N центаво»/"N centavos" (центаво несклоняемо — корпус attested); «10 лемпир»/"10 lempiras" (лемпира женского рода, род.п. мн.ч. = «лемпир»; верифицировано через ru.wikipedia). Металлы: r77 generic (латунь/никелированная сталь/серебро), METAL_FIX не требуется. Тиражи «—» → notes пустые у всех 6 записей. Формат indent=2/CRLF/trailing-CRLF. Smoke-gate: countries=135 entries=24255 errors=0; en nominal +6, series +0, metal +6. Следующая секция SCOWC — **HONG KONG** (интро L97089). Полная запись раунда — в секции «Completed This Round (round 111)» ниже.
+**Round:** HONG KONG (new-country build из SCOWC 2001-Date → hong_kong.json, +5 записей: circ=0, comm=5) → стран **136** (+1), числитель **17927** (+5), покрытие working-tree **17927/24260 (73.9%)**, 136 tracked файлов references, integrity 0
+**Статус сессии:** Round 112 завершён (**HONG KONG** — new-country build: hong_kong.json создан с нуля, +5 записей (circ=0/comm=5), стран 136; покрытие 17927/24260 = 73.9%). Классификация locked-правилом r80/r84: все 5 монет KM#80–84 «50 DOLLARS» — 0.925 Silver + Series «Five Blessings» → comm=5, circ=0 (пустой circulating аттестован в корпусе). Тематизация через Series: series=series_en="Five Blessings" (прецедент australia.json; Subject-полей НОЛЬ). Колонтитул «672 HONG KONG» разрешён внутри секции (shelf-колонтитул, не чужой) → NOISE. Артефакт лигатуры U+00C0 в Obv/Rev — вне хранимых полей. Конвенция номиналов: «50 долларов»/"50 dollars" (barbados/belize/guyana). Металл: r77 generic «серебро»/"0.925 Silver"; дескриптор «Gold plated center» отсекается экстрактором (documented, аналог r109 «Gilt»). Тираж 60,000 → «Тираж 60 000 шт.» у всех 5. Формат indent=2/CRLF/trailing-CRLF. Smoke-gate: countries=136 entries=24260 errors=0; en nominal +5, series +5, metal +5. Следующая секция SCOWC — **HUNGARY** (интро L97144). Полная запись раунда — в секции «Completed This Round (round 112)» ниже.
 
 
 ## Overnight changes (Commons crawler, committed `0d30d57`)
@@ -15,6 +15,33 @@
 - **Флаги**: у Боснии теперь ДВА файла (bosnia_herzegovina.json reference-схема + bosnia_and_herzegovina.json Commons-схема, пересечения catalog_numbers нет) — решение о слиянии/переименовании за пользователем. URL-спотчек: 3/4 = 200, один 429 (временный rate-limit commons).
 - Ещё 5 файлов с обновлёнными метками (austria/argentina/abkhazia/albania/andorra) байтово идентичны HEAD под нормализацией git — действий не требуют.
 
+
+
+## Completed This Round (round 112)
+
+### ✅ Round 112: HONG KONG (new-country build из SCOWC 2001-Date → hong_kong.json, +5 записей: circ=0, comm=5) → стран **136** (+1), числитель **17927** (+5), покрытие working-tree **17927/24260 (73.9%)**, integrity 0
+
+**Тип раунда — new-country build** (прецеденты r111 HONDURAS / r110 HAITI): hong_kong.json отсутствовал во всех трёх директориях → создан с нуля из SCOWC-секции. Формат: **indent=2, CRLF, завершающий CRLF** (прецедент guinea/guyana/haiti/honduras — byte-verified репродукция формулы до записи). Top-level key-порядок как у honduras/haiti: issuer/issuer_ru/issuer_en/sources/catalog_number_structure/circulating/commemorative/unstructured_notes.
+
+**Секция HONG KONG:** START = интро «Hong Kong, a former British colony...» (L97089); END = интро Венгрии «Hungary, located in central Europe...» (L97144). Срез lines[97088:97143] = 55 строк; NOISE_HK удалил **3** строки (indd-маркер L97108 + PAGE-маркер «===== PAGE 673 =====» L97109 + колонтитул «672 HONG KONG» L97110) → filtered=52. Колонтитул «672 HONG KONG» разрешён внутри секции (shelf-колонтитул самой Гонконг-секции на printed pages 672/673, не чужой — в отличие от блуждающего «HONG KONG 671» в r109 GUYANA) → отфильтрован как NOISE, монеты KM#81–84 сохранены. Извлечение STRICT_KM_RE + DENMARK_DL_RE → **5 чанков, 5 уникальных refs (0 дублей)**, каждый ref — ровно 1 raw KM# header line. Структура дампа: интро + SPECIAL ADMINISTRATION REGION (S.A.R.) + DECIMAL COINAGE + таблица PROOF SETS (PS8 — инертная, STRICT_KM_RE не матчит).
+
+**Классификация (locked-правило r80/r84):** precious|Subject|Series → comm. Итог circ=0 / comm=5. Все 5 монет KM#80–KM#84 «50 DOLLARS» — 0.925 Silver (precious) + Series «Five Blessings» → все commemorative. Пустой circulating хорошо аттестован в корпусе (17 прецедентов: alderney/burkina_faso/gabon/chad и др.).
+
+**Тематизация через Series (ключевая конвенция раунда):** Subject-полей в секции НОЛЬ — тематизация только из Series-поля → **series=series_en="Five Blessings"** (серия «Пять благословлений», 10-полевая themed-схема). Прецедент: australia.json — SCOWC Series → series/series_en, оба языка = английское значение («Colored Oceans», «Australian Peacekeepers», «Masterpieces in Silver - Port Phillip Patterns»). Reverse-тем per KM (Obv/Rev описания в схему НЕ попадают): KM#80 Jade Ju-I; KM#81 Fish; KM#82 Horses; KM#83 Peony Flower; KM#84 Windmills (Obv у всех: Bauhinia flower). Themed=5.
+
+**Артефакт лигатуры (documented, вне хранимых полей):** в Obv/Rev-текстах «Bauhinia [артефакт] ower» — разрушенная лигатура «fl» (кодпоинт U+00C0 + пробел вместо лигатуры; L97105/L97114/L97120/L97126-97127/L97133). Артефакт присутствует только в Obv/Rev-описаниях и в хранимые поля НЕ попадает (artifact scan чист, issue count=0); репары не требуются — данные в схему не попадают.
+
+**Конвенция номиналов:** «50 DOLLARS» → «50 долларов»/"50 dollars" (N≥5 → «долларов», прецедент barbados/belize/guyana r109; гонконгский доллар HKD — обычный «доллар»).
+
+**Металл (r77 generic, METAL_FIX НЕ требуется):** 0.925 Silver → «серебро»/"0.925 Silver" (is_precious=True). ТОНКОСТЬ ИЗВЛЕЧЕНИЯ (documented): в дампе металл-строка «0.925 Silver 1.0537 oz. ASW Gold plated center» (серебро с позолоченным центром), но METAL_ALT в get_chunks матчит голый «Silver» и отсекает хвостовой дескриптор «Gold plated center» → metal_en="0.925 Silver" (uniform поведение экстрактора, аналогично потере «Gilt» у KM#59/61 в r109 GUYANA). Биметалл-правило r77 НЕ применяется — формат дампа не биметаллический шаблон.
+
+**Тиражи:** все 5 date-lines «2002 60,000 PF63 75.00 PF65 95.00» → токен [2]=«60,000» числовой → notes «Тираж 60 000 шт.» через fmt_mintage (r103 inline-эвристика; proof-стиль ценовых колонок PF63/PF65 не мешает парсингу date-line). Год 2002 у всех 5. notes=5/5.
+
+**Артефакты:** кодпоинты U+00BF/U+00C0/U+FB01 в извлекаемых полях ОТСУТСТВуют; guard-скан всех строк файла (включая unstructured_notes/sources) чист: артефакты=0, CJK/Bengali=0, запрещённый токен=0.
+
+**Гейты:** hong_kong.json: 6148 bytes, sha256 d8fc7138…; round-trip check (parse == file); three-way копии идентичны (references + обе bin-директории, hash-verified); file count 135→136 во всех директориях (+1 новый файл). Coverage recount: числитель 17922→17927 (+5), знаменатель 24255→24260 (+5), покрытие 73.9%; three-way check всех 136 файлов: 0 расхождений (recount и smoke-gate запущены ПОСЛЕДОВАТЕЛЬНО — урок r111 про parallel PermissionError). Smoke-gate: countries=136 (+1 HONG KONG) entries=24260 errors=0, exit=0; en nominal +5 (18241), series +5 (10640 — ровно themed-count), metal +5 (17387).
+
+**Следующая секция SCOWC:** HUNGARY (интро L97144 «Hungary, located in central Europe...»; MINT MARKS BP - Budapest; MONETARY SYSTEM «100 Filler = 1 Forint» от 1946; SECOND REPUBLIC 1989-present / DECIMAL COINAGE; KM#692 FORINT и далее). Проверить наличие hungary.json → new-country либо merge.
 
 
 ## Completed This Round (round 111)

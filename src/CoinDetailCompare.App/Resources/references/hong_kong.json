@@ -1,0 +1,73 @@
+{
+  "issuer": "hong_kong",
+  "issuer_ru": "Гонконг (САР КНР)",
+  "issuer_en": "Hong Kong S.A.R. of China",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция HONG KONG / SPECIAL ADMINISTRATION REGION (L97089–L97143)"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [],
+  "commemorative": [
+    {
+      "nominal": "50 долларов",
+      "nominal_en": "50 dollars",
+      "series": "Five Blessings",
+      "series_en": "Five Blessings",
+      "years": "2002",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 80",
+      "notes": "Тираж 60 000 шт."
+    },
+    {
+      "nominal": "50 долларов",
+      "nominal_en": "50 dollars",
+      "series": "Five Blessings",
+      "series_en": "Five Blessings",
+      "years": "2002",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 81",
+      "notes": "Тираж 60 000 шт."
+    },
+    {
+      "nominal": "50 долларов",
+      "nominal_en": "50 dollars",
+      "series": "Five Blessings",
+      "series_en": "Five Blessings",
+      "years": "2002",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 82",
+      "notes": "Тираж 60 000 шт."
+    },
+    {
+      "nominal": "50 долларов",
+      "nominal_en": "50 dollars",
+      "series": "Five Blessings",
+      "series_en": "Five Blessings",
+      "years": "2002",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 83",
+      "notes": "Тираж 60 000 шт."
+    },
+    {
+      "nominal": "50 долларов",
+      "nominal_en": "50 dollars",
+      "series": "Five Blessings",
+      "series_en": "Five Blessings",
+      "years": "2002",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 84",
+      "notes": "Тираж 60 000 шт."
+    }
+  ],
+  "unstructured_notes": "Секция HONG KONG (SPECIAL ADMINISTRATION REGION (S.A.R.) / DECIMAL COINAGE) каталога SCOWC 2001-Date. START = интро «Hong Kong, a former British colony...» (L97089); END = интро Венгрии «Hungary, located in central Europe...» (L97144). Срез lines[97088:97143] = 55 строк; NOISE_HK удалил 3 строки (indd-маркер L97108 + PAGE-маркер «===== PAGE 673 =====» L97109 + блуждающий колонтитул «672 HONG KONG» L97110) → filtered=52. ВАЖНО: колонтитул «672 HONG KONG» разрешён внутри секции (это SHELF-колонтитул самой Гонконг-секции на printed page 672/673, не чужой) — отфильтрован как NOISE, монеты KM#81–84 сохранены. Структура дампа: интро + SPECIAL ADMINISTRATION REGION (S.A.R.) + DECIMAL COINAGE + таблица PROOF SETS (PS8 — инертная, STRICT_KM_RE не матчит). 5 монет KM#80–KM#84 «50 DOLLARS» — серия «Five Blessings» (пять благословений): circulating=0, commemorative=5 по locked-правилу r80/r84 (precious|Subject|Series → comm; все 5 — 0.925 Silver precious + Series). Пустой circulating хорошо аттестован в корпусе (17 прецедентов: alderney/burkina_faso/gabon/chad и др.). Themed=5 через Series-поле (Subject полей в секции НОЛЬ) → series=series_en=\"Five Blessings\" (прецедент australia.json: SCOWC Series → series/series_en, оба языка = английское значение; 10-полевая themed-схема). Reverse-тем per KM: KM#80 Jade Ju-I; KM#81 Fish; KM#82 Horses; KM#83 Peony Flower; KM#84 Windmills (Obv у всех: Bauhinia flower) — описания Obv/Rev в схему НЕ попадают, артефакт разрушенной лигатуры «fl» в слове Flower (кодпоинт U+00C0 + пробел вместо лигатуры; L97105/L97114/L97120/L97126-97127/L97133) присутствует только в Obv/Rev-текстах и в хранимые поля не попадает (artifact scan чист, issue count=0). ДЕНОМЫ: «50 DOLLARS» → «50 долларов»/\"50 dollars\" (N≥5 → «долларов», прецедент barbados/belize/guyana r109; гонконгский доллар HKD — обычный «доллар»). МЕТАЛЛ: 0.925 Silver → r77 generic «серебро»/\"0.925 Silver\" (is_precious=True). ТОНКОСТЬ ИЗВЛЕЧЕНИЯ (documented): в дампе металл-строка «0.925 Silver 1.0537 oz. ASW Gold plated center» (серебряная монета с позолоченным центром), но METAL_ALT в get_chunks матчит голый «Silver» и отсекает хвостовой дескриптор «Gold plated center» → metal_en=\"0.925 Silver\" (uniform поведение экстрактора, аналогично потере «Gilt» у KM#59/61 в r109 GUYANA; конвенция guernsey/guyana «0.925/0.999 Silver»). Биметалл-правило r77 («Bi-Metallic ... center ... ring») НЕ применяется — формат дампа не биметаллический шаблон. Тиражи: все 5 date-lines «2002 60,000 PF63 75.00 PF65 95.00» → токен [2]=«60,000» числовой → notes «Тираж 60 000 шт.» через fmt_mintage (r103 inline-эвристика; proof-стиль ценовых колонок PF63/PF65 не мешает парсингу date-line). Год 2002 у всех 5. Артефакты кодпоинта U+00BF/U+00C0/U+FB01 в извлекаемых полях ОТСУТСТВуют; guard-скан всех строк файла чист."
+}
