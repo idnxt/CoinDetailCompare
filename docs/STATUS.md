@@ -1,8 +1,8 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-10  
-**Round:** GREAT BRITAIN (additive merge из SCOWC 2001-Date → greatbritain.json, +16 записей: circ=1, comm=15) → числитель **17803** (+16), покрытие working-tree **17803/24136 (73.8%)**, 130 tracked файлов references, integrity 0
-**Статус сессии:** Round 104 завершён (**GREAT BRITAIN** — additive merge: greatbritain.json +16 записей (суб-варианты a/b/.1/.2), circulating=21 / commemorative=568 (total 589; filled 589); покрытие 17803/24136 = 73.8%). Дубль ref KM#1266 = две разные монеты (source-side collision), вторая копия не добавлена (уникальность catalog_numbers). Классификация locked-правилом r80/r84: circ=1 (KM#1122 Cu-Ni mule)/comm=15. Конвенции номиналов — следуют устоявшимся конвенциям файла («N пенни»/«1/2/N фунт»), НЕ стандарту r103 (внутренняя согласованность суб-вариантов с родителями); расхождение задокументировано. Единственный фикс: KM#1341b years [2015] (скобочный год). Тиражи: notes='' у всех 16 (Est./«—»/multi-dl). Формат indent=1 (не indent=2!). Smoke-gate: countries=130 entries=24136 errors=0; en nominal +16, series +0, metal +16. Следующая секция SCOWC — **GREECE** (интро L94205). Полная запись раунда — в секции «Completed This Round (round 104)» ниже.
+**Round:** GREECE (additive merge из SCOWC 2001-Date → greece.json, +85 записей: circ=5, comm=80) → числитель **17888** (+85), покрытие working-tree **17888/24221 (73.9%)**, 130 tracked файлов references, integrity 0
+**Статус сессии:** Round 105 завершён (**GREECE** — additive merge: greece.json +85 записей (чанки SCOWC), circulating=13 / commemorative=121 (total 134; filled 115); покрытие 17888/24221 = 73.9%). Классификация locked-правилом r80/r84: circ=5 (базаметалл без Subject)/comm=80 (72 themed + 8 precious). Конвенции номиналов classification-aware (circ «€0,N»/«€N,00», comm «N EUR»). Схема themed → series=series_en=английский Subject (прецедент r101). Металлы r77 generic (precious-лексика новая для файла). Исправлены 2 Subject-артефакта U+00BF (KM#261 Kavafis, KM#237 Sofia Vempo) по внешним не-каталожным источникам. Legacy-аномалии (8 дублей, 19 пустых catalog) сохранены. Формат indent=2/CRLF/БЕЗ завершающего переноса. Smoke-gate: countries=130 entries=24221 errors=0; en nominal +85, series +72, metal +85. Следующая секция SCOWC — **GUATEMALA** (интро L95149). Полная запись раунда — в секции «Completed This Round (round 105)» ниже.
 
 
 ## Overnight changes (Commons crawler, committed `0d30d57`)
@@ -15,6 +15,41 @@
 - **Флаги**: у Боснии теперь ДВА файла (bosnia_herzegovina.json reference-схема + bosnia_and_herzegovina.json Commons-схема, пересечения catalog_numbers нет) — решение о слиянии/переименовании за пользователем. URL-спотчек: 3/4 = 200, один 429 (временный rate-limit commons).
 - Ещё 5 файлов с обновлёнными метками (austria/argentina/abkhazia/albania/andorra) байтово идентичны HEAD под нормализацией git — действий не требуют.
 
+
+
+## Completed This Round (round 105)
+
+### ✅ Round 105: GREECE (additive merge из SCOWC 2001-Date → greece.json, +85 записей: circ=5, comm=80) → числитель **17888** (+85), покрытие working-tree **17888/24221 (73.9%)**, integrity 0
+
+**Тип раунда — additive merge** (прецеденты r101 GERMANY / r104 GREAT BRITAIN): greece.json уже существовал (старый euro-пайплайн — 49 записей: circ=8, comm=41; источники ru.wikipedia «Монеты евро Греции» + OpenNumismat DB) → diff-анализ против SCOWC Greece-секции выявил 85 отсутствующих чанков — все добавлены. Формат byte-verified до изменений: **indent=2, CRLF, БЕЗ завершающего переноса** (НЕ как greatbritain.json с trailing-CRLF!) — повторная сериализация воспроизводит файл ТОЧНО (pre 17286 bytes, sha256 6684acbe…). Три-way pre-state идентичен во всех трёх директориях (hash-verified до записи).
+
+**Секция GREECE:** START = интро «The Hellenic (Greek) Republic...» (L94205); END = интро Гватемалы «The Republic of Guatemala...» (L95149). Срез lines[94204:95148] = 944 строк; NOISE_GR удалил 11 строк (running-колонтитулы «GREECE 6xx», indd/PAGE-маркеры) → filtered=933. Извлечение: STRICT_KM_RE + DENMARK_DL_RE → 107 чанков, 107 уникальных refs (0 дублей внутри секции). Overlap с существующим файлом = 22 (все сохранены как есть), only-in-new = 85 (добавлены), only-in-existing = 0.
+
+**Классификация (locked-правило r80/r84):** precious|Subject → comm. Итог circ=5 / comm=80. Circulating — 5 базаметалльных монет без Subject: KM#211/212/213 (латунные центы 10/20/50 EURO CENT, 2007–2014), KM#214 (1 евро, биметалл), KM#215 (2 евро, биметалл). Commemorative — 80: 72 с Subject (themed) + 8 precious без Subject (серебро/золото). Themed=72 → все с series/series_en.
+
+**Конвенции номиналов — CLASSIFICATION-AWARE (устоявшаяся асимметрия существующего файла):** существующий greece.json рендерит один и тот же номинал по-разному в зависимости от класса: circulating 2-евро (KM#188) = «€2,00»/"2 euros" (множественное число), а commemorative 2-евро (×16) = «2 EUR»/"2 euro" (без множественного числа). Новые записи следуют этой асимметрии:
+- circulating центы → «€0,N»/"N euro cents" (как KM#184–186);
+- circulating 1/2 евро → «€1,00»/"1 euro", «€2,00»/"2 euros" (как KM#187/188; bare-EURO denom KM#214 attested через overlap KM#187 с идентичным bare-EURO denom);
+- commemorative целые евро → «N EUR»/"N euro" (как существующие «2 EUR» ×16 + стандарт france/germany).
+
+**Схема (прецедент r101 GERMANY):** themed-записи (72) — 10-полевой ключ-порядок ('nominal', 'nominal_en', 'series', 'series_en', 'years', 'mints', 'metal', 'metal_en', 'catalog_numbers', 'notes'), где **series = series_en = английский Subject** (r101 не переводил SCOWC-темы на русский; 140/141 записей germany имеют series==series_en). Non-themed (13) — 8-полевой порядок без series/series_en. Это согласуется с собственными 2 записями greece.json, уже имеющими series_en (KM#269/281, английский текст в обоих полях).
+
+**Металлы (r77 generic, прецедент r101):** все металлы рендерятся generic-функциями r77. Precious-металлы (серебро/золото) — НОВАЯ лексика для этого файла (legacy был только базаметалл + скандинавское золото): 0.925 Silver → «серебро»/"0.925 Silver", 0.999/0.9999/0.9167/0.9166/0.916 Gold → «золото»/<purity> Gold (совпадает с france.json: серебро, золото + проба). Биметалл-рендеринги ТОЧНО совпадают с france.json: «биметалл: никелевая латунь в центре, медно-никелевый сплав (мельхиор) в кольце»/"Bi-Metallic Nickel-Brass center in Copper-Nickel ring" (france ×3) и обратный порядок (×1). Латунированная сталь/латунь — стандарт. Расхождение с legacy-стилем «внешнее кольцо — мельхиор, внутренний диск — трёхслойный» для новых биметалл-монет принято (прецедент r101 germany: новые записи используют r77-рендеринг, legacy-стиль сохранён только у старых записей).
+
+**Исправления Subject (верифицированы внешними не-каталожными источниками):** 2 чанка несут артефакт кодпоинта U+00BF (слитная лига «fi», повреждённая при экстракции PDF) в поле Subject — оба запрещены guard'ом, поэтому реконструированы по верифицированным внешним источникам (euro-coins.tv, fleur-de-coin.com, coin-database.com):
+- KM#261: Subject «Konstantinos Kava<U+00BF> s, 150th Anniversary of Birth» → «Konstantinos Kavafis, 150th Anniversary of Birth» (Konstantinos Kavafis / C.P. Cavafy, 5 евро 2013, медно-никель-цинковый сплав, 150-летие рождения; арифметика юбилея сходится: род. 1863 → 1863+150=2013 ✓).
+- KM#237: Subject «So<U+00BF> a Vempo, 100th Anniversary of Birth» → «Sofia Vempo, 100th Anniversary of Birth» (София Вембо, 10 евро серебро 2010, KM#237 подтверждён coin-database.com, 100-летие рождения; род. 1910 → 1910+100=2010 ✓). Написание «Vempo» источника сохранено (аттестованный вариант; не менялось на «Vembo»).
+Оба исправления применены к series/series_en; guard-скан подтверждает отсутствие U+00BF во всех 85 новых записях.
+
+**Тиражи (r103 inline-эвристика, [2]=mintage-токен):** notes заполнены у 72/85 через fmt_mintage → «Тираж N шт.» (формат ТОЧНО совпадает с существующим: «Тираж 750 000 шт.»). Пустые notes (13): multi-date-line чанки (5), тираж «—» или zero-date-line (KM#246). Функция r77 `mintage_note` НЕ использовалась (устарела для 3-кортежей — читает [1]=mark и спотыкается о «—»).
+
+**Legacy-аномалии (preserve+document, как r101):** существующий файл содержит 8 дублей catalog_numbers (KM#252/253/259/269/271/272/280/281 — пары пустых и полных записей из разных источников) и 19 записей с пустым catalog_numbers. Все сохранены как есть (deep-equal preservation); дедупликация НЕ выполнялась. Новые 85 refs не коллидируют с существующими и уникальны среди себя; множество дублей в merged = множество дублей в legacy (те же 8, без изменений).
+
+**Провенанс top-level (прецедент r101):** sources/unstructured_notes/issuer-поля сохранены БЕЗ изменений (r101 germany также не обновлял sources при SCOWC-merge). 85 новых записей происходят из SCOWC text-layer, но top-level provenance-поля legacy нетронуты (задокументировано).
+
+**Формат/гейты:** merged greece.json: 47238 bytes, sha256 ea08a7e8…; round-trip check (parse == merged); three-way копии идентичны (references + обе bin-директории, hash-verified, pre 6684acbe → post ea08a7e8); file count unchanged 130/130/130. Preservation: legacy-префиксы deep-equal (circ 8, comm 41 нетронуты), новые 85 добавлены в конец списков (circ 8→13, comm 41→121, total 49→134). Coverage recount: числитель 17803→17888 (+85), знаменатель 24136→24221 (+85), покрытие 73.8%→73.9%; three-way check всех 130 файлов: 0 расхождений. Smoke-gate: countries=130 entries=24221 errors=0, exit=0; en nominal +85 (18202), series +72 (10622 — ровно themed-count), metal +85 (17348).
+
+**Следующая секция SCOWC:** GUATEMALA (интро L95149 «The Republic of Guatemala...»).
 
 
 ## Completed This Round (round 104)
