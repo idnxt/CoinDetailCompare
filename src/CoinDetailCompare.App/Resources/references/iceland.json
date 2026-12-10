@@ -1,0 +1,63 @@
+{
+  "issuer": "iceland",
+  "issuer_ru": "Исландия",
+  "issuer_en": "Iceland",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция ICELAND / REFORM COINAGE (L98914–L98972)"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "крона",
+      "nominal_en": "króna",
+      "years": "2003, 2005, 2006, 2007, 2011",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Plated Steel",
+      "catalog_numbers": "KM# 27a",
+      "notes": ""
+    },
+    {
+      "nominal": "5 крон",
+      "nominal_en": "5 krónur",
+      "years": "2005—2008",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Plated Steel",
+      "catalog_numbers": "KM# 28a",
+      "notes": ""
+    },
+    {
+      "nominal": "10 крон",
+      "nominal_en": "10 krónur",
+      "years": "2004, 2005, 2006, 2008",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Plated Steel",
+      "catalog_numbers": "KM# 29.1a",
+      "notes": ""
+    },
+    {
+      "nominal": "50 крон",
+      "nominal_en": "50 krónur",
+      "years": "2001, 2005",
+      "mints": [],
+      "metal": "никелевая латунь",
+      "metal_en": "Nickel-Brass",
+      "catalog_numbers": "KM# 31",
+      "notes": ""
+    },
+    {
+      "nominal": "100 крон",
+      "nominal_en": "100 krónur",
+      "years": "2001, 2004, 2006, 2007, 2011",
+      "mints": [],
+      "metal": "никелевая латунь",
+      "metal_en": "Nickel-Brass",
+      "catalog_numbers": "KM# 35",
+      "notes": ""
+    }
+  ],
+  "commemorative": [],
+  "unstructured_notes": "Секция ICELAND (REFORM COINAGE) каталога SCOWC 2001-Date. START = интро «Iceland, an island of recent volcanic origin...» (L98914); END = интро Индии «The Republic of India, a subcontinent jutting southward...» (L98973). Срез lines[98913:98972] = 59 строк; NOISE_IS удалил 3 строки (indd-маркер L98943 + PAGE-маркер «===== PAGE 685 =====» L98944 + колонтитул «684 ICELAND» L98945) → filtered=56. Структура дампа: интро (L98914–L98919, площадь/население/столица Рейкявик, рыболовство — чуть менее 60% экспорта) + заголовки секций «REPUBLIC»/«REFORM COINAGE» (L98920–21) + монетная строка «100 Old Kronur = 1 New Krona» (L98922) + 5 KM#-чанков: KM#27a KRÓNA, KM#28a 5 KRÓNUR, KM#29.1a 10 KRÓNUR, KM#31 50 KRÓNUR, KM#35 100 KRÓNUR. Секции MINT MARKS и хвостовых таблиц (MINT/PROOF SETS) в срезе НЕТ — секция Iceland завершается сразу перед интро Индии. Дот-реф «29.1a» обработан STRICT_KM_RE (r80 letter-before-decimal fix). Классификация: все 5 чанков — базовые металлы (Nickel Plated Steel ×3, Nickel-Brass ×2), Subject/Series отсутствуют → circulating=5, commemorative=0, themed=0; все записи — plain 8-полевая схема. ДЕНОМЫ: крона — женский род ru (склонение аттестовано в denmark.json r85: «крона»/«2 кроны»/«5 крон», генитив множественного числа с нулевым окончанием): голый «KRÓNA» → «крона»/\"króna\" (прецедент голых номиналов denmark «крона»/\"krone\", barbados «доллар»/\"dollar\"); N≥5 KRÓNUR → «N крон»/\"N krónur\" (исландское множественное число krónur сохранено в en дословно с диакритикой U+00D3 — прецедент сохранения акцентов в корпусе: denmark «25 øre», albania «5 lekë», austria_hungary «1 fillér»; 226 хитов акцентированной латиницы по корпусу). МЕТАЛЛЫ: r77 generic — «Nickel Plated Steel» → «никелированная сталь» (r77 строка 63; прецеденты r75/r77 bosnia/barbados/seychelles + массовая аттестация в корпусе: canada ×236, cuba ×18, fiji ×11 и др.), «Nickel-Brass» → «никелевая латунь» (прецедент hungary r113); metal_en дословно. АРТЕФАКТЫ: в срезе кодпоинт U+00BF встречается 1 раз — L98966, Obv/Rev-описание реверса KM#35 (слово Lumpfish с заменой лигатуры «fi» артефактом U+00BF); описание не извлекается в хранимые поля → артефакт инертен, задокументирован. Кодпоинт U+00D3 (Ó) — легальная исландская диакритика (5 раз, все в заголовках номиналов), НЕ артефакт. Тиражи: notes=0 — все 5 чанков многолетние (2–5 date-lines), логика r112 (notes только при len(years)==1 И len(date_lines)==1) не срабатывает; многолетние circulating → notes=''. MINT MARKS: в date-lines Исландии нет ни знак монетного двора, ни инициалов → mints=[]. Дупликация refs отсутствует (5 уникальных)."
+}
