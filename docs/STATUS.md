@@ -1,8 +1,8 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-10  
-**Round:** CZECH REPUBLIC (new-country build czech_republic.json: 125 записей KM# — ЗАВЕРШЕНО) → покрытие **15270/21283 (71%)**, 111 стран, integrity 0
-**Статус сессии:** Round 84 завершён (**CZECH REPUBLIC**, new-country build czech_republic.json: +125 записей — circulating=10 + commemorative=115; марки дворов «(m)» = Jablonec nad Nisou заполнены у 13 записей) → 15270/21283 (71%), 111 стран, integrity 0. Следующая секция SCOWC — **DENMARK** (L64499): проверить наличие существующего файла при достижении. Полная запись раунда — в секции «Completed This Round (round 84)» ниже.
+**Round:** DENMARK (new-country build denmark.json: 67 записей KM# — ЗАВЕРШЕНО) → покрытие **15337/21350 (71%)**, 112 стран, integrity 0
+**Статус сессии:** Round 85 завершён (**DENMARK**, new-country build denmark.json: +67 записей — circulating=16 + commemorative=51; марки дворов «(h)» = Copenhagen заполнены у 26 записей) → 15337/21350 (71%), 112 стран, integrity 0. Следующая секция SCOWC — **DJIBOUTI** (L65423). Полная запись раунда — в секции «Completed This Round (round 85)» ниже.
 
 
 ## Overnight changes (Commons crawler, committed `0d30d57`)
@@ -16,6 +16,45 @@
 - Ещё 5 файлов с обновлёнными метками (austria/argentina/abkhazia/albania/andorra) байтово идентичны HEAD под нормализацией git — действий не требуют.
 
 
+
+## Completed This Round (round 85)
+
+### ✅ Round 85: DENMARK (new-country build denmark.json, +67 записей) → **15337/21350 (71%)**, 112 стран, integrity 0
+
+**Открытие:** обход раундов 60–84 — алфавитный/страничный по странам «B/C» (... → Croatia → Cuba → Cyprus → Czech Republic). Следующая секция SCOWC после Чехии — **DENMARK**. denmark.json НЕ существовал (урок r61 проверен до билда: `*denmark*.json` среди 111 справочников → пусто) → new-country build по шаблону _r80_build.py/costa_rica.json.
+
+**Секция DENMARK:** L64499–L65422 (printed pages ~476–480), START = интро «The Kingdom of Denmark (Danmark)...» (L64499, idx 64498), END = интро Джибути «The Republic of Djibouti» (L65423, idx 65422). Срез lines[64498:65422] = 924 строки; после NOISE_RE-фильтра — 908. Структура: RULER (Margrethe II 1972—) → MINT MARKS («(h) - Copenhagen, heart» — единственная марка) → MINT OFFICIALS’/MONEYERS’ INITIALS (LG/JP/A/HV — должностные лица, не марки) → MONETARY SYSTEM (100 Øre = 1 Krone; референдум 28.09.2000: евро не вводится) → 67 чанков KM# → хвост MINT SETS (MS46–MS70) + PROOF SETS (PS1–PS12) инертен для regex; stray running-header «DJIBOUTI 481» отфильтрован.
+
+**Инвентарь чанков (denom/metal Counters):**
+- Деномы: 25 ØRE ×2, 50 ØRE ×2, KRONE ×2, 2 KRONER ×2, 5 KRONER ×2, 10 KRONER ×12, 20 KRONER ×28, 100 KRONER ×3, 200 KRONER ×1, 500 KRONER ×8, 1000 KRONER ×4, 3000 KRONER ×1 (сумма 67).
+- Металлы: Aluminum-Bronze ×34, Bronze ×4, Copper-Nickel ×6 (= 44 базовых), 0.999 Silver ×15, 0.900 Gold ×8 (= 23 precious).
+- Годы: min=2001 max=2016, пустых нет.
+
+**Решение по классификации (правило r80, locked в r84):** precious | Subject | Series → comm. Результат — **circ=16 / comm=51**. Базовые тематические выпуски (Danish Towers ×6, Danish Ships ×9 + KM#921 Galathea, Fairy Tales в Aluminum-Bronze ×3) и Subject-монеты (KM#894 «Crown Prince’s Wedding», KM#937 «Queen’s 70th Birthday», KM#942/945, учёные KM#956–964 и др.) имеют оборотные тиражи (0.9–1.2 млн), но каталог позиционирует их как тематические выпуски с полями Series/Subject → comm. Расхождение с прецедентом r83 (Cyprus: базовая Subject-монета в circ) разрешено в пользу locked правила ради консистентности всех раундов. Позиционная заметка: circulating НЕ непрерывны — обычные 20 KRONER KM#944/953/955 переплетены среди памятных на позициях 40/43/44; заголовков STANDARD COINAGE/COMMEMORATIVE в секции нет → классификация чисто по полям.
+
+**Марки монетных дворов:** легенда MINT MARKS — единственная марка «(h) - Copenhagen, heart»; 40 отметок в date-lines, 26 записей → **mints=[«Copenhagen (h)»]** у 26 записей (формат «имя (буква)», прецедент r84 «Jablonec nad Nisou (m)»); остальные 41 — mints=[]. Инициалы должностных лиц монетного двора и чеканщиков (LG=Laust Grove, JP=Jan Petersen, A=Johan Alkjaer, JS/HW/LGS) в date-lines не извлекаются в поля.
+
+**Расширение DATE_LINE_RE (r85):** в датских строках Дании между годом и тиражом стоят инициалы («2001  LG; JP; A 10,530,000») — базовый regex их терял. Расширенный паттерн (необязательная группа инициалов) восстановил 7 строк: KM#868.1/866.2/873.1/874.1/869.1/887.1/955, включая тиражи KM#868.1 «10 530 000», KM#873.1 «14 640 000», KM#874.1 «11 180 000», KM#869.1 «5 700 000», KM#887.1 «4 800 000» + маркер (h). Diff-тест: число чанков не изменилось (67), все поля кроме date-lines идентичны, dl==0 → NONE. Итог: 38 чанков с dl==1 (37 числовых тиражей; KM#965 — прочерк → notes=''), многострочные → notes='' (конвенция r80, индекс [2]).
+
+**Аномалии Subject (политика):**
+- Легитимная диакритика сохранена verbatim: U+2019/U+201C/U+201D-апострофы и кавычки в темах («Andersen’s», «Queen’s», «Skyggen»), датские Ø/ø (KM#958/959 «H.C. Ørsted», KM#960/961 «Ole Rømer»).
+- Опечатка источника сохранена verbatim + задокументирована: KM#927 «Voyage to Dublin, Irelend, ...» (→ Ireland); HAVHINGSTEN — реальный датский викинг-корабль (парусная реплика, рейс в Дублин 2008) — внутренняя согласованность каталога; внешняя веб-верификация недоступна (websearch 403 и т.п.).
+- Регистр KM#921 «Danish ships» (строчная «s») — артефакт источника; в output не попадает (Subject-priority: тема = «The Galathea 3 expedition»).
+- Лигатурные артефакты PDF (U+00C0/U+00BF вместо fi/fl-лигатур) обнаружены только в Obv/Rev тексте 16 чанков («hearts…ank» KM#869/873/874, «re…ection» и «…gures» Fairy Tales, «ice…ow» KM#917/918, «World’s …rst» KM#926, хвост MINT SETS) и в поля записей не попадают — leaks=0. Легенда Rev. KM#917/918 «POLARÅR 2007-2009» — легитимная датская надпись (polar year), Å не артефакт.
+
+**Конвенции номиналов (tiebreaker ru.wikipedia «Датская крона», получен):** таблица монет даёт формы — «25/50 эре», «1 крона», «2 кроны», «5/10/20 крон»; субединица — «эре» (дат. øre); 25 эре выведены в 2008 (сходится с KM#868.2, годы 2002—2008). Итоговые ru-конвенции: «N ØRE»→«N эре»; bare «KRONE»→«крона» честно без цифры (прецедент r77/r80 bare-FRANC/DOLLAR/KORUNA); «2 KRONER»→«2 кроны»; «N KRONER» (N≥3)→«N крон» (включая памятные 100/200/500/1000/3000). En — faithful строчные формы источника («25 øre», «krone», «2 kroner», «N kroner»).
+
+**Конвенции металлов:** стандартные через r77 base: Aluminum-Bronze→«алюминиевая бронза»; Bronze→«бронза»; Copper-Nickel→«медно-никелевый сплав (мельхиор)». Серебро/золото с снятым префиксом чистоты в ru («серебро»/«золото»), metal_en сохраняет чистоту источника («0.999 Silver»/«0.900 Gold») — конвенция r77/r82 (oz-strip).
+
+**Результат билда:** `_r85_extract.py` + `_r85_build.py` (все asserts прошли; полная таблица 67 записей верифицирована визуально по сырым чанкам). New-file guard прошёл (denmark.json отсутствовал перед записью; урок r61 инвертирован). Файл `denmark.json`: issuer denmark / Дания / Denmark; **circulating=16, commemorative=51**; верхнеуровневая схема по прецеденту costa_rica.json. Re-parse OK. Памятная без темы: KM#929 (500 KRONER, 0.999 Silver) — только драгметалл, без Subject → ключ series отсутствует (прецедент r41); записей с темой 50; mints=26; notes=37.
+
+**Гейты:**
+- Coverage recount: **15337/21350 = 71%**, integrity 0, **112 стран**.
+- Валидация файла: numista=0, CJK=0, Bengali=0, U+00C0/BF=0 (первый скан поймал литеральные глифы U+00C0/U+00BF в unstructured_notes при цитировании артефактов — переписано описанием по кодпоинтам, файл перегенерирован; второй скан чист), empty required fields=0, dupes=0, key-order drift=0.
+- Bin-копии: оба refs dirs обновлены 111→112 файлов (xaml-smoke bin + app win-x64 bin).
+- xaml-smoke: `ReferenceWindow OK countries=112 entries=21350 errors=0 en: nominal=15651 (+67) series=8710 (+50 = 51 памятных с темой − KM#929) metal=14797 (+67)`, exit=0 (бэкенд run.py 127.0.0.1:8300 жив, PID 19056). Дельты точны по расчёту.
+
+**Бэклог (обновлён):** после Дании в порядке обхода — **DJIBOUTI** (L65423), DOMINICAN REPUBLIC (L65523), EAST CARIBBEAN STATES (L65591), ECUADOR (L65997), EGYPT (L66135), EQUATORIAL GUINEA (L66770). SHAWNEE TRIBAL NATION (L174394) — позже по обходу, племенная политика r80. Belgium SCOWC-секция + Armenian bullion spillover — отложены (Commons-схема, решение pending). Latvia 4 / Armenia 3 commem gaps; Ukraine 300 / USA 12 circulating / Germany 15 / Poland 10 (mojibake) — document-only. Bosnia dual-file flag (reference + Commons-схема) — решение за пользователем, пересечений нет.
 
 ## Completed This Round (round 84)
 

@@ -1,0 +1,836 @@
+{
+  "issuer": "denmark",
+  "issuer_ru": "Дания",
+  "issuer_en": "Denmark",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция DENMARK (L64499–L65422)"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "25 эре",
+      "nominal_en": "25 øre",
+      "years": "2001",
+      "mints": [],
+      "metal": "бронза",
+      "metal_en": "Bronze",
+      "catalog_numbers": "KM# 868.1",
+      "notes": "Тираж 10 530 000 шт."
+    },
+    {
+      "nominal": "25 эре",
+      "nominal_en": "25 øre",
+      "years": "2002—2008",
+      "mints": [],
+      "metal": "бронза",
+      "metal_en": "Bronze",
+      "catalog_numbers": "KM# 868.2",
+      "notes": ""
+    },
+    {
+      "nominal": "50 эре",
+      "nominal_en": "50 øre",
+      "years": "2001, 2016",
+      "mints": [],
+      "metal": "бронза",
+      "metal_en": "Bronze",
+      "catalog_numbers": "KM# 866.2",
+      "notes": ""
+    },
+    {
+      "nominal": "50 эре",
+      "nominal_en": "50 øre",
+      "years": "2002—2015",
+      "mints": [],
+      "metal": "бронза",
+      "metal_en": "Bronze",
+      "catalog_numbers": "KM# 866.3",
+      "notes": ""
+    },
+    {
+      "nominal": "крона",
+      "nominal_en": "krone",
+      "years": "2001, 2014, 2015, 2016",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 873.1",
+      "notes": ""
+    },
+    {
+      "nominal": "крона",
+      "nominal_en": "krone",
+      "years": "2002—2013",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 873.2",
+      "notes": ""
+    },
+    {
+      "nominal": "2 кроны",
+      "nominal_en": "2 kroner",
+      "years": "2001, 2014, 2015, 2016",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 874.1",
+      "notes": ""
+    },
+    {
+      "nominal": "2 кроны",
+      "nominal_en": "2 kroner",
+      "years": "2002, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 874.2",
+      "notes": ""
+    },
+    {
+      "nominal": "5 крон",
+      "nominal_en": "5 kroner",
+      "years": "2001, 2014, 2015, 2016",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 869.1",
+      "notes": ""
+    },
+    {
+      "nominal": "5 крон",
+      "nominal_en": "5 kroner",
+      "years": "2002, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 869.2",
+      "notes": ""
+    },
+    {
+      "nominal": "10 крон",
+      "nominal_en": "10 kroner",
+      "years": "2001",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 887.1",
+      "notes": "Тираж 4 800 000 шт."
+    },
+    {
+      "nominal": "10 крон",
+      "nominal_en": "10 kroner",
+      "years": "2002",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 887.2",
+      "notes": "Тираж 7 299 900 шт."
+    },
+    {
+      "nominal": "10 крон",
+      "nominal_en": "10 kroner",
+      "years": "2004—2010",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 896",
+      "notes": ""
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "years": "2011—2012",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 944",
+      "notes": ""
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "years": "2012",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 953",
+      "notes": ""
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "years": "2013—2016",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 955",
+      "notes": ""
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "10 крон",
+      "nominal_en": "10 kroner",
+      "series": "Hans Christian Andersen’s Ugly duckling story",
+      "series_en": "Hans Christian Andersen’s Ugly duckling story",
+      "years": "2005",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 898",
+      "notes": "Тираж 1 206 675 шт."
+    },
+    {
+      "nominal": "10 крон",
+      "nominal_en": "10 kroner",
+      "series": "Hans Christian Andersen’s Little Mermaid",
+      "series_en": "Hans Christian Andersen’s Little Mermaid",
+      "years": "2005",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 900",
+      "notes": "Тираж 1 206 675 шт."
+    },
+    {
+      "nominal": "10 крон",
+      "nominal_en": "10 kroner",
+      "series": "Hans Christian Andersen’s The Ugly Duckling",
+      "series_en": "Hans Christian Andersen’s The Ugly Duckling",
+      "years": "2005",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 906",
+      "notes": "Тираж 75 000 шт."
+    },
+    {
+      "nominal": "10 крон",
+      "nominal_en": "10 kroner",
+      "series": "Hans Christian Andersen’s The Ugly Duckling",
+      "series_en": "Hans Christian Andersen’s The Ugly Duckling",
+      "years": "2005",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "золото",
+      "metal_en": "0.900 Gold",
+      "catalog_numbers": "KM# 907",
+      "notes": "Тираж 7 000 шт."
+    },
+    {
+      "nominal": "10 крон",
+      "nominal_en": "10 kroner",
+      "series": "Hans Christian Andersen’s Little Mermaid",
+      "series_en": "Hans Christian Andersen’s Little Mermaid",
+      "years": "2005",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 908",
+      "notes": "Тираж 40 220 шт."
+    },
+    {
+      "nominal": "10 крон",
+      "nominal_en": "10 kroner",
+      "series": "Hans Christian Andersen’s Little Mermaid",
+      "series_en": "Hans Christian Andersen’s Little Mermaid",
+      "years": "2005",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "золото",
+      "metal_en": "0.900 Gold",
+      "catalog_numbers": "KM# 911",
+      "notes": "Тираж 4 220 шт."
+    },
+    {
+      "nominal": "10 крон",
+      "nominal_en": "10 kroner",
+      "series": "H.C. Andersen’s “The Shadow”",
+      "series_en": "H.C. Andersen’s “The Shadow”",
+      "years": "2006",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 903",
+      "notes": "Тираж 1 206 675 шт."
+    },
+    {
+      "nominal": "10 крон",
+      "nominal_en": "10 kroner",
+      "series": "H.C. Andersen’s “Skyggen” (The Shadow)",
+      "series_en": "H.C. Andersen’s “Skyggen” (The Shadow)",
+      "years": "2006",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 909",
+      "notes": "Тираж 22 317 шт."
+    },
+    {
+      "nominal": "10 крон",
+      "nominal_en": "10 kroner",
+      "series": "H.C. Andersen’s “Skyggen” (The Shadow)",
+      "series_en": "H.C. Andersen’s “Skyggen” (The Shadow)",
+      "years": "2006",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "золото",
+      "metal_en": "0.900 Gold",
+      "catalog_numbers": "KM# 910",
+      "notes": "Тираж 3 070 шт."
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "series": "Crown Prince’s Wedding",
+      "series_en": "Crown Prince’s Wedding",
+      "years": "2004",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 894",
+      "notes": "Тираж 1 200 000 шт."
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "series": "Danish Towers",
+      "series_en": "Danish Towers",
+      "years": "2004",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 897",
+      "notes": "Тираж 1 208 600 шт."
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "series": "Danish Towers",
+      "series_en": "Danish Towers",
+      "years": "2005",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 899",
+      "notes": "Тираж 1 208 600 шт."
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "series": "Danish Towers",
+      "series_en": "Danish Towers",
+      "years": "2005",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 901",
+      "notes": "Тираж 1 208 600 шт."
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "series": "Danish Towers",
+      "series_en": "Danish Towers",
+      "years": "2006",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 902",
+      "notes": "Тираж 1 208 600 шт."
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "series": "Danish Towers",
+      "series_en": "Danish Towers",
+      "years": "2006",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 913",
+      "notes": "Тираж 1 208 600 шт."
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "series": "Danish Towers",
+      "series_en": "Danish Towers",
+      "years": "2007",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 919",
+      "notes": "Тираж 1 208 600 шт."
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "series": "Danish Ships",
+      "series_en": "Danish Ships",
+      "years": "2007",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 920",
+      "notes": "Тираж 1 200 000 шт."
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "series": "The Galathea 3 expedition",
+      "series_en": "The Galathea 3 expedition",
+      "years": "2007",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 921",
+      "notes": "Тираж 1 200 000 шт."
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "series": "Danish Ships",
+      "series_en": "Danish Ships",
+      "years": "2008",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 926",
+      "notes": ""
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "series": "Voyage to Dublin, Irelend, with full size replica Viking ship, HAVHINGSTEN",
+      "series_en": "Voyage to Dublin, Irelend, with full size replica Viking ship, HAVHINGSTEN",
+      "years": "2008",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 927",
+      "notes": ""
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "series": "Danish Ships",
+      "series_en": "Danish Ships",
+      "years": "2008",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 928",
+      "notes": ""
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "series": "Danish Ships",
+      "series_en": "Danish Ships",
+      "years": "2009",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 935",
+      "notes": ""
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "series": "Danish Ships",
+      "series_en": "Danish Ships",
+      "years": "2009",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 936",
+      "notes": ""
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "series": "Queen’s 70th Birthday",
+      "series_en": "Queen’s 70th Birthday",
+      "years": "2010",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 937",
+      "notes": ""
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "series": "Greenland kayak - women’s ship",
+      "series_en": "Greenland kayak - women’s ship",
+      "years": "2010",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 940",
+      "notes": ""
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "series": "The Emma Maersk, a container ship",
+      "series_en": "The Emma Maersk, a container ship",
+      "years": "2011",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 942",
+      "notes": ""
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "series": "The Hjejlen, a paddle steamer",
+      "series_en": "The Hjejlen, a paddle steamer",
+      "years": "2011",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 941",
+      "notes": ""
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "series": "40th Jubilee of Queen Margrethe II",
+      "series_en": "40th Jubilee of Queen Margrethe II",
+      "years": "2012",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 945",
+      "notes": ""
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "series": "The Kong Frederik IX, a ferry",
+      "series_en": "The Kong Frederik IX, a ferry",
+      "years": "2012",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 948",
+      "notes": ""
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "series": "Niels Bohr",
+      "series_en": "Niels Bohr",
+      "years": "2013",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 956",
+      "notes": ""
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "series": "H.C. Ørsted",
+      "series_en": "H.C. Ørsted",
+      "years": "2013",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 958",
+      "notes": ""
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "series": "Ole Rømer",
+      "series_en": "Ole Rømer",
+      "years": "2013",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 960",
+      "notes": ""
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "series": "Tycho Brahe",
+      "series_en": "Tycho Brahe",
+      "years": "2013",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 962",
+      "notes": ""
+    },
+    {
+      "nominal": "20 крон",
+      "nominal_en": "20 kroner",
+      "series": "75th Birthday - Queen Margrethe II",
+      "series_en": "75th Birthday - Queen Margrethe II",
+      "years": "2015",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 964",
+      "notes": ""
+    },
+    {
+      "nominal": "100 крон",
+      "nominal_en": "100 kroner",
+      "series": "International Polar Year 2007-2009",
+      "series_en": "International Polar Year 2007-2009",
+      "years": "2007",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 917",
+      "notes": "Тираж 43 048 шт."
+    },
+    {
+      "nominal": "100 крон",
+      "nominal_en": "100 kroner",
+      "series": "International Polar Year 2007-2009",
+      "series_en": "International Polar Year 2007-2009",
+      "years": "2008",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 930",
+      "notes": "Тираж 15 631 шт."
+    },
+    {
+      "nominal": "100 крон",
+      "nominal_en": "100 kroner",
+      "series": "International Polar Year 2007-2009",
+      "series_en": "International Polar Year 2007-2009",
+      "years": "2009",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 933",
+      "notes": "Тираж 10 600 шт."
+    },
+    {
+      "nominal": "200 крон",
+      "nominal_en": "200 kroner",
+      "series": "Wedding of Crown Prince",
+      "series_en": "Wedding of Crown Prince",
+      "years": "2004",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 895",
+      "notes": "Тираж 125 000 шт."
+    },
+    {
+      "nominal": "500 крон",
+      "nominal_en": "500 kroner",
+      "years": "2008",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 929",
+      "notes": "Тираж 31 700 шт."
+    },
+    {
+      "nominal": "500 крон",
+      "nominal_en": "500 kroner",
+      "series": "Queen’s 70th Birthday",
+      "series_en": "Queen’s 70th Birthday",
+      "years": "2010",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 938",
+      "notes": "Тираж 28 236 шт."
+    },
+    {
+      "nominal": "500 крон",
+      "nominal_en": "500 kroner",
+      "series": "40th Jubilee of Queen Margrethe II",
+      "series_en": "40th Jubilee of Queen Margrethe II",
+      "years": "2012",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 946",
+      "notes": "Тираж 16 881 шт."
+    },
+    {
+      "nominal": "500 крон",
+      "nominal_en": "500 kroner",
+      "series": "Niels Bohr, Atomic Theory",
+      "series_en": "Niels Bohr, Atomic Theory",
+      "years": "2013",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 957",
+      "notes": "Тираж 3 981 шт."
+    },
+    {
+      "nominal": "500 крон",
+      "nominal_en": "500 kroner",
+      "series": "H.C. Ørsted",
+      "series_en": "H.C. Ørsted",
+      "years": "2013",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 959",
+      "notes": "Тираж 3 524 шт."
+    },
+    {
+      "nominal": "500 крон",
+      "nominal_en": "500 kroner",
+      "series": "Ole Rømer",
+      "series_en": "Ole Rømer",
+      "years": "2013",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 961",
+      "notes": "Тираж 2 577 шт."
+    },
+    {
+      "nominal": "500 крон",
+      "nominal_en": "500 kroner",
+      "series": "Tycho Brahe",
+      "series_en": "Tycho Brahe",
+      "years": "2013",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 963",
+      "notes": "Тираж 3 600 шт."
+    },
+    {
+      "nominal": "500 крон",
+      "nominal_en": "500 kroner",
+      "series": "75th Birthday - Queen Margrethe II",
+      "series_en": "75th Birthday - Queen Margrethe II",
+      "years": "2015",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 965",
+      "notes": ""
+    },
+    {
+      "nominal": "1000 крон",
+      "nominal_en": "1000 kroner",
+      "series": "International Polar Year 2007-2009",
+      "series_en": "International Polar Year 2007-2009",
+      "years": "2007",
+      "mints": [
+        "Copenhagen (h)"
+      ],
+      "metal": "золото",
+      "metal_en": "0.900 Gold",
+      "catalog_numbers": "KM# 918",
+      "notes": "Тираж 6 000 шт."
+    },
+    {
+      "nominal": "1000 крон",
+      "nominal_en": "1000 kroner",
+      "series": "International Polar Year 2007-2009",
+      "series_en": "International Polar Year 2007-2009",
+      "years": "2008",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.900 Gold",
+      "catalog_numbers": "KM# 931",
+      "notes": "Тираж 3 604 шт."
+    },
+    {
+      "nominal": "1000 крон",
+      "nominal_en": "1000 kroner",
+      "series": "International Polar Year 2007-2009",
+      "series_en": "International Polar Year 2007-2009",
+      "years": "2009",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.900 Gold",
+      "catalog_numbers": "KM# 934",
+      "notes": "Тираж 2 400 шт."
+    },
+    {
+      "nominal": "1000 крон",
+      "nominal_en": "1000 kroner",
+      "series": "Queen’s 70th Birthday",
+      "series_en": "Queen’s 70th Birthday",
+      "years": "2010",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.900 Gold",
+      "catalog_numbers": "KM# 939",
+      "notes": "Тираж 2 639 шт."
+    },
+    {
+      "nominal": "3000 крон",
+      "nominal_en": "3000 kroner",
+      "series": "40th Jubilee of Queen Margrethe II",
+      "series_en": "40th Jubilee of Queen Margrethe II",
+      "years": "2012",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.900 Gold",
+      "catalog_numbers": "KM# 947",
+      "notes": "Тираж 2 325 шт."
+    }
+  ],
+  "unstructured_notes": "Секция DENMARK каталога SCOWC 2001-Date (printed pages ~476–480). START = интро «The Kingdom of Denmark (Danmark)...» (L64499); END = интро «The Republic of Djibouti» (L65423). 67 монет KM#: circulating=16, commemorative=51. Классификация — правило r80 (precious|Subject|Series → comm), locked в r84 (Czech Republic): базовые тематические серии (Danish Towers ×6, Danish Ships ×9, Fairy Tales в Aluminum-Bronze ×3) и Subject-монеты (KM#894 «Crown Prince’s Wedding», KM#937 «Queen’s 70th Birthday» и др.) имеют оборотные тиражи (0.9–1.2 млн), но каталог позиционирует их как тематические выпуски с полями Series/Subject → commemorative. Расхождение с прецедентом r83 (Cyprus: базовая Subject-монета осталась в circulating) разрешено в пользу locked правила r80/r84 ради консистентности всех раундов. Позиционная заметка: circulating НЕ непрерывны — обычные 20 KRONER KM#944/953/955 (Aluminum-Bronze, без темы) переплетены среди памятных на позициях 40/43/44; заголовков STANDARD COINAGE/COMMEMORATIVE в секции нет → классификация чисто по полям. Монетный двор: легенда MINT MARKS «(h) - Copenhagen, heart» — единственный маркер (40 отметок в date-lines, 26 записей) → mints=[«Copenhagen (h)»] (формат «имя (буква)», прецедент r84 «Jablonec nad Nisou (m)»). Инициалы должностных лиц монетного двора (LG, JP, A, JS, HW, LGS — легенды MINT OFFICIALS’/MONEYERS’ INITIALS: LG=Laust Grove, JP=Jan Petersen, A=Johan Alkjaer) стоят в date-lines между годом и тиражом; расширенный DATE_LINE_RE (r85) захватывает их как необязательную группу и не извлекает в поля — восстановлено 7 упущенных строк даты (KM#868.1/866.2/873.1/874.1/869.1/887.1/955), включая тиражи KM#868.1 «10 530 000», KM#873.1 «14 640 000», KM#874.1 «11 180 000», KM#869.1 «5 700 000», KM#887.1 «4 800 000» + маркер (h). Номиналы: «N ØRE»→«N эре» (ru.wikipedia «Датская крона»: «25 эре», «50 эре»; ø сохранён; 25 эре выведены в 2008 — сходится с KM#868), bare «KRONE»→«крона» faithful, «2 KRONER»→«2 кроны», «N KRONER» (N≥3)→«N крон»; en — строчные faithful («25 øre», «krone», «2 kroner», …). Металлы: Aluminum-Bronze→«алюминиевая бронза», Bronze→«бронза», Copper-Nickel→«медно-никелевый сплав (мельхиор)»; пробы 0.999 Silver/0.900 Gold stripped в ru («серебро»/«золото»), faithful в en («0.999 Silver»/«0.900 Gold») — конвенция r77/r82 (oz-strip). Темы: Subject priority, Series fallback (r77) → series; опечатка источника KM#927 «Irelend» (→ Ireland) сохранена verbatim + задокументирована (прецедент r84); HAVHINGSTEN — реальный датский викинг-корабль 2008 г. (парусная реплика, рейс в Дублин). Регистр KM#921 «Danish ships» (строчная «s») — артефакт источника; в output не попадает (Subject-priority: тема KM#921 = «The Galathea 3 expedition»). Легитимная диакритика U+2019/U+201C/U+201D/Ø/ø (KM#958/959 «H.C. Ørsted», KM#960/961 «Ole Rømer», апострофы в темах) — verbatim. Лигатурные артефакты PDF (знаки U+00C0/U+00BF вместо fi/fl-лигатур) обнаружены только в Obv/Rev тексте 16 чанков и в поля записей не попадают: «hearts…ank» (KM#869.1/869.2/873.1/873.2/874.1/874.2), «re…ection» и «…gures» (KM#898/903/906/907/909/910), «ice…ow» (KM#917/918), «World’s …rst» (KM#926), хвост MINT SETS «Naval…eet»/«…rst» (KM#947) — проверка leaks=0 по всем строковым полям записей. Легенда Rev. KM#917/918 «POLARÅR 2007-2009» — легитимная датская надпись (polar year); Å не артефакт. Тиражи: notes при dl==1 (конвенция r80, индекс [2]): 37 числовых тиражей; KM#965 — прочерк → notes=''; многострочные чанки → notes=''. Хвост MINT SETS (MS46–MS70) + PROOF SETS (PS1–PS12) инертен для regex; stray-заголовок «DJIBOUTI 481» отфильтрован как noise. Референдум 28.09.2000: евро не вводится — Дания использует крону (MONETARY SYSTEM: 100 Øre = 1 Krone; RULER: Margrethe II 1972—). KM#944: строка «2011 Special Unc 3,019» — variety-примечание источника, не date-line (regex её корректно не захватывает)."
+}
