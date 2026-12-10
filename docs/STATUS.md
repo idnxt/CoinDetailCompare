@@ -1,8 +1,8 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-10  
-**Round:** ECUADOR (new-country build ecuador.json: 19 записей KM# — ЗАВЕРШЕНО) → покрытие **15419/21438 (71%)**, 118 файлов references, integrity 0
-**Статус сессии:** Round 90 завершён (**ECUADOR**, new-country build ecuador.json: +19 записей — circulating=2 + commemorative=17; деномы со скобочными пометками «(Un)»/«(Cinco)» verbatim) → 15419/21438 (71%), 118 файлов references, integrity 0. Следующая секция SCOWC — **EGYPT** (интро L66135). Полная запись раунда — в секции «Completed This Round (round 90)» ниже.
+**Round:** EGYPT (new-country build egypt.json: 95 записей KM# — ЗАВЕРШЕНО) → покрытие **15514/21533 (72%)**, 119 файлов references, integrity 0
+**Статус сессии:** Round 91 завершён (**EGYPT**, new-country build egypt.json: +95 записей — circulating=8 + commemorative=87; двойное датирование AH/AD → EGYPT_YEAR_RE) → 15514/21533 (72%), 119 файлов references, integrity 0. Следующая секция SCOWC — **EQUATORIAL GUINEA** (интро L66770). Полная запись раунда — в секции «Completed This Round (round 91)» ниже.
 
 
 ## Overnight changes (Commons crawler, committed `0d30d57`)
@@ -16,6 +16,42 @@
 - Ещё 5 файлов с обновлёнными метками (austria/argentina/abkhazia/albania/andorra) байтово идентичны HEAD под нормализацией git — действий не требуют.
 
 
+
+## Completed This Round (round 91)
+
+### ✅ Round 91: EGYPT (new-country build egypt.json, +95 записей) → **15514/21533 (72%)**, 119 файлов references, integrity 0
+
+**Открытие:** после Эквадора по обходу — **EGYPT**. egypt.json НЕ существовал (проверено до билда: glob *egypt* → пусто) → new-country build по шаблону _r90_build.py. **Покрытие впервые превысило 71% → 72%**.
+
+**Секция EGYPT:** START = интро «The Arab Republic of Egypt, located on the northeastern...» (L66135); END = интро Экваториальной Гвинеи «The Republic of Equatorial Guinea (formerly Spanish...» (L66770). Срез lines[66134:66769] = 635 строк; после NOISE_RE-фильтра — 623 (noise ровно 12: indd ×4, PAGE ×4, бегущие колонтитулы «EGYPT» ×3, bleed «490 EQUATORIAL GUINEA» ×1). Структура: интро + ARAB REPUBLIC (L66143) + «AH1391- / 1971- AD» (L66144) + DECIMAL COINAGE (L66145). Легенды MINT MARKS нет, маркеров дворов в date-lines нет → mints=[] у всех записей.
+
+**КЛЮЧЕВАЯ ОСОБЕННОСТЬ — двойное датирование AH/AD:** date-lines имеют три формата: «AH1425-2004» (дефис), «AH1429/2008» (слэш), «AH1429 (2008)» (скобки). Дефолтный DATE_LINE_RE Suffice без расширений (AD-год preceded by -, / or ( — не-alphanumeric lookbehind OK; опциональная группа \)? поглощает закрывающую скобку «(2008)»). Дефолтный YEAR_RE НЕ работает (строка начинается с «AH») → **новый EGYPT_YEAR_RE** расширяет его AH<3-4 цифр><sep>[-/(] префиксом (r86 DJIBOUTI_YEAR_RE обрабатывает только «AH-2002», НЕ «AH1425-2004» — потребовалось новое расширение). Захвачен AD-год (хиджра-год отброшен как не-AD). Аномалия KM#920: «AH1424-2004» (AH1424 spans 2003–2004) — AD-год захвачен as printed (2004), verbatim.
+
+**Инвентарь чанков:** 95 монет KM#903–KM#1006 + A-префикс refs (11: A998/A936/A989/A957/A958/A986/A961/A962/A963/A988/A999) + дробные 942.1/942.2 + суффиксы 941a/940a. Деномы: 5 PIASTRES ×2, 10 PIASTRES ×2, 20 PIASTRES ×1, 25 PIASTRES ×1, 50 PIASTRES ×3, 1/2 POUND ×1, POUND ×36, 5 POUNDS ×43, 10 POUNDS ×6. Металлы: 0.720 Silver ×49, 0.875 Gold ×32, Brass ×2, Brass Plated Steel ×2, Copper-Nickel ×2, Nickel Plated Steel ×2, Copper Plated Steel ×1, 0.725 Silver ×1 (KM#934), 0.925 Silver ×1 (KM#911), биметаллы ×3 (KM#940 Brass/CuNi-ring; KM#940a/1001 Brass Plated Steel/Nickel Plated Steel ring). Годы: min=2001 max=2015, пустых нет. Порядок каталога немонотонен по номерам KM — сохранён verbatim.
+
+**Решение по классификации (правило r80, locked в r84–r90):** precious | Subject | Series → comm. Результат — **circ=8 / comm=87**. Circulating: {941, 941a, 990, 991, 942.1, 942.2, 940, 940a} — базовые металлы без Subject/Series (включая два биметалла KM#940/940a). Comm: 85 записей с Subject + KM#918/KM#925 (серебро без Subject → comm по precious-полю locked правила, ключ series отсутствует). **Полей Series в секции ровно ОДИН: KM#958 «Series: Value»** — каталожная особенность (строка «Series: Value» перед Subject); тема взята из Subject по приоритету r77 («Radio and Television Festival»), «Value» не используется как тема.
+
+**Деном-конвенции НОВЫЕ (прецедента нет):** N PIASTRES → «N пиастров» (род. мн., мужской род пиастр); POUND → «фунт» (bare, faithful — число не добавляется, прецедент CENTAVO bare-denom); 1/2 POUND → «1/2 фунта» (faithful дробь + род. ед.); N POUNDS → «N фунтов» (прецедент alderney «5 фунтов»). En faithful lowercase: «5 piastres», «pound», «1/2 pound», «5 pounds», «10 pounds».
+
+**Металлы:** r77 base (Brass → «латунь»; Copper Plated Steel → «сталь, плакированная медью»; Copper-Nickel → «медно-никелевый сплав (мельхиор)»; Nickel Plated Steel → «никелированная сталь»; Brass Plated Steel → «латунированная сталь»; пробы stripped в ru, faithful в en). **Биметаллы: плакировка СОХРАНЯЕТСЯ по компонентам** (прецедент azerbaijan/bolivia/botswana/brazil «биметалл: латунированная сталь в центре...») — кастомный _bm_part_ru применяет plated-ветки к каждому компоненту (r77 part_ru потерял бы плакировку: translate_metal_ru находит «brass» → «латунь»). Итог: KM#940 → «биметалл: латунь в центре, медно-никелевый сплав (мельхиор) в кольце»; KM#940a/1001 → «биметалл: латунированная сталь в центре, никелированная сталь в кольце».
+
+**Date-lines / тиражи:** 68 числовых notes (dl==1 + numeric token; min=25 KM#988, max=8,000 KM#912). Multi-dl чанки ×5 (KM#991 ×5 лет, KM#942.1 ×2, KM#942.2 ×5, KM#940 ×2, KM#940a ×4) → notes пустые по конвенции r80 dl!=1. DL==1 с dash-token (22 чанки) → notes пустые. Формат «AH1429-2008 250————175» (KM#984): mintage=250 numeric, цены склеены без пробелов — DATE_LINE_RE берёт первый токен (mintage) корректно. KM#942.2 пропускает AH1432-2011 в источнике (годы 2007–2010, 2012 — non-consecutive, format_years даёт список через запятую) — verbatim gap.
+
+**Subject verbatim:** опечатки источника сохранены — «Enviromental» ×2 (KM#963 «Silver Jubilee Egyptian Enviromental Protection», KM#983 «Silver Jubilee Enviromental Protection Agency»); строчная «jubilee» (KM#977 vs заглавная в A962/965/960); truncated subjects «50th Anniversary» (KM#998, KM#999 — обрыв в источнике). U+2019 ×4 в Subject («National Women’s Council» KM#922/923/930/931) — легитимный символ, verbatim (прецедент british_antarctic_territory «Shackelton’s»).
+
+**Артефакты (НЕ извлекаются):** U+00C0 ×8 (в Rev-описаниях KM#910/936/915/957/911/A936/916/A957 — кодтовая точка U+00C0 перед пробелом + «ag», ломаная лигатура «fl»); U+00BF ×3 («Cu» + U+00BF + «c» в Obv KM#938; «Raised » + U+00BF + «st» в Rev KM#1005/1006 — ломаная лигатура «fi»); U+201C/U+201D ×7 каждый (кавычки-ёлочки в Rev-описаниях: IFOS, 50, 100); интро-артефакт «(1,1001,450 sq.» (L66136, text-layer glitch площади). File-скан entry-полей чист: U+00C0/BF/FB01=0, CJK=0, Bengali=0, numista=0, U+201C/D=0 в полях (кавычки confined to non-extracted Rev), U+2019 ×8 = 4 subjects × (series + series_en).
+
+**Результат билда:** `_r91_extract.py` + `_r91_build.py`. Два дефекта unstructured_notes пойманы ДО запуска (компилировались, но контент неверен): экранирование кавычек в описании пустых notes + ASCII-апостроф вместо U+2019 — исправлены и верифицированы codepoint-сканом; билд прошёл с первого прогона (все asserts: границы 66134/66769, raw=635/filtered=623, 95 чанков, полный порядок refs, denom/metal Counters, circ=8/comm=87, subject dict 85 записей, Series=[(958, Value)], dl-счётчики, годы 2001–2015, 68 notes + спот-значения, denom/metal ru/en mapping per entry, key order). New-file guard прошёл. Файл `egypt.json`: issuer egypt / Арабская Республика Египет / Egypt (r89 naming rule: official full name ru + common short form en); **circulating=8, commemorative=87**. Re-parse OK.
+
+**Гейты:**
+- Coverage recount: **15514/21533 = 72%**, integrity 0, **119 файлов references**. Дельта точна (+95/+95 от 15419/21438). Краулер не мешал раунду (git status чист кроме egypt.json).
+- Валидация файла: numista=0, CJK=0, Bengali=0, U+00C0/BF/FB01=0, empty required fields=0, dupes=0, key-order drift=0; U+2019 ×8 (легитимно), U+201C/D ×0 в полях.
+- Bin-копии: оба refs dirs обновлены 118→119 файлов — скопирован ТОЛЬКО файл раунда.
+- xaml-smoke: `ReferenceWindow OK countries=119 entries=21533 errors=0 en: nominal=15828 (+95) series=8844 (+85 = 85 записей с темой) metal=14974 (+95)`, exit=0. Дельты точны по расчёту.
+
+**Commons-краулер:** единственный экземпляр, мягкий режим (CRAWL_WORKERS=1, MIN_GAP=4.00), python PID 18956; изменений references за время раунда нет (ancient_rome/colonial_america закоммичены в f668db2 до раунда).
+
+**Бэклог (обновлён):** после Экваториальной Гвинеи в порядке обхода — **EQUATORIAL GUINEA** (интро L66770), затем ESTONIA (L66818), ETHIOPIA (L67115), FALKLAND ISLANDS (L67196). SHAWNEE TRIBAL NATION (L174394) — позже по обходу, племенная политика r80. Belgium SCOWC-секция + Armenian bullion spillover — отложены (Commons-схема, решение pending). Latvia 4 / Armenia 3 commem gaps; Ukraine 300 / USA 12 circulating / Germany 15 / Poland 10 (mojibake) — document-only. Bosnia dual-file flag (reference + Commons-схема) — решение за пользователем, пересечений нет.
 
 ## Completed This Round (round 90)
 
