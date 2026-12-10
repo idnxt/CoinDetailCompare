@@ -1,0 +1,47 @@
+{
+ "issuer": "Bosnia and Herzegovina",
+ "issuer_ru": "Босния и Герцеговина",
+ "issuer_en": "Bosnia and Herzegovina",
+ "sources": [
+  "https://commons.wikimedia.org/wiki/Category%3ACoins_of_Bosnia_and_Herzegovina"
+ ],
+ "notes": "Автоматически из Wikimedia Commons: номиналы/годы из названий категорий и файлов; ссылки аверс/реверс — только при явных маркерах сторон.",
+ "circulating": [
+  {
+   "nominal": "1 km",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_KM_avers_%28BiH%29.png",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_KM_revers_%28BiH%29.png"
+  },
+  {
+   "nominal": "2 km",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/2_KM_avers_%28BiH%29.png",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/2_KM_revers_%28BiH%29.png"
+  },
+  {
+   "nominal": "5 feninga",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_Feninga_avers_%28BiH%29.png",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_Feninga_revers_%28BiH%29.png"
+  },
+  {
+   "nominal": "5 km",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_KM_avers_%28BiH%29.png",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_KM_revers_%28BiH%29.png"
+  },
+  {
+   "nominal": "10 feninga",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/10_Feninga_avers_%28BiH%29.png",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/10_Feninga_revers_%28BiH%29.png"
+  },
+  {
+   "nominal": "20 feninga",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/20_Feninga_avers_%28BiH%29.png",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/20_Feninga_revers_%28BiH%29.png"
+  },
+  {
+   "nominal": "50 feninga",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/50_Feninga_avers_%28BiH%29.png",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/50_Feninga_revers_%28BiH%29.png"
+  }
+ ],
+ "wikidata": "Q225"
+}

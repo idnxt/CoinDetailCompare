@@ -1,0 +1,18 @@
+{
+ "issuer": "Sri Lanka",
+ "issuer_ru": "Шри-Ланка",
+ "issuer_en": "Sri Lanka",
+ "sources": [
+  "https://commons.wikimedia.org/wiki/Category%3ACoins_of_Ceylon"
+ ],
+ "notes": "Автоматически из Wikimedia Commons: номиналы/годы из названий категорий и файлов; ссылки аверс/реверс — только при явных маркерах сторон.",
+ "circulating": [
+  {
+   "nominal": "10 cent",
+   "years": "1944",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Colonial_coin_Ceylon_%28Sri_Lanka%29_10_cents_1944_%28A%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Colonial_coin_Ceylon_%28Sri_Lanka%29_10_cents_1944_%28B%29.jpg"
+  }
+ ],
+ "wikidata": "Q854"
+}

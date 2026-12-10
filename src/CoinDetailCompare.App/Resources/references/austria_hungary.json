@@ -1,0 +1,420 @@
+{
+ "issuer": "Austria–Hungary",
+ "issuer_ru": "Австро-Венгрия",
+ "issuer_en": "Austria–Hungary",
+ "sources": [
+  "https://commons.wikimedia.org/wiki/Category%3ACoins_of_Austria-Hungary"
+ ],
+ "notes": "Автоматически из Wikimedia Commons: номиналы/годы из названий категорий и файлов; ссылки аверс/реверс — только при явных маркерах сторон.",
+ "circulating": [
+  {
+   "nominal": "0.5 kreuzer",
+   "years": "1885",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHG_aust_0.5_kreuzer_1885_obverse.JPG",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHG_aust_0.5_kreuzer_1885_reverse.jpg"
+  },
+  {
+   "nominal": "1 arpad",
+   "years": "1896",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHKcoin_1_1896arpad_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHKcoin_1_1896arpad_reverse.jpg"
+  },
+  {
+   "nominal": "1 corona",
+   "years": "1901, 1916",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_1_corona_1901_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_1_corona_1901_reverse.jpg"
+  },
+  {
+   "nominal": "1 dukát",
+   "years": "1881",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_duk%C3%A1t_1881_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_duk%C3%A1t_1881_reverse.jpg"
+  },
+  {
+   "nominal": "1 fillér",
+   "years": "1892",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_1_fill%C3%A9r_1892_obverse.jpg"
+  },
+  {
+   "nominal": "1 florin",
+   "years": "1875, 1876",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHG_1_florin_1875_Pribram_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHG_1_florin_1875_Pribram_reverse.jpg"
+  },
+  {
+   "nominal": "1 forint",
+   "years": "1878",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHG_1_forint_1878_Selmecbanya_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHG_1_forint_1878_Selmecbanya_reverse.jpg"
+  },
+  {
+   "nominal": "1 heller",
+   "years": "1899, 1916",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_1_heller_1899_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_1_heller_1899_reverse.jpg"
+  },
+  {
+   "nominal": "1 kreuzer",
+   "years": "1885",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHG_aust_1_kreuzer_1885_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHG_aust_1_kreuzer_1885_reverse.JPG"
+  },
+  {
+   "nominal": "1 krone",
+   "years": "1898, 1900",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_1_Krone_1898_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_1_Krone_1898_reverse.jpg"
+  },
+  {
+   "nominal": "1 per",
+   "years": "1869",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHG_aust_1per4_florin_1869_obverse.JPG",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHG_aust_1per4_florin_1869_reverse.jpg"
+  },
+  {
+   "nominal": "1 soldo",
+   "years": "1862",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/RLV_1_soldo_1862_A_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/RLV_1_soldo_1862_A_reverse.jpg"
+  },
+  {
+   "nominal": "2 coronae",
+   "years": "1913",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_2_coronae_1913_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_2_coronae_1913_reverse.jpg"
+  },
+  {
+   "nominal": "2 florin",
+   "years": "1873, 1878, 1880, 1885, 1887, 1889",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHG_2_florin_1873_Wiener_Schuetzenverein_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHG_2_florin_1873_Wiener_Schuetzenverein_reverse.jpg"
+  },
+  {
+   "nominal": "2 heller",
+   "years": "1893, 1917",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_2_heller_1893_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_2_heller_1893_reverse.jpg"
+  },
+  {
+   "nominal": "2 kronen",
+   "years": "1915",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_2_Kronen_1915_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_2_Kronen_1915_reverse.jpg"
+  },
+  {
+   "nominal": "2 хелера",
+   "years": "1894, 1911",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D1%83%D0%BC%D0%B8%D0%B7%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0_-_2_%D1%85%D0%B5%D0%BB%D0%B5%D1%80%D0%B0_1894.%2C_%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%D0%B0%D0%BD%D0%BE_%D1%83_%D0%91%D0%B5%D1%87%D1%83_%D0%B0%D0%B2%D0%B5%D1%80%D1%81.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D1%83%D0%BC%D0%B8%D0%B7%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0_-_2_%D1%85%D0%B5%D0%BB%D0%B5%D1%80%D0%B0_1894.%2C_%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%D0%B0%D0%BD%D0%BE_%D1%83_%D0%91%D0%B5%D1%87%D1%83_%D1%80%D0%B5%D0%B2%D0%B5%D1%80%D1%81.jpg"
+  },
+  {
+   "nominal": "3 dukaten",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Augsburg_3_Dukaten_1672.1_%28rev%29.jpg"
+  },
+  {
+   "nominal": "3 kreuzer",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leopold_I_3_kreuzer_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leopold_I_3_kreuzer_reverse.jpg"
+  },
+  {
+   "nominal": "4 florin",
+   "years": "1892",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHG_aust_4_florin_1892_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHG_aust_4_florin_1892_reverse.JPG"
+  },
+  {
+   "nominal": "4 forint",
+   "years": "1873, 1888, 1891",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHG_4_forint_1873_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHG_4_forint_1891_reverse.jpg"
+  },
+  {
+   "nominal": "5 cent",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_cent_austriaco_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_cent_austriaco_reverse.jpg"
+  },
+  {
+   "nominal": "5 coronae",
+   "years": "1900, 1909",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_5_coronae_1900_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_5_coronae_1900_reverse.jpg"
+  },
+  {
+   "nominal": "5 korona",
+   "years": "1922",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/HUK_5_korona_1922_probe_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/HUK_5_korona_1922_probe_reverse.jpg"
+  },
+  {
+   "nominal": "5 kronen",
+   "years": "1900",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_5_Kronen_1900_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_5_Kronen_1900_reverse.jpg"
+  },
+  {
+   "nominal": "5 per",
+   "years": "1862",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/RLV_5per10_soldo_1862_A_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/RLV_5per10_soldo_1862_A_reverse.jpg"
+  },
+  {
+   "nominal": "6 lire",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/6_lire_austriache_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/6_lire_austriache_reverse.jpg"
+  },
+  {
+   "nominal": "8 florin",
+   "years": "1881",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHG_aust_8_florin_1881_obverse.JPG",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHG_aust_8_florin_1881_reverse.jpg"
+  },
+  {
+   "nominal": "8 forint",
+   "years": "1870, 1880, 1891",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHG_8_forint_1870_GyF_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHG_8_forint_1870_GyF_reverse.jpg"
+  },
+  {
+   "nominal": "10 cent",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/10_cent_austriaco_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/10_cent_lira_austriaca_reverse.jpg"
+  },
+  {
+   "nominal": "10 coronae",
+   "years": "1896, 1909, 1912",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_10_coronae_1896_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_10_coronae_1896_reverse.jpg"
+  },
+  {
+   "nominal": "10 filler",
+   "years": "1920",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/HUK_10_filler_1920_reverse.jpg"
+  },
+  {
+   "nominal": "10 heller",
+   "years": "1892, 1915, 1916",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_10_heller_1892_obverse.JPG",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_10_heller_1892_reverse.jpg"
+  },
+  {
+   "nominal": "10 korona",
+   "years": "1900",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_10_korona_1900_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_10_korona_1900_reverse.jpg"
+  },
+  {
+   "nominal": "10 kreutzer",
+   "years": "1864",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/10_kreutzer_1864A_rv.png"
+  },
+  {
+   "nominal": "10 kreuzer",
+   "years": "1869",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHG_aust_10_kreuzer_1869_obverse.JPG",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHG_aust_10_kreuzer_1869_reverse.jpg"
+  },
+  {
+   "nominal": "10 kronen",
+   "years": "1900",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_10_Kronen_1900_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_10_Kronen_1900_reverse.jpg"
+  },
+  {
+   "nominal": "10 mintmark",
+   "years": "1867",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHGkr_hun_10_1867_mintmark_on_reverse_reverse.jpg"
+  },
+  {
+   "nominal": "10 valto",
+   "years": "1868",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHGkr_hun_10_1868_valto_penz_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHGkr_hun_10_1868_valto_penz_reverse.jpg"
+  },
+  {
+   "nominal": "10 филера",
+   "years": "1893",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D1%83%D0%BC%D1%83%D0%B7%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0_-_10_%D1%84%D0%B8%D0%BB%D0%B5%D1%80%D0%B0_1893.%2C_%D0%9C%D0%B0%D1%92%D0%B0%D1%80%D1%81%D0%BA%D0%B0_%D0%B0%D0%B2%D0%B5%D1%80%D1%81.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D1%83%D0%BC%D1%83%D0%B7%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0_-_10_%D1%84%D0%B8%D0%BB%D0%B5%D1%80%D0%B0_1893.%2C_%D0%9C%D0%B0%D1%92%D0%B0%D1%80%D1%81%D0%BA%D0%B0_%D1%80%D0%B5%D0%B2%D0%B5%D1%80%D1%81.jpg"
+  },
+  {
+   "nominal": "10 хелера",
+   "years": "1894, 1895, 1915, 1916",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D1%83%D0%BC%D0%B8%D0%B7%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0_-_10_%D1%85%D0%B5%D0%BB%D0%B5%D1%80%D0%B0_1894._%D0%B0%D0%B2%D0%B5%D1%80%D1%81.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D1%83%D0%BC%D0%B8%D0%B7%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0_-_10_%D1%85%D0%B5%D0%BB%D0%B5%D1%80%D0%B0_1894._%D1%80%D0%B5%D0%B2%D0%B5%D1%80%D1%81.jpg"
+  },
+  {
+   "nominal": "12 dukaten",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Augsburg_12_Dukaten_1745.1_%28obv%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Augsburg_12_Dukaten_1745.1_%28rev%29.jpg"
+  },
+  {
+   "nominal": "15 schlesien",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kreuzer-15-1664-Schlesien-rv.jpg"
+  },
+  {
+   "nominal": "15 wien",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kreuzer-15-1664-Wien-rv.jpg"
+  },
+  {
+   "nominal": "16 th",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/German_16th_Century_%28Georg_Fugger_Group%29%2C_Charles_V%2C_1500-1558%2C_King_of_Spain_1516-1556%2C_Holy_Roman_Emperor_1519_%28obverse%29%2C_16th_century%2C_NGA_110718.jpg"
+  },
+  {
+   "nominal": "20 coronae",
+   "years": "1894, 1895, 1905, 1909, 1910, 1916",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_20_coronae_1894_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_20_coronae_1894_reverse.jpg"
+  },
+  {
+   "nominal": "20 filler",
+   "years": "1921",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/HUK_20_filler_1921_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/HUK_20_filler_1921_reverse.jpg"
+  },
+  {
+   "nominal": "20 heller",
+   "years": "1893, 1918",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_20_heller_1893_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_20_heller_1893_reverse.jpg"
+  },
+  {
+   "nominal": "20 korona",
+   "years": "1918",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_20_korona_1918_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_20_korona_1918_reverse.jpg"
+  },
+  {
+   "nominal": "20 kreuzer",
+   "years": "1869",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHG_aust_20_kreuzer_1869_obverse.JPG",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHG_aust_20_kreuzer_1869_reverse.jpg"
+  },
+  {
+   "nominal": "20 kronen",
+   "years": "1898",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_20_Kronen_1898_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_20_Kronen_1898_reverse.jpg"
+  },
+  {
+   "nominal": "20 valto",
+   "years": "1868",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHGkr_hun_20_1868_valto_penz_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHGkr_hun_20_1868_valto_penz_reverse.jpg"
+  },
+  {
+   "nominal": "20 филера",
+   "years": "1893",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D1%83%D0%BC%D1%83%D0%B7%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0_-_20_%D1%84%D0%B8%D0%BB%D0%B5%D1%80%D0%B0_1893.%2C_%D0%9C%D0%B0%D1%92%D0%B0%D1%80%D1%81%D0%BA%D0%B0_%D0%B0%D0%B2%D0%B5%D1%80%D1%81.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D1%83%D0%BC%D1%83%D0%B7%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0_-_20_%D1%84%D0%B8%D0%BB%D0%B5%D1%80%D0%B0_1893.%2C_%D0%9C%D0%B0%D1%92%D0%B0%D1%80%D1%81%D0%BA%D0%B0_%D1%80%D0%B5%D0%B2%D0%B5%D1%80%D1%81.jpg"
+  },
+  {
+   "nominal": "20 хелера",
+   "years": "1893, 1894",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D1%83%D0%BC%D0%B8%D0%B7%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0_-_20_%D1%85%D0%B5%D0%BB%D0%B5%D1%80%D0%B0_1893.%2C_%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%D0%B0%D0%BD%D0%BE_%D1%83_%D0%91%D0%B5%D1%87%D1%83_%D0%B0%D0%B2%D0%B5%D1%80%D1%81.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D1%83%D0%BC%D0%B8%D0%B7%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0_-_20_%D1%85%D0%B5%D0%BB%D0%B5%D1%80%D0%B0_1893.%2C_%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%D0%B0%D0%BD%D0%BE_%D1%83_%D0%91%D0%B5%D1%87%D1%83_%D1%80%D0%B5%D0%B2%D0%B5%D1%80%D1%81.jpg"
+  },
+  {
+   "nominal": "100 coronae",
+   "years": "1915",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_100_coronae_1915_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AHK_100_coronae_1915_reverse.jpg"
+  },
+  {
+   "nominal": "795 талер",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/INC-795-a_%D0%A2%D0%B0%D0%BB%D0%B5%D1%80_%D0%A0%D0%B5%D0%B3%D0%B5%D0%BD%D1%81%D0%B1%D1%83%D1%80%D0%B3_%D0%B8%D0%BC%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80_%D0%A4%D1%80%D0%B0%D0%BD%D1%86_I_1756_%D0%B3._%28%D0%B0%D0%B2%D0%B5%D1%80%D1%81%29.png",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/INC-795-r_%D0%A2%D0%B0%D0%BB%D0%B5%D1%80_%D0%A0%D0%B5%D0%B3%D0%B5%D0%BD%D1%81%D0%B1%D1%83%D1%80%D0%B3_%D0%B8%D0%BC%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80_%D0%A4%D1%80%D0%B0%D0%BD%D1%86_I_1756_%D0%B3._%28%D1%80%D0%B5%D0%B2%D0%B5%D1%80%D1%81%29.png"
+  },
+  {
+   "nominal": "1500 king",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht_D%C3%BCrer_and_Hans_Krafft_the_Elder%2C_Charles_V%2C_1500-1558%2C_King_of_Spain_1516-1556%2C_Holy_Roman_Emperor_1519_%28obverse%29%2C_1521%2C_NGA_164037.jpg"
+  },
+  {
+   "nominal": "1505 rv",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maximilian_I_1505_rv.jpg"
+  },
+  {
+   "nominal": "1553 nga",
+   "years": "2017",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leone_Leoni%2C_Charles_V%2C_King_of_Spain_and_Holy_Roman_Emperor%2C_and_Prince_Philip_of_Spain_%28obverse%29%2C_1553%2C_NGA_92017.jpg"
+  },
+  {
+   "nominal": "1600 rv",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/TOLAR1600_RV.jpg"
+  },
+  {
+   "nominal": "1602 buste",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Quart_de_thaler_du_landgraviat_de_Haute_-_Alsace_au_nom_de_Rodolphe_II_empereur_%3B_1602_-_1612_%3B_type_au_buste_laur%C3%A9_de_l%27empereur_au_droit_et_%C3%A0_l%27%C3%A9cu_aux_armes_du_souverain_au_revers_-_btv1b10233263r.jpg"
+  },
+  {
+   "nominal": "1604 effigie",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Double_thaler_du_landgraviat_de_Haute_-_Alsace_au_nom_de_Rodolphe_II_empereur_%3B_1604_%3B_type_%C3%A0_l%27effigie_laur%C3%A9e_au_droit_et_%C3%A0_l%27%C3%A9cu_aux_armes_de_l%27empereur_au_revers_-_btv1b10233285g.jpg"
+  },
+  {
+   "nominal": "1609 effigie",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Double_thaler_du_landgraviat_de_Haute_-_Alsace_au_nom_de_Rodolphe_II_empereur_%3B_1609_%3B_type_%C3%A0_l%27effigie_laur%C3%A9e_au_droit_et_%C3%A0_l%27%C3%A9cu_aux_armes_de_l%27empereur_au_revers_-_btv1b10233286x.jpg"
+  },
+  {
+   "nominal": "1620 rv",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Taler-%C3%96sterreich-1620-rv.jpg"
+  },
+  {
+   "nominal": "1629 ducats",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hungary_1629_100_Ducats_%28obv%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hungary_1629_100_Ducats_%28rev%29.jpg"
+  },
+  {
+   "nominal": "1651 rv",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Taler-%C3%96sterreich-1651-rv.jpg"
+  },
+  {
+   "nominal": "1692 rv",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reichstaler-Ungarn-1692-rv.jpg"
+  },
+  {
+   "nominal": "1705 rv",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reichstaler-%C3%96sterreich-1705-rv.jpg"
+  },
+  {
+   "nominal": "1712 rv",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reichstaler-%C3%96sterreich-1712-rv.jpg"
+  },
+  {
+   "nominal": "1721 rv",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reichstaler-Tirol-1721-rv.jpg"
+  },
+  {
+   "nominal": "1760 rückseite",
+   "years": "2022",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silberm%C3%BCnze_Maria_Theresia_UNG_BOH_1760_R%C3%BCckseite_SJ_Eda_20220420_115939_b.jpg"
+  },
+  {
+   "nominal": "1760 vorderseite",
+   "years": "2022",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silberm%C3%BCnze_Maria_Theresia_UNG_BOH_1760_Vorderseite_SJ_Eda_20220420_115909_b.jpg"
+  },
+  {
+   "nominal": "1780 photographed",
+   "years": "2023",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Obverse_of_the_iconic_Maria_Theresa_thaler_of_1780%2C_photographed_by_Yogabrata_Chakraborty_from_personal_collection%2C_on_July_22%2C_2023.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reverse_of_the_iconic_Maria_Theresa_thaler_of_1780%2C_photographed_by_Yogabrata_Chakraborty_from_personal_collection%2C_on_July_22%2C_2023.jpg"
+  },
+  {
+   "nominal": "3224 талер",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/INC-3224-a_%D0%A2%D0%B0%D0%BB%D0%B5%D1%80_%D0%9C%D0%B0%D1%80%D0%B8%D0%B8_%D0%A2%D0%B5%D1%80%D0%B5%D0%B7%D0%B8%D0%B8_1765_%D0%B3._%28%D0%B0%D0%B2%D0%B5%D1%80%D1%81%29.png",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/INC-3224-r_%D0%A2%D0%B0%D0%BB%D0%B5%D1%80_%D0%9C%D0%B0%D1%80%D0%B8%D0%B8_%D0%A2%D0%B5%D1%80%D0%B5%D0%B7%D0%B8%D0%B8_1765_%D0%B3._%28%D1%80%D0%B5%D0%B2%D0%B5%D1%80%D1%81%29.png"
+  },
+  {
+   "nominal": "3227 два",
+   "years": "1879",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/INC-3227-a_%D0%94%D0%B2%D0%B0_%D0%B3%D1%83%D0%BB%D1%8C%D0%B4%D0%B5%D0%BD%D0%B0_%D0%A4%D1%80%D0%B0%D0%BD%D1%86-%D0%98%D0%BE%D1%81%D0%B8%D1%84_I_1879_%D0%B3._%28%D0%B0%D0%B2%D0%B5%D1%80%D1%81%29_2.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/INC-3227-r_%D0%94%D0%B2%D0%B0_%D0%B3%D1%83%D0%BB%D1%8C%D0%B4%D0%B5%D0%BD%D0%B0_%D0%A4%D1%80%D0%B0%D0%BD%D1%86-%D0%98%D0%BE%D1%81%D0%B8%D1%84_I_1879_%D0%B3._%28%D1%80%D0%B5%D0%B2%D0%B5%D1%80%D1%81%29_2.jpg"
+  },
+  {
+   "nominal": "814819 rv",
+   "years": "1820",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/DE-MUS-814819-18202748-rv.jpg"
+  }
+ ],
+ "wikidata": "Q28513"
+}

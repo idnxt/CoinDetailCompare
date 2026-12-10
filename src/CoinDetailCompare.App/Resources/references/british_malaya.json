@@ -1,0 +1,41 @@
+{
+ "issuer": "British Malaya",
+ "issuer_ru": "Британская Малайя",
+ "issuer_en": "British Malaya",
+ "sources": [
+  "https://commons.wikimedia.org/wiki/Category%3ACoins_of_British_Malaya"
+ ],
+ "notes": "Автоматически из Wikimedia Commons: номиналы/годы из названий категорий и файлов; ссылки аверс/реверс — только при явных маркерах сторон.",
+ "circulating": [
+  {
+   "nominal": "1 cent",
+   "years": "1875, 1877, 1904, 1919, 1920",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Straits_Settlements_1_Cent_1875_-_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Straits_Settlements_1_Cent_1875_-_reverse.jpg"
+  },
+  {
+   "nominal": "1 dollar",
+   "years": "1903",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1_dollar_of_Straits_Settlements%2C_Edward_VII_-_1903_B.png"
+  },
+  {
+   "nominal": "5 cent",
+   "years": "1899, 1903, 1926, 1941",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Straits_Settlements_5_Cent_1899_-_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Straits_Settlements_5_Cent_1899_-_reverse.jpg"
+  },
+  {
+   "nominal": "10 cent",
+   "years": "1893, 1895, 1902, 1926, 1927, 1939",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Straits_Settlements_10_Cent_1893_-_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Straits_Settlements_10_Cent_1893_-_reverse.jpg"
+  },
+  {
+   "nominal": "20 cent",
+   "years": "1939",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Commissioners_of_Currency_Malaya%2C_20_Cent%2C_1939_-_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Commissioners_of_Currency_Malaya%2C_20_Cent%2C_1939_-_reverse.jpg"
+  }
+ ],
+ "wikidata": "Q871091"
+}
