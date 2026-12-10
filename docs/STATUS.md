@@ -1,8 +1,8 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-10  
-**Round:** FIJI (additive merge fiji.json из SCOWC: +3 записей KM# — circulating 8→9, commemorative 441→443) → числитель **15767** (+3), покрытие working-tree **15767/21887 (72%)** [знаменатель включает untracked east_timor.json (+83) и el_salvador.json (+2) краулера, pending verification; без них 15767/21802 = 72%], 123 файлов references (+2 untracked краулера), integrity 0
-**Статус сессии:** Round 96 завершён (**FIJI** — additive merge fiji.json из SCOWC: +3 записей, circ 8→9 + comm 441→443). Ключевое открытие (урок Эстонии r93 применён превентивно): fiji.json УЖЕ существует (Round 20 `d276af5`, 449 записей из того же SCOWC-дампа) → merge, не new-country build. Diff: 452 чанков дампа vs 449 refs файла → ровно 3 пропущенных (KM#95 — чанк пересекает границу страниц; KM#136/215 — GOLD BULLION COINAGE в конце секции). Новый номинал: PACIFIC SOVEREIGN → «тихоокеанский соверен»/«pacific sovereign» (прецедент greatbritain «соверен» + tiebreaker rarecoin.store). Краулер-интерференция: east_timor.json/el_salvador.json остаются untracked pending. Следующая секция SCOWC — **FINLAND** (интро L71528). Полная запись раунда — в секции «Completed This Round (round 96)» ниже.
+**Round:** FINLAND (additive merge finland.json из SCOWC: +130 записей KM# — circulating 8→35, commemorative 48→151) → числитель **15897** (+130), покрытие working-tree **15897/22017 (72%)** [замер сделан до появления england.json/eritrea.json краулера; знаменатель включает untracked east_timor.json (+83) и el_salvador.json (+2), pending verification; без них 15897/21932 = 72%], 123 tracked файлов references (+4 untracked краулера: east_timor/el_salvador/england/eritrea), integrity 0
+**Статус сессии:** Round 97 завершён (**FINLAND** — additive merge finland.json из SCOWC: +130 записей, circ 8→35 + comm 48→151). Ключевое: в файле были только euro-записи ru.wikipedia (27 уникальных refs) → diff выявил 130 недостающих чанков из 157 — все добавлены; после merge все 157 refs секции представлены. Классификация по locked-правилу r80/r84: circulating += марочная эпоха (KM#65/66/73/76/77), редизайн евро KM#126–129 и 5 EURO 2013–2015 без Subject/Series (прецедент denmark/czech); precious KM#176/KM#201 → commemorative. Новые конвенции номиналов: «N марок»/«марка»/«N пенни» (tiebreaker russian-money.ru + ru.wikipedia), bare EURO → «1 EUR». Предсуществующие дубли 11 refs в старых записях сохранены и задокументированы. Краулер-интерференция расширилась во время раунда: +england.json (212 записей)/eritrea.json (1) untracked и obverse_url в KM#64 estonia.json (вне этого коммита), всё pending отдельной верификации. Следующая секция SCOWC — **FRANCE** (интро L73202). Полная запись раунда — в секции «Completed This Round (round 97)» ниже.
 
 
 ## Overnight changes (Commons crawler, committed `0d30d57`)
@@ -15,6 +15,43 @@
 - **Флаги**: у Боснии теперь ДВА файла (bosnia_herzegovina.json reference-схема + bosnia_and_herzegovina.json Commons-схема, пересечения catalog_numbers нет) — решение о слиянии/переименовании за пользователем. URL-спотчек: 3/4 = 200, один 429 (временный rate-limit commons).
 - Ещё 5 файлов с обновлёнными метками (austria/argentina/abkhazia/albania/andorra) байтово идентичны HEAD под нормализацией git — действий не требуют.
 
+
+
+## Completed This Round (round 97)
+
+### ✅ Round 97: FINLAND (additive merge → существующий finland.json из SCOWC, +130 записей: circ=8→35 + comm=48→151) → числитель 15897 (+130), working-tree покрытие 15897/22017 (72%), integrity 0
+
+**Ключевое открытие — план раунда подтверждён как merge:** finland.json УЖЕ существует (56 записей, 27 уникальных refs — euro-записи из ru.wikipedia, статья «Монеты евро Финляндии»: KM#98–105/114/119/125/130/138/139/143/144/149/154/163/178/182/190/193/194/212/230/233) → additive merge, не new-country build. Формат файла byte-verified до изменений: indent=2/ensure_ascii=False/CRLF/БЕЗ trailing newline/no BOM — повторная сериализация воспроизводит оригинал ТОЧНО (в отличие от fiji.json с trailing CRLF).
+
+**Секция FINLAND SCOWC:** START = интро «The Republic of Finland...» (L71528); END = интро Франции «The French Republic...» (L73202). Срез lines[71527:73201] = 1674 строк; NOISE_RE удалил 35 строк (indd, PAGE, колонтитулы FINLAND в обоих порядках) → filtered=1639. Структура: интро + MONETARY SYSTEM + MINT MARKS + MINT OFFICIALS' INITIALS + REPUBLIC/REFORM COINAGE (марочная эпоха) + EURO COINAGE + инертные таблицы MINT SETS (L72963)/PROOF SETS (L73140).
+
+**Отсечение inert-таблиц:** срез обрезан по маркеру MINT SETS (filtered-idx 1402, удалено 237 хвостовых строк) — assert: маркер ровно один, после отсечения ни одного KM#-чанка; это также убрало протёкший колонтитул «536 FRANCE» из хвоста среза. ND-токенов в секции: 0.
+
+**Diff-анализ (ядро раунда):** 157 KM#-чанков дампа vs 27 refs файла → **ровно 130 отсутствующих** — все добавлены. Обратного diff нет: все 27 file-refs присутствуют в дампе. После merge все 157 refs секции представлены; записей файла 56→186 (circ 8→35, comm 48→151).
+
+**Классификация (r80/r84 field-rule locked):** precious|Subject|Series → comm. В circulating ушли: марочная эпоха KM#65/66/73/76/77 (без Subject/Series), редизайн евро 2007+ KM#126–129 и группы 5 EURO 2013–2015 без Subject/Series (KM#195/197–200/205–211/213/224/239–242 — прецедент denmark/czech: юбилейные дизайны без поля Subject остаются circulating). В commemorative: 101 запись с темой (Subject/Series) + 2 precious без темы (KM#176 — 100 EURO bare «Gold»; KM#201 — 10 EURO 0.925 Silver). Итог новых: circ +27, comm +103.
+
+**Конвенции номиналов (новые в этом раунде; tiebreakers — внешние не-каталожные источники):** N EURO → «N EUR»/"N euro" (правило r93; существующий файл уже имеет «2 EUR»); bare EURO (KM#129 — 1-euro редизайн) → «1 EUR»/"1 euro" (число восстановлено из системы номиналов); N EURO CENT → «€0,N»/"N euro cents" (стиль существующих KM#101–103 и всех файлов еврозоны; множественное число по корпусу, хотя дамп печатает единственное «EURO CENT»); MARKKA → «марка»/"markka", N MARKKAA → «N марок»/"N markkaa" (ru.wikipedia «Финляндская марка»: «одна марка делилась на 100 пенни», «10 марок»; russian-money.ru/ccoins.ru: «5 марок», «20 марок»); PENNI'A' с апострофом U+2019 → «N пенни»/"N penni'a'" («пенни» неизменяемое; U+2019 сохранён в en как в estonia series).
+
+**DATE_LINE_RE (финский частный случай):** дефолтный r84 regex требует токен сразу после года и не ловит финские date-lines с голыми маркерами монетного двора («2001 M 25,000,000», «M P-M», «S-M», «FI»). Кастомный regex: год + необязательная группа маркеров (до 3 токенов A-Z с дефисами) + тираж/дефис. Проверено non-matching: строки «Est.» (KM#191 — обе не матчатся → dl=0 → notes=''), «Proof, numbered 100», строки «(5)» в MINT SETS. Аномалия KM#96: токен Proof-like с кодпоинтом U+00C0 между маркером и тиражом ломает regex → тираж 100 000 извлечён вручную с assert (прецедент r93 KM#41/45); вторая строка «2001 M Proof 15,000» (KM#98, уже в файле) отсеяна по наличию U+00C0.
+
+**Тиражи (правило r93):** единственная date-line + числовой тираж → «Тираж N шт.» — 37 записей (KM#95: 55 000; KM#96: 100 000 — аномалия; KM#181: 100 000; KM#223: 5 900 и др.). fmt_mintage использует обычные пробелы (сверено с lib).
+
+**Металлы:** Copper-Aluminum-Nickel (KM#73) → «медно-алюминиево-никелевый сплав» (прецедент costa_rica.json; generic r77-перевод даёт «алюминий» — некорректно для сплава); Bi-Metallic-паттерны через r84 METAL_ALT (включая починку переноса строки в KM#135 и хвостовой «ring.,» в KM#146); bare «Bi-Metallic» (KM#191) → «биметалл». Металлы извлечены через r84-regexes, не наивным diag-сканом (тот терял чистые золото-строки вида «0.917 Gold»).
+
+**mints=[] у всех новых записей:** легенда MINT MARKS сопоставляет метки с диапазонами дат (M – 1987–2006, Fl – FINLAND – 2007–), а не названиями монетных дворов; извлечение чистых значений двора невозможно (как во всех предыдущих раундах SCOWC).
+
+**Merge mechanics:** новые записи ДОБАВЛЕНЫ в конец списков (прецедент r93/r96). Сохранение существующих: circulating[:8]/commemorative[:48] deep-equal до и после; issuer/sources/top-level key order не изменены; дельта строк ровно +1502 (27 circ × 10 строк + 101 themed comm × 12 + 2 themeless comm × 10; unstructured_notes — одна строка). Формат после merge byte-verified заново (canonical indent=2/CRLF/no-tail).
+
+**Предсуществующие дубли задокументированы (не тронуты):** в старых committed-записях 11 refs встречаются дважды (KM#138/139/144/149/178/182/190/193/230/233 — пары «русская серия» + «2 EUR»; KM#194 — три записи): русско- и англоязычные описания одних и тех же монет. Сохранены как есть (preservation of committed data), дедупликация не выполнялась; факт задокументирован в unstructured_notes файла. Новые 130 записей: без дублей внутри себя и с существующими.
+
+**Гейты:** coverage числитель 15767→**15897** (+130 точно), знаменатель 21887→**22017** (+130), integrity 0; без краулер-файлов 15897/21932 = 72%. File-scan: артефакты U+00C0/U+00BF/U+FB01 = 0 в новых полях и notes, CJK/Bengali = 0, запрещённый токен = 0. Bin-копии: finland.json in-place в обе refs dirs (20189→75766 bytes, hash-verified; счёт 123 не изменился; pre-state check: все три копии байтово идентичны до записи). **Smoke gate точен:** countries=123 (merge, не новый файл), entries 21802→**21932** (+130), errors=**0**; en nominal +130 (16211), series **+101** (9090 — только themed comm), metal +130 (15357).
+
+**Краулер:** interference расширилась во время раунда (mtime 11:30–11:31): к east_timor.json (+83) и el_salvador.json (+2, Commons-схема) добавились england.json (212 записей, Commons-схема nominal/obverse_url/reverse_url) и eritrea.json (1 запись) — новые untracked файлы; краулер также инжектил obverse_url в KM# 64 estonia.json (прецедент ночных bulgaria/canada) — изменённый tracked-файл НЕ входит в этот коммит. Coverage-замер (22017) сделан до появления england/eritrea. Всё краулер-изменение — pending отдельной верификации при закрытии (PID 18956 ещё работает; single instance, gentle mode).
+
+**Отложено (без изменений):** решение по двойному файлу Боснии — за пользователем; армянский bullion-спилловер (p50 KM#196–291) и секция Belgium SCOWC (p196–203) — pending Commons-schema решения; дыры Latvia 4 / Armenia 3 / Ukraine 300 / USA 12 / Germany 15 / Poland 10 — document-only.
+
+**Следующая секция SCOWC:** FRANCE (интро L73202).
 
 
 ## Completed This Round (round 96)
