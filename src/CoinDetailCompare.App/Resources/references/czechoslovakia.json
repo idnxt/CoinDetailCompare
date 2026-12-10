@@ -1,0 +1,104 @@
+{
+ "issuer": "Czechoslovakia",
+ "issuer_ru": "Чехословакия",
+ "issuer_en": "Czechoslovakia",
+ "sources": [
+  "https://commons.wikimedia.org/wiki/Category%3ACoins_of_Czechoslovakia"
+ ],
+ "notes": "Автоматически из Wikimedia Commons: номиналы/годы из названий категорий и файлов; ссылки аверс/реверс — только при явных маркерах сторон.",
+ "circulating": [
+  {
+   "nominal": "1 kcs",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1kcs_obverse_4547v.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1kcs_reverse_4551v.jpg"
+  },
+  {
+   "nominal": "1 круна",
+   "years": "1922",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D1%83%D0%BC%D0%B8%D0%B7%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0_-_1_%D0%BA%D1%80%D1%83%D0%BD%D0%B0_1922._%D0%B0%D0%B2%D0%B5%D1%80%D1%81.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D1%83%D0%BC%D0%B8%D0%B7%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0_-_1_%D0%BA%D1%80%D1%83%D0%BD%D0%B0_1922._%D1%80%D0%B5%D0%B2%D0%B5%D1%80%D1%81.jpg"
+  },
+  {
+   "nominal": "5 kč",
+   "years": "1938",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/5_K%C4%8D_%28prvn%C3%AD_republika%29_Czechoslovakia_1938_%28B%29.jpg"
+  },
+  {
+   "nominal": "5 круна",
+   "years": "1938",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D1%83%D0%BC%D0%B8%D0%B7%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0_-_5_%D0%BA%D1%80%D1%83%D0%BD%D0%B0_1938.%2C_%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%D0%B0%D0%BD%D0%BE_%D1%83_%D0%A7%D0%B5%D1%85%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B0%D1%87%D0%BA%D0%BE%D1%98_%D0%B0%D0%B2%D0%B5%D1%80%D1%81.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D1%83%D0%BC%D0%B8%D0%B7%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0_-_5_%D0%BA%D1%80%D1%83%D0%BD%D0%B0_1938.%2C_%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%D0%B0%D0%BD%D0%BE_%D1%83_%D0%A7%D0%B5%D1%85%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B0%D1%87%D0%BA%D0%BE%D1%98_%D1%80%D0%B5%D0%B2%D0%B5%D1%80%D1%81.jpg"
+  },
+  {
+   "nominal": "10 ducats",
+   "years": "1934",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Czechoslovakia_1934_10_Ducats_%28obv%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Czechoslovakia_1934_10_Ducats_%28rev%29.jpg"
+  },
+  {
+   "nominal": "10 haleru",
+   "years": "1940",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bohemia_and_Moravia_10_haleru_1940_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bohemia_and_Moravia_10_haleru_1940_reverse.jpg"
+  },
+  {
+   "nominal": "10 heller",
+   "years": "1991",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/10_heller_1991_obverse.jpg"
+  },
+  {
+   "nominal": "10 hellers",
+   "years": "1966",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/10_hellers_1966%2C_CSSR_%28obverse%29.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/10_hellers_1966%2C_CSSR_%28reverse%29.jpg"
+  },
+  {
+   "nominal": "10 korun",
+   "years": "1928",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/10_Korun_1928_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kcs_10_Korun_1928_reverse.jpg"
+  },
+  {
+   "nominal": "20 haleru",
+   "years": "1941",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bohemia_and_Moravia_20_haleru_1941_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bohemia_and_Moravia_20_haleru_1941_reverse.jpg"
+  },
+  {
+   "nominal": "20 heller",
+   "years": "1979, 1991",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/20_heller_1979_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/20_heller_1991_reverse.jpg"
+  },
+  {
+   "nominal": "20 kcs",
+   "years": "1941",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/20_Kcs_1941_reverse_varieties.jpg"
+  },
+  {
+   "nominal": "20 korun",
+   "years": "1937, 1939, 1941",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/20_Korun_1937_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/20_Korun_1937_reverse.jpg"
+  },
+  {
+   "nominal": "50 haleru",
+   "years": "1941",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bohemia_and_Moravia_50_haleru_1941_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bohemia_and_Moravia_50_haleru_1941_reverse.jpg"
+  },
+  {
+   "nominal": "50 heller",
+   "years": "1971, 1991",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/50_heller_1971_obverse_CSSR.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/50_heller_1971_reverse_CSSR.jpg"
+  },
+  {
+   "nominal": "50 korun",
+   "years": "1944",
+   "obverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/50_Korun_1944_obverse.jpg",
+   "reverse_url": "https://commons.wikimedia.org/wiki/Special:FilePath/50_Korun_1944_reverse.jpg"
+  }
+ ],
+ "wikidata": "Q33946"
+}
