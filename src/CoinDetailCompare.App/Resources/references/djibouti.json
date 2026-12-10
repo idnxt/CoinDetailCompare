@@ -1,0 +1,130 @@
+{
+  "issuer": "djibouti",
+  "issuer_ru": "Джибути",
+  "issuer_en": "Djibouti",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция DJIBOUTI (L65423–L65522)"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "10 франков",
+      "nominal_en": "10 francs",
+      "years": "2004, 2007, 2010",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 23",
+      "notes": ""
+    },
+    {
+      "nominal": "10 франков",
+      "nominal_en": "10 francs",
+      "years": "2003",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 34",
+      "notes": ""
+    },
+    {
+      "nominal": "20 франков",
+      "nominal_en": "20 francs",
+      "years": "2007, 2010",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 24",
+      "notes": ""
+    },
+    {
+      "nominal": "50 франков",
+      "nominal_en": "50 francs",
+      "years": "2007, 2010",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 25",
+      "notes": ""
+    },
+    {
+      "nominal": "100 франков",
+      "nominal_en": "100 francs",
+      "years": "2004, 2007, 2010",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 26",
+      "notes": ""
+    },
+    {
+      "nominal": "250 франков",
+      "nominal_en": "250 francs",
+      "years": "2012",
+      "mints": [],
+      "metal": "биметалл: медно-никелевый сплав (мельхиор) в центре, алюминиевая бронза в кольце",
+      "metal_en": "Bi-Metallic Copper-Nickel center in Aluminum-Bronze ring",
+      "catalog_numbers": "KM# 42",
+      "notes": ""
+    },
+    {
+      "nominal": "500 франков",
+      "nominal_en": "500 francs",
+      "years": "2010",
+      "mints": [],
+      "metal": "алюминиевая бронза",
+      "metal_en": "Aluminum-Bronze",
+      "catalog_numbers": "KM# 27",
+      "notes": ""
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "100 франков",
+      "nominal_en": "100 francs",
+      "series": "25th Anniversary of Independence",
+      "series_en": "25th Anniversary of Independence",
+      "years": "2002",
+      "mints": [],
+      "metal": "никель (возможно медно-никель-цинковый сплав)",
+      "metal_en": "Nickel Possibly Copper-Nickel-Zinc",
+      "catalog_numbers": "KM# 38",
+      "notes": ""
+    },
+    {
+      "nominal": "100 франков",
+      "nominal_en": "100 francs",
+      "series": "25th Anniversary of Independence",
+      "series_en": "25th Anniversary of Independence",
+      "years": "2002",
+      "mints": [],
+      "metal": "никель (возможно медно-никель-цинковый сплав)",
+      "metal_en": "Nickel Possibly Copper-Nickel-Zinc",
+      "catalog_numbers": "KM# 39",
+      "notes": ""
+    },
+    {
+      "nominal": "100 франков",
+      "nominal_en": "100 francs",
+      "series": "25th Anniversary of Independence",
+      "series_en": "25th Anniversary of Independence",
+      "years": "2002",
+      "mints": [],
+      "metal": "никель (возможно медно-никель-цинковый сплав)",
+      "metal_en": "Nickel Possibly Copper-Nickel-Zinc",
+      "catalog_numbers": "KM# 40",
+      "notes": ""
+    },
+    {
+      "nominal": "250 франков",
+      "nominal_en": "250 francs",
+      "years": "2002",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.900 Silver",
+      "catalog_numbers": "KM# 41",
+      "notes": ""
+    }
+  ],
+  "unstructured_notes": "Секция DJIBOUTI каталога SCOWC 2001-Date (printed pages ~481–483). START = интро «The Republic of Djibouti (formerly French Somaliland and the French Overseas Territory of Afars and Issas)...» (L65423); END = интро «The Dominican Republic» (L65523). Срез lines[65422:65522] = 100 строк; после NOISE_RE-фильтра — 97 (отфильтрованы indd-строка, «===== PAGE 483 =====», running-header «482 DJIBOUTI»). 11 монет KM#: circulating=7, commemorative=4. Структура секции: заголовки REPUBLIC + STANDARD COINAGE; легенды MINT MARKS НЕТ — маркер «(a)» присутствует в date-lines KM#23/24/25/26/27 (5 чанков), но без легенды не верифицируем → mints=[] у всех записей (политика discard-unverified-data); KM#34 — единственная запись без маркера в источнике. Классификация — правило r80 (precious|Subject|Series → comm), locked в r84/r85: KM#38/39/40 (Subject «25th Anniversary of Independence») → comm; KM#41 (0.900 Silver, без тематических полей) → comm только через precious, ключ series отсутствует (прецедент r41/r85 KM#929); KM#42 (Bi-Metallic Copper-Nickel center in Aluminum-Bronze ring, 2012, без тематических полей) → circ несмотря на national-motto легенду Rev («UNITE EGALITE PAIX»). Позиционная заметка: порядок каталога немонотонен по номерам KM (23, 34, 24, 25, 26, 38, 39, 40, 41, 42, 27 — KM#27 после разрыва страницы), сохранён verbatim. Аномалия AH-2002 (KM#39): date-line «AH-2002» — AH-префикс + невозможный хиджра-год (AH 2002 ≈ 2444 г. н.э.); сёстры KM#38/40 = ND-2002; серия = 25th Anniversary of Independence (2002 г. н.э.) → расширенный YEAR_RE (r86, необязательная группа (ND|AH)) захватывает число 2002; diff-тест: единственное изменение по отношению к базовому regex — KM#39 years []→[2002]; аномалия задокументирована. KM#41: date-line «2002  (a) Proof — — — — — —» — слово «Proof» между маркером и прочерками ломает DATE_LINE_RE → dl==0 только у этого чанка; годы захвачены YEAR_RE ([2002]); notes='' и mints=[] не затронуты; строка «Note: Con...rmation requested» (артефакт U+00BF) не извлекается. Лигатурные артефакты PDF (7 штук): U+00C0 ×3 в Obv-тексте KM#38/39/40 («state ... ag» — флаг, лигатура fi/fl заменена на U+00C0), U+00BF ×3 в metal-строке KM#38/39/40 («con...rmation of magnetic quality requested») + U+00BF ×1 в Note KM#41 — все confined to non-extracted text; metal-извлечение останавливается на запятой после «Zinc» → leaks=0 по всем полям записей (leak-guard). Металлы: Aluminum-Bronze→«алюминиевая бронза», Copper-Nickel→«медно-никелевый сплав (мельхиор)»; «Nickel Possibly Copper-Nickel-Zinc» → djibouti-override с сохранением неопределённости каталога: «никель (возможно медно-никель-цинковый сплав)» (r77 base потерял бы «Possibly»); 0.900 Silver → ru «серебро» (проба stripped), en faithful («0.900 Silver») — конвенция r77/r82/r85; Bi-Metallic → r77 bm-шаблон («биметалл: ... в центре, ... в кольце»). Номиналы: r77 franc-family конвенции (benin-прецедент): «N франков» / «N francs»; Джибути использует франк (строки MONETARY SYSTEM в секции нет; деномы FRANCS). Тиражи: все date-lines имеют прочерк тиража → notes='' у всех 11 записей (конвенция r80: token[2] = прочерк U+2014); хвостовые числа («180», «2.50/4.50» и т.п.) — цены грейдов, не тиражи. Годы: min=2002 max=2012, пустых нет (KM#39 через AH-расширение). Серийная группа 2002 г.: три 100-франковые монеты KM#38/39/40 (Nickel Possibly Copper-Nickel-Zinc, 35 mm, Subject «25th Anniversary of Independence») + proof-серебро KM#41 (250 FRANCS, 0.900 Silver 0.6424 oz. ASW) — все с Rev-легендой государственного девиза UNITÉ/ÉGALITÉ/PAIX."
+}

@@ -1,8 +1,8 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-10  
-**Round:** DENMARK (new-country build denmark.json: 67 записей KM# — ЗАВЕРШЕНО) → покрытие **15337/21350 (71%)**, 112 стран, integrity 0
-**Статус сессии:** Round 85 завершён (**DENMARK**, new-country build denmark.json: +67 записей — circulating=16 + commemorative=51; марки дворов «(h)» = Copenhagen заполнены у 26 записей) → 15337/21350 (71%), 112 стран, integrity 0. Следующая секция SCOWC — **DJIBOUTI** (L65423). Полная запись раунда — в секции «Completed This Round (round 85)» ниже.
+**Round:** DJIBOUTI (new-country build djibouti.json: 11 записей KM# — ЗАВЕРШЕНО) → покрытие **15348/21361 (71%)**, 113 стран, integrity 0
+**Статус сессии:** Round 86 завершён (**DJIBOUTI**, new-country build djibouti.json: +11 записей — circulating=7 + commemorative=4; маркер «(a)» без легенды в секции → mints не извлечены у всех записей) → 15348/21361 (71%), 113 стран, integrity 0. Следующая секция SCOWC — **DOMINICAN REPUBLIC** (L65523). Полная запись раунда — в секции «Completed This Round (round 86)» ниже.
 
 
 ## Overnight changes (Commons crawler, committed `0d30d57`)
@@ -16,6 +16,45 @@
 - Ещё 5 файлов с обновлёнными метками (austria/argentina/abkhazia/albania/andorra) байтово идентичны HEAD под нормализацией git — действий не требуют.
 
 
+
+## Completed This Round (round 86)
+
+### ✅ Round 86: DJIBOUTI (new-country build djibouti.json, +11 записей) → **15348/21361 (71%)**, 113 стран, integrity 0
+
+**Открытие:** обход раундов 60–85 — алфавитный/страничный по странам «B/C/D» (... → Croatia → Cuba → Cyprus → Czech Republic → Denmark). Следующая секция SCOWC после Дании — **DJIBOUTI**. djibouti.json НЕ существовал (урок r61 проверен до билда: `*djibouti*.json` среди 112 справочников → пусто) → new-country build по шаблону _r85_build.py/denmark.json.
+
+**Секция DJIBOUTI:** L65423–L65522 (printed pages ~481–483), START = интро «The Republic of Djibouti (formerly French Somaliland and the French Overseas Territory of Afars and Issas)...» (L65423, idx 65422), END = интро «The Dominican Republic» (L65523, idx 65522). Срез lines[65422:65522] = 100 строк; после NOISE_RE-фильтра — 97 (отфильтрованы indd-строка, «===== PAGE 483 =====», running-header «482 DJIBOUTI»). Структура: заголовки REPUBLIC + STANDARD COINAGE; легенды MINT MARKS НЕТ; MONETARY SYSTEM-строки нет (деномы FRANCS — джибутийский франк).
+
+**Инвентарь чанков (denom/metal Counters):**
+- Деномы: 10 FRANCS ×2, 20 FRANCS ×1, 50 FRANCS ×1, 100 FRANCS ×4, 250 FRANCS ×2, 500 FRANCS ×1 (сумма 11).
+- Металлы: Aluminum-Bronze ×3, Copper-Nickel ×3, Nickel Possibly Copper-Nickel-Zinc ×3 (= 9 базовых), 0.900 Silver ×1, Bi-Metallic Copper-Nickel center in Aluminum-Bronze ring ×1.
+- Годы: min=2002 max=2012, пустых нет (KM#39 через AH-расширение).
+
+**Решение по классификации (правило r80, locked в r84/r85):** precious | Subject | Series → comm. Результат — **circ=7 / comm=4**. KM#38/39/40 (Subject «25th Anniversary of Independence») → comm; KM#41 (0.900 Silver, без тематических полей) → comm только через precious, ключ series отсутствует (прецедент r41/r85 KM#929); KM#42 (Bi-Metallic, 2012, без тематических полей) → circ несмотря на national-motto легенду Rev («UNITE EGALITE PAIX»). Позиционная заметка: порядок каталога немонотонен по номерам KM (23, 34, 24, 25, 26, 38, 39, 40, 41, 42, 27 — KM#27 после разрыва страницы, позиция 10; KM#42 — позиция 9); заголовок STANDARD COINAGE есть, но классификация чисто по полям (locked правило).
+
+**Марки монетных дворов:** маркер «(a)» присутствует в date-lines KM#23/24/25/26/27 (5 чанков), но легенды MINT MARKS в секции НЕТ → маркер не верифицируем → **mints=[] у всех 11 записей** (политика discard-unverified-data; внешняя веб-верификация недоступна). KM#34 — единственная запись без маркера в источнике.
+
+**Расширение YEAR_RE (r86):** KM#39 date-line «AH-2002» — AH-префикс + невозможный хиджра-год (AH 2002 ≈ 2444 г. н.э.); сёстры KM#38/40 = ND-2002; серия = 25th Anniversary of Independence (2002 г. н.э.) → расширенный паттерн (необязательная группа (ND|AH) перед годом, get_chunks параметризован year_re — дефолт не изменён) захватывает число 2002. Diff-тест: единственное изменение по отношению к базовому regex — KM#39 years []→[2002]; все прочие поля идентичны.
+
+**Аномалии KM#41:** date-line «2002  (a) Proof — — — — — —» — слово «Proof» между маркером и прочерками ломает DATE_LINE_RE → dl==0 только у этого чанка; годы захвачены YEAR_RE ([2002]); notes='' и mints=[] не затронуты. Строка «Note: Con...rmation requested» (артефакт U+00BF) не извлекается.
+
+**Лигатурные артефакты (7 штук, confined to non-extracted text):** U+00C0 ×3 в Obv-тексте KM#38/39/40 («state ... ag» — флаг); U+00BF ×3 в metal-строке KM#38/39/40 («con...rmation of magnetic quality requested») + U+00BF ×1 в Note KM#41. Metal-извлечение останавливается на запятой после «Zinc» → leaks=0 по всем полям записей (leak-guard). Урок r85 применён превентивно: unstructured_notes описывает артефакты только по кодпоинтам (ASCII) → файл-скан чист с первого прогона.
+
+**Конвенции металлов:** r77 base: Aluminum-Bronze→«алюминиевая бронза»; Copper-Nickel→«медно-никелевый сплав (мельхиор)». Djibouti-override: «Nickel Possibly Copper-Nickel-Zinc»→«никель (возможно медно-никель-цинковый сплав)» — сохранена неопределённость каталога («Possibly»; r77 base потерял бы её); metal_en faithful. 0.900 Silver → ru «серебро» (проба stripped), en «0.900 Silver» faithful (конвенция r77/r82/r85). Bi-Metallic Copper-Nickel center in Aluminum-Bronze ring → r77 bm-шаблон («биметалл: медно-никелевый сплав (мельхиор) в центре, алюминиевая бронза в кольце»).
+
+**Конвенции номиналов:** r77 franc-family (benin-прецедент): «N франков» / «N francs» (10/20/50/100/250/500). Джибути использует франк; MONETARY SYSTEM-строки в секции нет.
+
+**Тиражи:** все date-lines имеют прочерк тиража → notes='' у всех 11 записей (конвенция r80: token[2] = прочерк); хвостовые числа («180», «2.50/4.50» и т.п.) — цены грейдов, не тиражи.
+
+**Результат билда:** `_r86_extract.py` + `_r86_build.py` (все asserts прошли; таблица 11 записей верифицирована визуально по сырым чанкам). New-file guard прошёл. Файл `djibouti.json`: issuer djibouti / Джибути / Djibouti; **circulating=7, commemorative=4**; верхнеуровневая схема по прецеденту denmark.json. Re-parse OK. Записей с темой 3 (KM#38/39/40); KM#41 — precious-no-theme без ключа series; mints=0; числовых notes=0.
+
+**Гейты:**
+- Coverage recount: **15348/21361 = 71%**, integrity 0, **113 стран**.
+- Валидация файла: numista=0, CJK=0, Bengali=0, U+00C0/BF=0 (скан чист с первого прогона), empty required fields=0, dupes=0, key-order drift=0.
+- Bin-копии: оба refs dirs обновлены 112→113 файлов (xaml-smoke bin + app win-x64 bin).
+- xaml-smoke: `ReferenceWindow OK countries=113 entries=21361 errors=0 en: nominal=15662 (+11) series=8713 (+3 = KM#38/39/40 с темой) metal=14808 (+11)`, exit=0 (бэкенд run.py 127.0.0.1:8300 жив, PID 19056). Дельты точны по расчёту.
+
+**Бэклог (обновлён):** после Джибути в порядке обхода — **DOMINICAN REPUBLIC** (L65523), EAST CARIBBEAN STATES (L65591), ECUADOR (L65997), EGYPT (L66135), EQUATORIAL GUINEA (L66770). Commons-краулер: вчерашний проход остановился в 6:23 на странах «C» (Cape Verde/Ceylon/Chile, без COVERAGE SUMMARY) → перезапуск единственным экземпляром в мягком режиме (CRAWL_WORKERS=1, MIN_GAP=4.00) после коммита раунда; djibouti.json/denmark.json будут обработаны как существующие каталоги (fill-only-missing). SHAWNEE TRIBAL NATION (L174394) — позже по обходу, племенная политика r80. Belgium SCOWC-секция + Armenian bullion spillover — отложены (Commons-схема, решение pending). Latvia 4 / Armenia 3 commem gaps; Ukraine 300 / USA 12 circulating / Germany 15 / Poland 10 (mojibake) — document-only. Bosnia dual-file flag (reference + Commons-схема) — решение за пользователем, пересечений нет.
 
 ## Completed This Round (round 85)
 
