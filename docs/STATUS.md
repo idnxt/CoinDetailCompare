@@ -1,8 +1,8 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-10  
-**Round:** DOMINICAN REPUBLIC (new-country build dominican_republic.json: 6 записей KM# — ЗАВЕРШЕНО) → покрытие **15354/21368 (71%)**, 114 стран, integrity 0
-**Статус сессии:** Round 87 завершён (**DOMINICAN REPUBLIC**, new-country build dominican_republic.json: +6 записей — circulating=3 + commemorative=3; единственный числовой тираж KM#123 «Тираж 2 000 шт.») → 15354/21368 (71%), 114 стран, integrity 0. Следующая секция SCOWC — **EAST CARIBBEAN STATES** (интро L65591). Полная запись раунда — в секции «Completed This Round (round 87)» ниже.
+**Round:** EAST CARIBBEAN STATES (new-country build east_caribbean_states.json: 39 записей KM# — ЗАВЕРШЕНО) → покрытие **15393/21407 (71%)**, 115 стран, integrity 0
+**Статус сессии:** Round 88 завершён (**EAST CARIBBEAN STATES**, new-country build east_caribbean_states.json: +39 записей — circulating=9 + commemorative=30; групповой эмитент валютного союза Восточной группы) → 15393/21407 (71%), 115 стран, integrity 0. Следующая секция SCOWC — **EAST TIMOR** (интро L65879; обнаружена между ECS и Эквадором). Полная запись раунда — в секции «Completed This Round (round 88)» ниже.
 
 
 ## Overnight changes (Commons crawler, committed `0d30d57`)
@@ -16,6 +16,44 @@
 - Ещё 5 файлов с обновлёнными метками (austria/argentina/abkhazia/albania/andorra) байтово идентичны HEAD под нормализацией git — действий не требуют.
 
 
+
+## Completed This Round (round 88)
+
+### ✅ Round 88: EAST CARIBBEAN STATES (new-country build east_caribbean_states.json, +39 записей) → **15393/21407 (71%)**, 115 стран, integrity 0
+
+**Открытие:** после Доминиканы по обходу — **EAST CARIBBEAN STATES**. east_caribbean_states.json НЕ существовал (проверено до билда: glob *caribbean*/east_* → пусто; grep «Caribbean/Кариб» по references → только unstructured_notes доминиканы + series niue) → new-country build по шаблону _r87_build.py.
+
+**ВАЖНО — граница секций (исправление бэклога):** между ECS и Эквадором находится секция **EAST TIMOR (TIMOR-LESTE)** (L65879–L65996, включая хвост MINT/PROOF SETS); старый бэклог полностью пропускал Восточный Тимор — исправлено здесь. Итог: ECS = **L65591–L65878** (288 строк), END = интро «East Timor, population:...» (idx 65878). Следующая секция после ECS = **EAST TIMOR**, не ECUADOR (ECUADOR — L65997).
+
+**Секция EAST CARIBBEAN STATES:** START = интро «The East Caribbean States, formerly the British Caribbean Territories (Eastern Group)...» (L65591, idx 65590); заголовок «EAST CARIBBEAN STATES» L65611 + STANDARD COINAGE L65612 + «100 Cents = 1 Dollar» L65613 (восточно-карибский доллар — валютный союз Восточной группы; строк MONETARY SYSTEM/REFORM COINAGE нет). Срез lines[65590:65878] = 288 строк; после NOISE_RE-фильтра — 282 (noise ровно 6: indd ×2 L65656/L65831, PAGE-заголовки ×2 L65657/L65832, бегущие колонтитулы «EAST CARIBBEAN STATES 483»/«484 EAST CARIBBEAN STATES» L65658/L65833). Легенды MINT MARKS нет, маркеров дворов нет → mints=[] у всех записей.
+
+**Групповой эмитент:** отдельный файл east_caribbean_states.json (прецедент группового эмитента r80: poarch_creek_indians.json); Барбадос вышел из союза в 1973 и имеет собственный barbados.json (поздняя секция) — гейт-скан подтвердил **ноль пересечений каталожных номеров** с barbados.json.
+
+**Инвентарь чанков:** 39 монет KM#. Деномы: CENT ×2, 2/5 CENTS ×1, 10 CENTS ×2, 25 CENTS ×2, DOLLAR ×8, 2 DOLLARS ×5, 8 DOLLARS ×1, 10 DOLLARS ×17. Металлы: Aluminum ×4, Copper-Nickel ×8, Copper-Nickel Gilt ×8, Nickel Plated Steel ×2, Silver ×1, 0.925 Silver ×11, 0.9166 Gold ×5. Буквенные ref: префиксы **A88/B88** + суффиксы **37a/38a/41a/43a/45a/47a/49a** — STRICT_KM_RE ([A-Z]?\d+[a-z]?) обрабатывает оба типа. Порядок каталога немонотонен по номерам KM (…86, 58, 51…) — сохранён verbatim.
+
+**Решение по классификации (правило r80, locked в r84/r85/r86/r87):** precious | Subject | Series → comm. Результат — **circ=9 / comm=30**. Circulating: KM#10/34/35/36 (алюминий), 37/38/39 (Copper-Nickel), 37a/38a (Nickel Plated Steel) — без тематических полей. Comm: 28 записей с Subject («Golden Jubilee Monarchs» ×15, «British Military Leaders» ×3, «80th Birthday - Queen Elizabeth II» ×2, «Coronation Jubilee», «25th Anniversary», «Financial Information Month», «Financial Information Month, 10th Anniversary», «OECS Economic Union», «Queen Elizabeth II Celebration», «Queen Elizabeth II - Country Life», «Queen Elizabeth II 60th Wedding Anniversary») + KM#59/KM#91 (серебро без Subject/Series → comm по precious-полю locked правила; ключ series отсутствует — field-based решение без ad-hoc). Полей Series в секции НОЛЬ (проверено вручную) → тема только из Subject.
+
+**Date-lines / тиражи:** 19 числовых notes: 5× «Тираж 5 000 шт.» (KM#40/42/44/46/48), «Тираж 500 000 шт.» (KM#58), 8× «Тираж 10 000 шт.» (KM#51/54/57 + KM#41/43/45/47/49), 5× «Тираж 100 шт.» (золотые KM#41a/43a/45a/47a/49a). **ОЦЕНОЧНЫЕ тиражи «Est.»**: A88/B88 (2006, Est. 25000), KM#88/89/90 (2007, Est. 30000) — каталог помечает их как оценочные; DATE_LINE_RE не матчит такие строки (dl==0 у всех пяти); по конвенции числового токена + правилу r80 dl!=1 → notes='' (значения задокументированы в unstructured_notes, новая конвенция «оценка» не вводилась). У circulating-чанков тиражи — прочерки.
+
+**Конвенции номиналов:** цент/доллар по прецеденту belize/barbados/australia — bare CENT → «цент», 2 CENTS → «2 цента» (australia), N CENTS → «N центов»; bare DOLLAR → «доллар», 2 DOLLARS → «2 доллара» (belize), N DOLLARS → «N долларов»; en faithful строчные («cent», «2 cents», «dollar», «10 dollars»). Проверено grep по существующим справочникам до билда.
+
+**Конвенции металлов:** r77 base: Aluminum → «алюминий»; Copper-Nickel → «медно-никелевый сплав (мельхиор)»; **Copper-Nickel Gilt → «медно-никелевый сплав, позолоченный»** (ветка gilt r77; прецедент benin.json + british_virgin_islands.json — тот же валютный союз); Nickel Plated Steel → «никелированная сталь» (прецедент r75/r77: bosnia/barbados/azerbaijan/seychelles). Пробы .925/.9166 stripped в ru («серебро»/«золото»), faithful в en («0.925 Silver»/«0.9166 Gold»). KM#59 «Silver partially gilt» — квалификатор отброшен по конвенции metal-поля r77 (захвачено designation «Silver»), задокументировано.
+
+**Неизвлечённые поля (задокументированы):** KM#10 «Note: Prev. KM#1» + «Shape: Scalloped»; KM#88/89/90 «Shape: 7-Sided» — схема не имеет полей shape/cross-ref.
+
+**Лигатурные артефакты:** в срезе = 0 кодовых точек; «fi rst» (L65602, интро) — чистый ASCII пробельный артефакт (проверено: non-ascii codepoints в строке = 0), не извлекается.
+
+**Результат билда:** `_r88_extract.py` + `_r88_build.py` (все asserts прошли; таблица 39 записей верифицирована визуально по сырым чанкам). New-file guard прошёл. Файл `east_caribbean_states.json`: issuer east_caribbean_states / Восточно-Карибские Штаты / East Caribbean States; **circulating=9, commemorative=30**; верхнеуровневая схема по прецеденту dominican_republic.json. Re-parse OK. Базовые regex suffice (расширений не потребовалось).
+
+**Гейты:**
+- Coverage recount: **15393/21407 = 71%**, integrity 0, **115 стран**. Примечание: знаменатель включает +1 запись из параллельного Commons-краула (ancient_rome.json — ещё не закоммичена; верифицируется отдельно после завершения прохода).
+- Валидация файла: numista=0, CJK=0, Bengali=0, U+00C0/BF=0 (скан чист с первого прогона), empty required fields=0, dupes=0, key-order drift=0, **barbados overlap=0**.
+- Bin-копии: оба refs dirs обновлены 114→115 файлов — скопирован ТОЛЬКО файл раунда (ancient_rome в bin остаётся старой версии → smoke entries атрибутирован чистно).
+- xaml-smoke: `ReferenceWindow OK countries=115 entries=21406 errors=0 en: nominal=15707 (+39) series=8744 (+28 = 28 записей с темой) metal=14853 (+39)`, exit=0. Дельты точны по расчёту (entries=21367+39; ancient_rome +1 краулера в bin не попал — атрибуция чистая).
+
+**Commons-краулер:** единственный экземпляр, мягкий режим (CRAWL_WORKERS=1, MIN_GAP=4.00), PID 18656, лог tools/refcrawl/crawl_r86_log.txt; изменений references сверх ancient_rome (+1) за время раунда нет.
+
+**Бэклог (обновлён):** после ECS в порядке обхода — **EAST TIMOR** (интро L65879, секция L65879–L65996; обнаружена в этом раунде), затем ECUADOR (L65997), EGYPT (L66135), EQUATORIAL GUINEA (L66770). SHAWNEE TRIBAL NATION (L174394) — позже по обходу, племенная политика r80. Belgium SCOWC-секция + Armenian bullion spillover — отложены (Commons-схема, решение pending). Latvia 4 / Armenia 3 commem gaps; Ukraine 300 / USA 12 circulating / Germany 15 / Poland 10 (mojibake) — document-only. Bosnia dual-file flag (reference + Commons-схема) — решение за пользователем, пересечений нет.
 
 ## Completed This Round (round 87)
 
