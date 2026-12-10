@@ -1,0 +1,148 @@
+{
+  "issuer": "guyana",
+  "issuer_ru": "Гайана",
+  "issuer_en": "Guyana",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция GUYANA / REPUBLIC (L96896–L96992)"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "доллар",
+      "nominal_en": "dollar",
+      "years": "2001, 2002, 2005, 2008, 2011",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "metal_en": "Copper Plated Steel",
+      "catalog_numbers": "KM# 50",
+      "notes": ""
+    },
+    {
+      "nominal": "5 долларов",
+      "nominal_en": "5 dollars",
+      "years": "2002, 2005, 2008, 2009",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "metal_en": "Copper Plated Steel",
+      "catalog_numbers": "KM# 51",
+      "notes": ""
+    },
+    {
+      "nominal": "10 долларов",
+      "nominal_en": "10 dollars",
+      "years": "2007, 2009",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Plated Steel",
+      "catalog_numbers": "KM# 52",
+      "notes": ""
+    },
+    {
+      "nominal": "2000 долларов",
+      "nominal_en": "2000 dollars",
+      "years": "2008",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 56",
+      "notes": ""
+    }
+  ],
+  "commemorative": [
+    {
+      "nominal": "1000 долларов",
+      "nominal_en": "1000 dollars",
+      "series": "Bank of Guyana, 40th Anniversary",
+      "series_en": "Bank of Guyana, 40th Anniversary",
+      "years": "2005",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 54",
+      "notes": "Тираж 1 000 шт."
+    },
+    {
+      "nominal": "1000 долларов",
+      "nominal_en": "1000 dollars",
+      "series": "Central Bank, 40th Anniversary",
+      "series_en": "Central Bank, 40th Anniversary",
+      "years": "2005",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 54a",
+      "notes": ""
+    },
+    {
+      "nominal": "2000 долларов",
+      "nominal_en": "2000 dollars",
+      "years": "2007",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "catalog_numbers": "KM# 55",
+      "notes": ""
+    },
+    {
+      "nominal": "2000 долларов",
+      "nominal_en": "2000 dollars",
+      "series": "250th Anniversary - Berbice Slave Rebellion",
+      "series_en": "250th Anniversary - Berbice Slave Rebellion",
+      "years": "2013",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 57",
+      "notes": "Тираж 2 000 шт."
+    },
+    {
+      "nominal": "2000 долларов",
+      "nominal_en": "2000 dollars",
+      "series": "175th Anniversary - Arrival of Indentured Servants to British Guiana",
+      "series_en": "175th Anniversary - Arrival of Indentured Servants to British Guiana",
+      "years": "2013",
+      "mints": [],
+      "metal": "медно-никелевый сплав (мельхиор)",
+      "metal_en": "Copper-Nickel",
+      "catalog_numbers": "KM# 58",
+      "notes": "Тираж 2 000 шт."
+    },
+    {
+      "nominal": "2000 долларов",
+      "nominal_en": "2000 dollars",
+      "series": "50th Anniversary of Independence",
+      "series_en": "50th Anniversary of Independence",
+      "years": "2016",
+      "mints": [],
+      "metal": "латунь, позолоченная",
+      "metal_en": "Brass Gilt",
+      "catalog_numbers": "KM# 60",
+      "notes": "Тираж 3 000 шт."
+    },
+    {
+      "nominal": "5000 долларов",
+      "nominal_en": "5000 dollars",
+      "series": "50th Anniversary - Bank of Guyana",
+      "series_en": "50th Anniversary - Bank of Guyana",
+      "years": "2015",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 59",
+      "notes": "Тираж 1 000 шт."
+    },
+    {
+      "nominal": "5000 долларов",
+      "nominal_en": "5000 dollars",
+      "series": "50th Anniversary of Independence",
+      "series_en": "50th Anniversary of Independence",
+      "years": "2016",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.999 Silver",
+      "catalog_numbers": "KM# 61",
+      "notes": "Тираж 1 000 шт."
+    }
+  ],
+  "unstructured_notes": "Секция GUYANA (REPUBLIC / DECIMAL COINAGE) каталога SCOWC 2001-Date. START = интро «The Cooperative Republic of Guyana, is situated on the...» (L96896); END = интро Гаити «The Republic of Haiti...» (L96993). Срез lines[96895:96992] = 97 строк; NOISE_GY удалил 3 строки (indd-маркер L96978 + PAGE-маркер «===== PAGE 672 =====» L96979 + блуждающий колонтитул «HONG KONG 671» L96980) → filtered=94. ВАЖНО: колонтитул «HONG KONG 671» — ОШИБочно размещённый running-header (реальная секция Hong Kong идёт позже, после Haiti); монеты KM#59/KM#61 «5000 DOLLARS» (0.999 Silver) ПРИНАДЛЕЖАТ Guyana — подтверждено Subjects «50th Anniversary - Bank of Guyana» / «50th Anniversary of Independence» (независимость Guyana 1966, юбилей 2016) и непрерывным контекстом между KM#60 и интро Haiti. Структура дампа: интро + REPUBLIC + DECIMAL COINAGE. 12 монет KM#50–KM#61 (включая суффикс 54a): circulating=4, commemorative=8 по locked-правилу r80/r84 (precious|Subject → comm). Circulating: KM#50/51 (Copper Plated Steel), KM#52 (Nickel Plated Steel), KM#56 (Copper-Nickel) — базовые металлы без Subject. Comm: 7 themed с Subject (KM#54 Bank of Guyana 40th; KM#54a Central Bank 40th; KM#57 Berbice Slave Rebellion 250th; KM#58 Arrival of Indentured Servants 175th; KM#60 50th Anniversary of Independence; KM#59 Bank of Guyana 50th; KM#61 50th Anniversary of Independence) + KM#55 (0.925 Silver без Subject → comm по precious-полю, ключ series отсутствует). Полей Series в секции НОЛЬ → тема только из Subject. ДЕНОМЫ (корпус attested): bare «DOLLAR» → «доллар»/\"dollar\"; «N DOLLARS» (N≥5) → «N долларов»/\"N dollars\" (прецедент barbados/belize «5/10/50/250 долларов»; рус. доллар мужской род, им.п. мн.ч. после числительных = «долларов»; кейс 2–4 «доллара» в секции отсутствует). METAL_FIX (единственный): KM#60 «Brass Gilt» — r77-правило «gilt» (возвращает «медно-никелевый сплав, позолоченный» для ЛЮБОГО gilt-металла независимо от основы) некорректно определяет основу; «Brass Gilt» = позолоченная ЛАТУНЬ → исправлено на «латунь, позолоченная»/\"Brass Gilt\" (прецедент guernsey.json KM «Brass gilt» → «латунь, позолоченная»). Прочие металлы — r77 generic (Copper Plated Steel/Nickel Plated Steel/Copper-Nickel/Silver purities). Тонкость извлечения: KM#59/KM#61 в дампе «0.999 Silver Gilt», но METAL_ALT в get_chunks матчит голый «Silver» и отсекает «Gilt» → metal_en=\"0.999 Silver\" (согласовано с конвенцией guernsey.json, где серебро также «0.999 Silver»); описатель finish «Gilt» у этих двух записей не сохранён (uniform поведение экстрактора, неเฉพาะный случай). Тиражи: 6 числовых notes через fmt_mintage (KM#54 1,000; KM#57 2,000; KM#58 2,000; KM#60 3,000; KM#59 1,000; KM#61 1,000); пустые notes (6): тираж «—» (KM#50/51/52/54a/56) или пустой date-line (KM#55). Годы 2001–2016; немонотонный порядок KM сохранён verbatim (KM#60 предшествует KM#59/KM#61 из-за разрыва страницы 671/672). Артефакты кодпоинта U+00BF/U+00C0/U+FB01 в извлекаемых полях ОТСУТСТВуют (guard-скан чист); Subjects без line-wrap артефактов."
+}

@@ -1,8 +1,8 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-10  
-**Round:** GUINEA (new-country build из SCOWC 2001-Date → guinea.json, +1 запись: circ=0, comm=1) → стран **132** (+1), числитель **17902** (+1), покрытие working-tree **17902/24235 (73.9%)**, 132 tracked файлов references, integrity 0
-**Статус сессии:** Round 108 завершён (**GUINEA** — new-country build: guinea.json создан с нуля, +1 запись (circ=0/comm=1), стран 132; покрытие 17902/24235 = 73.9%). Единственная монета секции KM#65 «2000 FRANCS» (0.900 Silver, 2002, тираж 500) → non-themed comm (precious, без Subject); circulating=[] (17 прецедентов пустого circulating в корпусе). Конвенция номинала: «2000 франков»/"2000 francs" (прецедент burundi.json «5000 франков»; GNF не CFA — без суффикса КФА/cfa). Артефакт U+00BF только в Rev-описании (вне схемы), guard чист. Формат indent=2/CRLF/trailing-CRLF. Smoke-gate: countries=132 entries=24235 errors=0; en nominal +1, series +0, metal +1. Следующая секция SCOWC — **GUYANA** (интро L96896). Полная запись раунда — в секции «Completed This Round (round 108)» ниже.
+**Round:** GUYANA (new-country build из SCOWC 2001-Date → guiana.json, +12 записей: circ=4, comm=8) → стран **133** (+1), числитель **17914** (+12), покрытие working-tree **17914/24247 (73.9%)**, 133 tracked файлов references, integrity 0
+**Статус сессии:** Round 109 завершён (**GUYANA** — new-country build: guiana.json создан с нуля, +12 записей (circ=4/comm=8), стран 133; покрытие 17914/24247 = 73.9%). Классификация locked-правилом r80/r84: circ=4 (базаметалл без Subject)/comm=8 (7 themed + KM#55 precious). Блуждающий колонтитул «HONG KONG 671» отфильтрован как NOISE; KM#59/61 подтверждены Guyana (Bank of Guyana / 50th Anniversary of Independence). Конвенция номиналов: «доллар»/"dollar", «N долларов»/"N dollars" (barbados/belize). METAL_FIX: KM#60 «Brass Gilt» → «латунь, позолоченная» (guernsey-прецедент; r77 gilt-правило misrenders основу). Тонкость: KM#59/61 «0.999 Silver Gilt» → metal_en="0.999 Silver" (экстрактор отсекает «Gilt», согласовано с guernsey). Формат indent=2/CRLF/trailing-CRLF. Smoke-gate: countries=133 entries=24247 errors=0; en nominal +12, series +7, metal +12. Следующая секция SCOWC — **HAITI** (интро L96993). Полная запись раунда — в секции «Completed This Round (round 109)» ниже.
 
 
 ## Overnight changes (Commons crawler, committed `0d30d57`)
@@ -15,6 +15,33 @@
 - **Флаги**: у Боснии теперь ДВА файла (bosnia_herzegovina.json reference-схема + bosnia_and_herzegovina.json Commons-схема, пересечения catalog_numbers нет) — решение о слиянии/переименовании за пользователем. URL-спотчек: 3/4 = 200, один 429 (временный rate-limit commons).
 - Ещё 5 файлов с обновлёнными метками (austria/argentina/abkhazia/albania/andorra) байтово идентичны HEAD под нормализацией git — действий не требуют.
 
+
+
+## Completed This Round (round 109)
+
+### ✅ Round 109: GUYANA (new-country build из SCOWC 2001-Date → guiana.json, +12 записей: circ=4, comm=8) → стран **133** (+1), числитель **17914** (+12), покрытие working-tree **17914/24247 (73.9%)**, integrity 0
+
+**Тип раунда — new-country build** (прецеденты r108 GUINEA / r106 GUATEMALA): guiana.json отсутствовал во всех трёх директориях → создан с нуля из SCOWC-секции. Формат: **indent=2, CRLF, завершающий CRLF** (прецедент burundi/ecuador/guinea — byte-verified репродукция формулы до записи). Top-level key-порядок как у burundi/ecuador: issuer/issuer_ru/issuer_en/sources/catalog_number_structure/circulating/commemorative/unstructured_notes.
+
+**Секция GUYANA:** START = интро «The Cooperative Republic of Guyana, is situated on the...» (L96896); END = интро Гаити «The Republic of Haiti...» (L96993). Срез lines[96895:96992] = 97 строк; NOISE_GY удалил 3 строки (indd-маркер L96978 + PAGE-маркер «===== PAGE 672 =====» L96979 + **блуждающий колонтитул «HONG KONG 671»** L96980) → filtered=94. Извлечение STRICT_KM_RE + DENMARK_DL_RE → **12 чанков, 12 уникальных refs (0 дублей)**, каждый ref — ровно 1 raw KM# header line.
+
+**Блуждающий running-header (верифицировано):** «HONG KONG 671» (L96980) — ОШИБочно размещённый колонтитул посреди Guyana-секции (реальная секция Hong Kong в дампе идёт позже, после Haiti, L97089+). Монеты KM#59/KM#61 «5000 DOLLARS» (0.999 Silver) ПРИНАДЛЕЖАТ Guyana — подтверждено Subjects «50th Anniversary - Bank of Guyana» / «50th Anniversary of Independence» (независимость Guyana 1966 → юбилей 2016) и непрерывным контекстом между KM#60 и интро Haiti. Колонтитул отфильтрован как NOISE, монеты сохранены.
+
+**Классификация (locked-правило r80/r84):** precious|Subject → comm. Итог circ=4 / comm=8. Circulating — 4 базаметалльных монет без Subject: KM#50/51 (Copper Plated Steel), KM#52 (Nickel Plated Steel), KM#56 (Copper-Nickel). Commemorative — 8: 7 themed с Subject (KM#54 Bank of Guyana 40th; KM#54a Central Bank 40th; KM#57 Berbice Slave Rebellion 250th; KM#58 Arrival of Indentured Servants 175th; KM#60 50th Anniversary of Independence; KM#59 Bank of Guyana 50th; KM#61 50th Anniversary of Independence) + KM#55 (0.925 Silver без Subject → comm по precious-полю, ключ series отсутствует, 8-полевая схема). Themed=7 → все с series/series_en = английский Subject. Полей Series в секции НОЛЬ → тема только из Subject.
+
+**Конвенция номиналов (корпус attested):** bare «DOLLAR» → «доллар»/"dollar"; «N DOLLARS» (N≥5: 5/10/1000/2000/5000) → «N долларов»/"N dollars" — прецедент barbados/belize («5/10/50/250 долларов», "N dollars"). Рус. доллар мужской род, им.п. мн.ч. после числительных = «долларов»; кейс 2–4 «доллара» (gen. sing.) в секции отсутствует. Гайанский доллар (GYD) — обычный «доллар», без спецтермина.
+
+**Металлы (r77 generic + METAL_FIX):** Copper Plated Steel → «сталь, плакированная медью»/"Copper Plated Steel"; Nickel Plated Steel → «никелированная сталь»; Copper-Nickel → «медно-никелевый сплав (мельхиор)»; 0.925/0.999 Silver → «серебро»/<purity> Silver. **METAL_FIX (единственный):** KM#60 «Brass Gilt» — r77-правило «gilt» (строка 76–77: возвращает «медно-никелевый сплав, позолоченный» для ЛЮБОГО gilt-металла независимо от основы) некорректно определяет основу; «Brass Gilt» = позолоченная ЛАТУНЬ → исправлено на **«латунь, позолоченная»/"Brass Gilt"** (прецедент guernsey.json KM «Brass gilt» → «латунь, позолоченная», строка 2209).
+
+**Тонкость извлечения (documented):** KM#59/KM#61 в дампе «0.999 Silver Gilt», но METAL_ALT в get_chunks матчит голый «Silver» и отсекает «Gilt» → metal_en="0.999 Silver" (uniform поведение экстрактора, согласовано с конвенцией guernsey.json, где серебро также «0.999 Silver»). Описатель finish «Gilt» у этих двух записей не сохранён; неเฉพาะный случай, экстрактор не менялся.
+
+**Тиражи (r103 inline-эвристика, [2]=mintage-токен):** notes заполнены у 6/12 через fmt_mintage → «Тираж N шт.» (KM#54 1,000; KM#57 2,000; KM#58 2,000; KM#60 3,000; KM#59 1,000; KM#61 1,000). Пустые notes (6): тираж «—» (KM#50/51/52/54a/56) или пустой date-line (KM#55). Годы 2001–2016; немонотонный порядок KM сохранён verbatim (KM#60 предшествует KM#59/KM#61 из-за разрыва страницы 671/672).
+
+**Артефакты:** кодпоинты U+00BF/U+00C0/U+FB01 в извлекаемых полях ОТСУТСТВуют; Subjects без line-wrap-артефактов (все 7 чисты). Guard-скан всех строк файла (включая unstructured_notes/sources) чист: артефакты=0, CJK/Bengali=0, запрещённый токен=0.
+
+**Гейты:** guiana.json: 9025 bytes, sha256 ad8c3c80…; round-trip check (parse == file); three-way копии идентичны (references + обе bin-директории, hash-verified); file count 132→133 во всех директориях (+1 новый файл). Coverage recount: числитель 17902→17914 (+12), знаменатель 24235→24247 (+12), покрытие 73.9%; three-way check всех 133 файлов: 0 расхождений. Smoke-gate: countries=133 (+1 GUYANA) entries=24247 errors=0, exit=0; en nominal +12 (18228), series +7 (10635 — ровно themed-count), metal +12 (17374).
+
+**Следующая секция SCOWC:** HAITI (интро L96993 «The Republic of Haiti...»; MONETARY SYSTEM «100 Centimes = 1 Gourde», DECIMAL COINAGE, KM#155 GOURDE и др.). Проверить наличие haiti.json → new-country либо merge.
 
 
 ## Completed This Round (round 108)
