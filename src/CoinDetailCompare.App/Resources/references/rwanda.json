@@ -3,7 +3,7 @@
   "issuer_ru": "Руанда",
   "issuer_en": "Rwanda",
   "sources": [
-    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, стр. 1213–1214"
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция RWANDA (L171471–L171619)"
   ],
   "catalog_number_structure": "",
   "circulating": [
@@ -242,5 +242,5 @@
       "notes": ""
     }
   ],
-  "unstructured_notes": ""
+  "unstructured_notes": "SCOWC 2001-Date RWANDA L171471–L171619: 21 марок, все совпадают с legacy (коллизий 21), новых записей нет."
 }
