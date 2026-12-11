@@ -1,0 +1,83 @@
+{
+  "issuer": "south_sudan",
+  "issuer_ru": "Южный Судан",
+  "issuer_en": "South Sudan",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция SOUTH SUDAN (L184626–L184688)"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "10 пиастров",
+      "nominal_en": "10 piasters",
+      "years": "2015",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "metal_en": "Copper Plated Steel",
+      "weight": "3.50 g",
+      "diameter": "19 mm",
+      "obverse": "National arms, date below",
+      "reverse": "Desert oil drilling rig",
+      "catalog_numbers": "KM# 1",
+      "notes": ""
+    },
+    {
+      "nominal": "20 пиастров",
+      "nominal_en": "20 piasters",
+      "years": "2015",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "metal_en": "Copper Plated Steel",
+      "weight": "4.30 g",
+      "diameter": "21 mm",
+      "obverse": "National arms, date below",
+      "reverse": "Shoebill Stork",
+      "catalog_numbers": "KM# 2",
+      "notes": ""
+    },
+    {
+      "nominal": "50 пиастров",
+      "nominal_en": "50 piasters",
+      "years": "2015",
+      "mints": [],
+      "metal": "сталь, плакированная медью",
+      "metal_en": "Copper Plated Steel",
+      "weight": "5.25 g",
+      "diameter": "23 mm",
+      "obverse": "National arms, date below",
+      "reverse": "Northern White Rhino",
+      "catalog_numbers": "KM# 3",
+      "notes": ""
+    },
+    {
+      "nominal": "1 фунт",
+      "nominal_en": "1 pound",
+      "years": "2015",
+      "mints": [],
+      "metal": "биметалл: сталь, плакированная бронзой в центре, никелированная сталь в кольце",
+      "metal_en": "Copper Plated Steel Bronze-plated steel center in nickel-plated steel ring",
+      "weight": "7.00 g",
+      "diameter": "25 mm",
+      "obverse": "National arms, date below",
+      "reverse": "Nubian Giraffes",
+      "catalog_numbers": "KM# 4",
+      "notes": ""
+    },
+    {
+      "nominal": "2 фунта",
+      "nominal_en": "2 pounds",
+      "years": "2015",
+      "mints": [],
+      "metal": "биметалл: никелированная сталь в центре, сталь, плакированная бронзой в кольце",
+      "metal_en": "Copper Plated Steel Nickel-plated steel center in bronze-plated steel ring",
+      "weight": "8.00 g",
+      "diameter": "27 mm",
+      "obverse": "National arms, date below",
+      "reverse": "African Shield",
+      "catalog_numbers": "KM# 5",
+      "notes": ""
+    }
+  ],
+  "commemorative": [],
+  "unstructured_notes": ""
+}

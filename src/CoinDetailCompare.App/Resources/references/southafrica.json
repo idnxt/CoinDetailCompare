@@ -3468,7 +3468,35 @@
       "metal_en": "0.9999 Gold",
       "catalog_numbers": "KM# 263",
       "notes": "Тираж 972 шт."
+    },
+    {
+      "nominal": "2 рэнда",
+      "nominal_en": "2 rand",
+      "years": "2011",
+      "mints": [],
+      "metal": "серебро",
+      "metal_en": "0.925 Silver",
+      "weight": "33.63 g",
+      "diameter": "38.7 mm",
+      "obverse": "National arms",
+      "reverse": "Rugby player advancing left",
+      "catalog_numbers": "KM# 552",
+      "notes": ""
+    },
+    {
+      "nominal": "100 рэндов",
+      "nominal_en": "100 rand",
+      "years": "2010",
+      "mints": [],
+      "metal": "золото",
+      "metal_en": "0.9999 Gold",
+      "weight": "31.10 g",
+      "diameter": "32.7 mm",
+      "obverse": "National arms",
+      "reverse": "Rhino",
+      "catalog_numbers": "KM# 552",
+      "notes": ""
     }
   ],
-  "unstructured_notes": ""
+  "unstructured_notes": "SCOWC 2001-Date SOUTH AFRICA L181376-L183926: +2 записи (KM# 552 x2 — разные монеты; остальные 315 рефов уже в файле), итого circ=83/comm=234."
 }
