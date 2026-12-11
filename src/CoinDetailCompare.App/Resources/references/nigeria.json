@@ -1,0 +1,69 @@
+{
+  "issuer": "nigeria",
+  "issuer_ru": "Нигерия",
+  "issuer_en": "Nigeria",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция NIGERIA (L144701–L144737)"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "кобо",
+      "nominal_en": "kobo",
+      "years": "2003",
+      "mints": [],
+      "metal": "латунь",
+      "metal_en": "Brass",
+      "weight": "4.67 g",
+      "diameter": "23.2 mm",
+      "obverse": "Arms with supporters",
+      "reverse": "Monkey musicians below value",
+      "catalog_numbers": "KM# 17",
+      "notes": ""
+    },
+    {
+      "nominal": "50 кобо",
+      "nominal_en": "50 kobo",
+      "years": "2006",
+      "mints": [],
+      "metal": "никелированная сталь",
+      "metal_en": "Nickel Clad Steel",
+      "weight": "3.50 g",
+      "diameter": "19.44 mm",
+      "obverse": "Arms with supporters",
+      "reverse": "Value at left, corn cob and stalk at right",
+      "catalog_numbers": "KM# 13.3",
+      "notes": ""
+    },
+    {
+      "nominal": "найра",
+      "nominal_en": "naira",
+      "years": "2006",
+      "mints": [],
+      "metal": "биметалл: латунь в центре, нержавеющая сталь в кольце",
+      "metal_en": "Bi-Metallic Brass center in Stainless Steel ring",
+      "weight": "5.43 g",
+      "diameter": "21.48 mm",
+      "obverse": "National arms",
+      "reverse": "Small bust of Herbert Macaulay above value",
+      "catalog_numbers": "KM# 18",
+      "notes": ""
+    },
+    {
+      "nominal": "2 найры",
+      "nominal_en": "2 naira",
+      "years": "2006",
+      "mints": [],
+      "metal": "биметалл: нержавеющая сталь в центре, латунь в кольце",
+      "metal_en": "Bi-Metallic Stainless Steel center in Copper-Brass ring",
+      "weight": "7.48 g",
+      "diameter": "25.99 mm",
+      "obverse": "National arms",
+      "reverse": "Large value, National Assembly in background",
+      "catalog_numbers": "KM# 19",
+      "notes": ""
+    }
+  ],
+  "commemorative": [],
+  "unstructured_notes": "SCOWC NIGERIA: 4 KM# (KOBO/50 KOBO/NAIRA/2 NAIRA), годы 2003-2006; срез 37 строк -> min_span=30; колонтитулов нет; Brass/Nickel Clad Steel/Bi-Metallic x2 — конвертер; KM#17 дата «————» -> токен «—», notes=''; порядок каталога 17, 13.3, 18, 19."
+}

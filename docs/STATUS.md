@@ -1,10 +1,32 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-11  
-**Round:** Batch r147 DONE (uncommitted, batch-позиция переполнена >10): MALAYSIA/MALDIVES/MAURITANIA/MAURITIUS NEW-COUNTRY build + MALTA additive-merge + MOLDOVA verify-only (уже completo из SCOWC-секции L136176-L136655, 64/64 catalog_numbers, ref-set совпадает точно → идемпотентный no-op, только defensive gate-lock). Recount GREEN: 166 стран / 27939 entries / 21526 filled (77.05%), isolated 165/27889/21526; регрессии r128a-r136 неизменны.
-**Статус сессии:** Round 147 batch завершён — 5 стран применены в 3 DIR с readback-верификацией (malaysia b4b1e544 / maldives f7f90841 / malta fbaf6a58 / mauritania 50fe73e1 / mauritius 0cdd667a), MOLDOVA верифицирован как полный + defensive gate-lock (d497904f, файл не alterирован). Recount-гейт GREEN. Commit НЕ выполнялся (batch-директива: по запросу / session-end; внешние france/germany/french_colonies/great_britain не наши). Источник: Standard Catalog of World Coins 2001-Date, 13th ed. (Krause Publications, 2019), локальный дамп scowc_2001_p.txt.
+**Round:** Batch r151+r152 DONE (session-end bundled commit): NIGER/NIGERIA/NORWAY/OMAN/PAKISTAN (r151 = 86 entries) + PANAMA/PAPUA NEW GUINEA/PARAGUAY/PERU/PHILIPPINES (r152 = 192 entries), все NEW-COUNTRY из SCOWC-секций. Recount GREEN: 186 стран / 28749 entries / 22336 filled (77.69%), isolated 185/28699/22336; регрессии r128a-r136 неизменны.
+**Статус сессии:** Batch r151+r152 завершён — 10 стран применены в 3 DIR с readback-верификацией; gate --apply ×10 строго последовательно (race lesson: параллельные gate-вызовы конфликтуют на _r140_recount.py); recount-гейт GREEN. Bundled commit+push выполняется сейчас (session-end триггер batch-директивы: 10 стран с 732bc49). r152 lib additive: bare_mint variant (PERU LIMA/Lima bare markers, группы stay 3) + hyphen line-break repairs (PERU ×7, PARAGUAY KM#215 ×1; clean() склеивает дефисы только в obv/rev). Batch 5 (PITCAIRN ISLANDS/QATAR) НЕ начат по директиве. Внешние france/germany/french_colonies/great_britain не наши — не включены. Источник: Standard Catalog of World Coins 2001-Date, 13th ed. (Krause Publications, 2019), локальный дамп scowc_2001_p.txt.
 
 
+
+## Completed This Round (rounds 151-152 batches: 5+5 NEW-COUNTRY)
+
+### ✅ Batch r151 (NIGER/NIGERIA/NORWAY/OMAN/PAKISTAN) + Batch r152 (PANAMA/PAPUA NEW GUINEA/PARAGUAY/PERU/PHILIPPINES) — ВСЕ ПРИМЕНЕНЫ, recount GREEN
+
+**Итог (2026-12-11):** 10 стран NEW-COUNTRY через единый generic pipeline (_pipeline_lib.py + декларативные per-country specs; без отдельных скриптов на страну); все файлы применены в 3 DIR с readback-верификацией; gate --apply ×10 строго последовательно; recount-гейт GREEN. Bundled commit+push при session-end (batch-директива: 10 стран с 732bc49).
+
+**Batch r151 — 86 entries, все filled/unique:** niger 7 (comm=7), nigeria 4 (circ=4), norway 31 (circ=5/comm=26), oman 27 (circ=6/comm=21), pakistan 17 (circ=9/comm=8). Denom-грамматика manual (все деномы UNKNOWN в precedent-corpus): NIGERIA кобо indeclinable / «2 найры»; OMAN байза indeclinable, en faithful sg/pl ('5 байса'/'5 baisa'), OMANI RIAL → («оманский риал», 'omani rial'); NORWAY 10 крон/10 kroner, 1500 KRONER → («1500 крон», '1500 kroner'); PAKISTAN RUPEE → нижний регистр «рупия». Аномалии источника сохранены фатально: norway «Sufferage» typo + KM#462 hole-centered krone; pakistan KM#71 Subject-only commemorative.
+
+**Batch r152 — 192 entries, все filled/unique:** panama 30 (circ=10/comm=20), papua_new_guinea 25 (circ=8/comm=17), paraguay 29 (circ=7/comm=22), peru 77 (circ=16/comm=61), philippines 31 (circ=16/comm=15). Slice: PANAMA 269 (end-cut «PROOF SETS»), PNG 184, PARAGUAY 256, PERU 718, PHILIPPINES 313 (end-cut «MINT SETS»). Running headers НЕ надёжны (PAPUA header внутри Panama tail @155877; PERU header внутри Paraguay @156172; PITCAIRN header внутри Philippines @157219) — intro-anchors rule, все инертны.
+
+**r152 lib additive:** bare_mint regex variant для PERU (bare «LIMA»/«Lima» mint markers между годом и тиражом; NON-capturing marker group → группы stay 3 → dl_token_idx=2 unchanged; все предыдущие variants byte-identical). PERU high-dl chunks GENUINE — base-metal circulating coins чеканятся каждый год (KM#305.4 = 2001–2017, 17 rows); без spec-фиксов. PHILIPPINES на standard variant (единственная «BSP» row @157247 несёт «—» → notes='' в обоих variants).
+
+**r152 hyphen line-break repairs:** clean() склеивает дефисные переносы только в obv/rev → subject/series требуют явных replaces. PERU ×7 («Series: Ibero-\nAmerica» ×6 + «Subject: Lima-\nHuancayo»), PARAGUAY ×1 (KM#215 «Ibero-\nAmerican»). PARAGUAY KM#218 «Inbero-American» — typo ИСТОЧНИКА → извлечён дословно (Braille/Chavez precedent, без комментария). PANAMA/PNG/PHILIPPINES чисты: все переносы инертны (легитимные разделители « - », диапазоны «1936-2016», uncaptured legend text; Panama Note «Aware-\ness» не попадает в поля).
+
+**r152 denom-грамматика (manual ×5 specs, keys = exact source uppercase):** PANAMA — BALBOA (-a) склоняется по nicaragua кордоба→кордоб pattern: («балбоа», 'balboa') / 20 BALBOAS → («20 балбо», '20 balboas'); CENTESIMO(S) indeclinable «сентесимо» (С-транслитерация per Spanish rule). PNG — KINA/TOEA indeclinable («кина»/'kina', «тоэа»/'toea'; источник печатает singular даже с числами → en faithful singular, oman '5 baisa' precedent). PARAGUAY — GUARANI (-i) indeclinable «гуарани»; «MIL (1000) GUARANIES» нормализовано → («1000 гуарани», '1000 guaranies'). PERU — CENTIMO(S) indeclinable «сентимо»; SOL женский род (соль / 2 соли / 5 солей); NUEVO SOL compound согласован по роду («новая соль»/'nuevo sol', «2 новые соли», «5 новых солей»). PHILIPPINES — источник печатает PISO/SENTIMO (не PESO/CENTAVO) → faithful transliteration «писо»/«сентимо», indeclinable.
+
+**Артефакты r152 (repairs À→fl / ¿→fi):** PANAMA c0=1+bf=1, PNG c0=2+bf=3, PARAGUAY c0=4, PERU c0=6+bf=5, PHILIPPINES —. PERU intro «Pacifi c coast» без marker-символа (ligature dropped) — инертен (pre-first-KM#). r2019 апострофы легитимны, не guarded.
+
+**Recount gate GREEN:** live **186 стран / 28749 entries / 22336 filled (77.69%)**, en_nominal=22650 / en_series=13077 / en_metal=21796; isolated (без great_britain) 185/28699/22336 — MATCH; регрессии r128a-r136 (laos..jordan ×3 DIR) shas неизменны.
+
+**Внешние файлы:** france.json (M) / germany.json (M) / french_colonies.json (??) / great_britain.json (??) — НЕ наши, не тронуты, в commit НЕ включены (явные пути, никогда git add -A).
 
 ## Completed This Round (round 137 batch: LATVIA + LEBANON + LESOTHO)
 
@@ -60,7 +82,7 @@
 
 **Batch-директива (2026-12-10):** commit/push не более чем 1 раз в 10 стран (или по запросу / при завершении сессии). KUWAIT(r134)=1-я, KYRGYZSTAN(r135)=2-я, LAOS(r136)=3-я страна нового batch накоплены uncommitted → **session-end commit выполняется сейчас** (завершение сессии = разрешённый триггер): явные пути docs/STATUS.md + kuwait.json + kyrgyzstan.json + laos.json (src DIR); LATVIA(r137) build отложен → в этот commit НЕ входит. 10-я страна нового batch завершится на round 146 → следующий полный batch-commit ~round 147.
 
-**Next-move (после batch r137-r139):** (1) batch-commit при достижении 10-й страны нового batch (~round 147) / по запросу / session-end — ТОЛЬКО явные пути: docs/STATUS.md + src DIR latvia.json (M) + lebanon.json/lesotho.json (??); НИКОГДА git add -A, никогда external france/germany/french_colonies/great_britain. (2) lithuania.json — второй indent=1 outlier -> будущий additive-merge с preservation indent=1 (прецедент r137 latvia). (3) Deferred (document-only): Bosnia dual-file flag (решение пользователя); Armenian bullion spillover + Belgium SCOWC section (Commons-schema решение); Latvia 4 / Armenia 3 commem gaps; Ukraine 300 / USA 12 / Germany 15 / Poland 10 (mojibake-номиналы) gaps. Smoke-gate НЕ запускать по директиве — recount единственный integrity-гейт.
+**Next-move (после batch r151-r152, session-end):** (1) Batch 5 = PITCAIRN ISLANDS + QATAR НЕ начат (директива: завершить batch 4 → статус → commit → конец сессии); следующий batch по той же схеме: specs + census/pins/verify/apply/gate последовательно + recount. (2) Legacy merge batch: PALAU/POLAND/PORTUGAL (additive-merge pattern r137 latvia / r141 lithuania-luxembourg, indent preservation). (3) Deferred (document-only): Bosnia dual-file flag (решение пользователя); Armenian bullion spillover + Belgium SCOWC section (Commons-schema решение); Nagorno-Karabakh uncovered; Latvia 4 / Armenia 3 / Ukraine 300 / USA 12 / Germany 15 / Poland 10 gaps; MONACO/MEXICO as-is (non-SCOWC legacy). Smoke-gate НЕ запускать по директиве — recount единственный integrity-гейт.
 
 ## Completed This Round (round 136)
 
