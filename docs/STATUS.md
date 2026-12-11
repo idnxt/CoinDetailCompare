@@ -1,10 +1,30 @@
 # CoinDetailCompare — Status Report
 
 **Date:** 2026-12-11  
-**Round:** Batch r151+r152 DONE (session-end bundled commit): NIGER/NIGERIA/NORWAY/OMAN/PAKISTAN (r151 = 86 entries) + PANAMA/PAPUA NEW GUINEA/PARAGUAY/PERU/PHILIPPINES (r152 = 192 entries), все NEW-COUNTRY из SCOWC-секций. Recount GREEN: 186 стран / 28749 entries / 22336 filled (77.69%), isolated 185/28699/22336; регрессии r128a-r136 неизменны.
-**Статус сессии:** Batch r151+r152 завершён — 10 стран применены в 3 DIR с readback-верификацией; gate --apply ×10 строго последовательно (race lesson: параллельные gate-вызовы конфликтуют на _r140_recount.py); recount-гейт GREEN. Bundled commit+push выполняется сейчас (session-end триггер batch-директивы: 10 стран с 732bc49). r152 lib additive: bare_mint variant (PERU LIMA/Lima bare markers, группы stay 3) + hyphen line-break repairs (PERU ×7, PARAGUAY KM#215 ×1; clean() склеивает дефисы только в obv/rev). Batch 5 (PITCAIRN ISLANDS/QATAR) НЕ начат по директиве. Внешние france/germany/french_colonies/great_britain не наши — не включены. Источник: Standard Catalog of World Coins 2001-Date, 13th ed. (Krause Publications, 2019), локальный дамп scowc_2001_p.txt.
+**Round:** Batch 5 partial (session-end bundled commit): PITCAIRN ISLANDS (NEW-COUNTRY, 39 entries) + POLAND (additive merge, +590 refs) + PORTUGAL (additive merge collision-skip, +209 refs). QATAR/ROMANIA НЕ начаты. Recount GREEN: 187 стран / 29587 entries / 23174 filled (78.32%), isolated 186/29537/23174; регрессии r128a-r136 неизменны.
+**Статус сессии:** Batch 5 завершён на 3 из 5 стран — PITCAIRN/POLAND/PORTUGAL применены в 3 DIR с readback-верификацией; ручная транскрипция по MANUAL_RULES.md (скрипты только выборка/валидация, блоки по 10 монет, запись сразу в JSON-части); merge-верификация GREEN (legacy-префикс deep-equal vs git HEAD, re-dump байт-воспроизводим, dup-multiset portugal сохранён). Session-end commit+push выполняется сейчас (batch-директива: завершение сессии = разрешённый триггер; 3 страны с 92a7279). QATAR (L163936–L164405) и ROMANIA (L164406–L165690) — новые build'ы, не начаты. Внешние france/germany/french_colonies/great_britain не наши — не включены. Источник: Standard Catalog of World Coins 2001-Date, 13th ed. (Krause Publications, 2019), локальный дамп scowc_2001_p.txt.
 
 
+
+## Completed This Round (round 153, batch 5 partial: PITCAIRN + POLAND + PORTUGAL)
+
+### ✅ Round 153 (batch 5 partial): PITCAIRN ISLANDS NEW-COUNTRY + POLAND/PORTUGAL ADDITIVE MERGES — применены, recount GREEN
+
+**Итог (2026-12-11):** Batch 5 (PITCAIRN/POLAND/PORTUGAL/QATAR/ROMANIA) завершён на 3 из 5 стран. Ручная обработка по MANUAL_RULES.md (скрипты — только выборка текста по стране и финальная валидация JSON); блоки по 10 монет, запись сразу в JSON-части без остановок; QATAR/ROMANIA отложены на следующую сессию. Session-end commit+push (3 страны с 92a7279).
+
+**PITCAIRN ISLANDS (NEW-COUNTRY):** секция L157378–L157652; 39 марок (circ=8 / comm=31), все filled, refs уникальны; sha256=0aaf9f52cdcba793042cbf8984114e1364042e92004d77e667a0e93c743aa0dc, 3 DIR байт-идентичны; валидация GREEN.
+
+**POLAND (additive merge):** секция L157653–L162051; ручная транскрипция 590 марок в 19 частях (валидация GREEN, 590 headers); legacy circ=16 frozen (filled=6, 10 empty-catalog gaps сохранены) + comm=0; коллизий нет → добавлено circ+82 / comm+508; итог circ=98 / comm=508 / filled=596; sha256=a1e13dde20392a2cc6fc6309c4ae15a7320f35dd488ac0258c1313573c2df247, 278538 B, notes=226≤300; merge-верификация GREEN (префикс deep-equal vs git HEAD, re-dump байт-воспроизводим).
+
+**PORTUGAL (additive merge, collision-skip):** секция L162052–L163935; ручная транскрипция 236 марок в 24 частях p01–p24 (валидация GREEN; gapcheck 236/236 refs, без дублей/пропусков); legacy circ=8 + comm=32 frozen (filled=33, 7 empty-catalog comm gaps, 5 dup ref pairs, 1 multi-ref «KM# 747; KM# 771; KM# 772» — всё сохранено); все 27 legacy ref-parts коллидируют с SCOWC → пропущены при merge (коллизии задокументированы в notes); добавлено circ+9 / comm+200; итог circ=17 / comm=232 / filled=242; sha256=1e59a3547685afe324571a6ff68210bb7ad19f415b33d8eb54d8b579d2ca814f, 130282 B, notes=249≤300; merge-верификация GREEN (префикс deep-equal, key order сохранён, sources 3→4, re-dump байт-воспроизводим, dup-multiset == legacy).
+
+**Recount gate GREEN (_r140_recount.py wired):** check_pitcairn/check_poland_merge/check_portugal_merge + EXPECT_SHA добавлены; live **187 стран / 29587 entries / 23174 filled (78.32%)**, en_nominal=23488 / en_series=13721 / en_metal=22634; isolated (без great_britain) 186/29537/23174 — MATCH; EXP_ALL/EXP_EN/EXP_EX обновлены под batch-5 (intentional drift +1/+838/+838 = pitcairn 39 + poland 590 + portugal 209); регрессии r128a-r136 shas неизменны.
+
+**MANUAL_RULES.md дополнен (PORTUGAL-ревью, 7 компактных правок):** явный «Series: X Subject: Y» → series=текст Subject; регистр названия серии — по доминирующему написанию источника; mint word L между годом и тиражом (mints stays []); same-year multi-row → один год + notes=''; ND(2007)/ND-2007 → years=AD-год; точная коллизия ref с legacy → пропуск при merge + фиксация числа в notes; lesson: усечённое чтение может скрыть монеты — сверять ref-набор частей с header-map (set-based). Файл gitignored — не коммитится.
+
+**Внешние файлы:** france.json (M) / germany.json (M) / french_colonies.json (??) / great_britain.json (??) — НЕ наши, не тронуты, в commit НЕ включены (явные пути, никогда git add -A).
+
+**Next-move (следующая сессия):** (1) QATAR NEW-COUNTRY build: L163936–L164405 (заголовок «ROMANIA 1141»@164262 — преждевременный); AH-AD двойное датирование → только AD-годы (конвенция Кувейта); schema philippines/pitcairn. (2) ROMANIA NEW-COUNTRY build: L164406–L165690 («RUSSIA 1149»@165563 преждевременный; интро RUSSIA @165691); proof-heavy секция с PF65-строками — PF-line mintage rules. (3) Wire qatar/romania checks в _r140_recount.py после записи (post-write shas). (4) Batch-commit через 10 стран или по запросу/session-end; следующая секция после ROMANIA: RUSSIA (@165691), RWANDA, SAN MARINO, SAUDI ARABIA… (5) Deferred (document-only): Bosnia dual-file flag; Armenian bullion spillover + Belgium SCOWC section; Nagorno-Karabakh uncovered; Latvia/Armenia/Ukraine/USA/Germany gaps; MONACO/MEXICO as-is. Smoke-gate НЕ запускать — recount единственный integrity-гейт.
 
 ## Completed This Round (rounds 151-152 batches: 5+5 NEW-COUNTRY)
 
