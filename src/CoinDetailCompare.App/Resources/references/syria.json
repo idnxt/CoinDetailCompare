@@ -1,0 +1,55 @@
+{
+  "issuer": "syria",
+  "issuer_ru": "Сирия",
+  "issuer_en": "Syria",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция SYRIA (L189510–L189542)"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "5 фунтов",
+      "nominal_en": "5 pounds",
+      "years": "2003",
+      "mints": [],
+      "metal": "сталь, покрытая никелем",
+      "metal_en": "Nickel Clad Steel",
+      "weight": "7.53 g",
+      "diameter": "24.5 mm",
+      "obverse": "National arms within design and beaded border",
+      "reverse": "Old fort and latent image above value within design and beaded border",
+      "catalog_numbers": "KM# 129",
+      "notes": ""
+    },
+    {
+      "nominal": "10 фунтов",
+      "nominal_en": "10 pounds",
+      "years": "2003",
+      "mints": [],
+      "metal": "медно-никель-цинковый сплав",
+      "metal_en": "Copper-Nickel-Zinc",
+      "weight": "9.53 g",
+      "diameter": "27.4 mm",
+      "obverse": "National arms within beaded border",
+      "reverse": "Ancient ruins with latent image within beaded border",
+      "catalog_numbers": "KM# 130",
+      "notes": ""
+    },
+    {
+      "nominal": "25 фунтов",
+      "nominal_en": "25 pounds",
+      "years": "2003",
+      "mints": [],
+      "metal": "биметалл: медно-никелевый сплав (мельхиор) в центре, никелевая латунь в кольце",
+      "metal_en": "Bi-Metallic Copper-Nickel center in Nickel-Brass ring",
+      "weight": "8.40 g",
+      "diameter": "25 mm",
+      "obverse": "National arms within beaded border",
+      "reverse": "Building and latent image within beaded border",
+      "catalog_numbers": "KM# 131",
+      "notes": ""
+    }
+  ],
+  "commemorative": [],
+  "unstructured_notes": ""
+}
