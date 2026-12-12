@@ -1,0 +1,55 @@
+{
+  "issuer": "yugoslavia",
+  "issuer_ru": "Югославия",
+  "issuer_en": "Yugoslavia",
+  "sources": [
+    "Standard Catalog of World Coins 2001-Date, 13th edition (Krause Publications, 2019) — локальный текстовый дамп scowc_2001_p.txt, секция YUGOSLAVIA (L209553–L209588)"
+  ],
+  "catalog_number_structure": "",
+  "circulating": [
+    {
+      "nominal": "динар",
+      "nominal_en": "dinar",
+      "years": "2002",
+      "mints": [],
+      "metal": "медно-никель-цинковый сплав",
+      "metal_en": "Copper-Nickel-Zinc",
+      "weight": "4.40 g",
+      "diameter": "20 mm",
+      "obverse": "National arms within circle",
+      "reverse": "Building",
+      "catalog_numbers": "KM# 180",
+      "notes": "Тираж 60 780 000 шт."
+    },
+    {
+      "nominal": "2 динара",
+      "nominal_en": "2 dinara",
+      "years": "2002",
+      "mints": [],
+      "metal": "медно-никель-цинковый сплав",
+      "metal_en": "Copper-Nickel-Zinc",
+      "weight": "5.20 g",
+      "diameter": "21.9 mm",
+      "obverse": "National arms within circle",
+      "reverse": "Church",
+      "catalog_numbers": "KM# 181",
+      "notes": "Тираж 71 053 000 шт."
+    },
+    {
+      "nominal": "5 динаров",
+      "nominal_en": "5 dinara",
+      "years": "2002",
+      "mints": [],
+      "metal": "медно-никель-цинковый сплав",
+      "metal_en": "Copper-Nickel-Zinc",
+      "weight": "6.30 g",
+      "diameter": "24 mm",
+      "obverse": "National arms",
+      "reverse": "Domed building, denomination and date at left",
+      "catalog_numbers": "KM# 182",
+      "notes": "Тираж 30 966 000 шт."
+    }
+  ],
+  "commemorative": [],
+  "unstructured_notes": "YUGOSLAVIA SCOWC 2001-Date: L209553–L209588. circ=3 base-metal dinars (Cu-Ni-Zn, KM# 180/181/182, all 2002 with mintage); comm=0. Federal Republic; 100 Para = 1 Dinar."
+}
